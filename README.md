@@ -28,10 +28,13 @@ model or a local open-weight model through Ollama, with no code change.
 | | version | check with |
 |---|---|---|
 | Git | any | `git --version` |
-| Python | **3.11 or newer** | `python --version` |
+| Python | **3.11 to 3.14** | `python --version` |
 | Ollama | any recent | `ollama --version` |
 
-Requires **Python 3.11 or newer** (`src/providers/base.py` uses `typing.Self`).
+Requires **Python 3.11 to 3.14**. `src/providers/base.py` uses `typing.Self`,
+and the pinned `numpy` has no prebuilt wheels for 3.15 yet. Python 3.12 is
+recommended. If you use [uv](https://docs.astral.sh/uv/) (option B below), you
+don't need to install Python yourself.
 
 ## Setup
 
@@ -45,20 +48,38 @@ git clone https://github.com/ma7hu3/compliance-evidence-qa.git
 cd compliance-evidence-qa
 ```
 
-**2. Virtual environment**
+**2–3. Virtual environment and dependencies**
+
+Pick one option. Both produce the same `.venv` from `requirements.txt`.
+
+*Option A: pip*
 
 ```bash
 python -m venv .venv
 
 .venv\Scripts\activate              # Windows PowerShell / cmd
 source .venv/bin/activate           # macOS / Linux
-```
 
-**3. Dependencies**
-
-```bash
 pip install -r requirements.txt
 ```
+
+If PowerShell says "running scripts is disabled on this system", allow local
+scripts once with `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, then
+activate again.
+
+*Option B: uv*
+
+[uv](https://docs.astral.sh/uv/getting-started/installation/) downloads the
+right Python itself and installs packages much faster:
+
+```bash
+uv venv --python 3.12
+uv pip install -r requirements.txt
+```
+
+With uv there is no need to activate the environment. Prefix the commands
+below with `uv run`, for example `uv run streamlit run app.py` or
+`uv run python -m scripts.try_retrieval ...`.
 
 **4. Configure**
 
