@@ -1,0 +1,8 @@
+# Binary assets: never apply end-of-line conversion.
+# Some generated PDFs contain no NUL bytes in their first 8000 bytes,
+# so Git's text/binary heuristic misclassifies them and autocrlf would
+# inject CR bytes on checkout.
+*.pdf   binary
+*.xlsx  binary
+*.xlsm  binary
+*.docx  binary
