@@ -24,6 +24,14 @@ MAX_CHARS = 1000  # to be tuned
 OVERLAP = 120  # to be tuned
 MAX_HEADING_CHARS = 100 # to be tuned
 _HEADING = re.compile(r"^Heading (\d+)$")  # Match heading style against string
+# A short line with no closing punctuation ("General", "(Last Updated April 2025)")
+# is a label, not a passage. On its own it matches any question naming the document.
+MAX_LABEL_WORDS = 10
+_SENTENCE_CLOSE = re.compile(r"[.:;?!]$")
+
+
+def _is_label(text: str) -> bool:
+    return len(text.split()) <= MAX_LABEL_WORDS and not _SENTENCE_CLOSE.search(text)
 
 
 def _iter_blocks(document: Document):
@@ -56,6 +64,30 @@ def load_docx(path: str | Path) -> list[Chunk]:
     heading_stack: list[str] = []
     para_index = 0
     table_index = 0
+    # Labels wait here to be joined to the paragraph they introduce.
+    pending: list[tuple[str, int, str]] = []  # (section, paragraph, text)
+
+    def emit_prose(text: str, section: str, paragraph: int) -> None:
+        nonlocal ordinal
+        for window in split_text(text, MAX_CHARS, OVERLAP):
+            chunks.append(
+                Chunk(
+                    chunk_id=make_chunk_id(source_file, ordinal),
+                    text=window,
+                    source_file=source_file,
+                    doc_format="docx",
+                    chunk_type="prose",
+                    ordinal=ordinal,
+                    locator={"section": section, "paragraph": paragraph},
+                )
+            )
+            ordinal += 1
+
+    def flush_pending() -> None:
+        """Labels with no paragraph to join stay as their own chunks."""
+        for section, paragraph, text in pending:
+            emit_prose(text, section, paragraph)
+        pending.clear()
 
     for block in _iter_blocks(document):
         if isinstance(block, Paragraph):
@@ -64,6 +96,10 @@ def load_docx(path: str | Path) -> list[Chunk]:
 
             if level is not None and len (text) <= MAX_HEADING_CHARS:
                 if text:
+                    if heading_stack:
+                        flush_pending()
+                    else:
+                        pending.clear()  # title block before the first heading
                     if level <= 0:
                         heading_stack = [text]
                     else:
@@ -77,21 +113,15 @@ def load_docx(path: str | Path) -> list[Chunk]:
 
             para_index += 1
             section = " > ".join(heading_stack)
-            for window in split_text(text, MAX_CHARS, OVERLAP):
-                chunks.append(
-                    Chunk(
-                        chunk_id=make_chunk_id(source_file, ordinal),
-                        text=window,
-                        source_file=source_file,
-                        doc_format="docx",
-                        chunk_type="prose",
-                        ordinal=ordinal,
-                        locator={"section": section, "paragraph": para_index},
-                    )
-                )
-                ordinal += 1
+            if _is_label(text):
+                pending.append((section, para_index, text))
+                continue
+            labels = [label for _, _, label in pending]
+            pending.clear()
+            emit_prose("\n".join(labels + [text]), section, para_index)
 
         elif isinstance(block, Table):
+            flush_pending()
             table_index += 1
             rows = [[cell.text for cell in row.cells] for row in block.rows]
             text = serialise_table(rows)
@@ -131,4 +161,5 @@ def load_docx(path: str | Path) -> list[Chunk]:
             )
             ordinal += 1
 
+    flush_pending()
     return chunks
