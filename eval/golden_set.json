@@ -1,0 +1,224 @@
+[
+  {
+    "id": "auth-01",
+    "category": "lookup",
+    "answerable": true,
+    "question": "What is the maximum number of consecutive failed authentication attempts allowed on a single subscriber account before the authenticator is disabled?",
+    "expected_answer": "No more than 100 consecutive failed attempts; agencies may set a lower limit.",
+    "must_include": [["100", "hundred"]],
+    "gold_snippets": [
+      "to no more than 100 by disabling that authenticator",
+      "The limit of 100 attempts is an upper bound"
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-02",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "What's the minimum password length, and is it any different for users who also sign in with MFA?",
+    "expected_answer": "At least 15 characters when the password is the only factor. Passwords used only as part of multi-factor authentication may be shorter, but must be at least 8 characters.",
+    "must_include": [["15 char", "15-char", "fifteen"], ["8 char", "8-char", "eight"]],
+    "gold_snippets": ["SHALL require them to be a minimum of eight characters in length"],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-03",
+    "category": "table",
+    "answerable": true,
+    "question": "For the most sensitive accounts, at the highest assurance level, how long can a signed-in session sit idle before the user has to authenticate again?",
+    "expected_answer": "No more than 15 minutes of inactivity (with a 12-hour overall limit).",
+    "must_include": [["15 min", "15-min", "fifteen min"]],
+    "gold_snippets": [
+      "12 hours overall 15 minutes inactivity",
+      "The inactivity timeout SHOULD be no more than 15 minutes"
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-04",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "Under NIST's digital identity guidelines, should users be forced to change their passwords on a schedule, for example every 90 days?",
+    "expected_answer": "No. Verifiers should not require passwords to be changed arbitrarily (e.g., periodically); a change should be required only at the user's request or on evidence that the authenticator has been compromised.",
+    "must_include": [["not require", "not be required", "not be forced", "not be changed", "no periodic", "not periodic"]],
+    "gold_snippets": ["unless there is a user request or evidence of authenticator compromise"],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-05",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "If a locked-out user is sent an account recovery code by email, how long can that code stay valid?",
+    "expected_answer": "At most 24 hours.",
+    "must_include": [["24 hours", "24-hour", "twenty-four hours", "24 hrs"]],
+    "gold_snippets": ["24 hours when sent to an email address"],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "ctl-01",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control is titled Vulnerability Monitoring and Scanning?",
+    "expected_answer": "RA-5 (Vulnerability Monitoring and Scanning).",
+    "must_include": ["RA-5"],
+    "gold_snippets": ["Monitor and scan for vulnerabilities in the system and hosted applications"],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-02",
+    "category": "table",
+    "answerable": true,
+    "question": "Which control covers the security awareness training every employee has to take, as opposed to training for specific roles?",
+    "expected_answer": "AT-2, Literacy Training and Awareness (role-specific training is AT-3).",
+    "must_include": ["AT-2"],
+    "gold_snippets": ["Provide security and privacy literacy training to system users"],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-03",
+    "category": "table",
+    "answerable": true,
+    "question": "How do you make sure staff only get the system access their job actually requires? Which control covers this?",
+    "expected_answer": "AC-6, Least Privilege: allow only authorized accesses that are necessary to accomplish assigned organizational tasks.",
+    "must_include": ["AC-6"],
+    "gold_snippets": ["Employ the principle of least privilege, allowing only authorized accesses"],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-04",
+    "category": "table",
+    "answerable": true,
+    "question": "Which control covers encrypting stored data, such as the contents of our databases?",
+    "expected_answer": "SC-28, Protection of Information at Rest; its enhancement SC-28(1) requires cryptographic protection.",
+    "must_include": ["SC-28"],
+    "gold_snippets": [
+      "Protect the [Selection (one or more): confidentiality; integrity] of the following information at rest",
+      "Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of the following information at rest"
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-05",
+    "category": "table",
+    "answerable": true,
+    "question": "Under AC-2(3), in which situations do user accounts have to be disabled?",
+    "expected_answer": "When they have expired, are no longer associated with a user or individual, are in violation of organizational policy, or have been inactive for an organization-defined period.",
+    "must_include": ["expir", ["inactive", "inactivity", "dormant"]],
+    "gold_snippets": ["Are no longer associated with a user or individual"],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "pol-01",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Is sharing of database credentials between programs allowed?",
+    "expected_answer": "No. Every program, or collection of programs implementing a single business function, must have unique database credentials.",
+    "must_include": [["not allowed", "not permitted", "not be shared", "prohibited", "unique"]],
+    "gold_snippets": ["Sharing of credentials between programs is not allowed"],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-02",
+    "category": "role",
+    "answerable": true,
+    "question": "If a team needs to deviate from the configuration management policy, who has to approve it?",
+    "expected_answer": "The designated authority responsible for configuration management and governance.",
+    "must_include": ["designated authority"],
+    "gold_snippets": ["require approval from the designated authority responsible for configuration management"],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-03",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "Which built-in exploit-mitigation features does the standard operating system configuration have to switch on?",
+    "expected_answer": "Security services such as Data Execution Protection (DEP), Address Space Layout Randomization (ASLR) and User Account Control (UAC) must be enforced (CFG-06).",
+    "must_include": [["ASLR", "address space layout"], ["UAC", "user account control"]],
+    "gold_snippets": ["Data Execution Protection (DEP), Address Space Layout Randomization (ASLR), and User Account Control (UAC)"],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-04",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "Does your data inventory also cover data that vendors hold on your behalf?",
+    "expected_answer": "Yes. The data inventory must include data managed by the organization and under the control of third parties.",
+    "must_include": ["third part"],
+    "gold_snippets": [
+      "under the control of third parties",
+      "(whether onsite or at a third party)",
+      "(whether onsite or located at a third party)"
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-05",
+    "category": "role",
+    "answerable": true,
+    "question": "Who has to review and sign off on the security program's charter?",
+    "expected_answer": "The board of directors or the executive leadership team.",
+    "must_include": [["board of directors", "the board", "organization's board", "executive leadership team"]],
+    "gold_snippets": [
+      "has been formally reviewed and updated by the organization's board of directors or executive leadership team",
+      "board has formally approved the organization's"
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "x-01",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which safeguard in our configuration management policy covers locking unattended workstations, and which NIST 800-53 control does it correspond to?",
+    "expected_answer": "CFG-08, which requires machine locks (screensavers) after a defined period of inactivity. It corresponds to AC-11, Device Lock.",
+    "must_include": ["CFG-08", "AC-11"],
+    "gold_snippets": [
+      "will enable machine locks (screensavers) after a defined period of inactivity",
+      "Retain the device lock until the user reestablishes access"
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-02",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our database credentials standard bans hard-coding passwords in application code. What exactly does it prohibit, and which NIST 800-53 control enhancement says the same thing?",
+    "expected_answer": "Credentials must not sit in the main, executing body of the program's source code in clear text or easily reversible encryption. The matching enhancement is IA-5(7), No Embedded Unencrypted Static Authenticators.",
+    "must_include": [["clear text", "cleartext", "plain text", "plaintext", "reversible"], ["IA-5(7)", "IA-5 (7)"]],
+    "gold_snippets": [
+      "source code in clear text or easily reversible encryption",
+      "Ensure that unencrypted static authenticators are not embedded in applications"
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "none-01",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Has the company completed a SOC 2 Type II audit, and when does the current report expire?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_snippets": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-02",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What is the coverage limit of the company's breach insurance policy?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_snippets": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-03",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "How many years is customer data kept before it is deleted?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_snippets": [],
+    "gold_files": []
+  }
+]
