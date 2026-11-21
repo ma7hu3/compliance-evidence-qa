@@ -188,6 +188,8 @@ scripts/
   sweep.py                     retrieval parameter grid, no model in the loop
 data/
   samples/                     sample policy documents
+eval/
+  golden_set.json              20 questions with expected answers and source quotes
 cache/                         embedding and response caches (gitignored)
 models/                        downloaded embedding weights (gitignored)
 ```
@@ -375,3 +377,15 @@ Pricing used for cost tracking (`PRICES` in `src/usage.py`), verified
 `scripts/fetch_embedding_model.py` writes the embedding weights into `models/` so the app
 never resolves them from huggingface.co at runtime. The weights are MIT-licensed
 and redistributable inside a deployment bundle.
+
+---
+
+## Sample documents
+
+`data/samples/` holds six public documents:
+
+| File | Source |
+|---|---|
+| `NIST.SP.800-63B-4.pdf` | NIST SP 800-63B-4, *Digital Identity Guidelines: Authentication and Authenticator Management*. https://doi.org/10.6028/NIST.SP.800-63B-4 |
+| `sp800-53r5-control-catalog.xlsx` | Control catalog of NIST SP 800-53 Rev. 5, *Security and Privacy Controls for Information Systems and Organizations*. https://doi.org/10.6028/NIST.SP.800-53r5 |
+| `sans_*.docx` (four files) | SANS Institute security policy templates. https://www.sans.org/information-security-policy/ |
