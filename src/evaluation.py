@@ -36,11 +36,20 @@ def is_relevant(chunk_text: str, item:GoldenItem) -> bool:
     """True if the chunk contains any of the question's gold snippets"""
     t = norm(chunk_text)
     return any(norm(s) in t for s in item.gold_snippets)
+_QUOTES = str.maketrans("", "", "\"“”")
+
+
+def norm_answer(s: str) -> str:
+    """Like norm(), but drops double quote marks, so an answer that quotes its
+    source (not to "require ...") still contains the phrase "not to require"."""
+    return norm(s).translate(_QUOTES)
+
+
 def has_term(term, text: str) -> bool:
-    """Prevent formatting failure like 8 vs eight"""
+    """Prevent formatting failure like 8 vs eight. `text` is norm_answer() output."""
     alts = term if isinstance(term, list) else [term]
 
-    return any(norm(a) in text for a in alts)
+    return any(norm_answer(a) in text for a in alts)
 def score_retrieval(item: GoldenItem, hit_texts: list[str]) -> dict:
     """How high did retrieved evidence rank?
     - choose k on hit@k and MRR and not precision@k
@@ -60,7 +69,7 @@ def score_retrieval(item: GoldenItem, hit_texts: list[str]) -> dict:
 
 def score_generation(item:GoldenItem, answer, hit_texts: list[str]) -> dict:
     """Did the model answer, abstain and cite correctly?"""
-    text = norm(answer.text)
+    text = norm_answer(answer.text)
 
     out = {
         "abstained": answer.abstained,

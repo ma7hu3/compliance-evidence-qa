@@ -42,7 +42,7 @@ QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 WINDOW_CHARS = 1200  
 WINDOW_OVERLAP = 100 
 
-TOP_K = 5  
+TOP_K = 8
 FETCH_K = 10 
 MMR_LAMBDA = 1.0 
 GRANULARITY = "chunk"  

@@ -220,13 +220,13 @@ long chunks are split into overlapping windows for embedding only; a window
 hit returns its whole parent chunk. Results are re-ranked with MMR to avoid returning five
 near-copies of the same paragraph.
 
-The retrieval defaults are `k=5, fetch_k=10, lambda=1.0, granularity=chunk`.
+The retrieval defaults are `k=8, fetch_k=10, lambda=1.0, granularity=chunk`.
 A 27-combination sweep (`scripts/sweep.py`, retrieval only) over
 `eval/golden_set.json` finds `lambda=1.0` best at every `k`, so MMR is
-implemented and measured but its diversity term is off by default. Raising `k`
-from 5 to 8 retrieves a source passage for 88% of the answerable questions
-instead of 76%, at the cost of three more passages in every prompt. Results are
-in `eval/sweeps/`, and model results in `eval/baseline.md`.
+implemented and measured but its diversity term is off by default. `k=8`
+retrieves a source passage for 88% of the answerable questions, against 76% at
+`k=5`, at the cost of three more passages in every prompt. Sweep results are in
+`eval/sweeps/`; model results at both settings are in `eval/baseline.md`.
 
 **Generation** sends the retrieved chunks and one shared prompt to whichever
 provider was selected, then maps the model's citations back onto real `Chunk`

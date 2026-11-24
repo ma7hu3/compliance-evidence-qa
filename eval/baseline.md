@@ -8,8 +8,8 @@ Measured on 2026-11-21. Later changes are compared against these numbers.
 |---|---|
 | Documents | the 6 files in `data/samples/`: NIST SP 800-63B-4 (PDF), the SP 800-53 Rev. 5 control catalog (XLSX), 4 SANS policy templates (DOCX) |
 | Questions | `eval/golden_set.json`: 20 questions, 17 answerable and 3 the documents do not answer |
-| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, top 5 passages (`k=5`, `fetch_k=10`, `lambda=1.0`) |
-| Answers | each model answers from the 5 retrieved passages only; the response cache is off |
+| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, `fetch_k=10`, `lambda=1.0`; top 5 passages (`k=5`) in sections 1–3, top 8 (`k=8`) in section 4 |
+| Answers | each model answers from the retrieved passages only; the response cache is off |
 
 Each run is one command, for example:
 
@@ -103,9 +103,44 @@ Raw results, in table order:
 - **Built-in citations gave more valid citations** for both Claude models, at about 1.5 times the tokens.
 - **llama3.1:8b refuses 2 questions it had the answer for:** auth-05 (the answer passage ranked 1st) and ctl-04 (it ranked 5th).
 
+## 4. Eight passages per question (`k=8`)
+
+The retrieval sweep (`eval/sweeps/2026-11-24T12-00_retrieval.md`) found that 8 passages retrieve a source passage for 88.2% of the answerable questions, against 76.5% with 5 (MRR 0.501 against 0.484). These runs check whether the models turn that into correct answers. The commit that adds this section makes `k=8` the default, and fixes two problems that a first set of `k=8` runs on commit `1d232b9` exposed:
+
+- **Scoring missed quoted phrases.** An answer that wrote `not to "require that passwords be changed..."` was scored as missing "not to require". Double quote marks are now removed before the required terms are matched. Re-scoring the run files from sections 1–3 with this change alters none of their numbers.
+- **qwen3:8b could run out of output tokens while thinking.** The limit was 1,024 tokens. On auth-01, qwen spent all of them thinking and returned an empty answer. The limit is now 4,096. The longest qwen answer in the run below used 1,211.
+
+Sonnet 5.5 was not re-run.
+
+| model | citations | correct /20, k=5 → k=8 | valid citations /20 | avg latency | cost |
+|---|---|---|---|---|---|
+| Claude Haiku 5.5 | numbered | 15 → 16 | 12 → 12 | 1.54s → 1.65s | $0.006 → $0.009 |
+| Claude Haiku 5.5 | built-in | 15 → 16 | 14 → 15 | 1.97s → 1.94s | $0.009 → $0.012 |
+| llama3.1:8b | numbered | 13 → 12 | 12 → 13 | 5.08s → 4.66s | $0 |
+| qwen3:8b | numbered | 15 → 16 | 14 → 14 | 13.29s → 15.10s | $0 |
+
+**What changed:**
+
+- **pol-04 is now answered** by both Haiku runs and by qwen3:8b. Its answer passage ranks 6th, so `k=5` never included it. llama3.1:8b still refuses it.
+- **x-01 still fails everywhere.** AC-11 now ranks inside the top 8, but CFG-08 ranks 13th, and the answer needs both.
+- **llama3.1:8b now refuses auth-04,** although the answer passage ranks 3rd in both settings. With 8 passages it says the sources do not answer the question.
+- **Extra citations cost some answers their valid citations.** With more passages to choose from, models sometimes cite a related passage as well, such as p. 60 next to p. 59 on auth-05, or the SP 800-53 row next to the NIST page on auth-02.
+- **Every prompt is about 50% longer.** Haiku with numbered citations went from 44,356 to 67,928 input tokens for the 20 questions.
+
+**Claude results vary slightly between runs.** Current Claude models do not accept `temperature`, so the same passages can produce slightly different answers. Between the two `k=8` runs of Haiku with numbered citations, the auth-04 answer was worded differently. Between the two runs with built-in citations, one citation differed. A change of one question in a Claude row is within this variation. llama3.1:8b and qwen3:8b run at temperature 0.
+
+Raw results:
+
+| model | citations | `k=8` on `1d232b9`, before the two fixes | `k=8` with the fixes (the table above) |
+|---|---|---|---|
+| Claude Haiku 5.5 | numbered | `2026-11-24T13-33_anthropic_claude-haiku-5-5.json` | `2026-11-24T15-25_anthropic_claude-haiku-5-5.json` |
+| Claude Haiku 5.5 | built-in | `2026-11-24T13-35_anthropic_claude-haiku-5-5.json` | `2026-11-24T15-28_anthropic_claude-haiku-5-5.json` |
+| llama3.1:8b | numbered | `2026-11-24T13-38_ollama_llama3.1-8b.json` | `2026-11-24T15-32_ollama_llama3.1-8b.json` |
+| qwen3:8b | numbered | `2026-11-24T13-45_ollama_qwen3-8b.json` | `2026-11-24T15-40_ollama_qwen3-8b.json` |
+
 ## The 5 worst failures
 
-These are the 5 questions every model got wrong. For each one, the answer was missing from the retrieved passages or only half there. No model misread a passage it had.
+These are the 5 questions every model got wrong at `k=5` (section 3). Section 4 recovers pol-04 for three of the four models it re-ran; the other four still fail. For each one, the answer was missing from the retrieved passages or only half there. No model misread a passage it had.
 
 | question | what happened | cause |
 |---|---|---|

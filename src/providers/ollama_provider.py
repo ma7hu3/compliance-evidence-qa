@@ -34,7 +34,8 @@ logger = logging.getLogger(__name__)
 DEFAULT_HOST = "http://localhost:11434"
 DEFAULT_MODEL = "llama3.1:8b"
 TIMEOUT_S = 180 
-MAX_TOKENS = 1024
+# Thinking models (qwen3) spend part of this before the answer starts.
+MAX_TOKENS = 4096
 THINK: bool | None = None
 
 class OllamaProvider:
