@@ -48,7 +48,8 @@ class AnthropicProvider:
         cite_mode: str = "native",
         use_cache: bool = True,
         api_key: str | None = None,
-        temperature: float = 0.0,
+        # None sends no temperature: current Claude models reject the parameter.
+        temperature: float | None = None,
     ):
         if cite_mode not in ("native", "prompt"):
             raise ValueError(f"cite_mode must be 'native' or 'prompt', got {cite_mode!r}")
@@ -148,14 +149,16 @@ class AnthropicProvider:
             else self._prompt_content(question, retrieved)
         )
 
+        request = dict(
+            model=self.model,
+            max_tokens=MAX_TOKENS,
+            system=system_prompt(self.cite_mode),
+            messages=[{"role": "user", "content": content}],
+        )
+        if self.temperature is not None:
+            request["extra_body"] = {"temperature": self.temperature}
         with Timer() as t:
-            resp = self._client_lazy().messages.create(
-                model=self.model,
-                max_tokens=MAX_TOKENS,
-                system=system_prompt(self.cite_mode),
-                messages=[{"role": "user", "content": content}],
-                extra_body={"temperature": self.temperature},
-            )
+            resp = self._client_lazy().messages.create(**request)
 
         # A cut-off answer can lose its closing [n] markers, which would read as
         # an uncited answer rather than a truncated one.

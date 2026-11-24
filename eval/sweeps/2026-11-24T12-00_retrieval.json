@@ -1,0 +1,3494 @@
+{
+  "grid": [
+    [
+      3,
+      10,
+      0.3
+    ],
+    [
+      3,
+      10,
+      0.6
+    ],
+    [
+      3,
+      10,
+      1.0
+    ],
+    [
+      3,
+      20,
+      0.3
+    ],
+    [
+      3,
+      20,
+      0.6
+    ],
+    [
+      3,
+      20,
+      1.0
+    ],
+    [
+      3,
+      30,
+      0.3
+    ],
+    [
+      3,
+      30,
+      0.6
+    ],
+    [
+      3,
+      30,
+      1.0
+    ],
+    [
+      5,
+      10,
+      0.3
+    ],
+    [
+      5,
+      10,
+      0.6
+    ],
+    [
+      5,
+      10,
+      1.0
+    ],
+    [
+      5,
+      20,
+      0.3
+    ],
+    [
+      5,
+      20,
+      0.6
+    ],
+    [
+      5,
+      20,
+      1.0
+    ],
+    [
+      5,
+      30,
+      0.3
+    ],
+    [
+      5,
+      30,
+      0.6
+    ],
+    [
+      5,
+      30,
+      1.0
+    ],
+    [
+      8,
+      10,
+      0.3
+    ],
+    [
+      8,
+      10,
+      0.6
+    ],
+    [
+      8,
+      10,
+      1.0
+    ],
+    [
+      8,
+      20,
+      0.3
+    ],
+    [
+      8,
+      20,
+      0.6
+    ],
+    [
+      8,
+      20,
+      1.0
+    ],
+    [
+      8,
+      30,
+      0.3
+    ],
+    [
+      8,
+      30,
+      0.6
+    ],
+    [
+      8,
+      30,
+      1.0
+    ]
+  ],
+  "results": [
+    {
+      "k": 3,
+      "fetch_k": 10,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.412,
+          "mrr": 0.343,
+          "precision_at_k": 0.137
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 7,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.261
+    },
+    {
+      "k": 3,
+      "fetch_k": 10,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.471,
+          "mrr": 0.373,
+          "precision_at_k": 0.157
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 8,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 3,
+      "fetch_k": 10,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.647,
+          "mrr": 0.461,
+          "precision_at_k": 0.216
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 11,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.04
+    },
+    {
+      "k": 3,
+      "fetch_k": 20,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.412,
+          "mrr": 0.353,
+          "precision_at_k": 0.137
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 7,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.026
+    },
+    {
+      "k": 3,
+      "fetch_k": 20,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.471,
+          "mrr": 0.363,
+          "precision_at_k": 0.157
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 8,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 3
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 3,
+      "fetch_k": 20,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.647,
+          "mrr": 0.461,
+          "precision_at_k": 0.216
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 11,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.028
+    },
+    {
+      "k": 3,
+      "fetch_k": 30,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.471,
+          "mrr": 0.373,
+          "precision_at_k": 0.157
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 8,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.03
+    },
+    {
+      "k": 3,
+      "fetch_k": 30,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.412,
+          "mrr": 0.343,
+          "precision_at_k": 0.137
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 7,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 3,
+      "fetch_k": 30,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.647,
+          "mrr": 0.461,
+          "precision_at_k": 0.216
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 11,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.026
+    },
+    {
+      "k": 5,
+      "fetch_k": 10,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.529,
+          "mrr": 0.373,
+          "precision_at_k": 0.106
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 9,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 5,
+      "fetch_k": 10,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.588,
+          "mrr": 0.402,
+          "precision_at_k": 0.118
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 10,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 5,
+      "fetch_k": 10,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.765,
+          "mrr": 0.484,
+          "precision_at_k": 0.165
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 13,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 5,
+      "fetch_k": 20,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.529,
+          "mrr": 0.376,
+          "precision_at_k": 0.106
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 9,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.027
+    },
+    {
+      "k": 5,
+      "fetch_k": 20,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.588,
+          "mrr": 0.389,
+          "precision_at_k": 0.118
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 10,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 3
+        }
+      ],
+      "seconds_per_question": 0.026
+    },
+    {
+      "k": 5,
+      "fetch_k": 20,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.765,
+          "mrr": 0.484,
+          "precision_at_k": 0.165
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 13,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 5,
+      "fetch_k": 30,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.471,
+          "mrr": 0.373,
+          "precision_at_k": 0.094
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 8,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.027
+    },
+    {
+      "k": 5,
+      "fetch_k": 30,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.471,
+          "mrr": 0.358,
+          "precision_at_k": 0.094
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 8,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 5,
+      "fetch_k": 30,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.765,
+          "mrr": 0.484,
+          "precision_at_k": 0.165
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 13,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 8,
+      "fetch_k": 10,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.882,
+          "mrr": 0.425,
+          "precision_at_k": 0.111
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 15,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 8
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 8,
+      "fetch_k": 10,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.882,
+          "mrr": 0.448,
+          "precision_at_k": 0.111
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 15,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 8,
+      "fetch_k": 10,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.882,
+          "mrr": 0.501,
+          "precision_at_k": 0.119
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 15,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.026
+    },
+    {
+      "k": 8,
+      "fetch_k": 20,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.647,
+          "mrr": 0.395,
+          "precision_at_k": 0.096
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 11,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 7
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.025
+    },
+    {
+      "k": 8,
+      "fetch_k": 20,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.765,
+          "mrr": 0.414,
+          "precision_at_k": 0.118
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 13,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 3
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 8,
+      "fetch_k": 20,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.882,
+          "mrr": 0.501,
+          "precision_at_k": 0.118
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 15,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.022
+    },
+    {
+      "k": 8,
+      "fetch_k": 30,
+      "lambda": 0.3,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.647,
+          "mrr": 0.4,
+          "precision_at_k": 0.088
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 11,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.024
+    },
+    {
+      "k": 8,
+      "fetch_k": 30,
+      "lambda": 0.6,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.529,
+          "mrr": 0.365,
+          "precision_at_k": 0.081
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 9,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 4
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "ctl-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-04",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "pol-05",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-02",
+          "hit": false,
+          "rank": null
+        }
+      ],
+      "seconds_per_question": 0.023
+    },
+    {
+      "k": 8,
+      "fetch_k": 30,
+      "lambda": 1.0,
+      "summary": {
+        "n_questions": 20,
+        "n_answerable": 17,
+        "n_unanswerable": 3,
+        "retrieval": {
+          "hit_at_k": 0.882,
+          "mrr": 0.501,
+          "precision_at_k": 0.118
+        },
+        "generation_end_to_end": {
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "generation_given_retrieval_hit": {
+          "n": 15,
+          "answer_correct": null,
+          "citation_precision": null,
+          "ungrounded_answers": 0
+        },
+        "abstention": {
+          "correct_refusals": 1.0,
+          "false_abstentions": 0
+        },
+        "cost": {
+          "total_usd": 0.0,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "median_latency_s": 0.0
+        }
+      },
+      "questions": [
+        {
+          "id": "auth-01",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "auth-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "auth-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "auth-04",
+          "hit": true,
+          "rank": 3
+        },
+        {
+          "id": "auth-05",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "ctl-02",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "ctl-03",
+          "hit": false,
+          "rank": null
+        },
+        {
+          "id": "ctl-04",
+          "hit": true,
+          "rank": 5
+        },
+        {
+          "id": "ctl-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-01",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-02",
+          "hit": true,
+          "rank": 1
+        },
+        {
+          "id": "pol-03",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "pol-04",
+          "hit": true,
+          "rank": 6
+        },
+        {
+          "id": "pol-05",
+          "hit": true,
+          "rank": 2
+        },
+        {
+          "id": "x-01",
+          "hit": true,
+          "rank": 8
+        },
+        {
+          "id": "x-02",
+          "hit": true,
+          "rank": 2
+        }
+      ],
+      "seconds_per_question": 0.024
+    }
+  ],
+  "golden_set": "eval/golden_set.json",
+  "n_golden": 20,
+  "corpus": "data/samples",
+  "embedder": "BAAI/bge-small-en-v1.5",
+  "with_generation": false
+}
