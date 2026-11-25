@@ -31,9 +31,7 @@ def load_document(path: str | Path) -> list[Chunk]:
     try:
         return loader(path)
     except Exception as e:
-        """Raise a ValueError with a message indicating that the file could 
-        not be read as the specified format, and include the original exception message
-        """
+        # Re-raise with the file name attached, keeping the original error.
         raise ValueError(
             f"Could not read {path.name} as a {suffix} file. It may be corrupt, "
             f"empty, or not actually {suffix}. ({type(e).__name__}: {e})"

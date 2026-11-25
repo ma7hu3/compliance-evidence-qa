@@ -202,7 +202,7 @@ def _classify(question: str, options: list[OptionRef]) -> tuple[OptionRef, ...]:
 
 def load_questions(path: str | Path) -> list[QuestionRef]:
     """Read every question in a CSV or XLSX, with the cell it came from.
-    Scan each sheet independently to find headeeer row and response/comments columns.
+    Scan each sheet independently to find the header row and response/comments columns.
     A question that spans several rows with one option per row is returned with those options attached.
     """
     path = Path(path)
@@ -453,11 +453,11 @@ def fill_workbook(source: str | Path, result: BatchResult,
             _write(ws, ref.row, ref.response_col, row.answer)
             _write(ws, ref.row, ref.comments_col, row.citations)
 
+    wrap_cols = {q.response_col for q in result.refs} | {q.comments_col for q in result.refs}
     for ws in wb.worksheets:
         for r in ws.iter_rows():
             for c in r:
-                if c.column in {q.response_col for q in result.refs} | \
-                        {q.comments_col for q in result.refs}:
+                if c.column in wrap_cols:
                     c.alignment = Alignment(wrap_text=True, vertical="top")
 
     detail = wb.create_sheet(_free_name(wb, "Answer detail"))

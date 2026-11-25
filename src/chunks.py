@@ -12,7 +12,7 @@ from typing import Any, Literal
 DocFormat = Literal["pdf", "docx", "xlsx"]
 ChunkType = Literal["prose", "table", "row"]
 
-@dataclass(frozen=True) #make instaces immutable so chunk text is not rewritten
+@dataclass(frozen=True) # make instances immutable so chunk text is not rewritten
 class Chunk:
     chunk_id: str
     text: str

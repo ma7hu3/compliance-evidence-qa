@@ -2,7 +2,6 @@
 Retrieval
 Embedding model: BAAI/bge-small-en-v1.5 (MIT, 384 dims, 512-token limit).
 - CPU by default; EMBED_MODEL and EMBED_DEVICE override
-- MIT licence
 
 Embeds chunks once, scores a question by cosine similarity, re-ranks with MMR.
 

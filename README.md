@@ -375,9 +375,11 @@ attached, so a failure is always attributable to a file.
   so development costs nothing and the hosted key is spent only when you ask
   for it.
 
-Pricing used for cost tracking (`PRICES` in `src/usage.py`), verified
-2026-09-15: `claude-haiku-4.5` $1/$5 per MTok, `claude-sonnet-5` $2/$10,
-`claude-opus-5` $5/$25.
+Pricing used for cost tracking (`PRICES` in `src/usage.py`), in USD per million
+input/output tokens: `claude-haiku-5-5` $0.10/$0.50 (prompts up to 100K
+tokens), `claude-sonnet-5-5` $2/$10, `claude-opus-5-5` $4/$20, and the older
+`claude-haiku-4-5-20251001` $1/$5, `claude-sonnet-5` $2/$10 and `claude-opus-5`
+$5/$25.
 
 ### Offline deployment
 

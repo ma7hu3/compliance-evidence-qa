@@ -20,9 +20,9 @@ from docx.text.paragraph import Paragraph
 
 from src.chunks import Chunk, make_chunk_id, serialise_table, split_text
 
-MAX_CHARS = 1000  # to be tuned
-OVERLAP = 120  # to be tuned
-MAX_HEADING_CHARS = 100 # to be tuned
+MAX_CHARS = 1000  # same as the PDF loader
+OVERLAP = 120
+MAX_HEADING_CHARS = 100  # a longer "heading" is body text styled as a heading
 _HEADING = re.compile(r"^Heading (\d+)$")  # Match heading style against string
 # A short line with no closing punctuation ("General", "(Last Updated April 2025)")
 # is a label, not a passage. On its own it matches any question naming the document.

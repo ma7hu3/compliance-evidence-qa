@@ -31,7 +31,7 @@ class Citation:
     """One source the answer actually used.
 
     quoted_text is the span of what the provider says was used. Anthropic's Citations API returns it.
-    Local model cannnot know, hence it stays None.
+    A local model cannot know, hence it stays None.
     """
 
     chunk: Chunk

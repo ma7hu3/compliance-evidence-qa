@@ -56,7 +56,7 @@ SYSTEM = system_prompt("prompt")
 
 def format_sources(texts: list[str], labels: list[str]) -> str:
     """Number the retrieved chunks for the prompt.
-    The model cites [1], [2] rather than a chunk id like 'Access_Control_Policy_pdf:0007'. 
+    The model cites [1], [2] rather than a chunk id like 'NIST_SP_800_63B_4_pdf:0007'. 
     """
     parts = []
     for i, (text, label) in enumerate(zip(texts, labels), start=1):

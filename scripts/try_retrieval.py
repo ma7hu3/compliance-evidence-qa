@@ -13,9 +13,9 @@ the output:
 Nothing here calls a hosted API -- embedding is local, so tuning is free.
 
 Usage:
-    python -m scripts.try_retrieval data/policy.docx "minimum password length?"
+    python -m scripts.try_retrieval data/samples/sans_Database_Credentials_Standard_April2025.docx "Can programs share database passwords?"
     python -m scripts.try_retrieval data/samples "who approves access?" --k 8
-    python -m scripts.try_retrieval data/nist.pdf "who implements AC-4(11)?" --no-mmr
+    python -m scripts.try_retrieval data/samples/NIST.SP.800-63B-4.pdf "How long can a recovery code stay valid?" --no-mmr
 """
 
 from __future__ import annotations

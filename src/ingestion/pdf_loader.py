@@ -5,7 +5,7 @@ Library choice: pdfplumber (MIT).
 - Gives word level bounding boxes
 
 pdfplumber was chosen over PyMuPDF because of licensing (MIT vs AGPL) 
-and the need for word-level bounding boxes for stretch goal.
+and because its word-level bounding boxes let the loader keep table text out of the prose.
 """
 
 from __future__ import annotations
@@ -116,19 +116,19 @@ def load_pdf(path: str | Path) -> list[Chunk]:
                     buffer = [header, line]
                 else:
                     buffer.append(line)
-            if len(buffer) > 1 or (len(buffer) == 1 and buffer[0].strip()):
-                chunks.append(
-                    Chunk(
-                        chunk_id=make_chunk_id(source_file, ordinal),
-                        text="\n".join(buffer),
-                        source_file=source_file,
-                        doc_format="pdf",
-                        chunk_type="table",
-                        ordinal=ordinal,
-                        locator={"page": page_number},
-                    )
+            # The loop runs at least once, so the buffer always holds the header plus a line.
+            chunks.append(
+                Chunk(
+                    chunk_id=make_chunk_id(source_file, ordinal),
+                    text="\n".join(buffer),
+                    source_file=source_file,
+                    doc_format="pdf",
+                    chunk_type="table",
+                    ordinal=ordinal,
+                    locator={"page": page_number},
                 )
-                ordinal += 1
+            )
+            ordinal += 1
 
         if _content_words(prose, running) < MIN_PROSE_WORDS:
             continue

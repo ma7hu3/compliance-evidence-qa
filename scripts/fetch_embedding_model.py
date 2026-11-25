@@ -3,7 +3,7 @@
 Run once on a machine with internet. The resulting directory is everything the
 app needs to embed offline:
 
-    python scripts/fetch_model.py
+    python scripts/fetch_embedding_model.py
     set EMBED_MODEL=models/bge-small-en-v1.5        (Windows, cmd)
     $env:EMBED_MODEL="models/bge-small-en-v1.5"     (Windows, PowerShell)
     export EMBED_MODEL=models/bge-small-en-v1.5     (Linux/macOS)

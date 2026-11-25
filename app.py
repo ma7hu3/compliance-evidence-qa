@@ -73,7 +73,7 @@ with st.sidebar:
     model =st.text_input(
         "Model (blank = default)",
         value="",
-        placeholder="llama3.1:8b / claude-haiku-4.5",  
+        placeholder="llama3.1:8b / claude-haiku-5-5",  
     ).strip() or None
 
     if provider_name == "anthropic":
@@ -102,8 +102,8 @@ with st.sidebar:
 
 st.title("Compliance Document Q&A")
 st.caption(
-    "Upload policy documents and ask a question. Every answer cite the page, "
-    "section or cell it came from or says if the documents do not cover it."
+    "Upload policy documents and ask a question. Every answer cites the page, "
+    "section or cell it came from, or says that the documents do not cover it."
 )
 
 uploads = st.file_uploader(
@@ -113,7 +113,7 @@ uploads = st.file_uploader(
 )
 
 if not uploads:
-    st.info("Upload one or more PDF, DOCX or XLSX files to begin."
+    st.info("Upload one or more PDF, DOCX or XLSX files to begin. "
             "Once loaded you can ask a single question or answer a whole "
             "questionnaire in the Batch tab."
         )

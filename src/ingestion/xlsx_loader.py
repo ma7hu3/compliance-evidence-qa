@@ -29,10 +29,10 @@ def _row_values(row: tuple) -> list[Any]:
 
 
 def _find_header_row(rows: list[list[Any]]) -> int:
-    """Find the row holding the column headers by:
-    First row with at least 1 non-empty cells, all
-    strings, followed by a row with at least as many populated cells.
-    Returns a 0-based index into `rows`.
+    """Find the row holding the column headers: the first of the top
+    HEADER_SEARCH_ROWS rows with at least MIN_HEADER_CELLS non-empty cells, all
+    strings, followed by a row with at least one populated cell. Falls back to
+    the first row. Returns a 0-based index into `rows`.
     """
     for i, row in enumerate(rows[:HEADER_SEARCH_ROWS]):
         populated = [v for v in row if v is not None and str(v).strip()]

@@ -6,7 +6,7 @@
 
 Retrieval metrics are computed from the retrieved chunks alone.
 
-Writes eval/sweeps/<timestamp>.json and a .md table.
+Writes eval/sweeps/<timestamp>_<retrieval|gen>.json and a matching .md table.
 """
 
 from __future__ import annotations
