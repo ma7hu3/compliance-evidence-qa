@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass, field
+from math import comb, sqrt
 from pathlib import Path
 
 GOLDEN_SET = Path("eval") / "golden_set.json"
@@ -82,20 +83,56 @@ def score_generation(item:GoldenItem, answer, hit_texts: list[str]) -> dict:
             has_term(term, text) for term in item.must_include
         )
         out["missing_terms"] = [t for t in item.must_include if not has_term(t, text)]
+        if item.must_include:
+            out["parts_found"] = 1 - len(out["missing_terms"]) / len(item.must_include)
         out["ungrounded"] = not answer.abstained and not answer.citations
 
         cited = [c.chunk.text for c in answer.citations]
-        if cited: 
+        if cited:
             good = [is_relevant(t, item) for t in cited]
             out["citation_precision"] = sum(good) / len(good)
             out["all_citations_valid"] = all(good)
             out["cited_files_correct"] = all(
                 c.chunk.source_file in item.gold_files for c in answer.citations
             ) if item.gold_files else None
+        # Headline: an answer a reviewer could paste and defend, every citation included.
+        out["correct_and_cited"] = (
+            not answer.abstained and out["answer_correct"]
+            and out.get("all_citations_valid", False)
+        )
     else:
         out["cited_when_abstaining"] = answer.abstained and len(answer.citations) > 0
+        out["correct_and_cited"] = answer.abstained and not answer.citations
 
     return out
+
+
+def wilson(successes: int, n: int, z: float = 1.96) -> list[float] | None:
+    """95% Wilson score interval for a proportion; stays sensible at 0/n and n/n."""
+    if n == 0:
+        return None
+    p = successes / n
+    denom = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / denom
+    return [round(max(0.0, centre - half), 3), round(min(1.0, centre + half), 3)]
+
+
+def mcnemar(a: list[bool], b: list[bool]) -> dict:
+    """Exact McNemar test on paired outcomes: only questions where the two runs
+    disagree carry information. Two-sided p from Binomial(b + c, 0.5)."""
+    a_only = sum(x and not y for x, y in zip(a, b))
+    b_only = sum(y and not x for x, y in zip(a, b))
+    n = a_only + b_only
+    if n == 0:
+        return {"a_only": 0, "b_only": 0, "p": 1.0}
+    tail = sum(comb(n, i) for i in range(min(a_only, b_only) + 1)) / 2 ** n
+    return {"a_only": a_only, "b_only": b_only, "p": round(min(1.0, 2 * tail), 3)}
+
+
+def _ci(vals: list) -> list[float] | None:
+    vals = [v for v in vals if v is not None]
+    return wilson(sum(bool(v) for v in vals), len(vals))
 
 def _mean(vals: list) -> float | None:
     vals = [v for v in vals if v is not None]
@@ -105,18 +142,30 @@ def aggregate(rows: list[dict]) -> dict:
     ans = [r for r in rows if r["answerable"]]
     unans = [r for r in rows if not r["answerable"]]
     hit_ok = [r for r in ans if r["retrieval"].get("hit")]
+    headline = [r["generation"].get("correct_and_cited") for r in rows]
+    hits = [r["retrieval"].get("hit") for r in ans]
+    correct = [r["generation"].get("answer_correct") for r in ans]
+    refusals = [r["generation"]["abstention_correct"] for r in unans]
 
     return {
         "n_questions": len(rows),
         "n_answerable": len(ans),
         "n_unanswerable": len(unans),
+        "headline": {
+            "correct_and_cited": _mean(headline),
+            "ci95": _ci(headline),
+            "n": sum(v is not None for v in headline),
+        },
         "retrieval": {
-            "hit_at_k": _mean([r["retrieval"].get("hit") for r in ans]),
+            "hit_at_k": _mean(hits),
+            "hit_at_k_ci95": _ci(hits),
             "mrr": _mean([r["retrieval"].get("mrr") for r in ans]),
             "precision_at_k": _mean([r["retrieval"].get("precision_at_k") for r in ans]),
         },
         "generation_end_to_end": {
-            "answer_correct": _mean([r["generation"].get("answer_correct") for r in ans]),
+            "answer_correct": _mean(correct),
+            "answer_correct_ci95": _ci(correct),
+            "parts_found": _mean([r["generation"].get("parts_found") for r in ans]),
             "citation_precision": _mean(
                 [r["generation"].get("citation_precision") for r in ans]
             ),
@@ -137,9 +186,8 @@ def aggregate(rows: list[dict]) -> dict:
             ),
         },
         "abstention": {
-            "correct_refusals": _mean(
-                [r["generation"]["abstention_correct"] for r in unans]
-            ),
+            "correct_refusals": _mean(refusals),
+            "correct_refusals_ci95": _ci(refusals),
             "false_abstentions": sum(
                 r["generation"]["abstained"] for r in ans
             ),

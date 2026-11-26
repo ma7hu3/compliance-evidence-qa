@@ -138,6 +138,8 @@ def main() -> None:
     }, indent=2, ensure_ascii=False), encoding="utf-8")
 
     print()
+    h = summary["headline"]
+    print(f"correct and cited: {h['correct_and_cited']} {h['ci95']} (n={h['n']})")
     print(json.dumps(summary, indent=2))
     print(f"\nwritten: {out}")
 

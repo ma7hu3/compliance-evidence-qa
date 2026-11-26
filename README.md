@@ -154,6 +154,16 @@ python -m scripts.try_answer data/samples "..." --provider anthropic --cite-mode
 Both scripts accept a single file or a folder. A folder loads every supported
 document under it.
 
+### Evaluate and compare
+
+```bash
+# score one configuration against eval/golden_set.json; writes eval/runs/<timestamp>_<model>.json
+python -m scripts.run_eval data/samples --provider anthropic --no-cache
+
+# re-score any run files against the current golden set and compare them
+python -m scripts.compare_runs eval/runs/A.json eval/runs/B.json
+```
+
 ---
 
 ## Repository layout
@@ -178,12 +188,13 @@ src/
     anthropic_provider.py      hosted; native or prompt citations
     ollama_provider.py         local; prompt citations
   batch.py                     questionnaire parsing, parallel run, workbook write-back
-  evaluation.py                golden-set scoring: relevance, citations, abstention
+  evaluation.py                golden-set scoring: headline metric, citations, abstention, intervals
 scripts/
   fetch_embedding_model.py     download embedding weights for offline use
   try_retrieval.py             inspect what retrieval returns
   try_answer.py                end-to-end question → answer → citations → cost
   run_eval.py                  score one configuration against the golden set
+  compare_runs.py              re-score run files and compare them with intervals and paired tests
   run_batch.py                 answer a questionnaire, write the filled workbook
   sweep.py                     retrieval parameter grid, no model in the loop
 data/
@@ -316,6 +327,36 @@ with the answers in it.
   carries its own provenance.
 
 Output is written as `<original stem>_answered.xlsx`.
+
+## Evaluation
+
+Every configuration is scored on `eval/golden_set.json`: 20 questions, 17 the
+documents answer and 3 they do not. Scoring is deterministic: required terms
+in the answer, and gold source quotes in the cited passages. No model grades
+another model.
+
+| metric | what it measures | why a compliance team cares |
+|---|---|---|
+| **correct and cited** (headline) | the answer has every required part and every citation points at a passage holding the evidence; for an unanswerable question, the model declines and cites nothing | an answer the team can paste into a questionnaire and defend to an auditor |
+| answer correct | every required part is in the answer, whatever was cited | the facts are right |
+| parts found | the share of required parts present, for questions that ask for more than one thing | how close a partly right answer came |
+| citation precision | the share of an answer's citations that point at a passage holding the evidence; the headline requires all of them | a reviewer can check the answer in one click |
+| hit@k, MRR | whether a passage with the evidence was retrieved, and how high it ranked | the model cannot answer from evidence it never sees; this is where most wrong answers start |
+| correct refusals | the model declines a question the documents do not answer | the system does not invent a policy the company does not have |
+| false refusals | the model declines a question the documents do answer | each one is a question the team must research by hand |
+| cost, latency | total USD per run, average seconds per answer | what a 300-question questionnaire costs and how long it takes |
+
+**Why the headline is strict.** A right answer citing the wrong page still
+costs a reviewer time and can fail an audit, so it does not count. The metric
+is also harsh in one known way: each question lists only one or two gold
+passages, so citing a second passage that also supports the answer counts as
+an invalid citation.
+
+**How much 20 questions can tell apart.** Each rate is reported with a 95%
+Wilson interval, and two configurations are compared with an exact McNemar
+test on the questions where they disagree. On 20 questions an interval is
+about ±20 points wide, so most differences between configurations are within
+noise. Results and the worst failures are in `eval/baseline.md`.
 
 ## Design decisions
 

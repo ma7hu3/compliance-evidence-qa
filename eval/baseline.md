@@ -8,7 +8,7 @@ Measured on 2026-11-21. Later changes are compared against these numbers.
 |---|---|
 | Documents | the 6 files in `data/samples/`: NIST SP 800-63B-4 (PDF), the SP 800-53 Rev. 5 control catalog (XLSX), 4 SANS policy templates (DOCX) |
 | Questions | `eval/golden_set.json`: 20 questions, 17 answerable and 3 the documents do not answer |
-| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, `fetch_k=10`, `lambda=1.0`; top 5 passages (`k=5`) in sections 1–3, top 8 (`k=8`) in section 4 |
+| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, `fetch_k=10`, `lambda=1.0`; top 5 passages (`k=5`) in sections 1–3, top 8 (`k=8`) in sections 4 and 5 |
 | Answers | each model answers from the retrieved passages only; the response cache is off |
 
 Each run is one command, for example:
@@ -137,6 +137,70 @@ Raw results:
 | Claude Haiku 5.5 | built-in | `2026-11-24T13-35_anthropic_claude-haiku-5-5.json` | `2026-11-24T15-28_anthropic_claude-haiku-5-5.json` |
 | llama3.1:8b | numbered | `2026-11-24T13-38_ollama_llama3.1-8b.json` | `2026-11-24T15-32_ollama_llama3.1-8b.json` |
 | qwen3:8b | numbered | `2026-11-24T13-45_ollama_qwen3-8b.json` | `2026-11-24T15-40_ollama_qwen3-8b.json` |
+
+## 5. Headline metric with confidence intervals
+
+Sections 1–4 count a question as correct when the answer holds every required term. From here the headline metric is stricter: **correct and cited**. An answerable question counts only when the answer has every required part and every citation points at a passage holding a gold quote. An unanswerable question counts when the model declines and cites nothing. The README's Evaluation section explains each metric.
+
+Two questions named their own answer, which let retrieval match on the name. They now read the way someone who does not know the control would ask:
+
+| question | before | now |
+|---|---|---|
+| ctl-01 | Which control is titled Vulnerability Monitoring and Scanning? | Which control covers regularly checking our systems for known security weaknesses? |
+| ctl-05 | Under AC-2(3), in which situations do user accounts have to be disabled? | When does the control catalog require user accounts to be switched off? |
+
+The required terms and gold quotes are unchanged. When older run files are re-scored, these two rows are left out, because those runs answered the old wording.
+
+All six configurations were re-run at `k=8` on the reworded set, including Sonnet 5.5, which had only been run at `k=5`. The tables come from:
+
+```
+python -m scripts.compare_runs eval/runs/2026-11-26T16-59_anthropic_claude-haiku-5-5.json eval/runs/2026-11-26T17-01_anthropic_claude-haiku-5-5.json eval/runs/2026-11-26T17-03_anthropic_claude-sonnet-5-5.json eval/runs/2026-11-26T17-06_anthropic_claude-sonnet-5-5.json eval/runs/2026-11-26T17-10_ollama_llama3.1-8b.json eval/runs/2026-11-26T17-18_ollama_qwen3-8b.json
+```
+
+Rates are out of all 20 questions for the headline, and out of the 17 answerable ones for answer correct, parts found and hit@k. Brackets give the 95% Wilson interval. "numbered" is `prompt` citations and "built-in" is `native`.
+
+| model | citations | correct and cited | answer correct | parts found | hit@k | correct refusals | cost (USD) | avg latency (s) |
+|---|---|---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | numbered | 0.450 [0.258, 0.658] | 0.706 | 0.735 | 0.824 [0.590, 0.938] | 3/3 | 0.0089 | 1.64 |
+| Claude Haiku 5.5 | built-in | 0.550 [0.342, 0.742] | 0.765 | 0.794 | 0.824 [0.590, 0.938] | 3/3 | 0.0122 | 2.07 |
+| Claude Sonnet 5.5 | numbered | 0.400 [0.219, 0.613] | 0.706 | 0.735 | 0.824 [0.590, 0.938] | 3/3 | 0.1586 | 2.08 |
+| Claude Sonnet 5.5 | built-in | 0.650 [0.433, 0.819] | 0.706 | 0.706 | 0.824 [0.590, 0.938] | 3/3 | 0.2431 | 3.16 |
+| llama3.1:8b | numbered | 0.550 [0.342, 0.742] | 0.471 | 0.529 | 0.824 [0.590, 0.938] | 3/3 | 0 | 6.28 |
+| qwen3:8b | numbered | 0.450 [0.258, 0.658] | 0.647 | 0.676 | 0.824 [0.590, 0.938] | 3/3 | 0 | 19.76 |
+
+Each configuration against Claude Haiku 5.5 with numbered citations, on the headline metric. The exact McNemar test uses only the questions where the two disagree:
+
+| configuration | right only in Haiku, numbered | right only in this one | p |
+|---|---|---|---|
+| Claude Haiku 5.5, built-in | 0 | 2 | 0.5 |
+| Claude Sonnet 5.5, numbered | 1 | 0 | 1.0 |
+| Claude Sonnet 5.5, built-in | 0 | 4 | 0.125 |
+| llama3.1:8b, numbered | 2 | 4 | 0.688 |
+| qwen3:8b, numbered | 1 | 1 | 1.0 |
+
+**What the tables show:**
+
+- **No difference between configurations is statistically significant.** Every headline interval overlaps every other, and the lowest paired p is 0.125. That is Sonnet 5.5 with built-in citations, which got 4 questions right that Haiku with numbered citations did not, and none the other way. Twenty questions cannot separate these configurations.
+- **Built-in citations score higher than numbered for both Claude models**: Haiku 0.45 → 0.55 and Sonnet 0.40 → 0.65. Answer correctness hardly moves, so the gap comes mostly from citation validity, as in sections 3 and 4. The direction is consistent, but it is not significant on this set.
+- **llama3.1:8b has the lowest answer correctness (0.471) but a middling headline (0.55).** It declines 6 answerable questions, the most of any configuration, but all 8 of its correct answers are validly cited.
+- **Sonnet 5.5 costs 18–20 times as much as Haiku 5.5** with the same citation mode: $0.16–0.24 against $0.009–0.012 for the 20 questions.
+- **Every configuration declined all 3 unanswerable questions.**
+
+**The reworded questions:**
+
+- **ctl-01 now fails everywhere.** RA-5 is no longer retrieved in the top 8, so hit@k drops from 15/17 to 14/17. Only the old wording, which quoted the control's title, found it.
+- **ctl-05 is answered correctly everywhere, but only llama3.1:8b passes the headline.** The AC-2(3) row still ranks 2nd. The other five configurations also cite the AC-2 parent row, ranked 1st, which also bears on the answer but is not a listed gold passage. This is the harshness the README describes: a second supporting passage counts as an invalid citation.
+
+Raw results, in table order:
+
+| model | citations | file in `eval/runs/` |
+|---|---|---|
+| Claude Haiku 5.5 | numbered | `2026-11-26T16-59_anthropic_claude-haiku-5-5.json` |
+| Claude Haiku 5.5 | built-in | `2026-11-26T17-01_anthropic_claude-haiku-5-5.json` |
+| Claude Sonnet 5.5 | numbered | `2026-11-26T17-03_anthropic_claude-sonnet-5-5.json` |
+| Claude Sonnet 5.5 | built-in | `2026-11-26T17-06_anthropic_claude-sonnet-5-5.json` |
+| llama3.1:8b | numbered | `2026-11-26T17-10_ollama_llama3.1-8b.json` |
+| qwen3:8b | numbered | `2026-11-26T17-18_ollama_qwen3-8b.json` |
 
 ## The 5 worst failures
 

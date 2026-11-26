@@ -33,12 +33,13 @@ load_dotenv()
 st.set_page_config(page_title="Compliance Document Q&A", layout="wide")
 
 def _files_key(files) -> str:
-    """Identify uploaded set for index cache, save name and size"""
+    """Identify the uploaded set for the index cache by file names and contents."""
 
     h = hashlib.sha256()
     for f in files:
         h.update(f.name.encode())
-        h.update(str(f.size).encode())
+        # Contents, not size: an edited policy with the same name and size must not reuse the old index.
+        h.update(f.getvalue())
     return h.hexdigest()[:16]
 
 @st.cache_resource(show_spinner=False)
