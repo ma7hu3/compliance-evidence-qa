@@ -1,0 +1,397 @@
+{
+ "id": "x-03",
+ "key_terms": [
+  "CFG-01",
+  "Control Identifier: CM-6 |"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0009",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 7",
+   "text": "CFG-06\tEnsure that the organization's approved operating system configuration benchmark defines that the organization will enforce cybersecurity services such as Data Execution Protection (DEP), Address Space Layout Randomization (ASLR), and User Account Control (UAC).",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0012",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 10",
+   "text": "CFG-09\tEnsure that the organization's approved operating system configuration benchmark defines the organization as requiring a secure boot process to verify the integrity of the operating system before loading (such as UEFI).",
+   "found_by": {
+    "bge": 2,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "CFG-03\tEnsure that the organization's approved operating system configuration benchmark defines that the organization must define configuration benchmarks for each necessary service, including databases, SMB services, tiny services, VoIP, and similar services.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0004",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 2",
+   "text": "CFG-01\tMaintain a library of approved operating system configuration benchmarks to ensure that each of the organization's operating systems are configured securely.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 2,
+    "key_term": "CFG-01"
+   },
+   "relevant": true,
+   "piece": "CFG-01",
+   "quote": "CFG-01 Maintain a library of approved operating system configuration benchmarks to ensure that each of the"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0940",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A942:E942",
+   "text": "Control Identifier: SC-12 | Control (or Control Enhancement) Name: Cryptographic Key Establishment and Management | Control Text: Establish and manage cryptographic keys when cryptography is employed within the system in accordance with the following key management requirements: [Assignment: organization-defined requirements for key generation, distribution, storage, access, and destruction]. | Discussion: Cryptographic key management and establishment can be performed using manual procedures or automated mechanisms with supporting manual procedures. Organizations define key management requirements in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines and specify appropriate options, parameters, and levels. Organizations manage trust stores to ensure that only approved trust anchors are part of such trust stores. This includes certificates with visibility external to organizational systems and certificates related to the internal operations of systems. NIST CMVP and NIST CAVP provide additional information on validated cryptographic modules and algorithms that can be used in cryptographic key management and establishment. | Related Controls: AC-17, AU-9, AU-10, CM-3, IA-3, IA-7, SA-4, SA-8, SA-9, SC-8, SC-11, SC-12, SC-13, SC-17, SC-20, SC-37, SC-40, SI-3, SI-7.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0633",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A635:E635",
+   "text": "Control Identifier: PL-10 | Control (or Control Enhancement) Name: Baseline Selection | Control Text: Select a control baseline for the system. | Discussion: Control baselines are predefined sets of controls specifically assembled to address the protection needs of a group, organization, or community of interest. Controls are chosen for baselines to either satisfy mandates imposed by laws, executive orders, directives, regulations, policies, standards, and guidelines or address threats common to all users of the baseline under the assumptions specific to the baseline. Baselines represent a starting point for the protection of individuals’ privacy, information, and information systems with subsequent tailoring actions to manage risk in accordance with mission, business, or other constraints (see PL-11). Federal control baselines are provided in SP 800-53B. The selection of a control baseline is determined by the needs of stakeholders. Stakeholder needs consider mission and business requirements as well as mandates imposed by applicable laws, executive orders, directives, policies, regulations, standards, and guidelines. For example, the control baselines in SP 800-53B are based on the requirements from FISMA and PRIVACT. The requirements, along with the NIST standards and guidelines implementing the legislation, direct organizations to select one of the control baselines after the reviewing the information types and the information that is processed, stored, and transmitted on the system; analyzing the potential adverse impact of the loss or compromise of the information or system on the organization’s operations and assets, individuals, other organizations, or the Nation; and considering the results from system and organizational risk assessments. CNSSI 1253 provides guidance on control baselines for national security systems. | Related Controls: PL-2, PL-11, RA-2, RA-3, SA-8.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0813",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A815:E815",
+   "text": "Control Identifier: SA-10(6) | Control (or Control Enhancement) Name: Developer Configuration Management | Trusted Distribution | Control Text: Require the developer of the system, system component, or system service to execute procedures for ensuring that security-relevant hardware, software, and firmware updates distributed to the organization are exactly as specified by the master copies. | Discussion: The trusted distribution of security-relevant hardware, software, and firmware updates help to ensure that the updates are correct representations of the master copies maintained by the developer and have not been tampered with during distribution. | Related Controls: None.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0942",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A944:E944",
+   "text": "Control Identifier: SC-12(2) | Control (or Control Enhancement) Name: Cryptographic Key Establishment and Management | Symmetric Keys | Control Text: Produce, control, and distribute symmetric cryptographic keys using [Selection: NIST FIPS-validated; NSA-approved] key management technology and processes. | Discussion: SP 800-56A, SP 800-56B, and SP 800-56C provide guidance on cryptographic key establishment schemes and key derivation methods. SP 800-57-1, SP 800-57-2, and SP 800-57-3 provide guidance on cryptographic key management. | Related Controls: None.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Configuration Management Policy aims to establish a structured and standardized approach for managing and controlling the configuration of our organization's information systems, networks, and devices. This policy aims to provide clear guidelines and procedures for identifying, documenting, tracking, and maintaining system configurations to ensure their integrity, availability, and security. By implementing effective configuration management practices, this policy seeks to minimize the risk of unauthorized access, data breaches, and system disruptions caused by misconfigurations or vulnerabilities. Through configuration baselines, change management processes, and regular audits, we strive to enforce consistent and secure configurations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0011",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 9",
+   "text": "CFG-08\tEnsure that the organization's approved operating system configuration benchmark defines that the organization will enable machine locks (screensavers) after a defined period of inactivity.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0005",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 3",
+   "text": "CFG-02\tEnsure that the organization's approved operating system configuration benchmark defines the organization as able to disable all unnecessary services in the operating system.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0294",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A296:E296",
+   "text": "Control Identifier: CM-6 | Control (or Control Enhancement) Name: Configuration Settings | Control Text: a. Establish and document configuration settings for components employed within the system that reflect the most restrictive mode consistent with operational requirements using [Assignment: organization-defined common secure configurations];\nb. Implement the configuration settings;\nc. Identify, document, and approve any deviations from established configuration settings for [Assignment: organization-defined system components] based on [Assignment: organization-defined operational requirements]; and\nd. Monitor and control changes to the configuration settings in accordance with organizational policies and procedures. | Discussion: Configuration settings are the parameters that can be changed in the hardware, software, or firmware components of the system that affect the security and privacy posture or functionality of the system. Information technology products for which configuration settings can be defined include mainframe computers, servers, workstations, operating systems, mobile devices, input/output devices, protocols, and applications. Parameters that impact the security posture of systems include registry settings; account, file, or directory permission settings; and settings for functions, protocols, ports, services, and remote connections. Privacy parameters are parameters impacting the privacy posture of systems, including the parameters required to satisfy other privacy controls. Privacy parameters include settings for access controls, data processing preferences, and processing and retention permissions. Organizations establish organization-wide configuration settings and subsequently derive specific configuration settings for systems. The established settings become part of the configuration baseline for the system.\nCommon secure configurations (also known as security configuration checklists, lockdown and hardening guides, and security reference guides) provide recognized, standardized, and established benchmarks that stipulate secure configuration settings for information technology products and platforms as well as instructions for configuring those products or platforms to meet operational requirements. Common secure configurations can be developed by a variety of organizations, including information technology product developers, manufacturers, vendors, federal agencies, consortia, academia, industry, and other organizations in the public and private sectors.\nImplementation of a common secure configuration may be mandated at the organization level, mission and business process level, system level, or at a higher level, including by a regulatory agency. Common secure configurations include the United States Government Configuration Baseline USGCB and security technical implementation guides (STIGs), which affect the implementation of CM-6 and other controls such as AC-19 and CM-7. The Security Content Automation Protocol (SCAP) and the defined standards within the protocol provide an effective method to uniquely identify, track, and control configuration settings. | Related Controls: AC-3, AC-19, AU-2, AU-6, CA-9, CM-2, CM-3, CM-5, CM-7, CM-11, CP-7, CP-9, CP-10, IA-3, IA-5, PL-8, PL-9, RA-5, SA-4, SA-5, SA-8, SA-9, SC-18, SC-28, SC-43, SI-2, SI-4, SI-6.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 3,
+    "key_term": "Control Identifier: CM-6 |"
+   },
+   "relevant": true,
+   "piece": "CM-6",
+   "quote": "Settings | Control Text: a. Establish and document configuration settings for components employed within the"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0990",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A992:E992",
+   "text": "Control Identifier: SC-28(3) | Control (or Control Enhancement) Name: Protection of Information at Rest | Cryptographic Keys | Control Text: Provide protected storage for cryptographic keys [Selection: [Assignment: organization-defined safeguards]; hardware-protected key store]. | Discussion: A Trusted Platform Module (TPM) is an example of a hardware-protected data store that can be used to protect cryptographic keys. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0811",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A813:E813",
+   "text": "Control Identifier: SA-10(4) | Control (or Control Enhancement) Name: Developer Configuration Management | Trusted Generation | Control Text: Require the developer of the system, system component, or system service to employ tools for comparing newly generated versions of security-relevant hardware descriptions, source code, and object code with previous versions. | Discussion: The trusted generation of descriptions, source code, and object code addresses authorized changes to hardware, software, and firmware components between versions during development. The focus is on the efficacy of the configuration management process by the developer to ensure that newly generated versions of security-relevant hardware descriptions, source code, and object code continue to enforce the security policy for the system, system component, or system service. In contrast, SA-10(1) and SA-10(3) allow organizations to detect unauthorized changes to hardware, software, and firmware components using tools, techniques, or mechanisms provided by developers. | Related Controls: None.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0008",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 6",
+   "text": "CFG-05\tEnsure that the organization's approved operating system configuration benchmark defines it as enabling advanced logging for operating system shells (such as Microsoft PowerShell or BASH).",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0274",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A276:E276",
+   "text": "Control Identifier: CM-3 | Control (or Control Enhancement) Name: Configuration Change Control | Control Text: a. Determine and document the types of changes to the system that are configuration-controlled;\nb. Review proposed configuration-controlled changes to the system and approve or disapprove such changes with explicit consideration for security and privacy impact analyses;\nc. Document configuration change decisions associated with the system;\nd. Implement approved configuration-controlled changes to the system;\ne. Retain records of configuration-controlled changes to the system for [Assignment: organization-defined time period];\nf. Monitor and review activities associated with configuration-controlled changes to the system; and\ng. Coordinate and provide oversight for configuration change control activities through [Assignment: organization-defined configuration change control element] that convenes [Selection (one or more): [Assignment: organization-defined frequency]; when [Assignment: organization-defined configuration change conditions]]. | Discussion: Configuration change control for organizational systems involves the systematic proposal, justification, implementation, testing, review, and disposition of system changes, including system upgrades and modifications. Configuration change control includes changes to baseline configurations, configuration items of systems, operational procedures, configuration settings for system components, remediate vulnerabilities, and unscheduled or unauthorized changes. Processes for managing configuration changes to systems include Configuration Control Boards or Change Advisory Boards that review and approve proposed changes. For changes that impact privacy risk, the senior agency official for privacy updates privacy impact assessments and system of records notices. For new systems or major upgrades, organizations consider including representatives from the development organizations on the Configuration Control Boards or Change Advisory Boards. Auditing of changes includes activities before and after changes are made to systems and the auditing activities required to implement such changes. See also SA-10. | Related Controls: CA-7, CM-2, CM-4, CM-5, CM-6, CM-9, CM-11, IA-3, MA-2, PE-16, PT-6, RA-8, SA-8, SA-10, SC-28, SC-34, SC-37, SI-2, SI-3, SI-4, SI-7, SI-10, SR-11.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0010",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 8",
+   "text": "CFG-07\tEnsure that the organization's approved operating system configuration benchmark defines its ability to disable autorun on its operating system.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0022",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 11",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPreface\nThis publication and its companion volumes — [SP800-63], [SP800-63A], and\n[SP800-63C] — provide technical guidelines for organizations to implement digital\nidentity services. This document, SP 800-63B, provides requirements to credential service providers (CSPs)\nfor remote user authentication at each of three authentication assurance levels (AALs). Acknowledgments\nThe authors would like to thank their fellow collaborators — Christine Abruzzi, Sarbari\nGupta, Connie LaSalle, Diana Proud-Madruga, and Maria Vachino — on the current\nrevision of this special publication, as well as Kerrianne Buchanan, Greg Fiumara,\nand Evelyn Petrella for their contributions and review. The authors would like to also\nacknowledge the past contributions of Donna F. Dodson, W. Timothy Polk, Emad A. Nabbus, Paul A. Grassi, Elaine M. Newton, Ray Perlner, William E. Burr, Kristen K. Greene,\nMary F.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0319",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A321:E321",
+   "text": "Control Identifier: CM-9 | Control (or Control Enhancement) Name: Configuration Management Plan | Control Text: Develop, document, and implement a configuration management plan for the system that:\na. Addresses roles, responsibilities, and configuration management processes and procedures;\nb. Establishes a process for identifying configuration items throughout the system development life cycle and for managing the configuration of the configuration items;\nc. Defines the configuration items for the system and places the configuration items under configuration management;\nd. Is reviewed and approved by [Assignment: organization-defined personnel or roles]; and\ne. Protects the configuration management plan from unauthorized disclosure and modification. | Discussion: Configuration management activities occur throughout the system development life cycle. As such, there are developmental configuration management activities (e.g., the control of code and software libraries) and operational configuration management activities (e.g., control of installed components and how the components are configured). Configuration management plans satisfy the requirements in configuration management policies while being tailored to individual systems. Configuration management plans define processes and procedures for how configuration management is used to support system development life cycle activities.\nConfiguration management plans are generated during the development and acquisition stage of the system development life cycle. The plans describe how to advance changes through change management processes; update configuration settings and baselines; maintain component inventories; control development, test, and operational environments; and develop, release, and update key documents.\nOrganizations can employ templates to help ensure the consistent and timely development and implementation of configuration management plans. Templates can represent a configuration management plan for the organization with subsets of the plan implemented on a system by system basis. Configuration management approval processes include the designation of key stakeholders responsible for reviewing and approving proposed changes to systems, and personnel who conduct security and privacy impact analyses prior to the implementation of changes to the systems. Configuration items are the system components, such as the hardware, software, firmware, and documentation to be configuration-managed. As systems continue through the system development life cycle, new configuration items may be identified, and some existing configuration items may no longer need to be under configuration control. | Related Controls: CM-2, CM-3, CM-4, CM-5, CM-8, PL-2, RA-8, SA-10, SI-12.",
+   "found_by": {
+    "bge": 20,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0014",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 12",
+   "text": "CFG-11\tMaintain a library of approved software application configuration benchmarks that will be used to ensure that each of the organization's software applications is configured securely.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0787",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A789:E789",
+   "text": "Control Identifier: SA-8(23) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Secure Defaults | Control Text: Implement the security design principle of secure defaults in [Assignment: organization-defined systems or system components]. | Discussion: The principle of secure defaults states that the default configuration of a system (including its constituent subsystems, components, and mechanisms) reflects a restrictive and conservative enforcement of security policy. The principle of secure defaults applies to the initial (i.e., default) configuration of a system as well as to the security engineering and design of access control and other security functions that follow a deny unless explicitly authorized strategy. The initial configuration aspect of this principle requires that any as shipped configuration of a system, subsystem, or system component does not aid in the violation of the security policy and can prevent the system from operating in the default configuration for those cases where the security policy itself requires configuration by the operational user.\nRestrictive defaults mean that the system will operate as-shipped with adequate self-protection and be able to prevent security breaches before the intended security policy and system configuration is established. In cases where the protection provided by the as-shipped product is inadequate, stakeholders assess the risk of using it prior to establishing a secure initial state. Adherence to the principle of secure defaults guarantees that a system is established in a secure state upon successfully completing initialization. In situations where the system fails to complete initialization, either it will perform a requested operation using secure defaults or it will not perform the operation. Refer to the principles of continuous protection and secure failure and recovery that parallel this principle to provide the ability to detect and recover from failure.\nThe security engineering approach to this principle states that security mechanisms deny requests unless the request is found to be well-formed and consistent with the security policy. The insecure alternative is to allow a request unless it is shown to be inconsistent with the policy. In a large system, the conditions that are satisfied to grant a request that is denied by default are often far more compact and complete than those that would need to be checked in order to deny a request that is granted by default. | Related Controls: CM-2, CM-6, SA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Program Management Policy aims to establish a comprehensive framework that ensures the confidentiality, integrity, and availability of our organization's information assets. This policy seeks to protect our systems, data, and networks from unauthorized access, misuse, and potential threats while promoting responsible and secure practices throughout the organization. By implementing robust governance measures, this policy seeks to mitigate risks, enhance the resilience of our infrastructure, foster a culture of security awareness, and align our cybersecurity efforts with industry best practices and regulatory requirements. Through effective governance, we strive to maintain the trust of our stakeholders, safeguard our reputation, and safeguard the sensitive information entrusted to us.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "ations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data. By prioritizing configuration management, we enhance our overall cybersecurity posture, maintain compliance with industry standards and regulatory requirements, and safeguard the interests of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0315",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A317:E317",
+   "text": "Control Identifier: CM-8(6) | Control (or Control Enhancement) Name: System Component Inventory | Assessed Configurations and Approved Deviations | Control Text: Include assessed component configurations and any approved deviations to current deployed configurations in the system component inventory. | Discussion: Assessed configurations and approved deviations focus on configuration settings established by organizations for system components, the specific components that have been assessed to determine compliance with the required configuration settings, and any approved deviations from established configuration settings. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0272",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A274:E274",
+   "text": "Control Identifier: CM-2(6) | Control (or Control Enhancement) Name: Baseline Configuration | Development and Test Environments | Control Text: Maintain a baseline configuration for system development and test environments that is managed separately from the operational baseline configuration. | Discussion: Establishing separate baseline configurations for development, testing, and operational environments protects systems from unplanned or unexpected events related to development and testing activities. Separate baseline configurations allow organizations to apply the configuration management that is most appropriate for each type of configuration. For example, the management of operational configurations typically emphasizes the need for stability, while the management of development or test configurations requires greater flexibility. Configurations in the test environment mirror configurations in the operational environment to the extent practicable so that the results of the testing are representative of the proposed changes to the operational systems. Separate baseline configurations do not necessarily require separate physical environments. | Related Controls: CM-4, SC-3, SC-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0265",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A267:E267",
+   "text": "Control Identifier: CM-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] configuration management policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the configuration management policy and the associated configuration management controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the configuration management policy and procedures; and\nc. Review and update the current configuration management:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Configuration management policy and procedures address the controls in the CM family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of configuration management policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission/business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to configuration management policy and procedures include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SA-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0295",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A297:E297",
+   "text": "Control Identifier: CM-6(1) | Control (or Control Enhancement) Name: Configuration Settings | Automated Management, Application, and Verification | Control Text: Manage, apply, and verify configuration settings for [Assignment: organization-defined system components] using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated tools (e.g., hardening tools, baseline configuration tools) can improve the accuracy, consistency, and availability of configuration settings information. Automation can also provide data aggregation and data correlation capabilities, alerting mechanisms, and dashboards to support risk-based decision-making within the organization. | Related Controls: CA-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0406",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A408:E408",
+   "text": "Control Identifier: IA-3(4) | Control (or Control Enhancement) Name: Device Identification and Authentication | Device Attestation | Control Text: Handle device identification and authentication based on attestation by [Assignment: organization-defined configuration management process]. | Discussion: Device attestation refers to the identification and authentication of a device based on its configuration and known operating state. Device attestation can be determined via a cryptographic hash of the device. If device attestation is the means of identification and authentication, then it is important that patches and updates to the device are handled via a configuration management process such that the patches and updates are done securely and do not disrupt identification and authentication to other devices. | Related Controls: CM-2, CM-3, CM-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0807",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A809:E809",
+   "text": "Control Identifier: SA-10 | Control (or Control Enhancement) Name: Developer Configuration Management | Control Text: Require the developer of the system, system component, or system service to:\na. Perform configuration management during system, component, or service [Selection (one or more): design; development; implementation; operation; disposal];\nb. Document, manage, and control the integrity of changes to [Assignment: organization-defined configuration items under configuration management];\nc. Implement only organization-approved changes to the system, component, or service;\nd. Document approved changes to the system, component, or service and the potential security and privacy impacts of such changes; and\ne. Track security flaws and flaw resolution within the system, component, or service and report findings to [Assignment: organization-defined personnel]. | Discussion: Organizations consider the quality and completeness of configuration management activities conducted by developers as direct evidence of applying effective security controls. Controls include protecting the master copies of material used to generate security-relevant portions of the system hardware, software, and firmware from unauthorized modification or destruction. Maintaining the integrity of changes to the system, system component, or system service requires strict configuration control throughout the system development life cycle to track authorized changes and prevent unauthorized changes.\nThe configuration items that are placed under configuration management include the formal model; the functional, high-level, and low-level design specifications; other design data; implementation documentation; source code and hardware schematics; the current running version of the object code; tools for comparing new versions of security-relevant hardware descriptions and source code with previous versions; and test fixtures and documentation. Depending on the mission and business needs of organizations and the nature of the contractual relationships in place, developers may provide configuration management support during the operations and maintenance stage of the system development life cycle. | Related Controls: CM-2, CM-3, CM-4, CM-7, CM-9, SA-4, SA-5, SA-8, SA-15, SI-2, SR-3, SR-4, SR-5, SR-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0783",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A785:E785",
+   "text": "Control Identifier: SA-8(19) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Continuous Protection | Control Text: Implement the security design principle of continuous protection in [Assignment: organization-defined systems or system components]. | Discussion: The principle of continuous protection states that components and data used to enforce the security policy have uninterrupted protection that is consistent with the security policy and the security architecture assumptions. No assurances that the system can provide the confidentiality, integrity, availability, and privacy protections for its design capability can be made if there are gaps in the protection. Any assurances about the ability to secure a delivered capability require that data and information are continuously protected. That is, there are no periods during which data and information are left unprotected while under control of the system (i.e., during the creation, storage, processing, or communication of the data and information, as well as during system initialization, execution, failure, interruption, and shutdown). Continuous protection requires adherence to the precepts of the reference monitor concept (i.e., every request is validated by the reference monitor; the reference monitor is able to protect itself from tampering; and sufficient assurance of the correctness and completeness of the mechanism can be ascertained from analysis and testing) and the principle of secure failure and recovery (i.e., preservation of a secure state during error, fault, failure, and successful attack; preservation of a secure state during recovery to normal, degraded, or alternative operational modes).\nContinuous protection also applies to systems designed to operate in varying configurations, including those that deliver full operational capability and degraded-mode configurations that deliver partial operational capability. The continuous protection principle requires that changes to the system security policies be traceable to the operational need that drives the configuration and be verifiable (i.e., it is possible to verify that the proposed changes will not put the system into an insecure state). Insufficient traceability and verification may lead to inconsistent states or protection discontinuities due to the complex or undecidable nature of the problem. The use of pre-verified configuration definitions that reflect the new security policy enables analysis to determine that a transition from old to new policies is essentially atomic and that any residual effects from the old policy are guaranteed to not conflict with the new policy. The ability to demonstrate continuous protection is rooted in the clear articulation of life cycle protection needs as stakeholder security requirements. | Related Controls: AC-25.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0907",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A909:E909",
+   "text": "Control Identifier: SC-7(7) | Control (or Control Enhancement) Name: Boundary Protection | Split Tunneling for Remote Devices | Control Text: Prevent split tunneling for remote devices connecting to organizational systems unless the split tunnel is securely provisioned using [Assignment: organization-defined safeguards]. | Discussion: Split tunneling is the process of allowing a remote user or device to establish a non-remote connection with a system and simultaneously communicate via some other connection to a resource in an external network. This method of network access enables a user to access remote devices and simultaneously, access uncontrolled networks. Split tunneling might be desirable by remote users to communicate with local system resources, such as printers or file servers. However, split tunneling can facilitate unauthorized external connections, making the system vulnerable to attack and to exfiltration of organizational information. Split tunneling can be prevented by disabling configuration settings that allow such capability in remote devices and by preventing those configuration settings from being configurable by users. Prevention can also be achieved by the detection of split tunneling (or of configuration settings that allow split tunneling) in the remote device, and by prohibiting the connection if the remote device is using split tunneling. A virtual private network (VPN) can be used to securely provision a split tunnel. A securely provisioned VPN includes locking connectivity to exclusive, managed, and named environments, or to a specific set of pre-approved addresses, without user control. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

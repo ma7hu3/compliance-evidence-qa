@@ -1,0 +1,337 @@
+{
+ "id": "pol-22",
+ "key_terms": [
+  "PRG-03",
+  "PRG-04"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0005",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "PRG-03\tEnsure that the organization's cybersecurity program charter defines the ultimate goal of the cybersecurity program as the confidentiality, integrity, and availability of the organization's information systems.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 1,
+    "key_term": "PRG-03"
+   },
+   "relevant": true,
+   "piece": "CIA goal",
+   "quote": "program charter defines the ultimate goal of the cybersecurity program as the"
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 5",
+   "text": "PRG-04\tEnsure that the organization's cybersecurity program charter defines all the cybersecurity regulations and standards it must use to define its goals for specific cybersecurity safeguards.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 2,
+    "key_term": "PRG-04"
+   },
+   "relevant": true,
+   "piece": "regulations and standards",
+   "quote": "charter defines all the cybersecurity regulations and standards it must use to define its goals for"
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0004",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 3",
+   "text": "PRG-02\tEnsure that the organization's cybersecurity program charter defines its scope and applicability to each of its business units or related entities.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0007",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 6",
+   "text": "PRG-05\tEnsure that the organization's cybersecurity program charter or supporting documentation formally defines the organization's approach to cybersecurity governance and risk management.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0012",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 11",
+   "text": "PRG-10\tEnsure that the organization's cybersecurity program charter or supporting documentation defines the roles and responsibilities of the stakeholder committee members responsible for the organization's cybersecurity program.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0008",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 7",
+   "text": "PRG-06\tEnsure that the organization's cybersecurity program charter defines the executive leadership sponsor for the organization's cybersecurity program.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0003",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 2",
+   "text": "PRG-01\tMaintain a cybersecurity program charter that authorizes the existence of a program and gives authority to the program team to use organizational resources to achieve the program objectives.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0010",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 9",
+   "text": "PRG-08\tEnsure that the organization's cybersecurity program charter or supporting documentation lists the specific stakeholder committee members responsible for the organization's cybersecurity program.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0011",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 10",
+   "text": "PRG-09\tEnsure that the organization's cybersecurity program charter or supporting documentation lists the specific members of the stakeholder committee responsible for its cybersecurity program and that they are from a diverse set of business units, not simply the technology teams.",
+   "found_by": {
+    "bge": 9,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0013",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 12",
+   "text": "PRG-11\tEnsure that the organization's cybersecurity program charter or supporting documentation defines the logistics details (such as meeting cadence and rules of order) for the stakeholder committee responsible for the organization's cybersecurity program.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0633",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A635:E635",
+   "text": "Control Identifier: PL-10 | Control (or Control Enhancement) Name: Baseline Selection | Control Text: Select a control baseline for the system. | Discussion: Control baselines are predefined sets of controls specifically assembled to address the protection needs of a group, organization, or community of interest. Controls are chosen for baselines to either satisfy mandates imposed by laws, executive orders, directives, regulations, policies, standards, and guidelines or address threats common to all users of the baseline under the assumptions specific to the baseline. Baselines represent a starting point for the protection of individuals’ privacy, information, and information systems with subsequent tailoring actions to manage risk in accordance with mission, business, or other constraints (see PL-11). Federal control baselines are provided in SP 800-53B. The selection of a control baseline is determined by the needs of stakeholders. Stakeholder needs consider mission and business requirements as well as mandates imposed by applicable laws, executive orders, directives, policies, regulations, standards, and guidelines. For example, the control baselines in SP 800-53B are based on the requirements from FISMA and PRIVACT. The requirements, along with the NIST standards and guidelines implementing the legislation, direct organizations to select one of the control baselines after the reviewing the information types and the information that is processed, stored, and transmitted on the system; analyzing the potential adverse impact of the loss or compromise of the information or system on the organization’s operations and assets, individuals, other organizations, or the Nation; and considering the results from system and organizational risk assessments. CNSSI 1253 provides guidance on control baselines for national security systems. | Related Controls: PL-2, PL-11, RA-2, RA-3, SA-8.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0363",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A365:E365",
+   "text": "Control Identifier: CP-8(1) | Control (or Control Enhancement) Name: Telecommunications Services | Priority of Service Provisions | Control Text: (a) Develop primary and alternate telecommunications service agreements that contain priority-of-service provisions in accordance with availability requirements (including recovery time objectives); and\n(b) Request Telecommunications Service Priority for all telecommunications services used for national security emergency preparedness if the primary and/or alternate telecommunications services are provided by a common carrier. | Discussion: Organizations consider the potential mission or business impact in situations where telecommunications service providers are servicing other organizations with similar priority of service provisions. Telecommunications Service Priority (TSP) is a Federal Communications Commission (FCC) program that directs telecommunications service providers (e.g., wireline and wireless phone companies) to give preferential treatment to users enrolled in the program when they need to add new lines or have their lines restored following a disruption of service, regardless of the cause. The FCC sets the rules and policies for the TSP program, and the Department of Homeland Security manages the TSP program. The TSP program is always in effect and not contingent on a major disaster or attack taking place. Federal sponsorship is required to enroll in the TSP program. | Related Controls: None.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0009",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 8",
+   "text": "PRG-07\tEnsure that the organization's cybersecurity program charter establishes the authority of the stakeholder committee responsible for the program.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Program Management Policy aims to establish a comprehensive framework that ensures the confidentiality, integrity, and availability of our organization's information assets. This policy seeks to protect our systems, data, and networks from unauthorized access, misuse, and potential threats while promoting responsible and secure practices throughout the organization. By implementing robust governance measures, this policy seeks to mitigate risks, enhance the resilience of our infrastructure, foster a culture of security awareness, and align our cybersecurity efforts with industry best practices and regulatory requirements. Through effective governance, we strive to maintain the trust of our stakeholders, safeguard our reputation, and safeguard the sensitive information entrusted to us.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0706",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A708:E708",
+   "text": "Control Identifier: PT-6(2) | Control (or Control Enhancement) Name: System of Records Notice | Exemption Rules | Control Text: Review all Privacy Act exemptions claimed for the system of records at [Assignment: organization-defined frequency] to ensure they remain appropriate and necessary in accordance with law, that they have been promulgated as regulations, and that they are accurately described in the system of records notice. | Discussion: The PRIVACT includes two sets of provisions that allow federal agencies to claim exemptions from certain requirements in the statute. In certain circumstances, these provisions allow agencies to promulgate regulations to exempt a system of records from select provisions of the PRIVACT. At a minimum, organizations’ PRIVACT exemption regulations include the specific name(s) of any system(s) of records that will be exempt, the specific provisions of the PRIVACT from which the system(s) of records is to be exempted, the reasons for the exemption, and an explanation for why the exemption is both necessary and appropriate. | Related Controls: None.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0003",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 1",
+   "text": "To achieve the organization's overall mission, and the purpose of this cybersecurity policy, the organization shall:",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 1",
+   "text": "To achieve the organization's overall mission, and the purpose of this cybersecurity policy, the organization shall:",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0003",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 1",
+   "text": "To achieve the organization's overall mission, and the purpose of this cybersecurity policy, the organization shall:",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0635",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A637:E637",
+   "text": "Control Identifier: PM-1 | Control (or Control Enhancement) Name: Information Security Program Plan | Control Text: a. Develop and disseminate an organization-wide information security program plan that:\n1. Provides an overview of the requirements for the security program and a description of the security program management controls and common controls in place or planned for meeting those requirements;\n2. Includes the identification and assignment of roles, responsibilities, management commitment, coordination among organizational entities, and compliance;\n3. Reflects the coordination among organizational entities responsible for information security; and\n4. Is approved by a senior official with responsibility and accountability for the risk being incurred to organizational operations (including mission, functions, image, and reputation), organizational assets, individuals, other organizations, and the Nation;\nb. Review and update the organization-wide information security program plan [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\nc. Protect the information security program plan from unauthorized disclosure and modification. | Discussion: An information security program plan is a formal document that provides an overview of the security requirements for an organization-wide information security program and describes the program management controls and common controls in place or planned for meeting those requirements. An information security program plan can be represented in a single document or compilations of documents. Privacy program plans and supply chain risk management plans are addressed separately in PM-18 and SR-2, respectively.\nAn information security program plan documents implementation details about program management and common controls. The plan provides sufficient information about the controls (including specification of parameters for assignment and selection operations, explicitly or by reference) to enable implementations that are unambiguously compliant with the intent of the plan and a determination of the risk to be incurred if the plan is implemented as intended. Updates to information security program plans include organizational changes and problems identified during plan implementation or control assessments.\nProgram management controls may be implemented at the organization level or the mission or business process level, and are essential for managing the organization’s information security program. Program management controls are distinct from common, system-specific, and hybrid controls because program management controls are independent of any particular system. Together, the individual system security plans and the organization-wide information security program plan provide complete coverage for the security controls employed within the organization.\nCommon controls available for inheritance by organizational systems are documented in an appendix to the organization’s information security program plan unless the controls are included in a separate security plan for a system. The organization-wide information security program plan indicates which separate security plans contain descriptions of common controls.\nEvents that may precipitate an update to the information security program plan include, but are not limited to, organization-wide assessment or audit findings, security incidents or breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: PL-2, PM-18, PM-30, RA-9, SI-12, SR-2.",
+   "found_by": {
+    "bge": 19,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0655",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A657:E657",
+   "text": "Control Identifier: PM-18 | Control (or Control Enhancement) Name: Privacy Program Plan | Control Text: a. Develop and disseminate an organization-wide privacy program plan that provides an overview of the agency’s privacy program, and:\n1. Includes a description of the structure of the privacy program and the resources dedicated to the privacy program;\n2. Provides an overview of the requirements for the privacy program and a description of the privacy program management controls and common controls in place or planned for meeting those requirements;\n3. Includes the role of the senior agency official for privacy and the identification and assignment of roles of other privacy officials and staff and their responsibilities;\n4. Describes management commitment, compliance, and the strategic goals and objectives of the privacy program;\n5. Reflects coordination among organizational entities responsible for the different aspects of privacy; and\n6. Is approved by a senior official with responsibility and accountability for the privacy risk being incurred to organizational operations (including mission, functions, image, and reputation), organizational assets, individuals, other organizations, and the Nation; and \nb. Update the plan [Assignment: organization-defined frequency] and to address changes in federal privacy laws and policy and organizational changes and problems identified during plan implementation or privacy control assessments. | Discussion: A privacy program plan is a formal document that provides an overview of an organization’s privacy program, including a description of the structure of the privacy program, the resources dedicated to the privacy program, the role of the senior agency official for privacy and other privacy officials and staff, the strategic goals and objectives of the privacy program, and the program management controls and common controls in place or planned for meeting applicable privacy requirements and managing privacy risks. Privacy program plans can be represented in single documents or compilations of documents.\nThe senior agency official for privacy is responsible for designating which privacy controls the organization will treat as program management, common, system-specific, and hybrid controls. Privacy program plans provide sufficient information about the privacy program management and common controls (including the specification of parameters and assignment and selection operations explicitly or by reference) to enable control implementations that are unambiguously compliant with the intent of the plans and a determination of the risk incurred if the plans are implemented as intended.\nProgram management controls are generally implemented at the organization level and are essential for managing the organization’s privacy program. Program management controls are distinct from common, system-specific, and hybrid controls because program management controls are independent of any particular information system. Together, the privacy plans for individual systems and the organization-wide privacy program plan provide complete coverage for the privacy controls employed within the organization.\nCommon controls are documented in an appendix to the organization’s privacy program plan unless the controls are included in a separate privacy plan for a system. The organization-wide privacy program plan indicates which separate privacy plans contain descriptions of privacy controls. | Related Controls: PM-8, PM-9, PM-19.",
+   "found_by": {
+    "bge": 20,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0710",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A712:E712",
+   "text": "Control Identifier: PT-8 | Control (or Control Enhancement) Name: Computer Matching Requirements | Control Text: When a system or organization processes information for the purpose of conducting a matching program:\na. Obtain approval from the Data Integrity Board to conduct the matching program;\nb. Develop and enter into a computer matching agreement;\nc. Publish a matching notice in the Federal Register;\nd. Independently verify the information produced by the matching program before taking adverse action against an individual, if required; and\ne. Provide individuals with notice and an opportunity to contest the findings before taking adverse action against an individual. | Discussion: The PRIVACT establishes requirements for federal and non-federal agencies if they engage in a matching program. In general, a matching program is a computerized comparison of records from two or more automated PRIVACT systems of records or an automated system of records and automated records maintained by a non-federal agency (or agent thereof). A matching program either pertains to federal benefit programs or federal personnel or payroll records. A federal benefit match is performed to determine or verify eligibility for payments under federal benefit programs or to recoup payments or delinquent debts under federal benefit programs. A matching program involves not just the matching activity itself but also the investigative follow-up and ultimate action, if any. | Related Controls: PM-24.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0000",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Purpose, para 1",
+   "text": "This policy states the requirements for securely storing and retrieving database usernames and passwords (i.e., database credentials) for use by a program that will access a database running on one of <Company Name>'s networks. Software applications running on <Company Name>'s networks may require access to one of the many internal database servers. In order to access these databases, a program must authenticate to the database by presenting acceptable credentials.  If the credentials are improperly stored, the credentials may be compromised leading to a compromise of the database.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Cybersecurity Program Management Policy applies to all our organization's employees, contractors, vendors, and stakeholders, irrespective of their roles or responsibilities. This policy encompasses all aspects of cybersecurity governance, including strategic planning, risk management, compliance, incident response, and continual improvement. It establishes a framework to guide the organization in effectively managing and mitigating cybersecurity risks, protecting critical information assets, and ensuring sensitive data's confidentiality, integrity, and availability. The policy outlines the responsibilities and accountabilities of individuals within the organization for maintaining a robust cybersecurity posture, complying with relevant laws and regulations, and adhering to industry best practices. Compliance with this policy is mandatory for all personnel, and any exceptions or deviations must be approved by the designated authority responsible for cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0014",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 13",
+   "text": "PRG-12\tEnsure that the organization's cybersecurity program charter has been formally reviewed and updated by the organization's board of directors or executive leadership team.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0636",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A638:E638",
+   "text": "Control Identifier: PM-2 | Control (or Control Enhancement) Name: Information Security Program Leadership Role | Control Text: Appoint a senior agency information security officer with the mission and resources to coordinate, develop, implement, and maintain an organization-wide information security program. | Discussion: The senior agency information security officer is an organizational official. For federal agencies (as defined by applicable laws, executive orders, regulations, directives, policies, and standards), this official is the senior agency information security officer. Organizations may also refer to this official as the senior information security officer or chief information security officer. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0656",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A658:E658",
+   "text": "Control Identifier: PM-19 | Control (or Control Enhancement) Name: Privacy Program Leadership Role | Control Text: Appoint a senior agency official for privacy with the authority, mission, accountability, and resources to coordinate, develop, and implement, applicable privacy requirements and manage privacy risks through the organization-wide privacy program. | Discussion: The privacy officer is an organizational official. For federal agencies—as defined by applicable laws, executive orders, directives, regulations, policies, standards, and guidelines—this official is designated as the senior agency official for privacy. Organizations may also refer to this official as the chief privacy officer. The senior agency official for privacy also has roles on the data management board (see PM-23) and the data integrity board (see PM-24). | Related Controls: PM-18, PM-20, PM-23, PM-24, PM-27.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

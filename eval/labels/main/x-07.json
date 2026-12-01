@@ -1,0 +1,457 @@
+{
+ "id": "x-07",
+ "key_terms": [
+  "world readable",
+  "Control Identifier: IA-5(6)"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0007",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 5",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAbstract\nThis guideline focuses on the authentication of subjects who interact with government\ninformation systems over networks to establish that a given claimant is a subscriber\nwho has been previously authenticated. The result of the authentication process may\nbe used locally by the system performing the authentication or asserted elsewhere in a\nfederated identity system. This document defines technical requirements for each of the\nthree authentication assurance levels. The guidelines are not intended to constrain the\ndevelopment or use of standards outside of this purpose. This publication supersedes\nNIST Special Publication (SP) 800-63B. Keywords\nauthentication; authentication assurance; credential service provider; digital\nauthentication; passwords.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0000",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Purpose, para 1",
+   "text": "This policy states the requirements for securely storing and retrieving database usernames and passwords (i.e., database credentials) for use by a program that will access a database running on one of <Company Name>'s networks. Software applications running on <Company Name>'s networks may require access to one of the many internal database servers. In order to access these databases, a program must authenticate to the database by presenting acceptable credentials.  If the credentials are improperly stored, the credentials may be compromised leading to a compromise of the database.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0325",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 101",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0022",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 11",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPreface\nThis publication and its companion volumes — [SP800-63], [SP800-63A], and\n[SP800-63C] — provide technical guidelines for organizations to implement digital\nidentity services. This document, SP 800-63B, provides requirements to credential service providers (CSPs)\nfor remote user authentication at each of three authentication assurance levels (AALs). Acknowledgments\nThe authors would like to thank their fellow collaborators — Christine Abruzzi, Sarbari\nGupta, Connie LaSalle, Diana Proud-Madruga, and Maria Vachino — on the current\nrevision of this special publication, as well as Kerrianne Buchanan, Greg Fiumara,\nand Evelyn Petrella for their contributions and review. The authors would like to also\nacknowledge the past contributions of Donna F. Dodson, W. Timothy Polk, Emad A. Nabbus, Paul A. Grassi, Elaine M. Newton, Ray Perlner, William E. Burr, Kristen K. Greene,\nMary F.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0011",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTable of Contents\n1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1\n1.1. Notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\n1.2. Document Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\n2. Authentication Assurance Levels . . . . . . . . . . . . . . . . . . . . . . . . . 4\n2.1. Authentication Assurance Level 1 . . . . . . . . . . . . . . . . . . . . . 4\n2.1.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 5\n2.1.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 5\n2.1.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n2.2. Authentication Assurance Level 2 . . . . . . . . . . . . . . . . . . . . . 6\n2.2.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . .",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0510",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A512:E512",
+   "text": "Control Identifier: MA-4 | Control (or Control Enhancement) Name: Nonlocal Maintenance | Control Text: a. Approve and monitor nonlocal maintenance and diagnostic activities;\nb. Allow the use of nonlocal maintenance and diagnostic tools only as consistent with organizational policy and documented in the security plan for the system;\nc. Employ strong authentication in the establishment of nonlocal maintenance and diagnostic sessions;\nd. Maintain records for nonlocal maintenance and diagnostic activities; and\ne. Terminate session and network connections when nonlocal maintenance is completed. | Discussion: Nonlocal maintenance and diagnostic activities are conducted by individuals who communicate through either an external or internal network. Local maintenance and diagnostic activities are carried out by individuals who are physically present at the system location and not communicating across a network connection. Authentication techniques used to establish nonlocal maintenance and diagnostic sessions reflect the network access requirements in IA-2. Strong authentication requires authenticators that are resistant to replay attacks and employ multi-factor authentication. Strong authenticators include PKI where certificates are stored on a token protected by a password, passphrase, or biometric. Enforcing requirements in MA-4 is accomplished, in part, by other controls. SP 800-63B provides additional guidance on strong authentication and authenticators. | Related Controls: AC-2, AC-3, AC-6, AC-17, AU-2, AU-3, IA-2, IA-4, IA-5, IA-8, MA-2, MA-5, PL-2, SC-7, SC-10.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0001",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 2",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nNaomi Lefkovitz *\nRyan Galluzzo\nApplied Cybersecurity Division\nInformation Technology Laboratory\nYee-Yin Choong\nInformation Access Division\nInformation Technology Laboratory\nAndrew Regenscheid\nComputer Security Division\nInformation Technology Laboratory\nJames L. Fenton\nAltmode Networks\nJustin P. Richer\nBespoke Engineering\n* Former NIST employee; all work for this publication was done while at NIST.\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4\nJuly 2025\nU.S. Department of Commerce\nHoward Lutnick, Secretary\nNational Institute of Standards and Technology\nCraig Burkhardt, Acting Under Secretary for Standards and Technology and Acting NIST Director",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0155",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "ntent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades. Conversely,\nthe performance of some authenticators may improve, such as when changes to their\nunderlying standards increase their ability to resist particular attacks. To account for these changes in authenticator performance, NIST places additional\nrestrictions on authenticator types or specific classes or instantiations of an\nauthenticator type. Although they represent a less secure approach to multi-factor\nauthentication, restricted authenticators remain necessary for some government-to-\npublic applications. At the time of publication of these guidelines, there is one restricted\nauthenticator: the use of the PSTN for out-of-band authentication, as described in\nSec. 3.1.3.3.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0211",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSome technologies (e.g., the emerging device bound session credentials specification\n[DBSC]) mitigate the risk of theft of session secrets by using cryptographic protocols\nthat prove the possession of a session secret rather than using them as bearer tokens. These technologies might additionally store and use these session secrets in protected\nkeystores to reduce the risk of exfiltration by malware. Session secrets used with such\nproof of possession techniques MAY persist. However, RPs and CSPs SHALL ensure that\nthe session lifetime limits described in Sec. 2.2.3 are enforced even when a knowledge of\nthe session secret is demonstrated. The secret used for session binding SHALL be generated by the session host in direct\nresponse to an authentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0418",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A420:E420",
+   "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0440",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A442:E442",
+   "text": "Control Identifier: IA-8(2) | Control (or Control Enhancement) Name: Identification and Authentication (non-organizational Users) | Acceptance of External Authenticators | Control Text: (a) Accept only external authenticators that are NIST-compliant; and\n(b) Document and maintain a list of accepted external authenticators. | Discussion: Acceptance of only NIST-compliant external authenticators applies to organizational systems that are accessible to the public (e.g., public-facing websites). External authenticators are issued by nonfederal government entities and are compliant with SP 800-63B. Approved external authenticators meet or exceed the minimum Federal Government-wide technical, security, privacy, and organizational maturity requirements. Meeting or exceeding Federal requirements allows Federal Government relying parties to trust external authenticators in connection with an authentication transaction at a specified authenticator assurance level. | Related Controls: None.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0236",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 73",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nContinued from previous page\n6.2. Threat Mitigation Strategies\nTable 4 summarizes related mechanisms that assist in mitigating the threats described in\nTable 3.\nTable 4. Mitigating authenticator threats\nContinued on next page\n62",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0008",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 11",
+   "text": "Retrieval of Database User Names and Passwords\nIf stored in a file that is not source code, then database user names and passwords must be read from the file immediately prior to use. Immediately following database authentication, the memory containing the user name and password must be released or cleared.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0417",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A419:E419",
+   "text": "Control Identifier: IA-5 | Control (or Control Enhancement) Name: Authenticator Management | Control Text: Manage system authenticators by:\na. Verifying, as part of the initial authenticator distribution, the identity of the individual, group, role, service, or device receiving the authenticator;\nb. Establishing initial authenticator content for any authenticators issued by the organization;\nc. Ensuring that authenticators have sufficient strength of mechanism for their intended use;\nd. Establishing and implementing administrative procedures for initial authenticator distribution, for lost or compromised or damaged authenticators, and for revoking authenticators;\ne. Changing default authenticators prior to first use;\nf. Changing or refreshing authenticators [Assignment: organization-defined time period by authenticator type] or when [Assignment: organization-defined events] occur;\ng. Protecting authenticator content from unauthorized disclosure and modification;\nh. Requiring individuals to take, and having devices implement, specific controls to protect authenticators; and\ni. Changing authenticators for group or role accounts when membership to those accounts changes. | Discussion: Authenticators include passwords, cryptographic devices, biometrics, certificates, one-time password devices, and ID badges. Device authenticators include certificates and passwords. Initial authenticator content is the actual content of the authenticator (e.g., the initial password). In contrast, the requirements for authenticator content contain specific criteria or characteristics (e.g., minimum password length). Developers may deliver system components with factory default authentication credentials (i.e., passwords) to allow for initial installation and configuration. Default authentication credentials are often well known, easily discoverable, and present a significant risk. The requirement to protect individual authenticators may be implemented via control PL-4 or PS-6 for authenticators in the possession of individuals and by controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including passwords stored in hashed or encrypted formats or files containing encrypted or hashed passwords accessible with administrator privileges.\nSystems support authenticator management by organization-defined settings and restrictions for various authenticator characteristics (e.g., minimum password length, validation time window for time synchronous one-time tokens, and number of allowed rejections during the verification stage of biometric authentication). Actions can be taken to safeguard individual authenticators, including maintaining possession of authenticators, not sharing authenticators with others, and immediately reporting lost, stolen, or compromised authenticators. Authenticator management includes issuing and revoking authenticators for temporary access when no longer needed. | Related Controls: AC-3, AC-6, CM-6, IA-2, IA-4, IA-7, IA-8, IA-9, MA-4, PE-2, PL-4, SC-12, SC-13.",
+   "found_by": {
+    "bge": 16,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0020",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 10",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix B. Syncable Authenticators . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.2. Cloning Authentication Keys . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.3. Implementation Requirements . . . . . . . . . . . . . . . . . . . . . . 92\nB.4. Sharing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94\nB.5. Example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95\nB.6. Security Considerations . . . . . . . . . . . . . . . . . . . . . . . . . . 96\nAppendix C. List of Symbols, Abbreviations, and Acronyms . . . . . . . . . . . . 99\nAppendix D. Glossary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102\nAppendix E. Change Log . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117\nList of Tables\nTable 1.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0145",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.5. Phishing Resistance\nPhishing attacks, previously referred to in SP 800-63B as “verifier impersonation,” are\nattempts by fraudulent verifiers and RPs to fool an unwary claimant into presenting an\nauthenticator to an impostor. In some prior versions of SP 800-63, protocols that are\nresistant to phishing attacks were also referred to as “strongly MitM-resistant.”\nIn this document, phishing resistance is the ability of the authentication protocol to\nprevent the disclosure of authentication secrets and valid authenticator outputs to an\nimpostor verifier (i.e., an attacker fraudulently posing as the verifier) without relying on\nthe vigilance of the claimant. How the claimant is directed to the impostor verifier is not\nrelevant. For example, regardless of whether the claimant was directed there via search\nengine optimization or prompted by email, it is considered to be a phishing attack.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0063",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nContinued from previous page\n3.1. Requirements by Authenticator Type\nThe following requirements apply to specific authenticator types. 3.1.1. Passwords\nA password (sometimes referred to as a passphrase or, if numeric, a personal\nidentification number [PIN]) is a secret value intended to be chosen and either\nmemorized or recorded by the subscriber. Passwords must be of sufficient effective\nstrength and secrecy that it would be impractical for an attacker to guess or otherwise\ndiscover the correct secret value. A password is “something you know.”\nThe requirements in this section apply to centrally verified passwords that are used\nas independent authentication factors and sent over an authenticated protected\nchannel to the verifier.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0396",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix E. Change Log\nThis appendix is informative. This appendix provides an overview of the changes made to SP 800-63B since its initial\nrelease. • Removes Purpose, Definitions, and Abbreviations numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0003",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 5",
+   "text": "Specific Requirements\nStorage of Data Base Usernames and Passwords\nDatabase usernames and passwords may be stored in a file separate from the executing body of the program's code. This file must not be world readable or writeable.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": "world readable"
+   },
+   "relevant": true,
+   "piece": "not world readable",
+   "quote": "program's code. This file must not be world readable or writeable."
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0011",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 15",
+   "text": "Access to Database Usernames and Passwords\nEvery program or every collection of programs implementing a single business function must have unique database credentials. Sharing of credentials between programs is not allowed.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0013",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 17",
+   "text": "Developer groups must have a process in place to ensure that database passwords are controlled and changed in accordance with the Password Policy. This process must include a method for restricting knowledge of database passwords to a need-to-know basis.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0317",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nOffline attacks are possible when the attacker obtains one or more hashed passwords\nthrough a database breach. The ability of the attacker to determine one or more\nusers’ passwords depends on how the password is stored. Commonly, passwords are\nsalted with a random value and hashed, preferably using a computationally expensive\nalgorithm. Even with such measures, the current ability of attackers to compute many\nbillions of hashes per second in an offline environment that is not subject to rate limiting\nrequires passwords to be orders of magnitude more complex than those expected to\nresist only online attacks. Users should be encouraged to make their passwords as long as they want within reason. Since the size of a hashed password is independent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0007",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 9",
+   "text": "Passwords or pass phrases used to access a database must adhere to the Password Policy.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0004",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 6",
+   "text": "Database credentials may reside on the database server. In this case, a hash function number identifying the credentials may be stored in the executing body of the program's code.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0142",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A144:E144",
+   "text": "Control Identifier: AC-23 | Control (or Control Enhancement) Name: Data Mining Protection | Control Text: Employ [Assignment: organization-defined data mining prevention and detection techniques] for [Assignment: organization-defined data storage objects] to detect and protect against unauthorized data mining. | Discussion: Data mining is an analytical process that attempts to find correlations or patterns in large data sets for the purpose of data or knowledge discovery. Data storage objects include database records and database fields. Sensitive information can be extracted from data mining operations. When information is personally identifiable information, it may lead to unanticipated revelations about individuals and give rise to privacy risks. Prior to performing data mining activities, organizations determine whether such activities are authorized. Organizations may be subject to applicable laws, executive orders, directives, regulations, or policies that address data mining requirements. Organizational personnel consult with the senior agency official for privacy and legal counsel regarding such requirements.\nData mining prevention and detection techniques include limiting the number and frequency of database queries to increase the work factor needed to determine the contents of databases, limiting types of responses provided to database queries, applying differential privacy techniques or homomorphic encryption, and notifying personnel when atypical database queries or accesses occur. Data mining protection focuses on protecting information from data mining while such information resides in organizational data stores. In contrast, AU-13 focuses on monitoring for organizational information that may have been mined or otherwise obtained from data stores and is available as open-source information residing on external sites, such as social networking or social media websites.\nEO 13587 requires the establishment of an insider threat program for deterring, detecting, and mitigating insider threats, including the safeguarding of sensitive information from exploitation, compromise, or other unauthorized disclosure. Data mining protection requires organizations to identify appropriate techniques to prevent and detect unnecessary or unauthorized data mining. Data mining can be used by an insider to collect organizational information for the purpose of exfiltration. | Related Controls: PM-12, PT-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0400",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A402:E402",
+   "text": "Control Identifier: IA-2(12) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Acceptance of PIV Credentials | Control Text: Accept and electronically verify Personal Identity Verification-compliant credentials. | Discussion: Acceptance of Personal Identity Verification (PIV)-compliant credentials applies to organizations implementing logical access control and physical access control systems. PIV-compliant credentials are those credentials issued by federal agencies that conform to FIPS Publication 201 and supporting guidance documents. The adequacy and reliability of PIV card issuers are authorized using SP 800-79-2. Acceptance of PIV-compliant credentials includes derived PIV credentials, the use of which is addressed in SP 800-166. The DOD Common Access Card (CAC) is an example of a PIV credential. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0010",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 13",
+   "text": "For languages that execute from source code, the credentials' source file must not reside in the same browsable or executable file directory tree in which the executing body of code resides.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0005",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 7",
+   "text": "Database credentials may be stored as part of an authentication server (i.e., an entitlement directory), such as an LDAP server used for user authentication. Database authentication may occur on behalf of a program as part of the user authentication process at the authentication server. In this case, there is no need for programmatic use of database credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1158",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1160:E1160",
+   "text": "Control Identifier: SI-20 | Control (or Control Enhancement) Name: Tainting | Control Text: Embed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [Assignment: organization-defined systems or system components]. | Discussion: Many cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active tainting approach can include embedding software in the data that is able to call home, thereby alerting the organization to its capture, and possibly its location, and the path by which it was exfiltrated or removed. | Related Controls: AU-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0852",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A854:E854",
+   "text": "Control Identifier: SA-15(8) | Control (or Control Enhancement) Name: Development Process, Standards, and Tools | Reuse of Threat and Vulnerability Information | Control Text: Require the developer of the system, system component, or system service to use threat modeling and vulnerability analyses from similar systems, components, or services to inform the current development process. | Discussion: Analysis of vulnerabilities found in similar software applications can inform potential design and implementation issues for systems under development. Similar systems or system components may exist within developer organizations. Vulnerability information is available from a variety of public and private sector sources, including the NIST National Vulnerability Database. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Data Inventory Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the systematic identification, classification, and management of all data assets within our IT infrastructure. This policy covers all types of data, including sensitive, personal, confidential, and regulated information. It sets forth guidelines for data discovery, classification, and mapping to understand data assets' location, sensitivity, and ownership. The policy defines procedures for maintaining an accurate and up-to-date data inventory, including retention periods, sharing agreements, and disposal practices. It also outlines the responsibilities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0006",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 8",
+   "text": "Database credentials may not reside in the documents tree of a web server.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0423",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A425:E425",
+   "text": "Control Identifier: IA-5(6) | Control (or Control Enhancement) Name: Authenticator Management | Protection of Authenticators | Control Text: Protect authenticators commensurate with the security category of the information to which use of the authenticator permits access. | Discussion: For systems that contain multiple security categories of information without reliable physical or logical separation between categories, authenticators used to grant access to the systems are protected commensurate with the highest security category of information on the systems. Security categories of information are determined as part of the security categorization process. | Related Controls: RA-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: IA-5(6)"
+   },
+   "relevant": true,
+   "piece": "IA-5(6)",
+   "quote": "of Authenticators | Control Text: Protect authenticators commensurate with the security category of the"
+  }
+ ]
+}

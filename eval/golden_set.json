@@ -6,9 +6,8 @@
     "question": "What is the maximum number of consecutive failed authentication attempts allowed on a single subscriber account before the authenticator is disabled?",
     "expected_answer": "No more than 100 consecutive failed attempts; agencies may set a lower limit.",
     "must_include": [["100", "hundred"]],
-    "gold_snippets": [
-      "to no more than 100 by disabling that authenticator",
-      "The limit of 100 attempts is an upper bound"
+    "evidence": [
+      {"piece": "100-attempt limit", "quotes": ["to no more than 100 by disabling that authenticator", "The limit of 100 attempts is an upper bound"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -19,7 +18,10 @@
     "question": "What's the minimum password length, and is it any different for users who also sign in with MFA?",
     "expected_answer": "At least 15 characters when the password is the only factor. Passwords used only as part of multi-factor authentication may be shorter, but must be at least 8 characters.",
     "must_include": [["15 char", "15-char", "fifteen"], ["8 char", "8-char", "eight"]],
-    "gold_snippets": ["SHALL require them to be a minimum of eight characters in length"],
+    "evidence": [
+      {"piece": "15 characters single-factor", "quotes": ["SHALL require them to be a minimum of eight characters in length", "The following requirements apply to passwords. 1. Verifiers and CSPs SHALL"]},
+      {"piece": "8 characters with MFA", "quotes": ["SHALL require them to be a minimum of eight characters in length"]}
+    ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
   {
@@ -29,9 +31,8 @@
     "question": "For the most sensitive accounts, at the highest assurance level, how long can a signed-in session sit idle before the user has to authenticate again?",
     "expected_answer": "No more than 15 minutes of inactivity (with a 12-hour overall limit).",
     "must_include": [["15 min", "15-min", "fifteen min"]],
-    "gold_snippets": [
-      "12 hours overall 15 minutes inactivity",
-      "The inactivity timeout SHOULD be no more than 15 minutes"
+    "evidence": [
+      {"piece": "AAL3 15-minute inactivity", "quotes": ["12 hours overall 15 minutes inactivity", "The inactivity timeout SHOULD be no more than 15 minutes"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -42,7 +43,9 @@
     "question": "Under NIST's digital identity guidelines, should users be forced to change their passwords on a schedule, for example every 90 days?",
     "expected_answer": "No. Verifiers should not require passwords to be changed arbitrarily (e.g., periodically); a change should be required only at the user's request or on evidence that the authenticator has been compromised.",
     "must_include": [["not require", "not to require", "not be required", "not be forced", "not be changed", "no periodic", "not periodic"]],
-    "gold_snippets": ["unless there is a user request or evidence of authenticator compromise", "SHALL NOT require subscribers to change passwords periodically"],
+    "evidence": [
+      {"piece": "no periodic password change", "quotes": ["unless there is a user request or evidence of authenticator compromise", "However, verifiers SHALL force a change if there is evidence", "SHALL require them to be a minimum of eight characters in length"]}
+    ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
   {
@@ -52,7 +55,9 @@
     "question": "If a locked-out user is sent an account recovery code by email, how long can that code stay valid?",
     "expected_answer": "At most 24 hours.",
     "must_include": [["24 hours", "24-hour", "twenty-four hours", "24 hrs"]],
-    "gold_snippets": ["24 hours when sent to an email address"],
+    "evidence": [
+      {"piece": "24 hours by email", "quotes": ["24 hours when sent to an email address"]}
+    ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
   {
@@ -62,7 +67,9 @@
     "question": "Which control covers regularly checking our systems for known security weaknesses?",
     "expected_answer": "RA-5 (Vulnerability Monitoring and Scanning).",
     "must_include": ["RA-5"],
-    "gold_snippets": ["Monitor and scan for vulnerabilities in the system and hosted applications"],
+    "evidence": [
+      {"piece": "RA-5", "quotes": ["Monitor and scan for vulnerabilities in the system and hosted applications"]}
+    ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx"]
   },
   {
@@ -72,7 +79,9 @@
     "question": "Which control covers the security awareness training every employee has to take, as opposed to training for specific roles?",
     "expected_answer": "AT-2, Literacy Training and Awareness (role-specific training is AT-3).",
     "must_include": ["AT-2"],
-    "gold_snippets": ["Provide security and privacy literacy training to system users"],
+    "evidence": [
+      {"piece": "AT-2", "quotes": ["Provide security and privacy literacy training to system users"]}
+    ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx"]
   },
   {
@@ -82,7 +91,9 @@
     "question": "How do you make sure staff only get the system access their job actually requires? Which control covers this?",
     "expected_answer": "AC-6, Least Privilege: allow only authorized accesses that are necessary to accomplish assigned organizational tasks.",
     "must_include": ["AC-6"],
-    "gold_snippets": ["Employ the principle of least privilege, allowing only authorized accesses"],
+    "evidence": [
+      {"piece": "AC-6", "quotes": ["Employ the principle of least privilege, allowing only authorized accesses"]}
+    ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx"]
   },
   {
@@ -92,9 +103,8 @@
     "question": "Which control covers encrypting stored data, such as the contents of our databases?",
     "expected_answer": "SC-28, Protection of Information at Rest; its enhancement SC-28(1) requires cryptographic protection.",
     "must_include": ["SC-28"],
-    "gold_snippets": [
-      "Protect the [Selection (one or more): confidentiality; integrity] of the following information at rest",
-      "Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of the following information at rest"
+    "evidence": [
+      {"piece": "SC-28", "quotes": ["Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of the following information at rest", "Protect the [Selection (one or more): confidentiality; integrity] of the following information at rest"]}
     ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx"]
   },
@@ -105,7 +115,10 @@
     "question": "When does the control catalog require user accounts to be switched off?",
     "expected_answer": "When they have expired, are no longer associated with a user or individual, are in violation of organizational policy, or have been inactive for an organization-defined period.",
     "must_include": ["expir", ["inactive", "inactivity", "dormant"]],
-    "gold_snippets": ["Are no longer associated with a user or individual"],
+    "evidence": [
+      {"piece": "AC-2(3) disable conditions", "quotes": ["Are no longer associated with a user or individual"]},
+      {"piece": "other disable triggers", "quotes": ["Disable accounts of individuals within", "Automatically [Selection: remove; disable] temporary and emergency accounts"], "required": false}
+    ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx"]
   },
   {
@@ -115,7 +128,9 @@
     "question": "Is sharing of database credentials between programs allowed?",
     "expected_answer": "No. Every program, or collection of programs implementing a single business function, must have unique database credentials.",
     "must_include": [["not allowed", "not permitted", "not be shared", "prohibited", "unique"]],
-    "gold_snippets": ["Sharing of credentials between programs is not allowed"],
+    "evidence": [
+      {"piece": "no shared credentials", "quotes": ["Sharing of credentials between programs is not allowed"]}
+    ],
     "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
   },
   {
@@ -125,7 +140,9 @@
     "question": "If a team needs to deviate from the configuration management policy, who has to approve it?",
     "expected_answer": "The designated authority responsible for configuration management and governance.",
     "must_include": ["designated authority"],
-    "gold_snippets": ["require approval from the designated authority responsible for configuration management"],
+    "evidence": [
+      {"piece": "designated authority", "quotes": ["require approval from the designated authority responsible for configuration management"]}
+    ],
     "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
   },
   {
@@ -135,7 +152,9 @@
     "question": "Which built-in exploit-mitigation features does the standard operating system configuration have to switch on?",
     "expected_answer": "Security services such as Data Execution Protection (DEP), Address Space Layout Randomization (ASLR) and User Account Control (UAC) must be enforced (CFG-06).",
     "must_include": [["ASLR", "address space layout"], ["UAC", "user account control"]],
-    "gold_snippets": ["Data Execution Protection (DEP), Address Space Layout Randomization (ASLR), and User Account Control (UAC)"],
+    "evidence": [
+      {"piece": "CFG-06", "quotes": ["Data Execution Protection (DEP), Address Space Layout Randomization (ASLR), and User Account Control (UAC)"]}
+    ],
     "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
   },
   {
@@ -145,10 +164,8 @@
     "question": "Does your data inventory also cover data that vendors hold on your behalf?",
     "expected_answer": "Yes. The data inventory must include data managed by the organization and under the control of third parties.",
     "must_include": ["third part"],
-    "gold_snippets": [
-      "under the control of third parties",
-      "(whether onsite or at a third party)",
-      "(whether onsite or located at a third party)"
+    "evidence": [
+      {"piece": "third-party data", "quotes": ["under the control of third parties", "automatically classifies and labels data managed by the organization", "(whether onsite or at a third party)", "automatically inventory and classify items managed by the organization"]}
     ],
     "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
   },
@@ -159,9 +176,8 @@
     "question": "Who has to review and sign off on the security program's charter?",
     "expected_answer": "The board of directors or the executive leadership team.",
     "must_include": [["board of directors", "the board", "organization's board", "executive leadership team"]],
-    "gold_snippets": [
-      "has been formally reviewed and updated by the organization's board of directors or executive leadership team",
-      "board has formally approved the organization's"
+    "evidence": [
+      {"piece": "board or executive leadership", "quotes": ["has been formally reviewed and updated by the organization's board of directors or executive leadership team", "board has formally approved the organization's"]}
     ],
     "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
   },
@@ -172,11 +188,11 @@
     "question": "Which safeguard in our configuration management policy covers locking unattended workstations, and which NIST 800-53 control does it correspond to?",
     "expected_answer": "CFG-08, which requires machine locks (screensavers) after a defined period of inactivity. It corresponds to AC-11, Device Lock.",
     "must_include": ["CFG-08", "AC-11"],
-    "gold_snippets": [
-      "will enable machine locks (screensavers) after a defined period of inactivity",
-      "Retain the device lock until the user reestablishes access"
+    "evidence": [
+      {"piece": "AC-11 device lock", "quotes": ["Retain the device lock until the user reestablishes access"]},
+      {"piece": "CFG-08 machine lock", "quotes": ["will enable machine locks (screensavers) after a defined period of inactivity"]}
     ],
-    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "sans_Configuration_Management_Policy_feb2026.docx"]
   },
   {
     "id": "x-02",
@@ -185,9 +201,9 @@
     "question": "Our database credentials standard bans hard-coding passwords in application code. What exactly does it prohibit, and which NIST 800-53 control enhancement says the same thing?",
     "expected_answer": "Credentials must not sit in the main, executing body of the program's source code in clear text or easily reversible encryption. The matching enhancement is IA-5(7), No Embedded Unencrypted Static Authenticators.",
     "must_include": [["clear text", "cleartext", "plain text", "plaintext", "reversible"], ["IA-5(7)", "IA-5 (7)"]],
-    "gold_snippets": [
-      "source code in clear text or easily reversible encryption",
-      "Ensure that unencrypted static authenticators are not embedded in applications"
+    "evidence": [
+      {"piece": "clear text in source code", "quotes": ["source code in clear text or easily reversible encryption"]},
+      {"piece": "IA-5(7)", "quotes": ["Ensure that unencrypted static authenticators are not embedded in applications"]}
     ],
     "gold_files": ["sans_Database_Credentials_Standard_April2025.docx", "sp800-53r5-control-catalog.xlsx"]
   },
@@ -219,6 +235,1204 @@
     "expected_answer": null,
     "must_include": [],
     "gold_snippets": [],
+    "gold_files": []
+  },
+  {
+    "id": "auth-06",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "Do you let users choose long passphrases? What is the longest password your systems are expected to accept?",
+    "expected_answer": "Verifiers should permit a maximum password length of at least 64 characters, to support passphrases.",
+    "must_include": [["64"]],
+    "evidence": [
+      {"piece": "at least 64 characters", "quotes": ["rd requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases. Encourage users", "password requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases.", "a maximum password length of at least 64 characters. 3. Verifiers and CSPs SHOULD"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-07",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Do you require passwords to contain a mix of uppercase letters, numbers and symbols?",
+    "expected_answer": "No. Verifiers SHALL NOT impose composition rules such as requiring mixtures of different character types.",
+    "must_include": [["not impose", "no composition", "not require", "not be required", "shall not", "should not"]],
+    "evidence": [
+      {"piece": "no composition rules", "quotes": ["password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring mixtures of", "support sufficient password lengths. – Do not impose other composition rules (e.g., mixtures of different", "to choose a different password. Other composition requirements for passwords SHALL NOT be imposed. A rationale for this is"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-08",
+    "category": "lookup",
+    "answerable": true,
+    "question": "When a user sets or changes a password, what list do you check it against?",
+    "expected_answer": "A blocklist of commonly used, expected, or compromised passwords; if the password is on it, the user must choose a different one.",
+    "must_include": [["blocklist", "block list", "blacklist", "deny list", "denylist"], ["compromised", "breach"]],
+    "evidence": [
+      {"piece": "blocklist check", "quotes": ["or change a password, verifiers SHALL compare the prospective secret against a blocklist that contains known commonly used,", "passwords chosen by users should be compared against a blocklist of unacceptable passwords. This list", "a chosen password because it is on a blocklist of commonly used, expected, or compromised values (see", "blocklist, the CSP SHALL require the subscriber to select a different secret and SHALL provide the reason for rejection. Since the blocklist is"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-09",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Can users save a reminder of how they made up their password, and can they be asked 'what was your first pet's name?'-style questions when they set one?",
+    "expected_answer": "No to both. Verifiers SHALL NOT permit storing a password hint, and SHALL NOT prompt subscribers to use knowledge-based authentication (security questions) when choosing passwords.",
+    "must_include": [["hint"], ["knowledge-based", "KBA", "security question"]],
+    "evidence": [
+      {"piece": "no hints", "quotes": ["SHALL NOT permit the subscriber to store a hint (e.g., a reminder of how the password"]},
+      {"piece": "no security questions", "quotes": ["SHALL NOT permit the subscriber to store a hint (e.g., a reminder of how the password"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-10",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Will our users' password managers work on your sign-in page, or do you block that?",
+    "expected_answer": "They should work: verifiers should allow password managers and autofill, and should permit the paste function when a password is entered.",
+    "must_include": [["paste"]],
+    "evidence": [
+      {"piece": "password managers allowed", "quotes": ["the subscriber account, as described in Sec. 3.2.2. Verifiers SHALL allow the use of password managers and autofill functionality.", "SHOULD permit claimants to use the “paste” function when entering a password to", "manager include: • Ease of entry – Support autofill functionality to allow for the safe"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-11",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "Do you ever cut off very long passwords and check only the first part of what the user typed?",
+    "expected_answer": "No. The verifier SHALL verify the entire submitted password and not truncate it.",
+    "must_include": [["entire", "whole", "full", "truncat"]],
+    "evidence": [
+      {"piece": "whole password verified", "quotes": ["a subset of it) and SHALL verify the entire submitted password (e.g., not truncate it). If Unicode"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-12",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "How are user passwords stored, and how long must the salt be?",
+    "expected_answer": "Passwords are salted and hashed with a suitable password hashing scheme (password, salt and cost factor as inputs); the salt and the hash are both stored, and the salt is at least 32 bits long.",
+    "must_include": [["32 bits", "32-bit", "32 bit"], ["hash"]],
+    "evidence": [
+      {"piece": "salt at least 32 bits", "quotes": ["password hashing scheme output. The salt SHALL be at least 32 bits in length and chosen to minimize salt"]},
+      {"piece": "salted and hashed", "quotes": ["that is resistant to offline attacks. Passwords SHALL be salted and hashed using a suitable password hashing", "channels; (d) Store passwords using an approved salted key derivation function, preferably using a keyed", "verifier (i.e., an online resource) to store salted and iteratively hashed verification secrets for all of the", "hing scheme. Password hashing schemes take a password, a salt, and a cost factor as inputs and generate a password hash. Their purpose is to make", "centrally verified passwords in a salted, hashed form, including a keyed hash. | 3.1.1.1.2", ", an online resource) to store salted and iteratively hashed verification secrets for all of the subscribers’ passwords. Although"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "auth-13",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "When a sign-in code is sent to a user's phone, how long do they have to finish logging in before it stops working?",
+    "expected_answer": "Out-of-band authentication is invalid unless completed within 10 minutes.",
+    "must_include": [["10 min", "10-min", "ten min"]],
+    "evidence": [
+      {"piece": "10 minutes", "quotes": ["its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10 minutes.", "be considered invalid unless completed within 10 minutes. Verifiers SHALL accept a given"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-14",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Can one-time sign-in codes be delivered by email?",
+    "expected_answer": "No. Email SHALL NOT be used for out-of-band authentication.",
+    "must_include": [["shall not", "not be used", "not permitted", "not allowed", "prohibited", "should not", "cannot"]],
+    "evidence": [
+      {"piece": "no email OOB", "quotes": ["authentication, see Sec. 3.1.3.3. Email SHALL NOT be used for out-of-band authentication because"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-15",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "Is SMS still acceptable as a second factor, and what conditions come with using it?",
+    "expected_answer": "It is allowed but restricted: the PSTN (SMS or voice) is the one restricted authenticator. Verifiers must make alternative authenticator types available, should consider risk indicators such as SIM change or number porting, and must not use it when the risk is unacceptable.",
+    "must_include": [["restricted"], ["alternative"]],
+    "evidence": [
+      {"piece": "alternatives and risk", "quotes": ["ailability of unrestricted alternatives 3. Address any additional risks to subscribers and RPs in its risk assessment 4. Develop a migration plan", "to control those risks, the CSP SHALL do all of the following: 1. Offer subscribers at least one", "by the subscriber. Verifiers SHOULD consider risk indicators (e.g., device swap, SIM"]},
+      {"piece": "PSTN restricted", "quotes": ["in Sec. 3.2.9, NIST may adjust the restricted status of out-of-band authentication using", "of these guidelines, there is one restricted authenticator: the use of the PSTN for out-of-band", "as described in Sec. 3.1.3.3. The acceptance of a restricted authenticator requires the implementing organization", "the PSTN for out-of-band verification is restricted as described in this section and SHALL satisfy the"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-16",
+    "category": "table",
+    "answerable": true,
+    "question": "At AAL2, how long can a session last before the user must sign in again, and how long can it sit idle?",
+    "expected_answer": "No more than 24 hours overall, with an inactivity timeout of no more than 1 hour.",
+    "must_include": [["24 h", "24-h", "twenty-four h"], ["1 hour", "one hour", "60 min", "1-hour"]],
+    "evidence": [
+      {"piece": "24 hours overall", "quotes": ["which SHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no", "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"]},
+      {"piece": "1 hour idle", "quotes": ["which SHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no", "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-17",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "For our most privileged admins we want the highest assurance level. Can they use passkeys that sync across their devices?",
+    "expected_answer": "No. Syncable authenticators SHALL NOT be used at AAL3, because their private keys are exportable and AAL3 requires non-exportable keys.",
+    "must_include": [["exportab", "extract"]],
+    "evidence": [
+      {"piece": "no syncable at AAL3", "quotes": ["to the above requirements. However, syncing violates the non-exportability requirements of", "be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at"]},
+      {"piece": "AAL3 keys non-exportable", "quotes": ["authenticator (see Sec. 3.2.5) with a non-exportable authentication key (see Sec. 3.2.13). To authenticate at", "Not required | Recommended | Required Key Exportability | Permitted | Permitted | Prohibited"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-18",
+    "category": "table",
+    "answerable": true,
+    "question": "Which assurance levels require phishing-resistant authentication?",
+    "expected_answer": "AAL3 requires it. At AAL2 it is recommended and verifiers must offer at least one phishing-resistant option. AAL1 does not require it.",
+    "must_include": [["AAL3", "AAL 3", "level 3"], ["AAL2", "AAL 2", "level 2"]],
+    "evidence": [
+      {"piece": "AAL2 offered", "quotes": ["Applications assessed at AAL2 must offer a phishing-resistant authentication (see Sec. 3.2.5)", "specified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as", "satisfy aspects of AAL2 requirements: Phishing resistance (recommended, required for federal enterprise)", "12 hours overall 15 minutes inactivity Phishing Resistance | Not required | Recommended; Must be available |", "at AAL2, as described in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and partners"]},
+      {"piece": "AAL3 required", "quotes": ["with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are", "in Sec. 2 and the requirement for phishing resistance at AAL3 described in Sec. 3.2.5, the technical", "12 hours overall 15 minutes inactivity Phishing Resistance | Not required | Recommended; Must be available |", "have a non-exportable private key and SHALL provide phishing resistance, as described in Sec. 3.2.5. The"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-19",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "How many failed fingerprint or face matches are allowed in a row, and does that change if presentation attack detection is in place?",
+    "expected_answer": "No more than five consecutive failed attempts, or 10 if PAD is implemented.",
+    "must_include": [["five", "5 consecutive", "5 failed", "5 attempts"], ["10", "ten"]],
+    "evidence": [
+      {"piece": "five failed", "quotes": ["system SHALL allow no more than five consecutive failed authentication attempts or 10"]},
+      {"piece": "ten with PAD", "quotes": ["system SHALL allow no more than five consecutive failed authentication attempts or 10"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-20",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "Can we let users sign in with just their face or fingerprint, with nothing else?",
+    "expected_answer": "No. Biometrics are only used as part of multi-factor authentication with a physical authenticator (something you have); a biometric is not an authenticator by itself.",
+    "must_include": [["physical authenticator", "something you have", "multi-factor", "multifactor", "MFA"]],
+    "evidence": [
+      {"piece": "biometric needs physical authenticator", "quotes": ["and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison."]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-21",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "How long can an account recovery code sent by post stay valid, inside the contiguous United States and elsewhere?",
+    "expected_answer": "At most 21 days within the contiguous United States and 30 days outside it.",
+    "must_include": [["21 day", "21-day", "twenty-one day"], ["30 day", "30-day", "thirty day"]],
+    "evidence": [
+      {"piece": "21 days contiguous US", "quotes": ["codes SHALL be valid for at most: • 21 days when sent to a postal address within the"]},
+      {"piece": "30 days elsewhere", "quotes": ["codes SHALL be valid for at most: • 21 days when sent to a postal address within the"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-22",
+    "category": "lookup",
+    "answerable": true,
+    "question": "When a new authenticator, such as a security key, is added to someone's account, is the account holder told about it?",
+    "expected_answer": "Yes. The CSP SHALL notify the subscriber through a mechanism independent of the transaction that bound the new authenticator.",
+    "must_include": [["notif"], ["independent", "separate"]],
+    "evidence": [
+      {"piece": "notify via independent mechanism", "quotes": ["When an authenticator is added, the CSP SHALL notify the subscriber via a mechanism independent of the"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-23",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "What is the minimum length of the printed backup codes (look-up secrets) you issue?",
+    "expected_answer": "At least six decimal digits (or equivalent).",
+    "must_include": [["six", "6 decimal", "6 digit", "6-digit"]],
+    "evidence": [
+      {"piece": "six decimal digits", "quotes": ["function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1. Look-up secrets that are shorter than", "Sec. 4.1.2. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length.", "form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1."]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-24",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "If a hardware authenticator connects to a laptop wirelessly, how close does it have to be?",
+    "expected_answer": "The wireless connection must have a range of no more than 240 meters (based on the maximum expected Bluetooth range).",
+    "must_include": [["240"]],
+    "evidence": [
+      {"piece": "240 meters", "quotes": ["with a range of no more than 240 meters.3 Wireless connections SHALL establish", "effective range of no more than 240 meters. 2. Through cached keying and tunnel"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-25",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Can passwords include non-English characters such as accented letters or emoji, and how is their length counted?",
+    "expected_answer": "Verifiers should accept Unicode characters, and each Unicode code point counts as a single character when evaluating password length.",
+    "must_include": [["Unicode"], ["code point"]],
+    "evidence": [
+      {"piece": "Unicode accepted", "quotes": ["10646] characters in passwords. Each Unicode code point SHALL be counted as a single character"]},
+      {"piece": "code point counts as one", "quotes": ["10646] characters in passwords. Each Unicode code point SHALL be counted as a single character"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-26",
+    "category": "table",
+    "answerable": true,
+    "question": "At the lowest assurance level, how often must users re-authenticate?",
+    "expected_answer": "At AAL1 the overall reauthentication timeout should be no more than 30 days; an inactivity timeout is optional.",
+    "must_include": [["30 day", "30-day", "thirty day"]],
+    "evidence": [
+      {"piece": "30 days at AAL1", "quotes": ["which SHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied", "Reauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-27",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "At AAL2, which combinations of authenticators count as acceptable two-factor sign-in?",
+    "expected_answer": "Either a multi-factor authenticator (MF out-of-band, MF OTP or MF cryptographic), or a password or biometric comparison combined with a physical authenticator: a look-up secret, an out-of-band device, a single-factor OTP or a single-factor cryptographic authenticator.",
+    "must_include": [["look-up", "lookup"], ["out-of-band", "out of band"]],
+    "evidence": [
+      {"piece": "AAL2 permitted combinations", "quotes": ["2.2.1. Permitted Authenticator Types At AAL2, authentication SHALL use either a multi-factor authenticator or", "* MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret", "authentication (Sec. 3.1.7) When a combination of two single-factor authenticators is used, the"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-28",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "What warning signs should be checked before a sign-in code is sent by text message?",
+    "expected_answer": "Risk indicators such as device swap, SIM change, number porting or other abnormal behaviour.",
+    "must_include": [["SIM"], ["port"]],
+    "evidence": [
+      {"piece": "risk indicators", "quotes": ["(e.g., device swap, SIM change, number porting, other abnormal behavior) before using"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-29",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Do users have to take a deliberate action, such as tapping a button, every time they sign in?",
+    "expected_answer": "At AAL3, yes: every authentication and reauthentication must demonstrate authentication intent from at least one authenticator. It is recommended at AAL2 and not required at AAL1.",
+    "must_include": [["AAL3", "AAL 3", "level 3"]],
+    "evidence": [
+      {"piece": "intent recommended at AAL2", "quotes": ["in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate authentication intent from at least one authenticator, as", "| Not required | Required | Required Authentication Intent | Not required | Recommended | Required Key"]},
+      {"piece": "intent required at AAL3", "quotes": ["and reauthentication processes at AAL3 SHALL demonstrate authentication intent from at least one authenticator, as", "| Not required | Required | Required Authentication Intent | Not required | Recommended | Required Key"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "auth-30",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "If a security key or phone app is unlocked with a PIN, how long must that PIN be, and can it be all digits?",
+    "expected_answer": "Activation secrets must be at least four characters and should be at least six; they may be entirely numeric.",
+    "must_include": [["four", "4 char", "4-char", "4 digit", "4-digit"], ["numeric", "number"]],
+    "evidence": [
+      {"piece": "numeric allowed", "quotes": ["in length. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing"]},
+      {"piece": "at least four characters", "quotes": ["SHALL require the secrets to be at least four characters in length and SHOULD require the"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "ctl-06",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control limits how many times someone can type a wrong password before their account gets locked?",
+    "expected_answer": "AC-7, Unsuccessful Logon Attempts: enforce a limit of consecutive invalid logon attempts and lock the account or delay the next prompt when it is exceeded.",
+    "must_include": ["AC-7"],
+    "evidence": [
+      {"piece": "AC-7", "quotes": ["organization-defined number] consecutive invalid logon attempts by a user during a [Assignment:"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-07",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control governs staff connecting to internal systems from home over the internet?",
+    "expected_answer": "AC-17, Remote Access: document usage restrictions and connection requirements for each type of remote access, and authorize each type before connections are allowed.",
+    "must_include": ["AC-17"],
+    "evidence": [
+      {"piece": "AC-17", "quotes": ["type of remote access allowed; and b. Authorize each type of remote access to the system prior to allowing such"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-08",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers how long we keep our security logs?",
+    "expected_answer": "AU-11, Audit Record Retention: retain audit records for an organization-defined period to support after-the-fact investigations and retention requirements.",
+    "must_include": ["AU-11"],
+    "evidence": [
+      {"piece": "AU-11", "quotes": ["Audit Record Retention | Control Text: Retain audit records for [Assignment: organization-defined time"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-09",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Which control covers making copies of our data so we can restore it, and which enhancement requires checking that those copies actually work?",
+    "expected_answer": "CP-9, System Backup; its enhancement CP-9(1), Testing for Reliability and Integrity, requires testing backup information to verify media reliability and information integrity.",
+    "must_include": ["CP-9", ["CP-9(1)", "CP-9 (1)"]],
+    "evidence": [
+      {"piece": "CP-9(1)", "quotes": ["and Integrity | Control Text: Test backup information [Assignment: organization-defined"]},
+      {"piece": "CP-9", "quotes": ["Name: System Backup | Control Text: a. Conduct backups of user-level information contained in [Assignment:"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-10",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control requires a written plan for handling security incidents?",
+    "expected_answer": "IR-8, Incident Response Plan.",
+    "must_include": ["IR-8"],
+    "evidence": [
+      {"piece": "IR-8", "quotes": ["Response Plan | Control Text: a. Develop an incident response plan that: 1. Provides the organization with a"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-11",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Which control covers protecting data while it travels over the network, and which enhancement specifically requires encryption for it?",
+    "expected_answer": "SC-8, Transmission Confidentiality and Integrity; its enhancement SC-8(1), Cryptographic Protection, requires cryptographic mechanisms during transmission.",
+    "must_include": ["SC-8", ["SC-8(1)", "SC-8 (1)"]],
+    "evidence": [
+      {"piece": "SC-8(1)", "quotes": ["detect changes to information] during transmission. | Discussion: Encryption protects"]},
+      {"piece": "SC-8", "quotes": ["or more): confidentiality; integrity] of transmitted information. | Discussion: Protecting the"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-12",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers firewalls and watching the traffic that enters and leaves our network?",
+    "expected_answer": "SC-7, Boundary Protection: monitor and control communications at external and key internal managed interfaces.",
+    "must_include": ["SC-7"],
+    "evidence": [
+      {"piece": "SC-7", "quotes": ["Boundary Protection | Control Text: a. Monitor and control communications at the external managed interfaces to the system and at key internal"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-13",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Which control covers background checks before someone gets system access, and which one covers what happens to their access when they leave the company?",
+    "expected_answer": "PS-3, Personnel Screening (screen individuals before authorizing access), and PS-4, Personnel Termination (disable access and revoke credentials when employment ends).",
+    "must_include": ["PS-3", "PS-4"],
+    "evidence": [
+      {"piece": "PS-4", "quotes": ["Personnel Termination | Control Text: Upon termination of individual employment: a. Disable system access within"]},
+      {"piece": "PS-3", "quotes": ["Personnel Screening | Control Text: a. Screen individuals prior to authorizing access to the system; and b. Rescreen"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-14",
+    "category": "lookup",
+    "answerable": true,
+    "question": "When an employee leaves, what does the personnel termination control require us to do?",
+    "expected_answer": "PS-4: disable system access within a defined period, revoke the person's authenticators and credentials, hold an exit interview, retrieve security-related property, and keep access to information and systems they controlled.",
+    "must_include": [["disable"], ["exit interview"], ["authenticator", "credential"]],
+    "evidence": [
+      {"piece": "PS-4 requirements", "quotes": ["associated with the individual; c. Conduct exit interviews that include a discussion of"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-15",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers installing security patches?",
+    "expected_answer": "SI-2, Flaw Remediation: identify, report and correct flaws, test updates, and install security-relevant updates within a defined period of release.",
+    "must_include": ["SI-2"],
+    "evidence": [
+      {"piece": "SI-2", "quotes": ["Flaw Remediation | Control Text: a. Identify, report, and correct system flaws; b. Test software and firmware updates"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-16",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers antivirus or anti-malware software?",
+    "expected_answer": "SI-3, Malicious Code Protection.",
+    "must_include": ["SI-3"],
+    "evidence": [
+      {"piece": "SI-3", "quotes": ["signature based; non-signature based] malicious code protection mechanisms at system entry and exit points to detect and eradicate malicious"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-17",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control requires us to keep a list of all the hardware and software that makes up our systems?",
+    "expected_answer": "CM-8, System Component Inventory.",
+    "must_include": ["CM-8"],
+    "evidence": [
+      {"piece": "CM-8", "quotes": ["Component Inventory | Control Text: a. Develop and document an inventory of system components that: 1. Accurately reflects the"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-18",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Which control sets security requirements for the cloud and outsourced IT providers we rely on?",
+    "expected_answer": "SA-9, External System Services: providers must comply with organizational security and privacy requirements and employ defined controls, with oversight and roles documented.",
+    "must_include": ["SA-9"],
+    "evidence": [
+      {"piece": "SA-9", "quotes": ["System Services | Control Text: a. Require that providers of external system services comply with organizational security and"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-19",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers wiping hard drives before old equipment is thrown away or reused?",
+    "expected_answer": "MP-6, Media Sanitization: sanitize system media before disposal, release out of organizational control, or reuse.",
+    "must_include": ["MP-6"],
+    "evidence": [
+      {"piece": "MP-6", "quotes": ["organization-defined system media] prior to disposal, release out of organizational control, or release for reuse using"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-20",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control covers who is allowed to walk into the building where our servers are?",
+    "expected_answer": "PE-3, Physical Access Control: enforce physical access authorizations at entry and exit points to the facility.",
+    "must_include": ["PE-3"],
+    "evidence": [
+      {"piece": "PE-3", "quotes": ["Access Control | Control Text: a. Enforce physical access authorizations at [Assignment: organization-defined"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-21",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control enhancement requires multi-factor authentication for administrator accounts?",
+    "expected_answer": "IA-2(1), Multi-factor Authentication to Privileged Accounts.",
+    "must_include": [["IA-2(1)", "IA-2 (1)"]],
+    "evidence": [
+      {"piece": "IA-2(1)", "quotes": ["to Privileged Accounts | Control Text: Implement multi-factor authentication for access to privileged accounts. | Discussion: Multi-factor"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-22",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Our admins read email while signed in with their admin account. Which control enhancement says they should use an ordinary account for everyday work?",
+    "expected_answer": "AC-6(2), Non-privileged Access for Nonsecurity Functions: users with access to security functions use non-privileged accounts or roles for nonsecurity functions.",
+    "must_include": [["AC-6(2)", "AC-6 (2)"]],
+    "evidence": [
+      {"piece": "AC-6(2)", "quotes": ["or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions. | Discussion: Requiring the use of"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-23",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control enhancement requires a log entry every time someone uses administrator-level functions?",
+    "expected_answer": "AC-6(9), Log Use of Privileged Functions.",
+    "must_include": [["AC-6(9)", "AC-6 (9)"]],
+    "evidence": [
+      {"piece": "AC-6(9)", "quotes": ["Privileged Functions | Control Text: Log the execution of privileged functions. | Discussion: The misuse of"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-24",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Under the rules of behavior control, what must users sign off on before they get access?",
+    "expected_answer": "PL-4: a documented acknowledgment that they have read, understand, and agree to abide by the rules of behavior, before access to information and the system is authorized.",
+    "must_include": [["acknowledg"], ["abide", "agree"]],
+    "evidence": [
+      {"piece": "PL-4 acknowledgment", "quotes": ["usage, security, and privacy; b. Receive a documented acknowledgment from such individuals, indicating that"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-25",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control enhancement restricts staff from posting company information on social media or public websites?",
+    "expected_answer": "PL-4(1), Social Media and External Site/Application Usage Restrictions, part of the rules of behavior.",
+    "must_include": [["PL-4(1)", "PL-4 (1)"]],
+    "evidence": [
+      {"piece": "PL-4(1)", "quotes": ["and external sites/applications; (b) Posting organizational information on public websites; and (c) Use of organization-provided"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-26",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Which control makes the system end a user's session automatically, for example after a period of inactivity?",
+    "expected_answer": "AC-12, Session Termination (automatically terminate a user session after defined conditions); AC-2(5), Inactivity Logout, also requires users to log out after expected inactivity.",
+    "must_include": [["AC-12", "AC-2(5)", "AC-2 (5)"]],
+    "evidence": [
+      {"piece": "automatic session end", "quotes": ["Session Termination | Control Text: Automatically terminate a user session after [Assignment:", "| Inactivity Logout | Control Text: Require that users log out when [Assignment: organization-defined time"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-27",
+    "category": "paraphrase",
+    "answerable": true,
+    "question": "Which control covers hiring outside testers to try to break into our systems?",
+    "expected_answer": "CA-8, Penetration Testing.",
+    "must_include": ["CA-8"],
+    "evidence": [
+      {"piece": "CA-8", "quotes": ["Penetration Testing | Control Text: Conduct penetration testing [Assignment: organization-defined"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-28",
+    "category": "lookup",
+    "answerable": true,
+    "question": "What does the incident response plan control say the plan has to contain?",
+    "expected_answer": "IR-8: a roadmap for the incident response capability, its structure and organization, how it fits into the organization, definitions of reportable incidents, metrics for measuring the capability, needed resources and management support, how incident information is shared, review and approval, and who is responsible.",
+    "must_include": [["roadmap"], ["metric"], ["reportable"]],
+    "evidence": [
+      {"piece": "IR-8 contents", "quotes": ["5. Defines reportable incidents; 6. Provides metrics for measuring the incident response capability"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-29",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which control restricts or bans the use of USB drives and other removable storage?",
+    "expected_answer": "MP-7, Media Use: restrict or prohibit defined types of system media, and prohibit portable storage devices that have no identifiable owner.",
+    "must_include": ["MP-7"],
+    "evidence": [
+      {"piece": "MP-7", "quotes": ["organization-defined controls]; and b. Prohibit the use of portable storage devices in organizational systems when such"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "ctl-30",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Does the catalog require multi-factor sign-in only for admins, or for regular user accounts too? Which enhancements cover each?",
+    "expected_answer": "Both: IA-2(1) requires MFA for privileged accounts and IA-2(2) for non-privileged accounts.",
+    "must_include": [["IA-2(1)", "IA-2 (1)"], ["IA-2(2)", "IA-2 (2)"]],
+    "evidence": [
+      {"piece": "IA-2(2)", "quotes": ["Accounts | Control Text: Implement multi-factor authentication for access to non-privileged accounts. | Discussion: Multi-factor"]},
+      {"piece": "IA-2(1)", "quotes": ["to Privileged Accounts | Control Text: Implement multi-factor authentication for access to privileged accounts. | Discussion: Multi-factor"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "pol-06",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Which safeguard in the configuration management policy deals with autorun on operating systems?",
+    "expected_answer": "CFG-07: the approved operating system configuration benchmark defines the ability to disable autorun.",
+    "must_include": ["CFG-07"],
+    "evidence": [
+      {"piece": "CFG-07", "quotes": ["defines its ability to disable autorun on its operating system."]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-07",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Does the configuration policy require a verified boot process, and what does it say about wireless protocols on endpoints?",
+    "expected_answer": "Yes. CFG-09 requires a secure boot process that verifies the integrity of the operating system before loading (such as UEFI), and CFG-10 requires disabling unnecessary wireless protocols and networks on endpoints.",
+    "must_include": [["UEFI", "integrity"], ["disable", "unnecessary"]],
+    "evidence": [
+      {"piece": "CFG-09 secure boot", "quotes": ["system before loading (such as UEFI)."]},
+      {"piece": "CFG-10 wireless", "quotes": ["organization will disable unnecessary wireless protocols and networks on the organization's"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-08",
+    "category": "specific-value",
+    "answerable": true,
+    "question": "For which command shells does the configuration policy say advanced logging has to be enabled?",
+    "expected_answer": "Operating system shells such as Microsoft PowerShell or BASH (CFG-05).",
+    "must_include": [["PowerShell"], ["BASH"]],
+    "evidence": [
+      {"piece": "PowerShell", "quotes": ["system shells (such as Microsoft PowerShell or BASH)."]},
+      {"piece": "BASH", "quotes": ["system shells (such as Microsoft PowerShell or BASH)."]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-09",
+    "category": "role",
+    "answerable": true,
+    "question": "Who does the configuration management policy apply to?",
+    "expected_answer": "All of the organization's employees, contractors, and stakeholders; compliance is mandatory for all individuals in the organization.",
+    "must_include": [["employee"], ["contractor"]],
+    "evidence": [
+      {"piece": "applies to employees, contractors, stakeholders", "quotes": ["The Configuration Management Policy applies to all our organization's employees,"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-10",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Do your approved configurations still get enforced on laptops that are being used away from the office?",
+    "expected_answer": "Yes. CFG-13 requires the configuration enforcement system to enforce approved operating system and application configurations regardless of the computing system's location, onsite or remote.",
+    "must_include": [["regardless", "CFG-13"]],
+    "evidence": [
+      {"piece": "CFG-13", "quotes": ["system and application configurations, regardless of the computing system's location (whether onsite or"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-11",
+    "category": "role",
+    "answerable": true,
+    "question": "Who approves whether a given set of data actually needs to be kept?",
+    "expected_answer": "The organization's data owners; the data inventory system tracks the necessity of the data when they approve it (DTA-06).",
+    "must_include": ["data owner"],
+    "evidence": [
+      {"piece": "data owners approve", "quotes": ["organization when the organization's data owners approve it."]}
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-12",
+    "category": "role",
+    "answerable": true,
+    "question": "Who has to approve an exception to the data inventory policy?",
+    "expected_answer": "The designated authority responsible for data inventory and cybersecurity governance.",
+    "must_include": ["designated authority"],
+    "evidence": [
+      {"piece": "designated authority", "quotes": ["exceptions require approval from the designated authority responsible for data inventory and cybersecurity governance."]}
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-13",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Does your data inventory record why each set of data is held and where it sits while it is being processed?",
+    "expected_answer": "Yes. The inventory system tracks the business purpose of all data (DTA-07) and documents the location of all data during the processing lifecycle (DTA-10).",
+    "must_include": [["business purpose"], ["location"]],
+    "evidence": [
+      {"piece": "location", "quotes": ["data inventory management system documents the location of all data managed during the"]},
+      {"piece": "business purpose", "quotes": ["inventory management system tracks the business purpose of all data managed by the"]}
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-14",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Would you find out if your private data turned up somewhere publicly accessible?",
+    "expected_answer": "Yes. DTA-14 requires the data inventory system to automatically discover when private data is located in publicly available locations.",
+    "must_include": [["automatically discover", "DTA-14"]],
+    "evidence": [
+      {"piece": "DTA-14", "quotes": ["when its private data is located in publicly available locations."]}
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-15",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Are access to and changes of your data monitored, and is the same done for system configuration files?",
+    "expected_answer": "Yes. The data inventory system logs and alerts on events for the data it manages, such as access, changes and deletions (DTA-16), and does the same for system configuration files (DTA-17).",
+    "must_include": [["alert"], ["deletion"]],
+    "evidence": [
+      {"piece": "configuration file events", "quotes": ["logs and alerts events related to the system configuration files managed by the organization (such as"]},
+      {"piece": "data events", "quotes": ["data inventory system logs and alerts events related to the data it manages (such as access, changes, and"]}
+    ],
+    "gold_files": ["sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-16",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "Where are applications allowed to keep the usernames and passwords they use to reach a database?",
+    "expected_answer": "In a file separate from the executing body of the program's code that is not world readable or writeable; on the database server with only a hash identifying them in the code; or in an authentication server such as LDAP. Never in the source code in clear text, nor anywhere a web server can reach, such as its documents tree.",
+    "must_include": [["separate"], ["LDAP", "authentication server"]],
+    "evidence": [
+      {"piece": "separate file", "quotes": ["and passwords may be stored in a file separate from the executing body of the program's code. This file", "e.g., the credentials must be in a separate source file. The file that contains the"]},
+      {"piece": "authentication server", "quotes": ["an entitlement directory), such as an LDAP server used for user authentication."]},
+      {"piece": "not in code or web-reachable", "quotes": ["be stored in a location that can be accessed through a web server. Algorithms in use must meet the", "credentials may not reside in the documents tree of a web server."]},
+      {"piece": "on the database server", "quotes": ["Database credentials may reside on the database server. In this case, a hash function number"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-17",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "Which standard must the cryptographic algorithms protecting database credentials meet, and which algorithms are recommended for asymmetric encryption?",
+    "expected_answer": "The standards defined in NIST FIPS 140-2 (or any superseding document); RSA and Elliptic Curve Cryptography (ECC) are strongly recommended for asymmetric encryption.",
+    "must_include": [["FIPS 140"], ["RSA"], ["Elliptic", "ECC"]],
+    "evidence": [
+      {"piece": "FIPS 140-2", "quotes": ["defined for use in NIST publication FIPS 140-2 or any superseding document, according"]},
+      {"piece": "RSA and ECC", "quotes": ["defined for use in NIST publication FIPS 140-2 or any superseding document, according"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-18",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Once a program has logged in to the database, what has to happen to the credentials it was holding in memory?",
+    "expected_answer": "Immediately after database authentication, the memory containing the user name and password must be released or cleared.",
+    "must_include": [["release", "clear"]],
+    "evidence": [
+      {"piece": "memory released or cleared", "quotes": ["the user name and password must be released or cleared."]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-19",
+    "category": "role",
+    "answerable": true,
+    "question": "Who is the database credentials standard written for?",
+    "expected_answer": "System implementers and software engineers who may be coding applications that access a production database server on the company network.",
+    "must_include": [["implementer", "software engineer"]],
+    "evidence": [
+      {"piece": "implementers and software engineers", "quotes": ["This policy is directed at all system implementer and/or software engineers who may be"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-20",
+    "category": "role",
+    "answerable": true,
+    "question": "Who is responsible for making sure application database passwords get changed, and who may know them?",
+    "expected_answer": "Developer groups must have a process to control and change database passwords in line with the Password Policy, and knowledge of the passwords is restricted to a need-to-know basis.",
+    "must_include": ["developer", ["need-to-know", "need to know"]],
+    "evidence": [
+      {"piece": "developer groups", "quotes": ["Developer groups must have a process in place to ensure"]},
+      {"piece": "need-to-know", "quotes": ["Developer groups must have a process in place to ensure"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx"]
+  },
+  {
+    "id": "pol-21",
+    "category": "role",
+    "answerable": true,
+    "question": "Does the security program charter have to name a senior sponsor for the program?",
+    "expected_answer": "Yes. PRG-06 requires the charter to define the executive leadership sponsor for the cybersecurity program.",
+    "must_include": ["executive leadership"],
+    "evidence": [
+      {"piece": "PRG-06", "quotes": ["program charter defines the executive leadership sponsor for the organization's cybersecurity"]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-22",
+    "category": "two-in-one",
+    "answerable": true,
+    "question": "What must the program charter state as the program's ultimate goal, and does it have to list the regulations and standards the program follows?",
+    "expected_answer": "The goal is the confidentiality, integrity, and availability of the organization's information systems (PRG-03), and yes, it must define all the cybersecurity regulations and standards used to set goals for specific safeguards (PRG-04).",
+    "must_include": [["confidentiality"], ["availability"]],
+    "evidence": [
+      {"piece": "CIA goal", "quotes": ["program charter defines the ultimate goal of the cybersecurity program as the"]},
+      {"piece": "regulations and standards", "quotes": ["charter defines all the cybersecurity regulations and standards it must use to define its goals for"]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-23",
+    "category": "role",
+    "answerable": true,
+    "question": "Who sits on the committee overseeing the security program? Can it be just the IT team?",
+    "expected_answer": "The stakeholder committee members are listed in the charter or supporting documentation and must come from a diverse set of business units, not simply the technology teams.",
+    "must_include": [["business unit"], ["diverse"]],
+    "evidence": [
+      {"piece": "diverse business units", "quotes": ["program and that they are from a diverse set of business units, not simply the technology teams."]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-24",
+    "category": "cross-passage",
+    "answerable": true,
+    "question": "What does the charter, or its supporting documents, have to say about how the oversight committee is run?",
+    "expected_answer": "It establishes the committee's authority (PRG-07), lists its specific members (PRG-08, PRG-09), defines their roles and responsibilities (PRG-10), and defines logistics such as meeting cadence and rules of order (PRG-11).",
+    "must_include": [["cadence", "rules of order"], ["responsibilit"]],
+    "evidence": [
+      {"piece": "members", "quotes": ["charter or supporting documentation lists the specific stakeholder committee members responsible for the organization's", "program and that they are from a diverse set of business units, not simply the technology teams."]},
+      {"piece": "roles and responsibilities", "quotes": ["supporting documentation defines the roles and responsibilities of the stakeholder committee members"]},
+      {"piece": "logistics", "quotes": ["defines the logistics details (such as meeting cadence and rules of order) for the"]},
+      {"piece": "authority", "quotes": ["cybersecurity program charter establishes the authority of the stakeholder committee"]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "pol-25",
+    "category": "lookup",
+    "answerable": true,
+    "question": "Does the program charter need to say which parts of the business it covers?",
+    "expected_answer": "Yes. PRG-02 requires the charter to define its scope and applicability to each of the business units or related entities.",
+    "must_include": [["scope"], ["applicab"]],
+    "evidence": [
+      {"piece": "PRG-02", "quotes": ["program charter defines its scope and applicability to each of its business units or"]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "x-03",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our configuration management policy requires a library of approved operating system configuration benchmarks. Which safeguard is that, and which NIST 800-53 control covers establishing secure configuration settings?",
+    "expected_answer": "CFG-01; it corresponds to CM-6, Configuration Settings (establish and document configuration settings that reflect the most restrictive mode consistent with operational requirements).",
+    "must_include": ["CFG-01", "CM-6"],
+    "evidence": [
+      {"piece": "CFG-01", "quotes": ["CFG-01 Maintain a library of approved operating system configuration benchmarks to ensure that each of the"]},
+      {"piece": "CM-6", "quotes": ["Settings | Control Text: a. Establish and document configuration settings for components employed within the"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-04",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which safeguard in our configuration management policy turns off unneeded operating system services, and which NIST 800-53 control says systems should provide only essential capabilities?",
+    "expected_answer": "CFG-02 (the benchmark disables all unnecessary services); it corresponds to CM-7, Least Functionality.",
+    "must_include": ["CFG-02", "CM-7"],
+    "evidence": [
+      {"piece": "CFG-02", "quotes": ["defines the organization as able to disable all unnecessary services in the operating system."]},
+      {"piece": "CM-7", "quotes": ["Least Functionality | Control Text: a. Configure the system to provide only [Assignment: organization-defined"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-05",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our data inventory policy says we record where data sits while it is being processed. Which safeguard is that, and which NIST 800-53 control covers the same thing?",
+    "expected_answer": "DTA-10 (document the location of all data during the processing lifecycle); it corresponds to CM-12, Information Location.",
+    "must_include": ["DTA-10", "CM-12"],
+    "evidence": [
+      {"piece": "CM-12", "quotes": ["Location | Control Text: a. Identify and document the location of [Assignment: organization-defined"]},
+      {"piece": "DTA-10", "quotes": ["data inventory management system documents the location of all data managed during the"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "sans_Data_Inventory_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "x-06",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our database credentials standard forbids programs from sharing credentials. What does it require instead, and which NIST 800-53 control enhancement restricts shared and group accounts?",
+    "expected_answer": "Every program, or collection of programs implementing a single business function, must have unique database credentials. The matching enhancement is AC-2(9), Restrictions on Use of Shared and Group Accounts.",
+    "must_include": ["unique", ["AC-2(9)", "AC-2 (9)"]],
+    "evidence": [
+      {"piece": "unique credentials", "quotes": ["a single business function must have unique database credentials. Sharing of credentials between"]},
+      {"piece": "AC-2(9)", "quotes": ["and Group Accounts | Control Text: Only permit the use of shared and group accounts that meet [Assignment:"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-07",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our database credentials standard says the file holding database usernames and passwords must be locked down. How, and which NIST 800-53 control enhancement covers protecting authenticators?",
+    "expected_answer": "The file must not be world readable or writeable (and must contain nothing but the credentials and the code to access them). The matching enhancement is IA-5(6), Protection of Authenticators.",
+    "must_include": ["world", ["IA-5(6)", "IA-5 (6)"]],
+    "evidence": [
+      {"piece": "not world readable", "quotes": ["program's code. This file must not be world readable or writeable."]},
+      {"piece": "IA-5(6)", "quotes": ["of Authenticators | Control Text: Protect authenticators commensurate with the security category of the"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-08",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our program management policy requires a cybersecurity program charter. Which safeguard is that, and which NIST 800-53 control requires an organization-wide security program plan?",
+    "expected_answer": "PRG-01 (maintain a cybersecurity program charter that authorizes the program); it corresponds to PM-1, Information Security Program Plan.",
+    "must_include": ["PRG-01", "PM-1"],
+    "evidence": [
+      {"piece": "PM-1", "quotes": ["Text: a. Develop and disseminate an organization-wide information security program plan that: 1. Provides an overview of the"]},
+      {"piece": "PRG-01", "quotes": ["PRG-01 Maintain a cybersecurity program charter that authorizes the existence of a"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "sans_Program_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "x-09",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our security program charter names a senior sponsor. Which safeguard requires that, and which NIST 800-53 control requires appointing a senior official to lead the security program?",
+    "expected_answer": "PRG-06 (the charter defines the executive leadership sponsor); it corresponds to PM-2, Information Security Program Leadership Role (appoint a senior agency information security officer).",
+    "must_include": ["PRG-06", "PM-2"],
+    "evidence": [
+      {"piece": "PRG-06", "quotes": ["program charter defines the executive leadership sponsor for the organization's cybersecurity"]},
+      {"piece": "PM-2", "quotes": ["Leadership Role | Control Text: Appoint a senior agency information security officer with the mission and resources to"]}
+    ],
+    "gold_files": ["sans_Program_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-10",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which safeguard in our configuration management policy requires checking the operating system is untampered before it loads, and which NIST 800-53 control enhancement covers the same thing?",
+    "expected_answer": "CFG-09 (a secure boot process, such as UEFI, verifies operating system integrity before loading); it corresponds to SI-7(9), Verify Boot Process.",
+    "must_include": ["CFG-09", ["SI-7(9)", "SI-7 (9)"]],
+    "evidence": [
+      {"piece": "CFG-09", "quotes": ["the organization as requiring a secure boot process to verify the integrity of the"]},
+      {"piece": "SI-7(9)", "quotes": ["| Verify Boot Process | Control Text: Verify the integrity of the boot process of the following system components:"]}
+    ],
+    "gold_files": ["sans_Configuration_Management_Policy_feb2026.docx", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-11",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which safeguard in our configuration management policy deals with wireless networking on endpoints, and which NIST 800-53 control enhancement covers switching off built-in wireless capability?",
+    "expected_answer": "CFG-10 (disable unnecessary wireless protocols and networks on endpoints); it corresponds to AC-18(3), Disable Wireless Networking.",
+    "must_include": ["CFG-10", ["AC-18(3)", "AC-18 (3)"]],
+    "evidence": [
+      {"piece": "AC-18(3)", "quotes": ["Wireless Networking | Control Text: Disable, when not intended for use, wireless networking capabilities embedded within system"]},
+      {"piece": "CFG-10", "quotes": ["organization will disable unnecessary wireless protocols and networks on the organization's"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "x-12",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "NIST's digital identity guidelines require screening new passwords against known-bad ones. What list do they use, and which NIST 800-53 control enhancement has the same requirement?",
+    "expected_answer": "SP 800-63B-4 requires comparing new passwords against a blocklist of commonly used, expected, or compromised passwords; 800-53 has the same in IA-5(1), Password-based Authentication, item (a).",
+    "must_include": [["blocklist", "block list"], ["IA-5(1)", "IA-5 (1)"]],
+    "evidence": [
+      {"piece": "IA-5(1)", "quotes": ["For password-based authentication: (a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment:"]},
+      {"piece": "NIST blocklist", "quotes": ["a chosen password because it is on a blocklist of commonly used, expected, or compromised values (see", "SHALL compare the prospective secret against a blocklist that contains known commonly used,", "blocklist, the CSP SHALL require the subscriber to select a different secret and SHALL provide the reason for rejection. Since the blocklist is", "passwords chosen by users should be compared against a blocklist of unacceptable passwords. This list"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "x-13",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "What upper limit does NIST SP 800-63B-4 put on consecutive failed authentication attempts, and which NIST 800-53 control covers locking accounts after repeated failed logins?",
+    "expected_answer": "No more than 100 consecutive failed attempts on a single subscriber account; the 800-53 control is AC-7, Unsuccessful Logon Attempts.",
+    "must_include": [["100", "hundred"], "AC-7"],
+    "evidence": [
+      {"piece": "AC-7", "quotes": ["organization-defined number] consecutive invalid logon attempts by a user during a [Assignment:"]},
+      {"piece": "100 attempts", "quotes": ["on a single subscriber account to no more than 100 by disabling that authenticator. If"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "x-14",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "At which NIST SP 800-63B-4 assurance levels must authentication resist replay attacks, and which NIST 800-53 control enhancement requires the same?",
+    "expected_answer": "Replay resistance is required at AAL2 and AAL3 (not at AAL1); the 800-53 enhancement is IA-2(8), Access to Accounts - Replay Resistant.",
+    "must_include": [["AAL2", "AAL 2"], ["IA-2(8)", "IA-2 (8)"]],
+    "evidence": [
+      {"piece": "IA-2(8)", "quotes": ["— Replay Resistant | Control Text: Implement replay-resistant authentication mechanisms for access to [Selection (one or"]},
+      {"piece": "replay resistance at AAL2 and AAL3", "quotes": ["Must be available | Required Replay Resistance | Not required | Required | Required Authentication", "Level 1. At least one authenticator used at AAL2 SHALL be replay-resistant, as described in Sec. 3.2.7.", "The cryptographic authentication protocol SHALL be replay-resistant, as described in Sec. 3.2.7. All"]}
+    ],
+    "gold_files": ["sp800-53r5-control-catalog.xlsx", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "x-15",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which NIST 800-53 control requires users to sign in again in certain situations, and what overall time limit does NIST SP 800-63B-4 set before reauthentication at AAL3?",
+    "expected_answer": "IA-11, Re-authentication; at AAL3 the overall reauthentication timeout is no more than 12 hours.",
+    "must_include": ["IA-11", ["12 h", "12-h", "twelve h"]],
+    "evidence": [
+      {"piece": "AAL3 12 hours", "quotes": ["timeout for reauthentication SHALL be no more than 12 hours. The inactivity timeout SHOULD be no", "inactivity Single factor required | 12 hours overall 15 minutes inactivity Phishing Resistance | Not"]},
+      {"piece": "IA-11", "quotes": ["Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "sp800-53r5-control-catalog.xlsx"]
+  },
+  {
+    "id": "x-16",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Our database credentials standard defers to the company Password Policy. What kind of password does it say a program's database password counts as, and what minimum length does NIST SP 800-63B-4 set for a password used on its own?",
+    "expected_answer": "Database passwords used by programs are system-level passwords as defined by the Password Policy; NIST SP 800-63B-4 requires at least 15 characters for a password used as a single-factor authenticator.",
+    "must_include": [["system-level", "system level"], ["15 char", "15-char", "fifteen"]],
+    "evidence": [
+      {"piece": "system-level passwords", "quotes": ["Database passwords used by programs are system-level passwords as defined by the Password Policy."]},
+      {"piece": "15 characters", "quotes": ["a minimum of 15 characters in length. Verifiers and CSPs MAY allow passwords that are only used as part of", "requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor"]}
+    ],
+    "gold_files": ["sans_Database_Credentials_Standard_April2025.docx", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "x-17",
+    "category": "cross-document",
+    "answerable": true,
+    "question": "Which safeguard in our configuration management policy covers locking screens after inactivity, and what idle timeout does NIST SP 800-63B-4 recommend for AAL2 sessions?",
+    "expected_answer": "CFG-08 (machine locks, i.e. screensavers, after a defined period of inactivity); NIST SP 800-63B-4 says the AAL2 inactivity timeout should be no more than 1 hour.",
+    "must_include": ["CFG-08", ["1 hour", "one hour", "60 min", "1-hour"]],
+    "evidence": [
+      {"piece": "AAL2 1 hour idle", "quotes": ["AAL2. The inactivity timeout SHOULD be no more than 1 hour. When the inactivity timeout has", "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"]},
+      {"piece": "CFG-08", "quotes": ["that the organization will enable machine locks (screensavers) after a defined period"]}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "sans_Configuration_Management_Policy_feb2026.docx"]
+  },
+  {
+    "id": "none-04",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Do you hold ISO 27001 certification, and who is your certification body?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-05",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "In which countries are your data centers located, and where is customer data stored?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-06",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "What are your recovery time objective (RTO) and recovery point objective (RPO) for production systems, in hours?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-07",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "How often do you run phishing simulation exercises for employees?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-08",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "Do you run a bug bounty program, and what is the maximum payout?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-09",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "How many full-time staff work on your security team?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-10",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Which cloud provider hosts your production environment?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-11",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "Within how many days of release must critical security patches be installed on your systems?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-12",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "How many hours after discovering a breach of their data do you notify affected customers?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-13",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "Are your backups encrypted with AES-256?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-14",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Is your company PCI DSS compliant, and at which merchant level?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-15",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "How often is your external penetration test carried out, and which firm performs it?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-16",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "Do you have a Data Protection Officer, and how can customers contact them?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-17",
+    "category": "unanswerable",
+    "answerable": false,
+    "question": "What uptime percentage does your service level agreement guarantee?",
+    "expected_answer": null,
+    "must_include": [],
+    "gold_files": []
+  },
+  {
+    "id": "none-18",
+    "category": "unanswerable-near-miss",
+    "answerable": false,
+    "question": "For how many days are your audit logs retained?",
+    "expected_answer": null,
+    "must_include": [],
     "gold_files": []
   }
 ]

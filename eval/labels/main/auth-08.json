@@ -1,0 +1,472 @@
+{
+ "id": "auth-08",
+ "key_terms": [
+  "blocklist"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0070",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully. When processing a request to establish or change a password, verifiers SHALL compare\nthe prospective secret against a blocklist that contains known commonly used, expected,\nor compromised passwords. The entire password SHALL be subject to comparison, not\nsubstrings or words that might be contained therein. For example, the list may include:\n• Passwords obtained from previous breach corpuses\n• Dictionary words\n• Context-specific words, such as the name of the service, the username, and\nderivatives thereof\nIf the chosen password is found on the blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": "blocklist"
+   },
+   "relevant": true,
+   "piece": "blocklist check",
+   "quote": "or change a password, verifiers SHALL compare the prospective secret against a blocklist that contains known commonly used,"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 5,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0418",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A420:E420",
+   "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0268",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n8.1.2.1. Passwords\nTypical Usage\nUsers often manually input the password (sometimes referred to as a passphrase or\nPIN). Alternatively, they may use a password manager to select a secure password\nand maintain distinct passwords for each authenticated service. The use of distinct\npasswords is important to avoid “password stuffing” attacks in which an attacker uses\na compromised password from one site to access the user’s account on other sites. Agencies should carefully evaluate password managers before making recommendations\nor mandates to confirm that they meet expectations for secure implementation. Usability considerations for typical usage without a password manager include:\n• Memorability of the password\n– The likelihood of a recall failure increases if there are more items for users to\nremember.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0378",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 121",
+   "text": "enetrating a system and stealing security files) that\nthe attacker is able to analyze in a system of their own choosing. online attack\nAn attack against an authentication protocol in which the attacker either assumes the\nrole of a claimant with a genuine verifier or actively alters the authentication channel. online guessing attack\nAn attack in which an attacker performs repeated logon trials by guessing possible values\nof the authenticator output. passphrase\nA password that consists of a sequence of words or other text that a claimant uses to\nauthenticate their identity. A passphrase is similar to a password in usage but is generally\nlonger for added security. password\nA type of authenticator consisting of a character string that is intended to be memorized\nor memorable by the subscriber to permit the claimant to demonstrate something they\nknow as part of an authentication process. Passwords were referred to as memorized\nsecrets in the initial release of SP 800-63B.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": 6,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0063",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nContinued from previous page\n3.1. Requirements by Authenticator Type\nThe following requirements apply to specific authenticator types. 3.1.1. Passwords\nA password (sometimes referred to as a passphrase or, if numeric, a personal\nidentification number [PIN]) is a secret value intended to be chosen and either\nmemorized or recorded by the subscriber. Passwords must be of sufficient effective\nstrength and secrecy that it would be impractical for an attacker to guess or otherwise\ndiscover the correct secret value. A password is “something you know.”\nThe requirements in this section apply to centrally verified passwords that are used\nas independent authentication factors and sent over an authenticated protected\nchannel to the verifier.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0435",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A437:E437",
+   "text": "Control Identifier: IA-5(18) | Control (or Control Enhancement) Name: Authenticator Management | Password Managers | Control Text: (a) Employ [Assignment: organization-defined password managers] to generate and manage passwords; and\n(b) Protect the passwords using [Assignment: organization-defined controls]. | Discussion: For systems where static passwords are employed, it is often a challenge to ensure that the passwords are suitably complex and that the same passwords are not employed on multiple systems. A password manager is a solution to this problem as it automatically generates and stores strong and different passwords for various accounts. A potential risk of using password managers is that adversaries can target the collection of passwords generated by the password manager. Therefore, the collection of passwords requires protection including encrypting the passwords (see IA-5(1)(d)) and storing the collection offline in a token. | Related Controls: None.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0417",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A419:E419",
+   "text": "Control Identifier: IA-5 | Control (or Control Enhancement) Name: Authenticator Management | Control Text: Manage system authenticators by:\na. Verifying, as part of the initial authenticator distribution, the identity of the individual, group, role, service, or device receiving the authenticator;\nb. Establishing initial authenticator content for any authenticators issued by the organization;\nc. Ensuring that authenticators have sufficient strength of mechanism for their intended use;\nd. Establishing and implementing administrative procedures for initial authenticator distribution, for lost or compromised or damaged authenticators, and for revoking authenticators;\ne. Changing default authenticators prior to first use;\nf. Changing or refreshing authenticators [Assignment: organization-defined time period by authenticator type] or when [Assignment: organization-defined events] occur;\ng. Protecting authenticator content from unauthorized disclosure and modification;\nh. Requiring individuals to take, and having devices implement, specific controls to protect authenticators; and\ni. Changing authenticators for group or role accounts when membership to those accounts changes. | Discussion: Authenticators include passwords, cryptographic devices, biometrics, certificates, one-time password devices, and ID badges. Device authenticators include certificates and passwords. Initial authenticator content is the actual content of the authenticator (e.g., the initial password). In contrast, the requirements for authenticator content contain specific criteria or characteristics (e.g., minimum password length). Developers may deliver system components with factory default authentication credentials (i.e., passwords) to allow for initial installation and configuration. Default authentication credentials are often well known, easily discoverable, and present a significant risk. The requirement to protect individual authenticators may be implemented via control PL-4 or PS-6 for authenticators in the possession of individuals and by controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including passwords stored in hashed or encrypted formats or files containing encrypted or hashed passwords accessible with administrator privileges.\nSystems support authenticator management by organization-defined settings and restrictions for various authenticator characteristics (e.g., minimum password length, validation time window for time synchronous one-time tokens, and number of allowed rejections during the verification stage of biometric authentication). Actions can be taken to safeguard individual authenticators, including maintaining possession of authenticators, not sharing authenticators with others, and immediately reporting lost, stolen, or compromised authenticators. Authenticator management includes issuing and revoking authenticators for temporary access when no longer needed. | Related Controls: AC-3, AC-6, CM-6, IA-2, IA-4, IA-7, IA-8, IA-9, MA-4, PE-2, PL-4, SC-12, SC-13.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0013",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 17",
+   "text": "Developer groups must have a process in place to ensure that database passwords are controlled and changed in accordance with the Password Policy. This process must include a method for restricting knowledge of database passwords to a need-to-know basis.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0007",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A9:E9",
+   "text": "Control Identifier: AC-2(6) | Control (or Control Enhancement) Name: Account Management | Dynamic Privilege Management | Control Text: Implement [Assignment: organization-defined dynamic privilege management capabilities]. | Discussion: In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control. While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges. Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications. | Related Controls: AC-16.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0076",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A78:E78",
+   "text": "Control Identifier: AC-7 | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Control Text: a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded. | Discussion: The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period. If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels. Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address. If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need. | Related Controls: AC-2, AC-9, AU-2, AU-6, IA-5.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0320",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist\nof unacceptable passwords. This list should include passwords from previous breach\ncorpuses, dictionary words used as passwords, and specific words (e.g., the name of\nthe service itself) that users are likely to choose. Since a minimum length requirement\nwill also govern the user’s choice of passwords, this dictionary only needs to include\nentries that meet that requirement. As noted in Sec. 3.1.1.2, it is not beneficial for the\n88",
+   "found_by": {
+    "bge": 13,
+    "bm25": 17,
+    "key_term": "blocklist"
+   },
+   "relevant": true,
+   "piece": "blocklist check",
+   "quote": "passwords chosen by users should be compared against a blocklist of unacceptable passwords. This list"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0313",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix A. Strength of Passwords\nThis appendix is informative. This appendix uses the word “password” for ease of discussion. Where used, it should be\ninterpreted to include passphrases and PINs. A.1. Introduction\nPasswords are a widely used form of authentication despite concerns about their use\nfrom both a usability and security standpoint [Persistence]. Humans have a limited\nability to memorize complex, arbitrary secrets, so they often choose passwords that\ncan be easily guessed. To address the resultant security concerns, online services have\nintroduced rules that increase the effective strength of these passwords. The most\nnotable form is composition rules, which require users to choose passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol).",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0269",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "morability of the password\n– The likelihood of a recall failure increases if there are more items for users to\nremember. With fewer passwords, users can more easily recall the specific\npassword needed for a particular RP. – The memory burden is greater for a less frequently used password. Usability considerations for typical usage with a password manager include:\n• Ease of entry\n– Support autofill functionality to allow for the safe retrieval of secrets from\npassword managers. – Support copy and paste functionality in fields for entering passwords,\nincluding passphrases. Intermittent Events\nUsability considerations for intermittent events include:\n• When users create and change passwords\n– Clearly communicate information on how to create and change passwords. – Clearly communicate password requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0007",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 9",
+   "text": "Passwords or pass phrases used to access a database must adhere to the Password Policy.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0085",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A87:E87",
+   "text": "Control Identifier: AC-9(3) | Control (or Control Enhancement) Name: Previous Logon Notification | Notification of Account Changes | Control Text: Notify the user, upon successful logon, of changes to [Assignment: organization-defined security-related characteristics or parameters of the user’s account] during [Assignment: organization-defined time period]. | Discussion: Information about changes to security-related account characteristics within a specified time period allows users to recognize if changes were made without their knowledge. | Related Controls: None.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0325",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 101",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0293",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 92",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nReferences\nThis section is informative. [Blocklists] Habib H, Colnago J, Melicher W, Ur B, Segreti S, Bauer L, Christin N, Cranor L\n(2017) Password Creation in the Presence of Blacklists. Proceedings 2017 Workshop on\nUsable Security (Internet Society, San Diego, CA). https://doi.org/10.14722/usec.2017. 23043\n[CMVP] National Institute of Standards and Technology (2025), Cryptographic Module\nValidation Program. Available at https://csrc.nist.gov/Projects/Cryptographic-Module-\nValidation-Program\n[Composition] Komanduri S, Shay R, Kelley PG, Mazurek ML, Bauer L, Christin N, Cranor\nLF, Egelman S (2011) Of Passwords and People: Measuring the Effect of Password-\nComposition Policies. Proceedings of the SIGCHI Conference on Human Factors in\nComputing Systems (ACM, New York, NY), pp 2595–2604. Available at https://www.ece.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0244",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "nticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4. Session Attacks\nHijacking attacks on the session following an authentication event can have similar\nsecurity impacts. The session management guidelines in Sec. 5 are essential to\nmaintaining session integrity against attacks (e.g., XSS). It is also important to sanitize\nall information to be displayed [OWASP-XSS-prevention] to ensure that it does not\ncontain executable content. These guidelines recommend that session secrets be made\ninaccessible to mobile code to provide extra protection against the exfiltration of session\nsecrets. Another post-authentication threat is CSRF, which takes advantage of users’ tendency to\nhave multiple sessions active simultaneously. It is essential to embed and verify a session\nidentifier for web requests to prevent a valid URL or request from being unintentionally\nor maliciously activated. 65",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0042",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors. A multi-factor authenticator requires two factors\nto execute a single authentication event, such as a cryptographically secure device with\nan integrated biometric sensor that is required to activate the device. Authenticator\nrequirements are specified in Sec. 3. When a multi-factor authenticator is used, any of the following MAY be used:\n• Multi-factor out-of-band authenticator (Sec. 3.1.3.4)\n• Multi-factor OTP (Sec. 3.1.5)\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\nWhen a combination of two single-factor authenticators is used, the combination SHALL\ninclude one physical authenticator (i.e., “something you have”) from the following list in\nconjunction with either a password (Sec. 3.1.1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0708",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A710:E710",
+   "text": "Control Identifier: PT-7(1) | Control (or Control Enhancement) Name: Specific Categories of Personally Identifiable Information | Social Security Numbers | Control Text: When a system processes Social Security numbers:\n(a) Eliminate unnecessary collection, maintenance, and use of Social Security numbers, and explore alternatives to their use as a personal identifier;\n(b) Do not deny any individual any right, benefit, or privilege provided by law because of such individual’s refusal to disclose his or her Social Security number; and\n(c) Inform any individual who is asked to disclose his or her Social Security number whether that disclosure is mandatory or voluntary, by what statutory or other authority such number is solicited, and what uses will be made of it. | Discussion: Federal law and policy establish specific requirements for organizations’ processing of Social Security numbers. Organizations take steps to eliminate unnecessary uses of Social Security numbers and other sensitive information and observe any particular requirements that apply. | Related Controls: IA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0039",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A41:E41",
+   "text": "Control Identifier: AC-4(8) | Control (or Control Enhancement) Name: Information Flow Enforcement | Security and Privacy Policy Filters | Control Text: (a) Enforce information flow control using [Assignment: organization-defined security or privacy policy filters] as a basis for flow control decisions for [Assignment: organization-defined information flows]; and\n(b) [Selection (one or more): Block; Strip; Modify; Quarantine] data after a filter processing failure in accordance with [Assignment: organization-defined security or privacy policy]. | Discussion: Organization-defined security or privacy policy filters can address data structures and content. For example, security or privacy policy filters for data structures can check for maximum file lengths, maximum field sizes, and data/file types (for structured and unstructured data). Security or privacy policy filters for data content can check for specific words, enumerated values or data value ranges, and hidden content. Structured data permits the interpretation of data content by applications. Unstructured data refers to digital information without a data structure or with a data structure that does not facilitate the development of rule sets to address the impact or classification level of the information conveyed by the data or the flow enforcement decisions. Unstructured data consists of bitmap objects that are inherently non-language-based (i.e., image, video, or audio files) and textual objects that are based on written or printed languages. Organizations can implement more than one security or privacy policy filter to meet information flow control objectives. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0254",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 79",
+   "text": "izations to provide responsive and\nsecure identity solutions while minimizing unnecessary friction and frustration. 8.1. Usability\n[ISO/IEC9241-11] defines usability as the “extent to which a system, product, or service\ncan be used by specified users to achieve specified goals with effectiveness, efficiency,\nand satisfaction in a specified context of use.” This definition focuses on users, their\ngoals, and the contexts of use as the key elements necessary for achieving effectiveness,\nefficiency, satisfaction, and usability. A user’s goal when accessing an information system is to perform an intended task. Authentication is the function that enables this goal. However, from the user’s\nperspective, authentication stands between them and their intended task. Effective\ndesign and implementation of the authentication process makes it easy to do the right\nthing, hard to do the wrong thing, and easy to recover if the wrong thing happens.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0391",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 125",
+   "text": "e similarly compromised. shared secret\nA secret used in authentication that is known to the subscriber and the verifier. side-channel attack\nAn attack enabled by the leakage of information from a physical cryptosystem. Characteristics that could be exploited in a side-channel attack include timing, power\nconsumption, electromagnetic emissions, and acoustic emissions. single-factor\nA characteristic of an authentication system or an authenticator that requires only one\nauthentication factor (i.e., something you know, something you have, or something you\nare) for successful authentication. 114",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0357",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "ain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session. authentication\nThe process by which a claimant proves possession and control of one or more\nauthenticators bound to a subscriber account to demonstrate that they are the\nsubscriber associated with that account. authentication assurance level (AAL)\nA category that describes the strength of the authentication process. authentication factor\nThe three types of authentication factors are something you know, something you have,\nand something you are. Every authenticator has one or more authentication factors. 103",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0065",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nunlock passwords or PINs on many devices) are not sent to the verifier and instead used\nlocally to gain access to the authentication secret. Passwords are not phishing-resistant. 3.1.1.1. Password Authenticators\nPasswords SHALL either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a chosen password because it is on a blocklist of commonly used,\nexpected, or compromised values (see Sec. 3.1.1.2), the subscriber SHALL be required to\nchoose a different password. Other composition requirements for passwords SHALL NOT\nbe imposed. A rationale for this is presented in Appendix A, Strength of Passwords. 3.1.1.2. Password Verifiers\nThe following requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": true,
+   "piece": "blocklist check",
+   "quote": "a chosen password because it is on a blocklist of commonly used, expected, or compromised values (see"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0068",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": " | Excessively large blocklists are of little incremental security benefit because the blocklist is used to defend against online attacks, which are already limited by the throttling requirements described in Sec. 3.2.2.\n",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0071",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection. Since the blocklist\nis used to defend against brute-force attacks and unsuccessful attempts are rate-\nlimited, the blocklist SHOULD be of sufficient size to prevent subscribers from choosing\npasswords that attackers are likely to guess before reaching the attempt limit. Verifiers SHALL offer guidance to the subscriber to help the subscriber choose a strong\npassword. This is particularly important following the rejection of a password on the\nblocklist as it discourages trivial modifications of listed weak passwords [Blocklists]. Verifiers SHALL implement a rate-limiting mechanism that effectively limits the number\nof failed authentication attempts that can be made on the subscriber account, as\ndescribed in Sec. 3.2.2. Verifiers SHALL allow the use of password managers and autofill functionality.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": true,
+   "piece": "blocklist check",
+   "quote": "blocklist, the CSP SHALL require the subscriber to select a different secret and SHALL provide the reason for rejection. Since the blocklist is"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0321",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nblocklist to be excessively large or comprehensive, since its primary purpose is to prevent\nthe use of very common passwords that might be guessed in an online attack before\nthrottling restrictions take effect. An excessively large blocklist will likely frustrate users\nwho attempt to choose a memorable password. Highly complex passwords introduce a new potential vulnerability: they are less likely\nto be memorable and more likely to be written down or stored electronically in an\nunsafe manner. While these practices are not necessarily vulnerable, some methods\nof recording such secrets will be. This is an additional motivation for not requiring\nexcessively long or complex passwords. A.4. Central vs.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0363",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 116",
+   "text": "re not limited to fingerprints, palm\nprints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral\ncharacteristics include keystroke cadence, the angle of holding a smartphone, screen\npressure, typing speed, mouse or mobile phone movements, and gyroscope position,\namong others. blocklist\nA documented list of specific elements that are blocked, per policy decision. This\nconcept has historically been known as a “blacklist.”\nchallenge-response protocol\nAn authentication protocol in which the verifier sends the claimant a challenge (e.g.,\na random value or nonce) that the claimant combines with a secret (e.g., by hashing\nthe challenge and a shared secret together or by applying a private-key operation\nto the challenge) to generate a response that is sent to the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "blocklist"
+   },
+   "relevant": false
+  }
+ ]
+}

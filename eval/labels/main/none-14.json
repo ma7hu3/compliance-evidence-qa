@@ -1,0 +1,465 @@
+{
+ "id": "none-14",
+ "key_terms": [
+  "PCI",
+  "payment card"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0135",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A137:E137",
+   "text": "Control Identifier: AC-20(3) | Control (or Control Enhancement) Name: Use of External Systems | Non-organizationally Owned Systems — Restricted Use | Control Text: Restrict the use of non-organizationally owned systems or system components to process, store, or transmit organizational information using [Assignment: organization-defined restrictions]. | Discussion: Non-organizationally owned systems or system components include systems or system components owned by other organizations as well as personally owned devices. There are potential risks to using non-organizationally owned systems or components. In some cases, the risk is sufficiently high as to prohibit such use (see AC-20 b.). In other cases, the use of such systems or system components may be allowed but restricted in some way. Restrictions include requiring the implementation of approved controls prior to authorizing the connection of non-organizationally owned systems and components; limiting access to types of information, services, or applications; using virtualization techniques to limit processing and storage activities to servers or system components provisioned by the organization; and agreeing to the terms and conditions for usage. Organizations consult with the Office of the General Counsel regarding legal issues associated with using personally owned devices, including requirements for conducting forensic analyses during investigations after an incident. | Related Controls: None.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0745",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A747:E747",
+   "text": "Control Identifier: SA-4(2) | Control (or Control Enhancement) Name: Acquisition Process | Design and Implementation Information for Controls | Control Text: Require the developer of the system, system component, or system service to provide design and implementation information for the controls that includes: [Selection (one or more): security-relevant external system interfaces; high-level design; low-level design; source code or hardware schematics; [Assignment: organization-defined design and implementation information]] at [Assignment: organization-defined level of detail]. | Discussion: Organizations may require different levels of detail in the documentation for the design and implementation of controls in organizational systems, system components, or system services based on mission and business requirements, requirements for resiliency and trustworthiness, and requirements for analysis and testing. Systems can be partitioned into multiple subsystems. Each subsystem within the system can contain one or more modules. The high-level design for the system is expressed in terms of subsystems and the interfaces between subsystems providing security-relevant functionality. The low-level design for the system is expressed in terms of modules and the interfaces between modules providing security-relevant functionality. Design and implementation documentation can include manufacturer, version, serial number, verification hash signature, software libraries used, date of purchase or download, and the vendor or download source. Source code and hardware schematics are referred to as the implementation representation of the system. | Related Controls: None.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0173",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 53",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTo be considered non-exportable, an authenticator SHALL either be a separate piece of\nhardware or an embedded processor or execution environment (e.g., secure element,\nTEE, TPM). These hardware authenticators and embedded processors are separate\nfrom a host processor, such as the CPU on a laptop or mobile device. A non-exportable\nauthenticator SHALL be designed to prohibit the export of the authentication secret\nto the host processor and SHALL NOT be capable of being reprogrammed by the host\nprocessor to allow the secret to be extracted. The authenticator is subject to applicable\n[FIPS140] requirements. Organizations SHOULD employ authenticators that have\nundergone independent security testing, such as authenticators validated to [FIPS140]\nsecurity level 2 overall with level 3 physical security6 or evaluated against relevant\nCommon Criteria Protection Profiles.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0877",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A879:E879",
+   "text": "Control Identifier: SA-21 | Control (or Control Enhancement) Name: Developer Screening | Control Text: Require that the developer of [Assignment: organization-defined system, system component, or system service]:\na. Has appropriate access authorizations as determined by assigned [Assignment: organization-defined official government duties]; and\nb. Satisfies the following additional personnel screening criteria: [Assignment: organization-defined additional personnel screening criteria]. | Discussion: Developer screening is directed at external developers. Internal developer screening is addressed by PS-3. Because the system, system component, or system service may be used in critical activities essential to the national or economic security interests of the United States, organizations have a strong interest in ensuring that developers are trustworthy. The degree of trust required of developers may need to be consistent with that of the individuals who access the systems, system components, or system services once deployed. Authorization and personnel screening criteria include clearances, background checks, citizenship, and nationality. Developer trustworthiness may also include a review and analysis of company ownership and relationships that the company has with entities that may potentially affect the quality and reliability of the systems, components, or services being developed. Satisfying the required access authorizations and personnel screening criteria includes providing a list of all individuals who are authorized to perform development activities on the selected system, system component, or system service so that organizations can validate that the developer has satisfied the authorization and screening requirements. | Related Controls: PS-2, PS-3, PS-6, PS-7, SA-4, SR-6.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0001",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Scope, para 1",
+   "text": "This policy is directed at all system implementer and/or software engineers who may be coding applications that will access a production database server on the <Company Name> Network. This policy applies to all software (programs, modules, libraries or APIS that will access a <Company Name>, multi-user production database.  It is recommended that similar requirements be in place for non-production servers and lap environments since they don’t always use sanitized information.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0144",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 45",
+   "text": "In other applications, attestation information\nMAY be used as part of a verifier’s risk-based authentication decisions. 2Federal enterprise systems include those considered in scope for PIV guidance, such as government\ncontractors, government employees, and mission partners. It does not include government-to-consumer\nor public-facing use cases. 34",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0443",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A445:E445",
+   "text": "Control Identifier: IA-8(5) | Control (or Control Enhancement) Name: Identification and Authentication (non-organizational Users) | Acceptance of PVI-I Credentials | Control Text: Accept and verify federated or PKI credentials that meet [Assignment: organization-defined policy]. | Discussion: Acceptance of PIV-I credentials can be implemented by PIV, PIV-I, and other commercial or external identity providers. The acceptance and verification of PIV-I-compliant credentials apply to both logical and physical access control systems. The acceptance and verification of PIV-I credentials address nonfederal issuers of identity cards that desire to interoperate with United States Government PIV systems and that can be trusted by Federal Government-relying parties. The X.509 certificate policy for the Federal Bridge Certification Authority (FBCA) addresses PIV-I requirements. The PIV-I card is commensurate with the PIV credentials as defined in cited references. PIV-I credentials are the credentials issued by a PIV-I provider whose PIV-I certificate policy maps to the Federal Bridge PIV-I Certificate Policy. A PIV-I provider is cross-certified with the FBCA (directly or through another PKI bridge) with policies that have been mapped and approved as meeting the requirements of the PIV-I policies defined in the FBCA certificate policy. | Related Controls: None.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "lities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for data inventory and cybersecurity governance.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0810",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A812:E812",
+   "text": "Control Identifier: SA-10(3) | Control (or Control Enhancement) Name: Developer Configuration Management | Hardware Integrity Verification | Control Text: Require the developer of the system, system component, or system service to enable integrity verification of hardware components. | Discussion: Hardware integrity verification allows organizations to detect unauthorized changes to hardware components using developer-provided tools, techniques, methods, and mechanisms. Organizations may verify the integrity of hardware components with hard-to-copy labels, verifiable serial numbers provided by developers, and by requiring the use of anti-tamper technologies. Delivered hardware components also include hardware and firmware updates to such components. | Related Controls: SI-7.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0862",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A864:E864",
+   "text": "Control Identifier: SA-17(4) | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Informal Correspondence | Control Text: Require the developer of the system, system component, or system service to:\n(a) Produce, as an integral part of the development process, an informal descriptive top-level specification that specifies the interfaces to security-relevant hardware, software, and firmware in terms of exceptions, error messages, and effects;\n(b) Show via [Selection: informal demonstration; convincing argument with formal methods as feasible] that the descriptive top-level specification is consistent with the formal policy model;\n(c) Show via informal demonstration, that the descriptive top-level specification completely covers the interfaces to security-relevant hardware, software, and firmware;\n(d) Show that the descriptive top-level specification is an accurate description of the interfaces to security-relevant hardware, software, and firmware; and\n(e) Describe the security-relevant hardware, software, and firmware mechanisms not addressed in the descriptive top-level specification but strictly internal to the security-relevant hardware, software, and firmware. | Discussion: Correspondence is an important part of the assurance gained through modeling. It demonstrates that the implementation is an accurate transformation of the model, and that additional code or implementation detail has no impact on the behaviors or policies being modeled. Consistency between the descriptive top-level specification (i.e., high-level/low-level design) and the formal policy model is generally not amenable to being fully proven. Therefore, a combination of formal and informal methods may be needed to show such consistency. Hardware, software, and firmware mechanisms strictly internal to security-relevant hardware, software, and firmware include mapping registers and direct memory input and output. | Related Controls: AC-3, AC-4, AC-25, SA-4, SA-5.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0858",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A860:E860",
+   "text": "Control Identifier: SA-17 | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Control Text: Require the developer of the system, system component, or system service to produce a design specification and security and privacy architecture that:\na. Is consistent with the organization’s security and privacy architecture that is an integral part the organization’s enterprise architecture;\nb. Accurately and completely describes the required security and privacy functionality, and the allocation of controls among physical and logical components; and\nc. Expresses how individual security and privacy functions, mechanisms, and services work together to provide required security and privacy capabilities and a unified approach to protection. | Discussion: Developer security and privacy architecture and design are directed at external developers, although they could also be applied to internal (in-house) development. In contrast, PL-8 is directed at internal developers to ensure that organizations develop a security and privacy architecture that is integrated with the enterprise architecture. The distinction between SA-17 and PL-8 is especially important when organizations outsource the development of systems, system components, or system services and when there is a requirement to demonstrate consistency with the enterprise architecture and security and privacy architecture of the organization. ISO 15408-2, ISO 15408-3, and SP 800-160-1 provide information on security architecture and design, including formal policy models, security-relevant components, formal and informal correspondence, conceptually simple design, and structuring for least privilege and testing. | Related Controls: PL-2, PL-8, PM-7, SA-3, SA-4, SA-8, SC-7.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0011",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTable of Contents\n1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1\n1.1. Notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\n1.2. Document Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\n2. Authentication Assurance Levels . . . . . . . . . . . . . . . . . . . . . . . . . 4\n2.1. Authentication Assurance Level 1 . . . . . . . . . . . . . . . . . . . . . 4\n2.1.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 5\n2.1.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 5\n2.1.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n2.2. Authentication Assurance Level 2 . . . . . . . . . . . . . . . . . . . . . 6\n2.2.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . .",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0715",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A717:E717",
+   "text": "Control Identifier: RA-3(1) | Control (or Control Enhancement) Name: Risk Assessment | Supply Chain Risk Assessment | Control Text: (a) Assess supply chain risks associated with [Assignment: organization-defined systems, system components, and system services]; and\n(b) Update the supply chain risk assessment [Assignment: organization-defined frequency], when there are significant changes to the relevant supply chain, or when changes to the system, environments of operation, or other conditions may necessitate a change in the supply chain. | Discussion: Supply chain-related events include disruption, use of defective components, insertion of counterfeits, theft, malicious development practices, improper delivery practices, and insertion of malicious code. These events can have a significant impact on the confidentiality, integrity, or availability of a system and its information and, therefore, can also adversely impact organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation. The supply chain-related events may be unintentional or malicious and can occur at any point during the system life cycle. An analysis of supply chain risk can help an organization identify systems or components for which additional supply chain risk mitigations are required. | Related Controls: RA-2, RA-9, PM-17, PM-30, SR-2.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0631",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A633:E633",
+   "text": "Control Identifier: PL-8(2) | Control (or Control Enhancement) Name: Security and Privacy Architectures | Supplier Diversity | Control Text: Require that [Assignment: organization-defined controls] allocated to [Assignment: organization-defined locations and architectural layers] are obtained from different suppliers. | Discussion: Information technology products have different strengths and weaknesses. Providing a broad spectrum of products complements the individual offerings. For example, vendors offering malicious code protection typically update their products at different times, often developing solutions for known viruses, Trojans, or worms based on their priorities and development schedules. By deploying different products at different locations, there is an increased likelihood that at least one of the products will detect the malicious code. With respect to privacy, vendors may offer products that track personally identifiable information in systems. Products may use different tracking methods. Using multiple products may result in more assurance that personally identifiable information is inventoried. | Related Controls: SC-29, SR-3.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0285",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nRemaining allowed attempts - need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nForm factor constraints | • | • | • | • | • | • |  |  | •\nLocation and availability of a direct computer interface, such as a USB port |  |  |  |  |  | • |  |  | •\nPhysical input required (such as pressing a button) |  |  |  |  |  | • |  |  | \nCryptographic keys need for descriptive and meaningful names |  |  |  |  |  | • |  |  | •\nComplexity and size of the prompts |  | • |  |  |  |  |  |  | \nAuthentication to secondary device to access the authentication secret |  |  | • |  |  |  |  |  | \nContinuous hardware connection not required |  |  |  |  |  |  |  |  | •\nIntermittent Events |  |  |  |  |  |  |  |  | \nReauthentication due to user inactivity | • | • | • | • | • | • |  |  | •",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0156",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "there is one restricted\nauthenticator: the use of the PSTN for out-of-band authentication, as described in\nSec. 3.1.3.3. The acceptance of a restricted authenticator requires the implementing organization\nto assess, understand, and accept the risks associated with that authenticator and\nacknowledge that risks will likely increase over time. It is the RP’s responsibility to\ndetermine the level of acceptable risk for their systems and associated data, define any\nmethods for mitigating excessive risks, and communicate those determinations to the\nverifier. If the RP determines that the risk to any party is unacceptable, the restricted\nauthenticator SHALL NOT be used, and an alternative authenticator type SHALL be used. 37",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0350",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 110",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix C. List of Symbols, Abbreviations, and Acronyms\nAAL\nAuthentication Assurance Level\nASCII\nAmerican Standard Code for Information Interchange\nCAC\nCommon Access Card\nCSP\nCredential Service Provider\nCSRF\nCross-Site Request Forgery\nDNS\nDomain Name System\nFEDRAMP\nFederal Risk and Authorization Management Program\nFIPS\nFederal Information Processing Standards\nFMR\nFalse Match Rate\nFNMR\nFalse Non-Match Rate\nIAL\nIdentity Assurance Level\nIdP\nIdentity Provider\nKBA\nKnowledge-Based Authentication\n99",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0132",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A134:E134",
+   "text": "Control Identifier: AC-20 | Control (or Control Enhancement) Name: Use of External Systems | Control Text: a. [Selection (one or more): Establish [Assignment: organization-defined terms and conditions]; Identify [Assignment: organization-defined controls asserted to be implemented on external systems]], consistent with the trust relationships established with other organizations owning, operating, and/or maintaining external systems, allowing authorized individuals to:\n1. Access the system from external systems; and\n2. Process, store, or transmit organization-controlled information using external systems; or\nb. Prohibit the use of [Assignment: organizationally-defined types of external systems]. | Discussion: External systems are systems that are used by but not part of organizational systems, and for which the organization has no direct control over the implementation of required controls or the assessment of control effectiveness. External systems include personally owned systems, components, or devices; privately owned computing and communications devices in commercial or public facilities; systems owned or controlled by nonfederal organizations; systems managed by contractors; and federal information systems that are not owned by, operated by, or under the direct supervision or authority of the organization. External systems also include systems owned or operated by other components within the same organization and systems within the organization with different authorization boundaries. Organizations have the option to prohibit the use of any type of external system or prohibit the use of specified types of external systems, (e.g., prohibit the use of any external system that is not organizationally owned or prohibit the use of personally-owned systems).\nFor some external systems (i.e., systems operated by other organizations), the trust relationships that have been established between those organizations and the originating organization may be such that no explicit terms and conditions are required. Systems within these organizations may not be considered external. These situations occur when, for example, there are pre-existing information exchange agreements (either implicit or explicit) established between organizations or components or when such agreements are specified by applicable laws, executive orders, directives, regulations, policies, or standards. Authorized individuals include organizational personnel, contractors, or other individuals with authorized access to organizational systems and over which organizations have the authority to impose specific rules of behavior regarding system access. Restrictions that organizations impose on authorized individuals need not be uniform, as the restrictions may vary depending on trust relationships between organizations. Therefore, organizations may choose to impose different security restrictions on contractors than on state, local, or tribal governments.\nExternal systems used to access public interfaces to organizational systems are outside the scope of AC-20. Organizations establish specific terms and conditions for the use of external systems in accordance with organizational security policies and procedures. At a minimum, terms and conditions address the specific types of applications that can be accessed on organizational systems from external systems and the highest security category of information that can be processed, stored, or transmitted on external systems. If the terms and conditions with the owners of the external systems cannot be established, organizations may impose restrictions on organizational personnel using those external systems. | Related Controls: AC-2, AC-3, AC-17, AC-19, CA-3, PL-2, PL-4, SA-9, SC-7.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0258",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "ology and require federal agencies to make electronic and\ninformation technology accessible to people with disabilities. While these guidelines\ndo not directly assert requirements from Section 508, identity service providers are\nexpected to comply with Section 508 provisions. Beyond compliance with Section 508,\nfederal agencies and their service providers are generally expected to design services\nand systems with the experiences of people with disabilities in mind to ensure that\naccessibility is prioritized throughout identity system life cycles. 8.1.1. Common Usability Considerations for Authenticators\nWhen selecting and implementing an authentication system, consider usability across\nthe entire lifetime of the selected authenticators (e.g., their typical use and intermittent\nevents) while being mindful of users, their goals, and their contexts of use. A single authenticator type does not usually suffice for the entire user population.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1174",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1176:E1176",
+   "text": "Control Identifier: SR-5 | Control (or Control Enhancement) Name: Acquisition Strategies, Tools, and Methods | Control Text: Employ the following acquisition strategies, contract tools, and procurement methods to protect against, identify, and mitigate supply chain risks: [Assignment: organization-defined acquisition strategies, contract tools, and procurement methods]. | Discussion: The use of the acquisition process provides an important vehicle to protect the supply chain. There are many useful tools and techniques available, including obscuring the end use of a system or system component, using blind or filtered buys, requiring tamper-evident packaging, or using trusted or controlled distribution. The results from a supply chain risk assessment can guide and inform the strategies, tools, and methods that are most applicable to the situation. Tools and techniques may provide protections against unauthorized production, theft, tampering, insertion of counterfeits, insertion of malicious software or backdoors, and poor development practices throughout the system development life cycle. Organizations also consider providing incentives for suppliers who implement controls, promote transparency into their processes and security and privacy practices, provide contract language that addresses the prohibition of tainted or counterfeit components, and restrict purchases from untrustworthy suppliers. Organizations consider providing training, education, and awareness programs for personnel regarding supply chain risk, available mitigation strategies, and when the programs should be employed. Methods for reviewing and protecting development plans, documentation, and evidence are commensurate with the security and privacy requirements of the organization. Contracts may specify documentation protection requirements. | Related Controls: AT-3, SA-2, SA-3, SA-4, SA-5, SA-8, SA-9, SA-10, SA-15, SR-6, SR-9, SR-10, SR-11.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0440",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A442:E442",
+   "text": "Control Identifier: IA-8(2) | Control (or Control Enhancement) Name: Identification and Authentication (non-organizational Users) | Acceptance of External Authenticators | Control Text: (a) Accept only external authenticators that are NIST-compliant; and\n(b) Document and maintain a list of accepted external authenticators. | Discussion: Acceptance of only NIST-compliant external authenticators applies to organizational systems that are accessible to the public (e.g., public-facing websites). External authenticators are issued by nonfederal government entities and are compliant with SP 800-63B. Approved external authenticators meet or exceed the minimum Federal Government-wide technical, security, privacy, and organizational maturity requirements. Meeting or exceeding Federal requirements allows Federal Government relying parties to trust external authenticators in connection with an authentication transaction at a specified authenticator assurance level. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0400",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A402:E402",
+   "text": "Control Identifier: IA-2(12) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Acceptance of PIV Credentials | Control Text: Accept and electronically verify Personal Identity Verification-compliant credentials. | Discussion: Acceptance of Personal Identity Verification (PIV)-compliant credentials applies to organizations implementing logical access control and physical access control systems. PIV-compliant credentials are those credentials issued by federal agencies that conform to FIPS Publication 201 and supporting guidance documents. The adequacy and reliability of PIV card issuers are authorized using SP 800-79-2. Acceptance of PIV-compliant credentials includes derived PIV credentials, the use of which is addressed in SP 800-166. The DOD Common Access Card (CAC) is an example of a PIV credential. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0015",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 20",
+   "text": "Coding Techniques for Implementing this Policy\n[Add references to your site-specific guidelines for the different coding languages such as Perl, JAVA, C and/or Cpro.]",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0000",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Purpose, para 1",
+   "text": "This policy states the requirements for securely storing and retrieving database usernames and passwords (i.e., database credentials) for use by a program that will access a database running on one of <Company Name>'s networks. Software applications running on <Company Name>'s networks may require access to one of the many internal database servers. In order to access these databases, a program must authenticate to the database by presenting acceptable credentials.  If the credentials are improperly stored, the credentials may be compromised leading to a compromise of the database.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0785",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A787:E787",
+   "text": "Control Identifier: SA-8(21) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Self-analysis | Control Text: Implement the security design principle of self-analysis in [Assignment: organization-defined systems or system components]. | Discussion: The principle of self-analysis states that a system component is able to assess its internal state and functionality to a limited extent at various stages of execution, and that this self-analysis capability is commensurate with the level of trustworthiness invested in the system. At the system level, self-analysis can be achieved through hierarchical assessments of trustworthiness established in a bottom-up fashion. In this approach, the lower-level components check for data integrity and correct functionality (to a limited extent) of higher-level components. For example, trusted boot sequences involve a trusted lower-level component that attests to the trustworthiness of the next higher-level components so that a transitive chain of trust can be established. At the root, a component attests to itself, which usually involves an axiomatic or environmentally enforced assumption about its integrity. Results of the self-analyses can be used to guard against externally induced errors, internal malfunction, or transient errors. By following this principle, some simple malfunctions or errors can be detected without allowing the effects of the error or malfunction to propagate outside of the component. Further, the self-test can be used to attest to the configuration of the component, detecting any potential conflicts in configuration with respect to the expected configuration. | Related Controls: CA-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0439",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A441:E441",
+   "text": "Control Identifier: IA-8(1) | Control (or Control Enhancement) Name: Identification and Authentication (non-organizational Users) | Acceptance of PIV Credentials from Other Agencies | Control Text: Accept and electronically verify Personal Identity Verification-compliant credentials from other federal agencies. | Discussion: Acceptance of Personal Identity Verification (PIV) credentials from other federal agencies applies to both logical and physical access control systems. PIV credentials are those credentials issued by federal agencies that conform to FIPS Publication 201 and supporting guidelines. The adequacy and reliability of PIV card issuers are addressed and authorized using SP 800-79-2. | Related Controls: PE-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0655",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A657:E657",
+   "text": "Control Identifier: PM-18 | Control (or Control Enhancement) Name: Privacy Program Plan | Control Text: a. Develop and disseminate an organization-wide privacy program plan that provides an overview of the agency’s privacy program, and:\n1. Includes a description of the structure of the privacy program and the resources dedicated to the privacy program;\n2. Provides an overview of the requirements for the privacy program and a description of the privacy program management controls and common controls in place or planned for meeting those requirements;\n3. Includes the role of the senior agency official for privacy and the identification and assignment of roles of other privacy officials and staff and their responsibilities;\n4. Describes management commitment, compliance, and the strategic goals and objectives of the privacy program;\n5. Reflects coordination among organizational entities responsible for the different aspects of privacy; and\n6. Is approved by a senior official with responsibility and accountability for the privacy risk being incurred to organizational operations (including mission, functions, image, and reputation), organizational assets, individuals, other organizations, and the Nation; and \nb. Update the plan [Assignment: organization-defined frequency] and to address changes in federal privacy laws and policy and organizational changes and problems identified during plan implementation or privacy control assessments. | Discussion: A privacy program plan is a formal document that provides an overview of an organization’s privacy program, including a description of the structure of the privacy program, the resources dedicated to the privacy program, the role of the senior agency official for privacy and other privacy officials and staff, the strategic goals and objectives of the privacy program, and the program management controls and common controls in place or planned for meeting applicable privacy requirements and managing privacy risks. Privacy program plans can be represented in single documents or compilations of documents.\nThe senior agency official for privacy is responsible for designating which privacy controls the organization will treat as program management, common, system-specific, and hybrid controls. Privacy program plans provide sufficient information about the privacy program management and common controls (including the specification of parameters and assignment and selection operations explicitly or by reference) to enable control implementations that are unambiguously compliant with the intent of the plans and a determination of the risk incurred if the plans are implemented as intended.\nProgram management controls are generally implemented at the organization level and are essential for managing the organization’s privacy program. Program management controls are distinct from common, system-specific, and hybrid controls because program management controls are independent of any particular information system. Together, the privacy plans for individual systems and the organization-wide privacy program plan provide complete coverage for the privacy controls employed within the organization.\nCommon controls are documented in an appendix to the organization’s privacy program plan unless the controls are included in a separate privacy plan for a system. The organization-wide privacy program plan indicates which separate privacy plans contain descriptions of privacy controls. | Related Controls: PM-8, PM-9, PM-19.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0635",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A637:E637",
+   "text": "Control Identifier: PM-1 | Control (or Control Enhancement) Name: Information Security Program Plan | Control Text: a. Develop and disseminate an organization-wide information security program plan that:\n1. Provides an overview of the requirements for the security program and a description of the security program management controls and common controls in place or planned for meeting those requirements;\n2. Includes the identification and assignment of roles, responsibilities, management commitment, coordination among organizational entities, and compliance;\n3. Reflects the coordination among organizational entities responsible for information security; and\n4. Is approved by a senior official with responsibility and accountability for the risk being incurred to organizational operations (including mission, functions, image, and reputation), organizational assets, individuals, other organizations, and the Nation;\nb. Review and update the organization-wide information security program plan [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\nc. Protect the information security program plan from unauthorized disclosure and modification. | Discussion: An information security program plan is a formal document that provides an overview of the security requirements for an organization-wide information security program and describes the program management controls and common controls in place or planned for meeting those requirements. An information security program plan can be represented in a single document or compilations of documents. Privacy program plans and supply chain risk management plans are addressed separately in PM-18 and SR-2, respectively.\nAn information security program plan documents implementation details about program management and common controls. The plan provides sufficient information about the controls (including specification of parameters for assignment and selection operations, explicitly or by reference) to enable implementations that are unambiguously compliant with the intent of the plan and a determination of the risk to be incurred if the plan is implemented as intended. Updates to information security program plans include organizational changes and problems identified during plan implementation or control assessments.\nProgram management controls may be implemented at the organization level or the mission or business process level, and are essential for managing the organization’s information security program. Program management controls are distinct from common, system-specific, and hybrid controls because program management controls are independent of any particular system. Together, the individual system security plans and the organization-wide information security program plan provide complete coverage for the security controls employed within the organization.\nCommon controls available for inheritance by organizational systems are documented in an appendix to the organization’s information security program plan unless the controls are included in a separate security plan for a system. The organization-wide information security program plan indicates which separate security plans contain descriptions of common controls.\nEvents that may precipitate an update to the information security program plan include, but are not limited to, organization-wide assessment or audit findings, security incidents or breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: PL-2, PM-18, PM-30, RA-9, SI-12, SR-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0562",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A564:E564",
+   "text": "Control Identifier: PE-2(2) | Control (or Control Enhancement) Name: Physical Access Authorizations | Two Forms of Identification | Control Text: Require two forms of identification from the following forms of identification for visitor access to the facility where the system resides: [Assignment: organization-defined list of acceptable forms of identification]. | Discussion: Acceptable forms of identification include passports, REAL ID-compliant drivers’ licenses, and Personal Identity Verification (PIV) cards. For gaining access to facilities using automated mechanisms, organizations may use PIV cards, key cards, PINs, and biometrics. | Related Controls: IA-2, IA-4, IA-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0043",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A45:E45",
+   "text": "Control Identifier: AC-4(12) | Control (or Control Enhancement) Name: Information Flow Enforcement | Data Type Identifiers | Control Text: When transferring information between different security domains, use [Assignment: organization-defined data type identifiers] to validate data essential for information flow decisions. | Discussion: Data type identifiers include filenames, file types, file signatures or tokens, and multiple internal file signatures or tokens. Systems only allow transfer of data that is compliant with data type format specifications. Identification and validation of data types is based on defined specifications associated with each allowed data format. The filename and number alone are not used for data type identification. Content is validated syntactically and semantically against its specification to ensure that it is the proper data type. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0937",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A939:E939",
+   "text": "Control Identifier: SC-10 | Control (or Control Enhancement) Name: Network Disconnect | Control Text: Terminate the network connection associated with a communications session at the end of the session or after [Assignment: organization-defined time period] of inactivity. | Discussion: Network disconnect applies to internal and external networks. Terminating network connections associated with specific communications sessions includes de-allocating TCP/IP address or port pairs at the operating system level and de-allocating the networking assignments at the application level if multiple application sessions are using a single operating system-level network connection. Periods of inactivity may be established by organizations and include time periods by type of network access or for specific network accesses. | Related Controls: AC-17, SC-23.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0475",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A477:E477",
+   "text": "Control Identifier: IR-4(9) | Control (or Control Enhancement) Name: Incident Handling | Dynamic Response Capability | Control Text: Employ [Assignment: organization-defined dynamic response capabilities] to respond to incidents. | Discussion: The dynamic response capability addresses the timely deployment of new or replacement organizational capabilities in response to incidents. This includes capabilities implemented at the mission and business process level and at the system level. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0345",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 107",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nmay sync their authentication keys. In this scenario, the verifier SHOULD leverage\nadditional risk indicators or trust signals that may be available from the transaction,\ndevice, or sync fabric to increase confidence in the authentication event. Syncable authenticators are not unique in this respect. Any subscriber-provided\nauthenticator is subject to the same risks as syncable authenticators, including OTP\nauthenticators and nearly all out-of-band authenticators. It is important for CSPs and\nIdPs to assess each type of authenticator that they offer at each assurance level and\ndetermine which are acceptable based on their users and transaction types. B.6. Security Considerations\nSyncable authenticators present distinct threats and challenges that agencies should\nevaluate before implementation or deployment, as shown in Table 5. Table 5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0294",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A296:E296",
+   "text": "Control Identifier: CM-6 | Control (or Control Enhancement) Name: Configuration Settings | Control Text: a. Establish and document configuration settings for components employed within the system that reflect the most restrictive mode consistent with operational requirements using [Assignment: organization-defined common secure configurations];\nb. Implement the configuration settings;\nc. Identify, document, and approve any deviations from established configuration settings for [Assignment: organization-defined system components] based on [Assignment: organization-defined operational requirements]; and\nd. Monitor and control changes to the configuration settings in accordance with organizational policies and procedures. | Discussion: Configuration settings are the parameters that can be changed in the hardware, software, or firmware components of the system that affect the security and privacy posture or functionality of the system. Information technology products for which configuration settings can be defined include mainframe computers, servers, workstations, operating systems, mobile devices, input/output devices, protocols, and applications. Parameters that impact the security posture of systems include registry settings; account, file, or directory permission settings; and settings for functions, protocols, ports, services, and remote connections. Privacy parameters are parameters impacting the privacy posture of systems, including the parameters required to satisfy other privacy controls. Privacy parameters include settings for access controls, data processing preferences, and processing and retention permissions. Organizations establish organization-wide configuration settings and subsequently derive specific configuration settings for systems. The established settings become part of the configuration baseline for the system.\nCommon secure configurations (also known as security configuration checklists, lockdown and hardening guides, and security reference guides) provide recognized, standardized, and established benchmarks that stipulate secure configuration settings for information technology products and platforms as well as instructions for configuring those products or platforms to meet operational requirements. Common secure configurations can be developed by a variety of organizations, including information technology product developers, manufacturers, vendors, federal agencies, consortia, academia, industry, and other organizations in the public and private sectors.\nImplementation of a common secure configuration may be mandated at the organization level, mission and business process level, system level, or at a higher level, including by a regulatory agency. Common secure configurations include the United States Government Configuration Baseline USGCB and security technical implementation guides (STIGs), which affect the implementation of CM-6 and other controls such as AC-19 and CM-7. The Security Content Automation Protocol (SCAP) and the defined standards within the protocol provide an effective method to uniquely identify, track, and control configuration settings. | Related Controls: AC-3, AC-19, AU-2, AU-6, CA-9, CM-2, CM-3, CM-5, CM-7, CM-11, CP-7, CP-9, CP-10, IA-3, IA-5, PL-8, PL-9, RA-5, SA-4, SA-5, SA-8, SA-9, SC-18, SC-28, SC-43, SI-2, SI-4, SI-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0673",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A675:E675",
+   "text": "Control Identifier: PS-2 | Control (or Control Enhancement) Name: Position Risk Designation | Control Text: a. Assign a risk designation to all organizational positions;\nb. Establish screening criteria for individuals filling those positions; and\nc. Review and update position risk designations [Assignment: organization-defined frequency]. | Discussion: Position risk designations reflect Office of Personnel Management (OPM) policy and guidance. Proper position designation is the foundation of an effective and consistent suitability and personnel security program. The Position Designation System (PDS) assesses the duties and responsibilities of a position to determine the degree of potential damage to the efficiency or integrity of the service due to misconduct of an incumbent of a position and establishes the risk level of that position. The PDS assessment also determines if the duties and responsibilities of the position present the potential for position incumbents to bring about a material adverse effect on national security and the degree of that potential effect, which establishes the sensitivity level of a position. The results of the assessment determine what level of investigation is conducted for a position. Risk designations can guide and inform the types of authorizations that individuals receive when accessing organizational information and information systems. Position screening criteria include explicit information security role appointment requirements. Parts 1400 and 731 of Title 5, Code of Federal Regulations, establish the requirements for organizations to evaluate relevant covered positions for a position sensitivity and position risk designation commensurate with the duties and responsibilities of those positions. | Related Controls: AC-5, AT-3, PE-2, PE-3, PL-2, PS-3, PS-6, SA-5, SA-21, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

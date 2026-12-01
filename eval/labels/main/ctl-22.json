@@ -1,0 +1,467 @@
+{
+ "id": "ctl-22",
+ "key_terms": [
+  "Control Identifier: AC-6(2)",
+  "nonsecurity functions"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0004",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A6:E6",
+   "text": "Control Identifier: AC-2(3) | Control (or Control Enhancement) Name: Account Management | Disable Accounts | Control Text: Disable accounts within [Assignment: organization-defined time period] when the accounts: \n(a) Have expired;\n(b) Are no longer associated with a user or individual;\n(c) Are in violation of organizational policy; or\n(d) Have been inactive for [Assignment: organization-defined time period]. | Discussion: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system. | Related Controls: None.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0012",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A14:E14",
+   "text": "Control Identifier: AC-2(11) | Control (or Control Enhancement) Name: Account Management | Usage Conditions | Control Text: Enforce [Assignment: organization-defined circumstances and/or usage conditions] for  [Assignment: organization-defined system accounts]. | Discussion: Specifying and enforcing usage conditions helps to enforce the principle of least privilege, increase user accountability, and enable effective account monitoring. Account monitoring includes alerts generated if the account is used in violation of organizational parameters. Organizations can describe specific conditions or circumstances under which system accounts can be used, such as by restricting usage to certain days of the week, time of day, or specific durations of time. | Related Controls: None.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0001",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A3:E3",
+   "text": "Control Identifier: AC-2 | Control (or Control Enhancement) Name: Account Management | Control Text: a. Define and document the types of accounts allowed and specifically prohibited for use within the system;\nb. Assign account managers;\nc. Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;\nd. Specify:\n1. Authorized users of the system;\n2. Group and role membership; and\n3. Access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account;\ne. Require approvals by [Assignment: organization-defined personnel or roles] for requests to create accounts;\nf. Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria];\ng. Monitor the use of accounts;\nh. Notify account managers and [Assignment: organization-defined personnel or roles] within:\n1. [Assignment: organization-defined time period] when accounts are no longer required;\n2. [Assignment: organization-defined time period] when users are terminated or transferred; and\n3. [Assignment: organization-defined time period] when system usage or need-to-know changes for an individual;\ni. Authorize access to the system based on:\n1. A valid access authorization;\n2. Intended system usage; and\n3. [Assignment: organization-defined attributes (as required)];\nj. Review accounts for compliance with account management requirements [Assignment: organization-defined frequency];\nk. Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group; and\nl. Align account management processes with personnel termination and transfer processes. | Discussion: Examples of system account types include individual, shared, group, system, guest, anonymous, emergency, developer, temporary, and service. Identification of authorized system users and the specification of access privileges reflect the requirements in other controls in the security plan. Users requiring administrative privileges on system accounts receive additional scrutiny by organizational personnel responsible for approving such accounts and privileged access, including system owner, mission or business owner, senior agency information security officer, or senior agency official for privacy. Types of accounts that organizations may wish to prohibit due to increased risk include shared, group, emergency, anonymous, temporary, and guest accounts.\nWhere access involves personally identifiable information, security programs collaborate with the senior agency official for privacy to establish the specific conditions for group and role membership; specify authorized users, group and role membership, and access authorizations for each account; and create, adjust, or remove system accounts in accordance with organizational policies. Policies can include such information as account expiration dates or other factors that trigger the disabling of accounts. Organizations may choose to define access privileges or other attributes by account, type of account, or a combination of the two. Examples of other attributes required for authorizing access include restrictions on time of day, day of week, and point of origin. In defining other system account attributes, organizations consider system-related requirements and mission/business requirements. Failure to consider these factors could affect system availability.\nTemporary and emergency accounts are intended for short-term use. Organizations establish temporary accounts as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation. Organizations establish emergency accounts in response to crisis situations and with the need for rapid account activation. Therefore, emergency account activation may bypass normal account authorization processes. Emergency and temporary accounts are not to be confused with infrequently used accounts, including local logon accounts used for special tasks or when network resources are unavailable (may also be known as accounts of last resort). Such accounts remain available and are not subject to automatic disabling or removal dates. Conditions for disabling or deactivating accounts include when shared/group, emergency, or temporary accounts are no longer required and when individuals are transferred or terminated. Changing shared/group authenticators when members leave the group is intended to ensure that former group members do not retain access to the shared or group account. Some types of system accounts may require specialized training. | Related Controls: AC-3, AC-5, AC-6, AC-17, AC-18, AC-20, AC-24, AU-2, AU-12, CM-5, IA-2, IA-4, IA-5, IA-8, MA-3, MA-5, PE-2, PL-4, PS-2, PS-4, PS-5, PS-7, PT-2, PT-3, SC-7, SC-12, SC-13, SC-37.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0002",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A4:E4",
+   "text": "Control Identifier: AC-2(1) | Control (or Control Enhancement) Name: Account Management | Automated System Account Management | Control Text: Support the management of system accounts using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated system account management includes using automated mechanisms to create, enable, modify, disable, and remove accounts; notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred; monitor system account usage; and report atypical system account usage. Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications. | Related Controls: None.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0007",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A9:E9",
+   "text": "Control Identifier: AC-2(6) | Control (or Control Enhancement) Name: Account Management | Dynamic Privilege Management | Control Text: Implement [Assignment: organization-defined dynamic privilege management capabilities]. | Discussion: In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control. While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges. Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications. | Related Controls: AC-16.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0013",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A15:E15",
+   "text": "Control Identifier: AC-2(12) | Control (or Control Enhancement) Name: Account Management | Account Monitoring for Atypical Usage | Control Text: (a) Monitor system accounts for [Assignment: organization-defined atypical usage]; and\n(b) Report atypical usage of system accounts to [Assignment: organization-defined personnel or roles]. | Discussion: Atypical usage includes accessing systems at certain times of the day or from locations that are not consistent with the normal usage patterns of individuals. Monitoring for atypical usage may reveal rogue behavior by individuals or an attack in progress. Account monitoring may inadvertently create privacy risks since data collected to identify atypical usage may reveal previously unknown information about the behavior of individuals. Organizations assess and document privacy risks from monitoring accounts for atypical usage in their privacy impact assessment and make determinations that are in alignment with their privacy program plan. | Related Controls: AU-6, AU-7, CA-7, IR-8, SI-4.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0014",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A16:E16",
+   "text": "Control Identifier: AC-2(13) | Control (or Control Enhancement) Name: Account Management | Disable Accounts for High-risk Individuals | Control Text: Disable accounts of individuals within [Assignment: organization-defined time period] of discovery of [Assignment: organization-defined significant risks]. | Discussion: Users who pose a significant security and/or privacy risk include individuals for whom reliable evidence indicates either the intention to use authorized access to systems to cause harm or through whom adversaries will cause harm. Such harm includes adverse impacts to organizational operations, organizational assets, individuals, other organizations, or the Nation. Close coordination among system administrators, legal staff, human resource managers, and authorizing officials is essential when disabling system accounts for high-risk individuals. | Related Controls: AU-6, SI-4.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0009",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A11:E11",
+   "text": "Control Identifier: AC-2(8) | Control (or Control Enhancement) Name: Account Management | Dynamic Account Management | Control Text: Create, activate, manage, and deactivate [Assignment: organization-defined system accounts] dynamically. | Discussion: Approaches for dynamically creating, activating, managing, and deactivating system accounts rely on automatically provisioning the accounts at runtime for entities that were previously unknown. Organizations plan for the dynamic management, creation, activation, and deactivation of system accounts by establishing trust relationships, business rules, and mechanisms with appropriate authorities to validate related authorizations and privileges. | Related Controls: AC-16.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0005",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A7:E7",
+   "text": "Control Identifier: AC-2(4) | Control (or Control Enhancement) Name: Account Management | Automated Audit Actions | Control Text: Automatically audit account creation, modification, enabling, disabling, and removal actions. | Discussion: Account management audit records are defined in accordance with AU-2 and reviewed, analyzed, and reported in accordance with AU-6. | Related Controls: AU-2, AU-6.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0003",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A5:E5",
+   "text": "Control Identifier: AC-2(2) | Control (or Control Enhancement) Name: Account Management | Automated Temporary and Emergency Account Management | Control Text: Automatically [Selection: remove; disable] temporary and emergency accounts after [Assignment: organization-defined time period for each type of account]. | Discussion: Management of temporary and emergency accounts includes the removal or disabling of such accounts automatically after a predefined time period rather than at the convenience of the system administrator. Automatic removal or disabling of accounts provides a more consistent implementation. | Related Controls: None.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0152",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A154:E154",
+   "text": "Control Identifier: AT-2(4) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Suspicious Communications and Anomalous System Behavior | Control Text: Provide literacy training on recognizing suspicious communications and anomalous behavior in organizational systems using [Assignment: organization-defined indicators of malicious code]. | Discussion: A well-trained workforce provides another organizational control that can be employed as part of a defense-in-depth strategy to protect against malicious code coming into organizations via email or the web applications. Personnel are trained to look for indications of potentially suspicious email (e.g., receiving an unexpected email, receiving an email containing strange or poor grammar, or receiving an email from an unfamiliar sender that appears to be from a known sponsor or contractor). Personnel are also trained on how to respond to suspicious email or web communications. For this process to work effectively, personnel are trained and made aware of what constitutes suspicious communications. Training personnel on how to recognize anomalous behaviors in systems can provide organizations with early warning for the presence of malicious code. Recognition of anomalous behavior by organizational personnel can supplement malicious code detection and protection tools and systems employed by organizations. | Related Controls: None.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0008",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A10:E10",
+   "text": "Control Identifier: AC-2(7) | Control (or Control Enhancement) Name: Account Management | Privileged User Accounts | Control Text: (a) Establish and administer privileged user accounts in accordance with [Selection: a role-based access scheme; an attribute-based access scheme];\n(b) Monitor privileged role or attribute assignments;\n(c) Monitor changes to roles or attributes; and\n(d) Revoke access when privileged role or attribute assignments are no longer appropriate. | Discussion: Privileged roles are organization-defined roles assigned to individuals that allow those individuals to perform certain security-relevant functions that ordinary users are not authorized to perform. Privileged roles include key management, account management, database administration, system and network administration, and web administration. A role-based access scheme organizes permitted system access and privileges into roles. In contrast, an attribute-based access scheme specifies allowed system access and privileges based on attributes. | Related Controls: None.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0205",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A207:E207",
+   "text": "Control Identifier: AU-9(6) | Control (or Control Enhancement) Name: Protection of Audit Information | Read-only Access | Control Text: Authorize read-only access to audit information to [Assignment: organization-defined subset of privileged users or roles]. | Discussion: Restricting privileged user or role authorizations to read-only helps to limit the potential damage to organizations that could be initiated by such users or roles, such as deleting audit records to cover up malicious activity. | Related Controls: None.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0435",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A437:E437",
+   "text": "Control Identifier: IA-5(18) | Control (or Control Enhancement) Name: Authenticator Management | Password Managers | Control Text: (a) Employ [Assignment: organization-defined password managers] to generate and manage passwords; and\n(b) Protect the passwords using [Assignment: organization-defined controls]. | Discussion: For systems where static passwords are employed, it is often a challenge to ensure that the passwords are suitably complex and that the same passwords are not employed on multiple systems. A password manager is a solution to this problem as it automatically generates and stores strong and different passwords for various accounts. A potential risk of using password managers is that adversaries can target the collection of passwords generated by the password manager. Therefore, the collection of passwords requires protection including encrypting the passwords (see IA-5(1)(d)) and storing the collection offline in a token. | Related Controls: None.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0010",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A12:E12",
+   "text": "Control Identifier: AC-2(9) | Control (or Control Enhancement) Name: Account Management | Restrictions on Use of Shared and Group Accounts | Control Text: Only permit the use of shared and group accounts that meet [Assignment: organization-defined conditions for establishing shared and group accounts]. | Discussion: Before permitting the use of shared or group accounts, organizations consider the increased risk due to the lack of accountability with such accounts. | Related Controls: None.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0085",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A87:E87",
+   "text": "Control Identifier: AC-9(3) | Control (or Control Enhancement) Name: Previous Logon Notification | Notification of Account Changes | Control Text: Notify the user, upon successful logon, of changes to [Assignment: organization-defined security-related characteristics or parameters of the user’s account] during [Assignment: organization-defined time period]. | Discussion: Information about changes to security-related account characteristics within a specified time period allows users to recognize if changes were made without their knowledge. | Related Controls: None.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0425",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A427:E427",
+   "text": "Control Identifier: IA-5(8) | Control (or Control Enhancement) Name: Authenticator Management | Multiple System Accounts | Control Text: Implement [Assignment: organization-defined security controls] to manage the risk of compromise due to individuals having accounts on multiple systems. | Discussion: When individuals have accounts on multiple systems and use the same authenticators such as passwords, there is the risk that a compromise of one account may lead to the compromise of other accounts. Alternative approaches include having different authenticators (passwords) on all systems, employing a single sign-on or federation mechanism, or using some form of one-time passwords on all systems. Organizations can also use rules of behavior (see PL-4) and access agreements (see PS-6) to mitigate the risk of multiple system accounts. | Related Controls: PS-6.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0070",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A72:E72",
+   "text": "Control Identifier: AC-6(5) | Control (or Control Enhancement) Name: Least Privilege | Privileged Accounts | Control Text: Restrict privileged accounts on the system to [Assignment: organization-defined personnel or roles]. | Discussion: Privileged accounts, including super user accounts, are typically described as system administrator for various types of commercial off-the-shelf operating systems. Restricting privileged accounts to specific personnel or roles prevents day-to-day users from accessing privileged information or privileged functions. Organizations may differentiate in the application of restricting privileged accounts between allowed privileges for local accounts and for domain accounts provided that they retain the ability to control system configurations for key parameters and as otherwise necessary to sufficiently mitigate risk. | Related Controls: IA-2, MA-3, MA-4.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0148",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A150:E150",
+   "text": "Control Identifier: AT-2 | Control (or Control Enhancement) Name: Literacy Training and Awareness | Control Text: a. Provide security and privacy literacy training to system users (including managers, senior executives, and contractors):\n1. As part of initial training for new users and [Assignment: organization-defined frequency] thereafter; and\n2. When required by system changes or following [Assignment: organization-defined events];\nb. Employ the following techniques to increase the security and privacy awareness of system users [Assignment: organization-defined awareness techniques];\nc. Update literacy training and awareness content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\nd. Incorporate lessons learned from internal or external security incidents or breaches into literacy training and awareness techniques. | Discussion: Organizations provide basic and advanced levels of literacy training to system users, including measures to test the knowledge level of users. Organizations determine the content of literacy training and awareness based on specific organizational requirements, the systems to which personnel have authorized access, and work environments (e.g., telework). The content includes an understanding of the need for security and privacy as well as actions by users to maintain security and personal privacy and to respond to suspected incidents. The content addresses the need for operations security and the handling of personally identifiable information.\nAwareness techniques include displaying posters, offering supplies inscribed with security and privacy reminders, displaying logon screen messages, generating email advisories or notices from organizational officials, and conducting awareness events. Literacy training after the initial training described in AT-2a.1 is conducted at a minimum frequency consistent with applicable laws, directives, regulations, and policies. Subsequent literacy training may be satisfied by one or more short ad hoc sessions and include topical information on recent attack schemes, changes to organizational security and privacy policies, revised security and privacy expectations, or a subset of topics from the initial training. Updating literacy training and awareness content on a regular basis helps to ensure that the content remains relevant. Events that may precipitate an update to literacy training and awareness content include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: AC-3, AC-17, AC-22, AT-3, AT-4, CP-3, IA-4, IR-2, IR-7, IR-9, PL-4, PM-13, PM-21, PS-7, PT-2, SA-8, SA-16.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0133",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A135:E135",
+   "text": "Control Identifier: AC-20(1) | Control (or Control Enhancement) Name: Use of External Systems | Limits on Authorized Use | Control Text: Permit authorized individuals to use an external system to access the system or to process, store, or transmit organization-controlled information only after:\n(a) Verification of the implementation of controls on the external system as specified in the organization’s security and privacy policies and security and privacy plans; or\n(b) Retention of approved system connection or processing agreements with the organizational entity hosting the external system. | Discussion: Limiting authorized use recognizes circumstances where individuals using external systems may need to access organizational systems. Organizations need assurance that the external systems contain the necessary controls so as not to compromise, damage, or otherwise harm organizational systems. Verification that the required controls have been implemented can be achieved by external, independent assessments, attestations, or other means, depending on the confidence level required by organizations. | Related Controls: CA-2.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0205",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nEvents that require notification SHALL cause a notification to be sent to the notification\naddresses stored in the subscriber account. Notification addresses may be any means by\nwhich the subscriber can be reliably contacted, such as:\n• Postal address\n• Email address\n• Address (e.g., telephone number) to which a text message or voice message may\nbe sent\n• Reference to the subscriber in a push notification service\nCSPs SHALL support at least two notification addresses per subscriber account. For\nsubscriber accounts that have undergone identity proofing, at least one address SHALL\nhave been validated during the identity proofing process. The CSP SHOULD allow\nsubscribers with authentication at AAL2 or higher (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0206",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "her (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses. The\nCSP SHOULD encourage the subscriber to maintain multiple notification addresses to\nimprove the likelihood of contacting them if a contact address changes. Notifications SHALL be sent to all notification addresses except postal addresses. However, notifications SHALL be sent to postal addresses if no other form of notification\naddress is stored in the subscriber account or if the notification is for account recovery at\nAAL3. Account recovery notifications SHALL also be sent to a postal address if the only\nother notification address in the subscriber account is the address to which an issued\nrecovery code was sent. The notification SHALL provide clear instructions, including contact information, in case\nthe recipient repudiates the event associated with the notification. 52",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0259",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "r goals, and their contexts of use. A single authenticator type does not usually suffice for the entire user population. Therefore, whenever possible and based on AAL requirements, CSPs should support\nalternative authenticator types and allow users to choose the type that best meets\ntheir needs. Task immediacy, perceived cost-benefit trade-offs, and unfamiliarity with\ncertain authenticators often impact choices. Users tend to choose options that incur the\nleast burden or cost at that moment. For example, if a task requires immediate access\nto an information system, a user may prefer to create a new subscriber account and\npassword rather than select an authenticator that requires more steps. Alternatively,\nusers may choose a federated identity option that is approved at the appropriate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0189",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.2. Account Recovery\nAccount recovery is when a subscriber recovers from losing control of the authenticators\nthat are needed to authenticate at a desired AAL. This may be accomplished by\nrepeating portions of the identity proofing process, using a prearranged recovery\ncontact, or presenting one or more recovery codes, perhaps in conjunction with using an\nauthenticator that is still available to the subscriber bound to their subscriber account. Once this is completed, the subscriber can bind one or more new authenticators to their\nsubscriber account. An account recovery event always causes one or more notifications\nto be sent to the subscriber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0408",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A410:E410",
+   "text": "Control Identifier: IA-4(1) | Control (or Control Enhancement) Name: Identifier Management | Prohibit Account Identifiers as Public Identifiers | Control Text: Prohibit the use of system account identifiers that are the same as public identifiers for individual accounts. | Discussion: Prohibiting account identifiers as public identifiers applies to any publicly disclosed account identifier used for communication such as, electronic mail and instant messaging. Prohibiting the use of systems account identifiers that are the same as some public identifier, such as the individual identifier section of an electronic mail address, makes it more difficult for adversaries to guess user identifiers. Prohibiting account identifiers as public identifiers without the implementation of other supporting controls only complicates guessing of identifiers. Additional protections are required for authenticators and credentials to protect the account. | Related Controls: AT-2, PT-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0268",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n8.1.2.1. Passwords\nTypical Usage\nUsers often manually input the password (sometimes referred to as a passphrase or\nPIN). Alternatively, they may use a password manager to select a secure password\nand maintain distinct passwords for each authenticated service. The use of distinct\npasswords is important to avoid “password stuffing” attacks in which an attacker uses\na compromised password from one site to access the user’s account on other sites. Agencies should carefully evaluate password managers before making recommendations\nor mandates to confirm that they meet expectations for secure implementation. Usability considerations for typical usage without a password manager include:\n• Memorability of the password\n– The likelihood of a recall failure increases if there are more items for users to\nremember.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0609",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A611:E611",
+   "text": "Control Identifier: PE-17 | Control (or Control Enhancement) Name: Alternate Work Site | Control Text: a. Determine and document the [Assignment: organization-defined alternate work sites] allowed for use by employees;\nb. Employ the following controls at alternate work sites: [Assignment: organization-defined controls];\nc. Assess the effectiveness of controls at alternate work sites; and\nd. Provide a means for employees to communicate with information security and privacy personnel in case of incidents. | Discussion: Alternate work sites include government facilities or the private residences of employees. While distinct from alternative processing sites, alternate work sites can provide readily available alternate locations during contingency operations. Organizations can define different sets of controls for specific alternate work sites or types of sites depending on the work-related activities conducted at the sites. Implementing and assessing the effectiveness of organization-defined controls and providing a means to communicate incidents at alternate work sites supports the contingency planning activities of organizations. | Related Controls: AC-17, AC-18, CP-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0107",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and retrieve the key with their new device. The authenticator output is obtained using an approved cryptography block cipher or\nhash function to securely combine the key and nonce. In coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0101",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and then retrieve the key with their new device.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0087",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A89:E89",
+   "text": "Control Identifier: AC-10 | Control (or Control Enhancement) Name: Concurrent Session Control | Control Text: Limit the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: organization-defined number]. | Discussion: Organizations may define the maximum number of concurrent sessions for system accounts globally, by account type, by account, or any combination thereof. For example, organizations may limit the number of concurrent sessions for system administrators or other individuals working in particularly sensitive domains or mission-critical applications. Concurrent session control addresses concurrent sessions for system accounts. It does not, however, address concurrent sessions by single users via multiple system accounts. | Related Controls: SC-23.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1006",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1008:E1008",
+   "text": "Control Identifier: SC-34 | Control (or Control Enhancement) Name: Non-modifiable Executable Programs | Control Text: For [Assignment: organization-defined system components], load and execute:\na. The operating environment from hardware-enforced, read-only media; and\nb. The following applications from hardware-enforced, read-only media: [Assignment: organization-defined applications]. | Discussion: The operating environment for a system contains the code that hosts applications, including operating systems, executives, or virtual machine monitors (i.e., hypervisors). It can also include certain applications that run directly on hardware platforms. Hardware-enforced, read-only media include Compact Disc-Recordable (CD-R) and Digital Versatile Disc-Recordable (DVD-R) disk drives as well as one-time, programmable, read-only memory. The use of non-modifiable storage ensures the integrity of software from the point of creation of the read-only image. The use of reprogrammable, read-only memory can be accepted as read-only media provided that integrity can be adequately protected from the point of initial writing to the insertion of the memory into the system, and there are reliable hardware protections against reprogramming the memory while installed in organizational systems. | Related Controls: AC-3, SI-7, SI-14.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0253",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A255:E255",
+   "text": "Control Identifier: CA-7(1) | Control (or Control Enhancement) Name: Continuous Monitoring | Independent Assessment | Control Text: Employ independent assessors or assessment teams to monitor the controls in the system on an ongoing basis. | Discussion: Organizations maximize the value of control assessments by requiring that assessments be conducted by assessors with appropriate levels of independence. The level of required independence is based on organizational continuous monitoring strategies. Assessor independence provides a degree of impartiality to the monitoring process. To achieve such impartiality, assessors do not create a mutual or conflicting interest with the organizations where the assessments are being conducted, assess their own work, act as management or employees of the organizations they are serving, or place themselves in advocacy positions for the organizations acquiring their services. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0360",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 115",
+   "text": "d long-term\nauthentication secrets, which allow an attacker to impersonate the subscriber until\nthey are manually reset. The authenticator secret is the canonical example of a long-\nterm authentication secret, while the authenticator output — if it is different from the\nauthenticator secret — is usually a short-term authentication secret. authenticator\nSomething that the subscriber possesses and controls (e.g., a cryptographic module or\npassword) and that is used to authenticate a claimant’s identity. See authenticator type\nand multi-factor authenticator. authenticator binding\nThe establishment of an association between a specific authenticator and a subscriber\naccount that allows the authenticator to authenticate the subscriber associated with the\naccount, possibly in conjunction with other authenticators. authenticator output\nThe output value generated by an authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1122",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1124:E1124",
+   "text": "Control Identifier: SI-10(4) | Control (or Control Enhancement) Name: Information Input Validation | Timing Interactions | Control Text: Account for timing interactions among system components in determining appropriate responses for invalid inputs. | Discussion: In addressing invalid system inputs received across protocol interfaces, timing interactions become relevant, where one protocol needs to consider the impact of the error response on other protocols in the protocol stack. For example, 802.11 standard wireless network protocols do not interact well with Transmission Control Protocols (TCP) when packets are dropped (which could be due to invalid packet input). TCP assumes packet losses are due to congestion, while packets lost over 802.11 links are typically dropped due to noise or collisions on the link. If TCP makes a congestion response, it takes the wrong action in response to a collision event. Adversaries may be able to use what appear to be acceptable individual behaviors of the protocols in concert to achieve adverse effects through suitable construction of invalid input. The invalid inputs are those related to the information inputs defined by the organization in the base control (SI-10). | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0067",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A69:E69",
+   "text": "Control Identifier: AC-6(2) | Control (or Control Enhancement) Name: Least Privilege | Non-privileged Access for Nonsecurity Functions | Control Text: Require that users of system accounts (or roles) with access to [Assignment: organization-defined security functions or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions. | Discussion: Requiring the use of non-privileged accounts when accessing nonsecurity functions limits exposure when operating from within privileged accounts or roles. The inclusion of roles addresses situations where organizations implement access control policies, such as role-based access control, and where a change of role provides the same degree of assurance in the change of access authorizations for the user and the processes acting on behalf of the user as would be provided by a change between a privileged and non-privileged account. | Related Controls: AC-17, AC-18, AC-19, PL-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: AC-6(2)"
+   },
+   "relevant": true,
+   "piece": "AC-6(2)",
+   "quote": "or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions. | Discussion: Requiring the use of"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0886",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A888:E888",
+   "text": "Control Identifier: SC-3 | Control (or Control Enhancement) Name: Security Function Isolation | Control Text: Isolate security functions from nonsecurity functions. | Discussion: Security functions are isolated from nonsecurity functions by means of an isolation boundary implemented within a system via partitions and domains. The isolation boundary controls access to and protects the integrity of the hardware, software, and firmware that perform system security functions. Systems implement code separation in many ways, such as through the provision of security kernels via processor rings or processor modes. For non-kernel code, security function isolation is often achieved through file system protections that protect the code on disk and address space protections that protect executing code. Systems can restrict access to security functions using access control mechanisms and by implementing least privilege capabilities. While the ideal is for all code within the defined security function isolation boundary to only contain security-relevant code, it is sometimes necessary to include nonsecurity functions as an exception. The isolation of security functions from nonsecurity functions can be achieved by applying the systems security engineering design principles in SA-8, including SA-8(1), SA-8(3), SA-8(4), SA-8(10), SA-8(12), SA-8(13), SA-8(14), and SA-8(18). | Related Controls: AC-3, AC-6, AC-25, CM-2, CM-4, SA-4, SA-5, SA-8, SA-15, SA-17, SC-2, SC-7, SC-32, SC-39, SI-16.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "nonsecurity functions"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0888",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A890:E890",
+   "text": "Control Identifier: SC-3(2) | Control (or Control Enhancement) Name: Security Function Isolation | Access and Flow Control Functions | Control Text: Isolate security functions enforcing access and information flow control from nonsecurity functions and from other security functions. | Discussion: Security function isolation occurs because of implementation. The functions can still be scanned and monitored. Security functions that are potentially isolated from access and flow control enforcement functions include auditing, intrusion detection, and malicious code protection functions. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "nonsecurity functions"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0889",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A891:E891",
+   "text": "Control Identifier: SC-3(3) | Control (or Control Enhancement) Name: Security Function Isolation | Minimize Nonsecurity Functionality | Control Text: Minimize the number of nonsecurity functions included within the isolation boundary containing security functions. | Discussion: Where it is not feasible to achieve strict isolation of nonsecurity functions from security functions, it is necessary to take actions to minimize nonsecurity-relevant functions within the security function boundary. Nonsecurity functions contained within the isolation boundary are considered security-relevant because errors or malicious code in the software can directly impact the security functions of systems. The fundamental design objective is that the specific portions of systems that provide information security are of minimal size and complexity. Minimizing the number of nonsecurity functions in the security-relevant system components allows designers and implementers to focus only on those functions which are necessary to provide the desired security capability (typically access enforcement). By minimizing the nonsecurity functions within the isolation boundaries, the amount of code that is trusted to enforce security policies is significantly reduced, thus contributing to understandability. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "nonsecurity functions"
+   },
+   "relevant": false
+  }
+ ]
+}

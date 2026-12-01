@@ -1,0 +1,460 @@
+{
+ "id": "auth-18",
+ "key_terms": [
+  "Phishing Resistance",
+  "phishing-resistant authentication option"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": true,
+   "piece": "AAL2 offered",
+   "quote": "Applications assessed at AAL2 must offer a phishing-resistant authentication (see Sec. 3.2.5)"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0146",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "aimant was directed there via search\nengine optimization or prompted by email, it is considered to be a phishing attack. Approved cryptographic algorithms SHALL be used to establish phishing resistance\nwhere required. Keys used for this purpose SHALL provide at least the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of\nthis publication). Phishing resistance requires single- or multi-factor cryptographic authentication. Authenticators that involve the manual entry of an authenticator output (e.g., out-of-\nband and OTP authenticators) SHALL NOT be considered phishing-resistant because\nthe manual entry does not bind the authenticator output to the specific session being\nauthenticated. For example, an impostor verifier could relay an authenticator output to\nthe verifier and successfully authenticate. Two methods of phishing resistance are recognized: channel binding and verifier name\nbinding.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 6,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0106",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "entication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1. Multi-Factor OTP Authenticators\nMulti-factor OTP authenticators operate similarly to single-factor OTP authenticators (see\nSec. 3.1.4.1), except they require the presentation and verification of an activation factor\n(i.e., a password or a biometric characteristic) to obtain the OTP from the authenticator. Each use of the authenticator SHALL require the input of the activation factor. In addition to activation information, multi-factor OTP authenticators and verifiers\ncontain two persistent values: 1) a symmetric key that persists for the authenticator’s\nlifetime and 2) a nonce that is either changed each time the authenticator is used or\nbased on a real-time clock. The secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication).",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0118",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "fier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1. Multi-Factor Cryptographic Authenticators\nMulti-factor cryptographic authenticators encapsulate one or more authentication keys\nthat SHALL only be accessible through the presentation and verification of an activation\nfactor (i.e., a password or a biometric characteristic). Non-exportable authentication\nkeys, suitable for use at AAL3, SHALL be stored in an isolated execution environment\nthat is protected by hardware or in a separate processor with a controlled interface to\nthe central processing unit of the user endpoint. Exportable authentication keys (usable\nat AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage).",
+   "found_by": {
+    "bge": 5,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0048",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.3. Authentication Assurance Level 3\nAAL3 provides very high confidence that the claimant controls authenticators that\nare bound to the subscriber account. Authentication at AAL3 is based on the proof of\npossession of a key through the use of a cryptographic protocol along with either an\nactivation factor or a password. AAL3 authentication requires the use of a cryptographic\nauthenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required. 2.3.1. Permitted Authenticator Types\nAAL3 authentication SHALL require one of the following authenticator combinations:\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\n• Single-factor cryptographic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 13,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": true,
+   "piece": "AAL3 required",
+   "quote": "with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0045",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.2.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL2 SHALL use approved cryptography. Cryptographic\nauthenticators procured by federal agencies SHALL be validated to meet the\nrequirements of [FIPS140] Level 1. At least one authenticator used at AAL2 SHALL be\nreplay-resistant, as described in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate\nauthentication intent from at least one authenticator, as discussed in Sec. 3.2.8. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL2\nSHALL be validated to meet the requirements of [FIPS140] Level 1 unless otherwise\nspecified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 10,
+    "key_term": "phishing-resistant authentication option"
+   },
+   "relevant": true,
+   "piece": "AAL2 offered",
+   "quote": "specified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0124",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 40",
+   "text": "cesses using subscriber-controlled wallets SHALL be used with a\nfederation process as detailed in Sec. 5 of [SP800-63C]. Signed audience-restricted\nassertions that are generated by subscriber-controlled wallets are considered phishing-\nresistant because they prevent an assertion presented to an impostor RP from being\nused by the legitimate one. Assertions that lack a valid signature from the wallet or an\naudience restriction SHALL NOT be considered phishing-resistant. Assertions SHALL also\ninclude sufficient information to determine the nature of the activation method used to\nactivate the wallet. 3.1.7.4. Syncable Authenticators\nSome cryptographic authenticators allow the subscriber to copy (i.e., clone) the\nauthentication secret to additional devices, usually via a sync fabric. This eases the\nburden for subscribers who want to use additional devices to authenticate. Specific\nrequirements for syncable authenticators and the sync fabric are given in Appendix B. 29",
+   "found_by": {
+    "bge": 9,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0060",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 23",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3. Authenticator and Verifier Requirements\nThis section is normative. This section provides detailed requirements that are specific to each type of\nauthenticator. With the exception of the reauthentication requirements specified in\nSec. 2 and the requirement for phishing resistance at AAL3 described in Sec. 3.2.5, the\ntechnical requirements for each authenticator type are the same, regardless of the AAL\nat which the authenticator is used. In federated applications described in [SP800-63C], the authentication functions of\nan IdP correspond closely with that of a CSP or verifier. In the discussion below, the\nrequirements associated with a CSP also apply to an IdP. In many circumstances, subscribers need to share devices that are used in authentication\nprocesses, such as a family phone that receives OTPs.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": true,
+   "piece": "AAL3 required",
+   "quote": "in Sec. 2 and the requirement for phishing resistance at AAL3 described in Sec. 3.2.5, the technical"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0342",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "trade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5. Example\nA common use of syncable authenticators is in an AAL2 authentication transaction. The\nfollowing items summarize how WebAuthn syncable authenticators satisfy aspects of\nAAL2 requirements:\nPhishing resistance (recommended, required for federal enterprise)\nAchieved: Properly configured syncable authenticators create a unique public or\nprivate key pair whose use is constrained to the domain in which it was created (i.e.,\nthe key can only be used with a specific website or RP). This prevents a falsified web\npage from being able to capture and reuse an authenticator output. Replay resistance (required)\nAchieved: Syncable authenticators prevent replay resistance (i.e., prevention of\nreuse in future transactions) through a random nonce that is incorporated into each\nauthentication transaction.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": true,
+   "piece": "AAL2 offered",
+   "quote": "satisfy aspects of AAL2 requirements: Phishing resistance (recommended, required for federal enterprise)"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0065",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nunlock passwords or PINs on many devices) are not sent to the verifier and instead used\nlocally to gain access to the authentication secret. Passwords are not phishing-resistant. 3.1.1.1. Password Authenticators\nPasswords SHALL either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a chosen password because it is on a blocklist of commonly used,\nexpected, or compromised values (see Sec. 3.1.1.2), the subscriber SHALL be required to\nchoose a different password. Other composition requirements for passwords SHALL NOT\nbe imposed. A rationale for this is presented in Appendix A, Strength of Passwords. 3.1.1.2. Password Verifiers\nThe following requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": true,
+   "piece": [
+    "AAL3 required",
+    "AAL2 offered"
+   ],
+   "quote": "12 hours overall 15 minutes inactivity Phishing Resistance | Not required | Recommended; Must be available |"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0012",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "cator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 7\n2.2.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 7\n2.3. Authentication Assurance Level 3 . . . . . . . . . . . . . . . . . . . . . 8\n2.3.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 8\n2.3.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 8\n2.3.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4. General Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.1. Security Controls . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.2. Records Retention Policy . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.3. Privacy Requirements . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.4. Redress Requirements . . . . . . . . . . . . . . . . . . . . . . . 10\n2.5. Summary of Requirements . . . . . . . . . . . . . . . . . . . . . . . . . 11\n3.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0510",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A512:E512",
+   "text": "Control Identifier: MA-4 | Control (or Control Enhancement) Name: Nonlocal Maintenance | Control Text: a. Approve and monitor nonlocal maintenance and diagnostic activities;\nb. Allow the use of nonlocal maintenance and diagnostic tools only as consistent with organizational policy and documented in the security plan for the system;\nc. Employ strong authentication in the establishment of nonlocal maintenance and diagnostic sessions;\nd. Maintain records for nonlocal maintenance and diagnostic activities; and\ne. Terminate session and network connections when nonlocal maintenance is completed. | Discussion: Nonlocal maintenance and diagnostic activities are conducted by individuals who communicate through either an external or internal network. Local maintenance and diagnostic activities are carried out by individuals who are physically present at the system location and not communicating across a network connection. Authentication techniques used to establish nonlocal maintenance and diagnostic sessions reflect the network access requirements in IA-2. Strong authentication requires authenticators that are resistant to replay attacks and employ multi-factor authentication. Strong authenticators include PKI where certificates are stored on a token protected by a password, passphrase, or biometric. Enforcing requirements in MA-4 is accomplished, in part, by other controls. SP 800-63B provides additional guidance on strong authentication and authenticators. | Related Controls: AC-2, AC-3, AC-6, AC-17, AU-2, AU-3, IA-2, IA-4, IA-5, IA-8, MA-2, MA-5, PL-2, SC-7, SC-10.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0078",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "d recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions. A look-up secret is “something\nyou have.”\nLook-up secrets are not phishing-resistant. 3.1.2.1. Look-Up Secret Authenticators\nCSPs that create look-up secret authenticators SHALL use an approved random bit\ngenerator, as described in Sec. 3.2.12, to generate the list of secrets and SHALL deliver\nthe authenticator list securely to the subscriber (e.g., in an in-person session, via an\nonline session, through the postal mail to a contact address). If delivered via an online\nsession, the session SHALL be authenticated by the subscriber at AAL2 or higher and\nSHALL deliver the secrets through an authenticated protected channel and in accordance\nwith the post-enrollment binding requirements in Sec. 4.1.2. Look-up secrets SHALL be\nat least six decimal digits (or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0145",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.5. Phishing Resistance\nPhishing attacks, previously referred to in SP 800-63B as “verifier impersonation,” are\nattempts by fraudulent verifiers and RPs to fool an unwary claimant into presenting an\nauthenticator to an impostor. In some prior versions of SP 800-63, protocols that are\nresistant to phishing attacks were also referred to as “strongly MitM-resistant.”\nIn this document, phishing resistance is the ability of the authentication protocol to\nprevent the disclosure of authentication secrets and valid authenticator outputs to an\nimpostor verifier (i.e., an attacker fraudulently posing as the verifier) without relying on\nthe vigilance of the claimant. How the claimant is directed to the impostor verifier is not\nrelevant. For example, regardless of whether the claimant was directed there via search\nengine optimization or prompted by email, it is considered to be a phishing attack.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 4,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0119",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 19,
+    "bm25": 1,
+    "key_term": "phishing-resistant authentication option"
+   },
+   "relevant": true,
+   "piece": "AAL2 offered",
+   "quote": "at AAL2, as described in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and partners"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0148",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "nown to the verifier). The verifier\nSHALL validate the signature or other information used to prove phishing resistance. This prevents an impostor verifier — even one that has obtained a certificate that\nrepresents the actual verifier — from successfully relaying that authentication on a\ndifferent authenticated protected channel. An example of a phishing-resistant authentication protocol that uses channel binding is\nclient-authenticated TLS [RFC8446] in which the client signs the authenticator output\nalong with earlier messages from the protocol that are unique to the particular TLS\n35",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0082",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "te securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel. The device is possessed and\ncontrolled by the claimant and supports private communication over this separate\nsecondary channel, which is separate from the primary channel for authentication. An out-of-band authenticator is “something you have.” Examples of out-of-band\ndevices include smartphones equipped with applications that allow the verifier to\nindependently communicate with the subscriber or the use of text messaging or audio\ncalls to communicate with the subscriber. Out-of-band authentication uses a short-term secret generated by the verifier. The secret\nsecurely binds the authentication operation on the primary and secondary channels and\nestablishes the claimant’s control of the out-of-band device. Out-of-band authentication is not phishing-resistant.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0025",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 12",
+   "text": "eir online activity as recorded in their subscriber account, which is maintained\nby a credential service provider (CSP). Authentication is performed by verifying that the\nclaimant controls one or more authenticators (called tokens in some earlier editions\nof SP 800-63) associated with a given subscriber account. The authentication process\nis conducted by a verifier, which is a role of the CSP or — in federated authentication\n— of an identity provider (IdP). Upon successful authentication, the verifier asserts the\nidentifier for the subscriber to the relying party (RP). Optionally, the verifier may assert\nadditional attributes to the RP. This guideline provides recommendations on types of authentication processes,\nincluding choices of authenticators, that may be used at various authentication\nassurance levels (AALs).",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0011",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTable of Contents\n1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1\n1.1. Notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\n1.2. Document Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\n2. Authentication Assurance Levels . . . . . . . . . . . . . . . . . . . . . . . . . 4\n2.1. Authentication Assurance Level 1 . . . . . . . . . . . . . . . . . . . . . 4\n2.1.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 5\n2.1.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 5\n2.1.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n2.2. Authentication Assurance Level 2 . . . . . . . . . . . . . . . . . . . . . 6\n2.2.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0112",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "s accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device. The authenticator output is highly dependent on\nthe specific cryptographic protocol used but is generally some type of signed message. A single-factor cryptographic authenticator is “something you have.” Single-factor\ncryptographic authenticators used at AAL3 SHALL use public-key cryptography to protect\nthe authentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 26",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0398",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "n 3.1.3.4: Recognizes multi-factor out-of-band authenticators that require an\nactivation factor\n• Section 3.1.4 and Sec. 3.1.5: Removes “devices” from the authenticator name to\nrecognize OTP applications\n• Section 3.1.6 and Sec. 3.1.7: Removes “software” and “device” distinction from\nthe authenticator name and refers to them as “authenticator characteristics”\n• Section 3.1.7.3: Adds requirements for authentication using subscriber-controlled\nwallets\n• Section 3.1.7.4 and Appendix B: Adds requirements for syncable authenticators\n• Section 3.2.3: Updates biometric performance requirements and metrics\n• Section 3.2.3.2: Requires PAD for facial recognition and prohibits biometric\ncomparison based on voice\n• Section 3.2.5: Adds a definition and updates requirements for phishing-resistant\nauthenticators\n117",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0026",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 12",
+   "text": "tion processes,\nincluding choices of authenticators, that may be used at various authentication\nassurance levels (AALs). It also provides recommendations on events that may occur\nduring the lifetime of authenticators, including initial issuance, maintenance, and\ninvalidation in the event of loss or theft of the authenticator. This guideline applies to the digital authentication of subjects to systems over a network. It also requires that verifiers and RPs participating in authentication protocols be\nauthenticated to claimants to assure the identity of the services with which they are\nauthenticating. It does not address the authentication of a person for physical access\n(e.g., to a building). This guideline recognizes that subscribers are responsible for protecting their\nauthentication secrets and not disclosing them to others (e.g., credential sharing).",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0007",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 5",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAbstract\nThis guideline focuses on the authentication of subjects who interact with government\ninformation systems over networks to establish that a given claimant is a subscriber\nwho has been previously authenticated. The result of the authentication process may\nbe used locally by the system performing the authentication or asserted elsewhere in a\nfederated identity system. This document defines technical requirements for each of the\nthree authentication assurance levels. The guidelines are not intended to constrain the\ndevelopment or use of standards outside of this purpose. This publication supersedes\nNIST Special Publication (SP) 800-63B. Keywords\nauthentication; authentication assurance; credential service provider; digital\nauthentication; passwords.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0183",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate. This MAY be provided in the authenticated\nsession in addition to the binding notification described in Sec. 4.6. The binding of an external authenticator may introduce risks due to the potential for the\nsubscriber to be tricked into using a binding code by an attacker or supplying a binding\ncode to an attacker. In some cases, representations (e.g., QR codes) obtained from a\ntrusted source (e.g., an authenticated session, especially when that authentication is\nphishing-resistant) are considered to be more robust against such attacks because they\ntypically contain the URL of the CSP in addition to the binding code. As a result, there is\nless potential for the subscriber to be fooled into entering a binding code at a phishing\nsite. 45",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0049",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "hic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL3 SHALL use approved cryptography. Communication\nbetween the claimant and verifier SHALL occur via one or more authenticated\nprotected channels. The cryptographic authenticator used at AAL3 SHALL have a\nnon-exportable private key and SHALL provide phishing resistance, as described in\nSec. 3.2.5. The cryptographic authentication protocol SHALL be replay-resistant,\nas described in Sec. 3.2.7. All authentication and reauthentication processes at\nAAL3 SHALL demonstrate authentication intent from at least one authenticator, as\ndescribed in Sec. 3.2.8. Cryptographic authenticators used at AAL3 SHALL use public-key\ncryptography to protect the authentication secrets from compromise of the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": true,
+   "piece": "AAL3 required",
+   "quote": "have a non-exportable private key and SHALL provide phishing resistance, as described in Sec. 3.2.5. The"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0147",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "successfully authenticate. Two methods of phishing resistance are recognized: channel binding and verifier name\nbinding. Channel binding is considered more secure than verifier name binding because\nit is not vulnerable to the misissuance or misappropriation of verifier certificates, but\nboth methods satisfy the requirements for phishing resistance. 3.2.5.1. Channel Binding\nAn authentication protocol with channel binding SHALL establish an authenticated\nprotected channel with the verifier. The protocol SHALL then strongly and irreversibly\nbind a channel identifier negotiated in establishing the authenticated protected channel\nto the authenticator output (e.g., by signing the two values together using a private key\ncontrolled by the claimant for which the public key is known to the verifier). The verifier\nSHALL validate the signature or other information used to prove phishing resistance.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0149",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 47",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nconnection being negotiated. Personal identity verification (PIV) and common access\ncard (CAC) cards, which use client-authenticated TLS, provide phishing resistance through\nchannel binding. 3.2.5.2. Verifier Name Binding\nAn authentication protocol with verifier name binding SHALL establish an authenticated\nprotected channel with the verifier. The protocol SHALL then generate an authenticator\noutput that is cryptographically bound to a verifier identifier that is authenticated as\npart of the protocol. In the case of DNS identifiers, the verifier identifier SHALL be\neither the authenticated hostname of the verifier or a parent domain that is at least one\nlevel below the public suffix [PSL] associated with that hostname.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0150",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 47",
+   "text": "the verifier or a parent domain that is at least one\nlevel below the public suffix [PSL] associated with that hostname. The binding MAY be\nestablished by choosing an associated authenticator secret, deriving an authenticator\nsecret using the verifier identifier, cryptographically signing the authenticator output\nwith the verifier identifier, or using similar cryptographically secure means. WebAuthn [WebAuthn], which is used by authenticators that implement the Fast\nIdentity Online 2 (FIDO2) specifications [FIDO2], is an example of a standard that\nprovides phishing resistance through verifier name binding by choosing an authenticator\nsecret based on the authenticated domain name of the verifier. 3.2.6. Verifier-CSP or IdP Communications\nIf the verifier and CSP or IdP are separate entities (as shown by the dotted line in\nFig.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0238",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 74",
+   "text": "Authenticator Threat/Attack | Threat Mitigation Mechanisms | Normative Reference Sections\nOffline Cracking | Use an authenticator with a high entropy authenticator secret. | 3.1.2.1, 3.1.4.1, 3.1.5.1, 3.1.6.1, 3.1.7.1\n | Store centrally verified passwords in a salted, hashed form, including a keyed hash. | 3.1.1.1.2\nSide-Channel Attack | Use authenticator algorithms that maintain constant power consumption and timing, regardless of secret values. | 2.3.2\nPhishing or Pharming | Use authenticators that provide phishing resistance. | 3.2.5",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0381",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 122",
+   "text": "ier/RP and tricked into revealing information that can be used to\nmasquerade as that subscriber to the real verifier/RP. phishing resistance\nThe ability of the authentication protocol to prevent the disclosure of authentication\nsecrets and valid authenticator outputs to an impostor verifier without reliance on the\nvigilance of the claimant. physical authenticator\nAn authenticator that the claimant proves possession of as part of an authentication\nprocess. possession and control of an authenticator\nThe ability to activate and use the authenticator in an authentication protocol. predictability\nEnabling reliable assumptions by individuals, owners, and operators about personal\ninformation and its processing by an information system. [NISTIR8062]\npresentation attack\nPresentation to the biometric data capture subsystem with the goal of interfering with\nthe operation of the biometric system. presentation attack detection (PAD)\nAutomated determination of a presentation attack.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Phishing Resistance"
+   },
+   "relevant": false
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "id": "ctl-09",
+ "key_terms": [
+  "Control Identifier: CP-9",
+  "Test backup information"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0370",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A372:E372",
+   "text": "Control Identifier: CP-9(2) | Control (or Control Enhancement) Name: System Backup | Test Restoration Using Sampling | Control Text: Use a sample of backup information in the restoration of selected system functions as part of contingency plan testing. | Discussion: Organizations need assurance that system functions can be restored correctly and can support established organizational missions. To ensure that the selected system functions are thoroughly exercised during contingency plan testing, a sample of backup information is retrieved to determine whether the functions are operating as intended. Organizations can determine the sample size for the functions and backup information based on the level of assurance needed. | Related Controls: CP-4.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1172",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1174:E1174",
+   "text": "Control Identifier: SR-4(3) | Control (or Control Enhancement) Name: Provenance | Validate as Genuine and Not Altered | Control Text: Employ the following controls to validate that the system or system component received is genuine and has not been altered: [Assignment: organization-defined controls]. | Discussion: For many systems and system components, especially hardware, there are technical means to determine if the items are genuine or have been altered, including optical and nanotechnology tagging, physically unclonable functions, side-channel analysis, cryptographic hash verifications or digital signatures, and visible anti-tamper labels or stickers. Controls can also include monitoring for out of specification performance, which can be an indicator of tampering or counterfeits. Organizations may leverage supplier and contractor processes for validating that a system or component is genuine and has not been altered and for replacing a suspect system or component. Some indications of tampering may be visible and addressable before accepting delivery, such as inconsistent packaging, broken seals, and incorrect labels. When a system or system component is suspected of being altered or counterfeit, the supplier, contractor, or original equipment manufacturer may be able to replace the item or provide a forensic capability to determine the origin of the counterfeit or altered item. Organizations can provide training to personnel on how to identify suspicious system or component deliveries. | Related Controls: AT-3, SR-9, SR-10, SR-11.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0369",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A371:E371",
+   "text": "Control Identifier: CP-9(1) | Control (or Control Enhancement) Name: System Backup | Testing for Reliability and Integrity | Control Text: Test backup information [Assignment: organization-defined frequency] to verify media reliability and information integrity. | Discussion: Organizations need assurance that backup information can be reliably retrieved. Reliability pertains to the systems and system components where the backup information is stored, the operations used to retrieve the information, and the integrity of the information being retrieved. Independent and specialized tests can be used for each of the aspects of reliability. For example, decrypting and transporting (or transmitting) a random sample of backup files from the alternate storage or backup site and comparing the information to the same information at the primary processing site can provide such assurance. | Related Controls: CP-4.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": true,
+   "piece": "CP-9(1)",
+   "quote": "and Integrity | Control Text: Test backup information [Assignment: organization-defined"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1107",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1109:E1109",
+   "text": "Control Identifier: SI-7(12) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Integrity Verification | Control Text: Require that the integrity of the following user-installed software be verified prior to execution: [Assignment: organization-defined user-installed software]. | Discussion: Organizations verify the integrity of user-installed software prior to execution to reduce the likelihood of executing malicious code or programs that contains errors from unauthorized modifications. Organizations consider the practicality of approaches to verifying software integrity, including the availability of trustworthy checksums from software developers and vendors. | Related Controls: CM-11.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0812",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A814:E814",
+   "text": "Control Identifier: SA-10(5) | Control (or Control Enhancement) Name: Developer Configuration Management | Mapping Integrity for Version Control | Control Text: Require the developer of the system, system component, or system service to maintain the integrity of the mapping between the master build data describing the current version of security-relevant hardware, software, and firmware and the on-site master copy of the data for the current version. | Discussion: Mapping integrity for version control addresses changes to hardware, software, and firmware components during both initial development and system development life cycle updates. Maintaining the integrity between the master copies of security-relevant hardware, software, and firmware (including designs, hardware drawings, source code) and the equivalent data in master copies in operational environments is essential to ensuring the availability of organizational systems that support critical mission and business functions. | Related Controls: None.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0810",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A812:E812",
+   "text": "Control Identifier: SA-10(3) | Control (or Control Enhancement) Name: Developer Configuration Management | Hardware Integrity Verification | Control Text: Require the developer of the system, system component, or system service to enable integrity verification of hardware components. | Discussion: Hardware integrity verification allows organizations to detect unauthorized changes to hardware components using developer-provided tools, techniques, methods, and mechanisms. Organizations may verify the integrity of hardware components with hard-to-copy labels, verifiable serial numbers provided by developers, and by requiring the use of anti-tamper technologies. Delivered hardware components also include hardware and firmware updates to such components. | Related Controls: SI-7.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0381",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A383:E383",
+   "text": "Control Identifier: CP-10(4) | Control (or Control Enhancement) Name: System Recovery and Reconstitution | Restore Within Time Period | Control Text: Provide the capability to restore system components within [Assignment: organization-defined restoration time periods] from configuration-controlled and integrity-protected information representing a known, operational state for the components. | Discussion: Restoration of system components includes reimaging, which restores the components to known, operational states. | Related Controls: CM-2, CM-6.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0808",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A810:E810",
+   "text": "Control Identifier: SA-10(1) | Control (or Control Enhancement) Name: Developer Configuration Management | Software and Firmware Integrity Verification | Control Text: Require the developer of the system, system component, or system service to enable integrity verification of software and firmware components. | Discussion: Software and firmware integrity verification allows organizations to detect unauthorized changes to software and firmware components using developer-provided tools, techniques, and mechanisms. The integrity checking mechanisms can also address counterfeiting of software and firmware components. Organizations verify the integrity of software and firmware components, for example, through secure one-way hashes provided by developers. Delivered software and firmware components also include any updates to such components. | Related Controls: SI-7, SR-11.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0855",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A857:E857",
+   "text": "Control Identifier: SA-15(11) | Control (or Control Enhancement) Name: Development Process, Standards, and Tools | Archive System or Component | Control Text: Require the developer of the system or system component to archive the system or component to be released or delivered together with the corresponding evidence supporting the final security and privacy review. | Discussion: Archiving system or system components requires the developer to retain key development artifacts, including hardware specifications, source code, object code, and relevant documentation from the development process that can provide a readily available configuration baseline for system and component upgrades or modifications. | Related Controls: CM-2.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0223",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A225:E225",
+   "text": "Control Identifier: AU-13(3) | Control (or Control Enhancement) Name: Monitoring for Information Disclosure | Unauthorized Replication of Information | Control Text: Employ discovery techniques, processes, and tools to determine if external entities are replicating organizational information in an unauthorized manner. | Discussion: The unauthorized use or replication of organizational information by external entities can cause adverse impacts on organizational operations and assets, including damage to reputation. Such activity can include the replication of an organizational website by an adversary or hostile threat actor who attempts to impersonate the web-hosting organization. Discovery tools, techniques, and processes used to determine if external entities are replicating organizational information in an unauthorized manner include scanning external websites, monitoring social media, and training staff to recognize the unauthorized use of organizational information. | Related Controls: None.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1137",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1139:E1139",
+   "text": "Control Identifier: SI-14(1) | Control (or Control Enhancement) Name: Non-persistence | Refresh from Trusted Sources | Control Text: Obtain software and data employed during system component and service refreshes from the following trusted sources: [Assignment: organization-defined trusted sources]. | Discussion: Trusted sources include software and data from write-once, read-only media or from selected offline secure storage facilities. | Related Controls: None.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0813",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A815:E815",
+   "text": "Control Identifier: SA-10(6) | Control (or Control Enhancement) Name: Developer Configuration Management | Trusted Distribution | Control Text: Require the developer of the system, system component, or system service to execute procedures for ensuring that security-relevant hardware, software, and firmware updates distributed to the organization are exactly as specified by the master copies. | Discussion: The trusted distribution of security-relevant hardware, software, and firmware updates help to ensure that the updates are correct representations of the master copies maintained by the developer and have not been tampered with during distribution. | Related Controls: None.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0368",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A370:E370",
+   "text": "Control Identifier: CP-9 | Control (or Control Enhancement) Name: System Backup | Control Text: a. Conduct backups of user-level information contained in [Assignment: organization-defined system components] [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives];\nb. Conduct backups of system-level information contained in the system [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives];\nc. Conduct backups of system documentation, including security- and privacy-related documentation [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives]; and  \nd. Protect the confidentiality, integrity, and availability of backup information. | Discussion: System-level information includes system state information, operating system software, middleware, application software, and licenses. User-level information includes information other than system-level information. Mechanisms employed to protect the integrity of system backups include digital signatures and cryptographic hashes. Protection of system backup information while in transit is addressed by MP-5 and SC-8. System backups reflect the requirements in contingency plans as well as other organizational requirements for backing up information. Organizations may be subject to laws, executive orders, directives, regulations, or policies with requirements regarding specific categories of information (e.g., personal health information). Organizational personnel consult with the senior agency official for privacy and legal counsel regarding such requirements. | Related Controls: CP-2, CP-6, CP-10, MP-4, MP-5, SC-8, SC-12, SC-13, SI-4, SI-13.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": true,
+   "piece": "CP-9",
+   "quote": "Name: System Backup | Control Text: a. Conduct backups of user-level information contained in [Assignment:"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1156",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1158:E1158",
+   "text": "Control Identifier: SI-19(7) | Control (or Control Enhancement) Name: De-identification | Validated Algorithms and Software | Control Text: Perform de-identification using validated algorithms and software that is validated to implement the algorithms. | Discussion: Algorithms that appear to remove personally identifiable information from a dataset may in fact leave information that is personally identifiable or data that is re-identifiable. Software that is claimed to implement a validated algorithm may contain bugs or implement a different algorithm. Software may de-identify one type of data, such as integers, but not de-identify another type of data, such as floating point numbers. For these reasons, de-identification is performed using algorithms and software that are validated. | Related Controls: None.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1169",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1171:E1171",
+   "text": "Control Identifier: SR-4 | Control (or Control Enhancement) Name: Provenance | Control Text: Document, monitor, and maintain valid provenance of the following systems, system components, and associated data: [Assignment: organization-defined systems, system components, and associated data]. | Discussion: Every system and system component has a point of origin and may be changed throughout its existence. Provenance is the chronology of the origin, development, ownership, location, and changes to a system or system component and associated data. It may also include personnel and processes used to interact with or make modifications to the system, component, or associated data. Organizations consider developing procedures (see SR-1) for allocating responsibilities for the creation, maintenance, and monitoring of provenance for systems and system components; transferring provenance documentation and responsibility between organizations; and preventing and monitoring for unauthorized changes to the provenance records. Organizations have methods to document, monitor, and maintain valid provenance baselines for systems, system components, and related data. These actions help track, assess, and document any changes to the provenance, including changes in supply chain elements or configuration, and help ensure non-repudiation of provenance information and the provenance change records. Provenance considerations are addressed throughout the system development life cycle and incorporated into contracts and other arrangements, as appropriate. | Related Controls: CM-8, MA-2, MA-6, RA-9, SA-3, SA-8, SI-4.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0805",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A807:E807",
+   "text": "Control Identifier: SA-9(7) | Control (or Control Enhancement) Name: External System Services | Organization-controlled Integrity Checking | Control Text: Provide the capability to check the integrity of information while it resides in the external system. | Discussion: Storage of organizational information in an external system could limit visibility into the security status of its data. The ability of the organization to verify and validate the integrity of its stored data without transferring it out of the external system provides such visibility. | Related Controls: SI-7.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0351",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A353:E353",
+   "text": "Control Identifier: CP-6 | Control (or Control Enhancement) Name: Alternate Storage Site | Control Text: a. Establish an alternate storage site, including necessary agreements to permit the storage and retrieval of system backup information; and\nb. Ensure that the alternate storage site provides controls equivalent to that of the primary site. | Discussion: Alternate storage sites are geographically distinct from primary storage sites and maintain duplicate copies of information and data if the primary storage site is not available. Similarly, alternate processing sites provide processing capability if the primary processing site is not available. Geographically distributed architectures that support contingency requirements may be considered alternate storage sites. Items covered by alternate storage site agreements include environmental conditions at the alternate sites, access rules for systems and facilities, physical and environmental protection requirements, and coordination of delivery and retrieval of backup media. Alternate storage sites reflect the requirements in contingency plans so that organizations can maintain essential mission and business functions despite compromise, failure, or disruption in organizational systems. | Related Controls: CP-2, CP-7, CP-8, CP-9, CP-10, MP-4, MP-5, PE-3, SC-36, SI-13.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0375",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A377:E377",
+   "text": "Control Identifier: CP-9(7) | Control (or Control Enhancement) Name: System Backup | Dual Authorization for Deletion or Destruction | Control Text: Enforce dual authorization for the deletion or destruction of [Assignment: organization-defined backup information]. | Discussion: Dual authorization ensures that deletion or destruction of backup information cannot occur unless two qualified individuals carry out the task. Individuals deleting or destroying backup information possess the skills or expertise to determine if the proposed deletion or destruction of information reflects organizational policies and procedures. Dual authorization may also be known as two-person control. To reduce the risk of collusion, organizations consider rotating dual authorization duties to other individuals. | Related Controls: AC-3, AC-5, MP-2.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0396",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A398:E398",
+   "text": "Control Identifier: IA-2(8) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Access to Accounts — Replay Resistant | Control Text: Implement replay-resistant authentication mechanisms for access to [Selection (one or more): privileged accounts; non-privileged accounts]. | Discussion: Authentication processes resist replay attacks if it is impractical to achieve successful authentications by replaying previous authentication messages. Replay-resistant techniques include protocols that use nonces or challenges such as time synchronous or cryptographic authenticators. | Related Controls: None.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0050",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A52:E52",
+   "text": "Control Identifier: AC-4(19) | Control (or Control Enhancement) Name: Information Flow Enforcement | Validation of Metadata | Control Text: When transferring information between different security domains, implement [Assignment: organization-defined security or privacy policy filters] on metadata. | Discussion: All information (including metadata and the data to which the metadata applies) is subject to filtering and inspection. Some organizations distinguish between metadata and data payloads (i.e., only the data to which the metadata is bound). Other organizations do not make such distinctions and consider metadata and the data to which the metadata applies to be part of the payload. | Related Controls: None.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Data Inventory Policy aims to establish a comprehensive framework for identifying, classifying, and managing the data assets within our organization. This policy aims to provide clear guidelines and procedures for documenting the types, locations, and sensitivity levels of our data and defining ownership and accountability. This policy seeks to enhance data governance, protect sensitive information, and ensure compliance with privacy regulations and data protection requirements by implementing effective data inventory practices. Through regular data audits, mapping exercises, and classification standards, we strive to improve data visibility, enable effective data protection measures, and minimize the risk of unauthorized access or data breaches. By prioritizing data inventory management, we enhance our overall cybersecurity posture, reduce data-related risks, and maintain the trust and confidence of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "ations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data. By prioritizing configuration management, we enhance our overall cybersecurity posture, maintain compliance with industry standards and regulatory requirements, and safeguard the interests of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Data Inventory Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the systematic identification, classification, and management of all data assets within our IT infrastructure. This policy covers all types of data, including sensitive, personal, confidential, and regulated information. It sets forth guidelines for data discovery, classification, and mapping to understand data assets' location, sensitivity, and ownership. The policy defines procedures for maintaining an accurate and up-to-date data inventory, including retention periods, sharing agreements, and disposal practices. It also outlines the responsibilities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Program Management Policy aims to establish a comprehensive framework that ensures the confidentiality, integrity, and availability of our organization's information assets. This policy seeks to protect our systems, data, and networks from unauthorized access, misuse, and potential threats while promoting responsible and secure practices throughout the organization. By implementing robust governance measures, this policy seeks to mitigate risks, enhance the resilience of our infrastructure, foster a culture of security awareness, and align our cybersecurity efforts with industry best practices and regulatory requirements. Through effective governance, we strive to maintain the trust of our stakeholders, safeguard our reputation, and safeguard the sensitive information entrusted to us.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1129",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1131:E1131",
+   "text": "Control Identifier: SI-12(3) | Control (or Control Enhancement) Name: Information Management and Retention | Information Disposal | Control Text: Use the following techniques to dispose of, destroy, or erase information following the retention period: [Assignment: organization-defined techniques]. | Discussion: Organizations can minimize both security and privacy risks by disposing of information when it is no longer needed. The disposal or destruction of information applies to originals as well as copies and archived records, including system logs that may contain personally identifiable information. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Configuration Management Policy aims to establish a structured and standardized approach for managing and controlling the configuration of our organization's information systems, networks, and devices. This policy aims to provide clear guidelines and procedures for identifying, documenting, tracking, and maintaining system configurations to ensure their integrity, availability, and security. By implementing effective configuration management practices, this policy seeks to minimize the risk of unauthorized access, data breaches, and system disruptions caused by misconfigurations or vulnerabilities. Through configuration baselines, change management processes, and regular audits, we strive to enforce consistent and secure configurations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1158",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1160:E1160",
+   "text": "Control Identifier: SI-20 | Control (or Control Enhancement) Name: Tainting | Control Text: Embed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [Assignment: organization-defined systems or system components]. | Discussion: Many cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active tainting approach can include embedding software in the data that is able to call home, thereby alerting the organization to its capture, and possibly its location, and the path by which it was exfiltrated or removed. | Related Controls: AU-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0823",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A825:E825",
+   "text": "Control Identifier: SA-11(8) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Dynamic Code Analysis | Control Text: Require the developer of the system, system component, or system service to employ dynamic code analysis tools to identify common flaws and document the results of the analysis. | Discussion: Dynamic code analysis provides runtime verification of software programs using tools capable of monitoring programs for memory corruption, user privilege issues, and other potential security problems. Dynamic code analysis employs runtime tools to ensure that security functionality performs in the way it was designed. A type of dynamic analysis, known as fuzz testing, induces program failures by deliberately introducing malformed or random data into software programs. Fuzz testing strategies are derived from the intended use of applications and the functional and design specifications for the applications. To understand the scope of dynamic code analysis and the assurance provided, organizations may also consider conducting code coverage analysis (i.e., checking the degree to which the code has been tested using metrics such as percent of subroutines tested or percent of program statements called during execution of the test suite) and/or concordance analysis (i.e., checking for words that are out of place in software code, such as non-English language words or derogatory terms). | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0257",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A259:E259",
+   "text": "Control Identifier: CA-7(5) | Control (or Control Enhancement) Name: Continuous Monitoring | Consistency Analysis | Control Text: Employ the following actions to validate that policies are established and implemented controls are operating in a consistent manner: [Assignment: organization-defined actions]. | Discussion: Security and privacy controls are often added incrementally to a system. As a result, policies for selecting and implementing controls may be inconsistent, and the controls could fail to work together in a consistent or coordinated manner. At a minimum, the lack of consistency and coordination could mean that there are unacceptable security and privacy gaps in the system. At worst, it could mean that some of the controls implemented in one location or by one component are actually impeding the functionality of other controls (e.g., encrypting internal network traffic can impede monitoring). In other situations, failing to consistently monitor all implemented network protocols (e.g., a dual stack of IPv4 and IPv6) may create unintended vulnerabilities in the system that could be exploited by adversaries. It is important to validate—through testing, monitoring, and analysis—that the implemented controls are operating in a consistent, coordinated, non-interfering manner. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0630",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A632:E632",
+   "text": "Control Identifier: PL-8(1) | Control (or Control Enhancement) Name: Security and Privacy Architectures | Defense in Depth | Control Text: Design the security and privacy architectures for the system using a defense-in-depth approach that:\n(a) Allocates [Assignment: organization-defined controls] to [Assignment: organization-defined locations and architectural layers]; and\n(b) Ensures that the allocated controls operate in a coordinated and mutually reinforcing manner. | Discussion: Organizations strategically allocate security and privacy controls in the security and privacy architectures so that adversaries must overcome multiple controls to achieve their objective. Requiring adversaries to defeat multiple controls makes it more difficult to attack information resources by increasing the work factor of the adversary; it also increases the likelihood of detection. The coordination of allocated controls is essential to ensure that an attack that involves one control does not create adverse, unintended consequences by interfering with other controls. Unintended consequences can include system lockout and cascading alarms. The placement of controls in systems and organizations is an important activity that requires thoughtful analysis. The value of organizational assets is an important consideration in providing additional layering. Defense-in-depth architectural approaches include modularity and layering (see SA-8(3)), separation of system and user functionality (see SC-2), and security function isolation (see SC-3). | Related Controls: SC-2, SC-3, SC-29, SC-36.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0233",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 73",
+   "text": "Authenticator Threat/Attack | Description | Examples\nProliferation of Keys | Transferring device-based authentication keys between devices increases the attack surface. | A subscriber copies authentication keys to many devices, possibly some that are not under their direct control, and loses track of where the keys are stored.\nKey Transfer Security | Authentication keys are transferred between devices through an insufficiently secure cloud service. | Access to a cloud service that stores authentication keys requires only single-factor authentication.\n |  | Keys are made available to others through a URL sent via email.\nUntrusted Devices | Authentication keys are resident on a device that provides insufficient protection. | Keys are transferred to an insecure device via the sync fabric.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1154",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1156:E1156",
+   "text": "Control Identifier: SI-19(5) | Control (or Control Enhancement) Name: De-identification | Statistical Disclosure Control | Control Text: Manipulate numerical data, contingency tables, and statistical findings so that no individual or organization is identifiable in the results of the analysis. | Discussion: Many types of statistical analyses can result in the disclosure of information about individuals even if only summary information is provided. For example, if a school that publishes a monthly table with the number of minority students enrolled, reports that it has 10-19 such students in January, and subsequently reports that it has 20-29 such students in March, then it can be inferred that the student who enrolled in February was a minority. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0371",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A373:E373",
+   "text": "Control Identifier: CP-9(3) | Control (or Control Enhancement) Name: System Backup | Separate Storage for Critical Information | Control Text: Store backup copies of [Assignment: organization-defined critical system software and other security-related information] in a separate facility or in a fire rated container that is not collocated with the operational system. | Discussion: Separate storage for critical information applies to all critical information regardless of the type of backup storage media. Critical system software includes operating systems, middleware, cryptographic key management systems, and intrusion detection systems. Security-related information includes inventories of system hardware, software, and firmware components. Alternate storage sites, including geographically distributed architectures, serve as separate storage facilities for organizations. Organizations may provide separate storage by implementing automated backup processes at alternative storage sites (e.g., data centers). The General Services Administration (GSA) establishes standards and specifications for security and fire rated containers. | Related Controls: CM-2, CM-6, CM-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0385",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A387:E387",
+   "text": "Control Identifier: CP-12 | Control (or Control Enhancement) Name: Safe Mode | Control Text: When [Assignment: organization-defined conditions] are detected, enter a safe mode of operation with [Assignment: organization-defined restrictions of safe mode of operation]. | Discussion: For systems that support critical mission and business functions—including military operations, civilian space operations, nuclear power plant operations, and air traffic control operations (especially real-time operational environments)—organizations can identify certain conditions under which those systems revert to a predefined safe mode of operation. The safe mode of operation, which can be activated either automatically or manually, restricts the operations that systems can execute when those conditions are encountered. Restriction includes allowing only selected functions to execute that can be carried out under limited power or with reduced communications bandwidth. | Related Controls: CM-2, SA-8, SC-24, SI-13, SI-17.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0244",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A246:E246",
+   "text": "Control Identifier: CA-3(6) | Control (or Control Enhancement) Name: Information Exchange | Transfer Authorizations | Control Text: Verify that individuals or systems transferring data between interconnecting systems have the requisite authorizations (i.e., write permissions or privileges) prior to accepting such data. | Discussion: To prevent unauthorized individuals and systems from making information transfers to protected systems, the protected system verifies—via independent means— whether the individual or system attempting to transfer information is authorized to do so. Verification of the authorization to transfer information also applies to control plane traffic (e.g., routing and DNS) and services (e.g., authenticated SMTP relays). | Related Controls: AC-2, AC-3, AC-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0373",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A375:E375",
+   "text": "Control Identifier: CP-9(5) | Control (or Control Enhancement) Name: System Backup | Transfer to Alternate Storage Site | Control Text: Transfer system backup information to the alternate storage site [Assignment: organization-defined time period and transfer rate consistent with the recovery time and recovery point objectives]. | Discussion: System backup information can be transferred to alternate storage sites either electronically or by the physical shipment of storage media. | Related Controls: CP-7, MP-3, MP-4, MP-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0374",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A376:E376",
+   "text": "Control Identifier: CP-9(6) | Control (or Control Enhancement) Name: System Backup | Redundant Secondary System | Control Text: Conduct system backup by maintaining a redundant secondary system that is not collocated with the primary system and that can be activated without loss of information or disruption to operations. | Discussion: The effect of system backup can be achieved by maintaining a redundant secondary system that mirrors the primary system, including the replication of information. If this type of redundancy is in place and there is sufficient geographic separation between the two systems, the secondary system can also serve as the alternate processing site. | Related Controls: CP-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0376",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A378:E378",
+   "text": "Control Identifier: CP-9(8) | Control (or Control Enhancement) Name: System Backup | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of [Assignment: organization-defined backup information]. | Discussion: The selection of cryptographic mechanisms is based on the need to protect the confidentiality and integrity of backup information. The strength of mechanisms selected is commensurate with the security category or classification of the information. Cryptographic protection applies to system backup information in storage at both primary and alternate locations. Organizations that implement cryptographic mechanisms to protect information at rest also consider cryptographic key management solutions. | Related Controls: SC-12, SC-13, SC-28.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0382",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A384:E384",
+   "text": "Control Identifier: CP-9(4) | Control (or Control Enhancement) Name: System Backup | Protection from Unauthorized Modification | Control Text: [Withdrawn: Incorporated into CP-9.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: CP-9"
+   },
+   "relevant": false
+  }
+ ]
+}

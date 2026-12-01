@@ -1,0 +1,386 @@
+{
+ "id": "auth-01",
+ "key_terms": [
+  "no more than 100",
+  "limit of 100",
+  "failed authentication attempts"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0137",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.3.3. Injection Attack Detection\nThe biometric system SHALL allow no more than five consecutive failed authentication\nattempts or 10 consecutive failed attempts if PAD is implemented and meets the above\nrequirements. Once that limit has been reached, the biometric authenticator SHALL\nimpose a delay of at least 30 seconds before each subsequent attempt with an overall\nlimit of no more than 50 consecutive failed authentication attempts or 100 if PAD is\nimplemented due to the mitigation of presentation attacks. Once the overall limit is\nreached, the biometric system SHALL disable biometric authentication and offer another\nfactor (e.g., a different biometric modality or an activation secret if it is not a required\nfactor) if such an alternative method is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 5,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0128",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled. Authenticators that have been disabled SHALL be\nrequired to rebind to the subscriber account, as described in Sec. 4.1, to be usable in the\nfuture. Additional techniques MAY be used to reduce the likelihood that an attacker will lock\nthe legitimate claimant out due to rate limiting. These include:\n• Requiring the claimant to complete a bot detection and mitigation challenge\nbefore attempting authentication\n1Invalidation can take several forms, including the revocation of a public-key infrastructure (PKI)-based\nauthenticator and removal from the subscriber account. 30",
+   "found_by": {
+    "bge": 3,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 8,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0127",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "henticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated. Browser cookies do not\nsatisfy this requirement except as short-term secrets for session maintenance (not\nauthentication), as described in Sec. 5.1.1. 3.2.2. Rate Limiting (Throttling)\nWhen required by the authenticator type descriptions in Sec. 3.1, the verifier SHALL\nimplement controls to protect against online guessing attacks. Unless otherwise\nspecified in the description of a given authenticator, the verifier SHALL limit consecutive\nfailed authentication attempts using a specific authenticator on a single subscriber\naccount to no more than 100 by disabling that authenticator. If more than one\nauthenticator is involved with an excessive number of authentication attempts (e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": "no more than 100"
+   },
+   "relevant": true,
+   "piece": "100-attempt limit",
+   "quote": "to no more than 100 by disabling that authenticator"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0111",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHALL implement a rate-limiting mechanism that effectively limits the\nnumber of consecutive failed authentication attempts that can be made on the\nsubscriber account, as required by Sec. 3.2.10. 3.1.6. Single-Factor Cryptographic Authentication\nSingle-factor cryptographic authentication is accomplished by proving the possession\nand control of a cryptographic key via an authentication protocol. Depending on the\nstrength of authentication required, the authentication key may be stored in a manner\nthat is accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 3,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0157",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nFurthermore, the risk of an authentication error is typically borne by multiple parties,\nincluding the implementing organization, organizations that rely on the authentication\ndecision, and the subscriber. Because the subscriber may be exposed to additional risks\nwhen an organization accepts a restricted authenticator and the subscriber may have a\nlimited understanding of and ability to control those risks, the CSP SHALL do all of the\nfollowing:\n1. Offer subscribers at least one alternative authenticator that is not restricted and\ncan be used to authenticate at the required AAL\n2. Provide subscribers with meaningful notice regarding the restricted\nauthenticator’s security risks and the availability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0179",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "n on replacing passwords. Accordingly, CSPs SHALL permit the binding of multiple authenticators to a subscriber\naccount. When any new authenticator is bound to a subscriber account, the CSP SHALL\nensure that the process requires authentication at either the maximum AAL currently\navailable in the subscriber account or the maximum AAL at which the new authenticator\nwill be used, whichever is lower. For example, binding an authenticator that is suitable\nfor use at AAL2 requires authentication at AAL2 unless the subscriber account currently\nhas only AAL1 authentication capabilities. When an authenticator is added, the CSP\nSHALL notify the subscriber via a mechanism independent of the transaction binding\nthe new authenticator, as described in Sec. 4.6. 4.1.2.2. Binding Across Endpoints\nIt may be necessary for a subscriber to bind an authenticator to a subscriber account\nusing a device that is different from the authenticated endpoint (i.e., the endpoint\nfor the session being authenticated).",
+   "found_by": {
+    "bge": 10,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0125",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": " | The limit of 100 attempts is an upper bound, and agencies MAY impose lower limits. The limit of 100 was chosen to balance the likelihood of a correct guess (e.g., 100 attempts against a six-digit decimal OTP authenticator output) versus the potential need for account recovery when the limit is exceeded.\n",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": "limit of 100"
+   },
+   "relevant": true,
+   "piece": "100-attempt limit",
+   "quote": "The limit of 100 attempts is an upper bound"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0076",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A78:E78",
+   "text": "Control Identifier: AC-7 | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Control Text: a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded. | Discussion: The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period. If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels. Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address. If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need. | Related Controls: AC-2, AC-9, AU-2, AU-6, IA-5.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0012",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "cator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 7\n2.2.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 7\n2.3. Authentication Assurance Level 3 . . . . . . . . . . . . . . . . . . . . . 8\n2.3.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 8\n2.3.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 8\n2.3.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4. General Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.1. Security Controls . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.2. Records Retention Policy . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.3. Privacy Requirements . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.4. Redress Requirements . . . . . . . . . . . . . . . . . . . . . . . 10\n2.5. Summary of Requirements . . . . . . . . . . . . . . . . . . . . . . . . . 11\n3.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0095",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "ount\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count. Out-of-band verifiers that send a push notification to a subscriber device SHOULD\nimplement a reasonable limit on the rate or total number of push notifications that will\nbe sent since the last successful authentication. For additional verification requirements that are specific to the PSTN, see Sec. 3.1.3.3. 3.1.3.3. Authentication Using the Public Switched Telephone Network\nUse of the PSTN for out-of-band verification is restricted as described in this section and\nSHALL satisfy the requirements of Sec. 3.2.9. Setting or changing the pre-registered\ntelephone number is considered to be the binding of a new authenticator and SHALL\nonly occur as described in Sec. 4.1.2. Some subscribers may be unable to use PSTN to deliver out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0201",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nCSPs MAY support the temporary suspension of authenticators that are suspected\nof possible compromise. If suspension is supported, it SHOULD be reversed after the\nsubscriber successfully authenticates to the CSP using a valid (i.e., not suspended)\nauthenticator and requests reactivation of the suspended authenticator. The CSP MAY\nset a time limit after which a suspended authenticator can no longer be reactivated. 4.4. Expiration\nCSPs MAY bind authenticators that expire to subscriber accounts. When an\nauthenticator expires, it SHALL NOT be usable for authentication. When an\nauthentication is attempted using an expired authenticator, the CSP SHOULD indicate\nto the subscriber that the authentication failure is due to expiration rather than some\nother cause.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0176",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 54",
+   "text": "ng issued by the CSP as part of enrollment or\n• Using a subscriber-provided authenticator that is acceptable to the CSP. The SP 800-63 suite of guidelines refers to the binding rather than the issuance of\nauthenticators to accommodate both options. Throughout the lifetime of a digital identity, CSPs SHALL maintain a record of all\nauthenticators that are bound to each subscriber account. The CSP SHALL determine\nthe characteristics of the authenticator being bound (e.g., single-factor versus multi-\nfactor, phishing-resistant or not) so that verifiers can assess compliance with the\nrequirements at each AAL. This determination MAY be based on strong evidence (e.g.,\nauthenticator attestation), direct information from having issued the authenticator, or\ntypical characteristics of authenticator implementations (e.g., whether a user verification\nbit is set by [WebAuthn]). The CSP SHALL also maintain other state information that is required to meet the\nauthenticator verification requirements.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0182",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "f at least 112 bits in length SHALL be\nrequired. • The subscriber SHALL transfer the binding code to the other endpoint. This\ntransfer SHALL either be manual or via a local out-of-band method (e.g., QR code). The binding code SHALL NOT be communicated over any insecure channel (e.g.,\nemail). • The binding code SHALL be usable only once and SHALL be valid for a maximum of\n10 minutes. • Following the binding of the new authenticator (or issuance of a certificate, in the\ncase of PKI-based authenticators), the CSP SHOULD encourage the subscriber to\nauthenticate with the new authenticator to confirm that the process has been\ncompleted successfully. • The CSP SHALL provide clear instructions on what the subscriber should do in the\nevent of an authenticator binding mishap (e.g., making a button available to be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0071",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection. Since the blocklist\nis used to defend against brute-force attacks and unsuccessful attempts are rate-\nlimited, the blocklist SHOULD be of sufficient size to prevent subscribers from choosing\npasswords that attackers are likely to guess before reaching the attempt limit. Verifiers SHALL offer guidance to the subscriber to help the subscriber choose a strong\npassword. This is particularly important following the rejection of a password on the\nblocklist as it discourages trivial modifications of listed weak passwords [Blocklists]. Verifiers SHALL implement a rate-limiting mechanism that effectively limits the number\nof failed authentication attempts that can be made on the subscriber account, as\ndescribed in Sec. 3.2.2. Verifiers SHALL allow the use of password managers and autofill functionality.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0104",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHOULD implement or, if the authenticator output is less than 64 bits in\nlength, SHALL implement a rate-limiting mechanism that effectively limits the number of\nfailed authentication attempts that can be made on the subscriber account, as described\nin Sec. 3.2.2. 24",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0098",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.3.4. Multi-Factor Out-of-Band Authenticators\nMulti-factor out-of-band authenticators operate similarly to single-factor out-of-band\nauthenticators (see Sec. 3.1.3.1). However, they require the presentation and verification\nof an activation factor (i.e., a password or a biometric characteristic) before allowing the\nclaimant to complete the authentication transaction (i.e., before accessing or entering\nthe authentication secret as appropriate for the authentication flow being used). Each\nuse of the authenticator SHALL require the presentation of the activation factor. Authenticator activation secrets SHALL meet the requirements of Sec. 3.2.10. A\nbiometric activation factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0080",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A82:E82",
+   "text": "Control Identifier: AC-7(4) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Use of Alternate Authentication Factor | Control Text: (a) Allow the use of [Assignment: organization-defined authentication factors] that are different from the primary authentication factors after the number of organization-defined consecutive invalid logon attempts have been exceeded; and\n(b) Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts through use of the alternative factors by a user during a [Assignment: organization-defined time period]. | Discussion: The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout. | Related Controls: IA-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0081",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSHALL be stored in a salted and hashed form using a suitable password hashing\nscheme, as described in Sec. 3.1.1.2. The salt value SHALL be at least 32 bits\nin length and arbitrarily chosen to minimize salt value collisions among stored\nhashes. Both the salt value and the resulting hash SHALL be stored for each look-\nup secret. • The verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber\naccount, as described in Sec. 3.2.2. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen requesting look-up secrets. 3.1.3. Out-of-Band Devices\nAn out-of-band authenticator is a physical device that is uniquely addressable and\ncan communicate securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0197",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "L/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account. 4.2.2.1. Recovery Without Identity Proofing\nWhen subscribers have not been identity-proofed, a reproofing option is not available to\nsupport account recovery. The recovery of such subscriber accounts SHALL require the\nsuccessful use of a saved recovery code, issued recovery code, or recovery contact. Since identity proofing requires issuing authenticators that are sufficient for multi-factor\nauthentication to allow the subscriber to access personal information about themselves,\nsubscriber accounts that can authenticate at a maximum of AAL1 are without identity\nproofing. 4.2.2.2. Recovery at AAL2\nTo recover an account that can authenticate at a maximum of AAL2, the CSP SHALL\nrequire the subscriber to complete one of the following:\n• Two recovery codes obtained using different methods from the set (i.e., saved,\nissued, and recovery contacts)\n49",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0177",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 54",
+   "text": "he CSP SHALL also maintain other state information that is required to meet the\nauthenticator verification requirements. For example, the throttling of authentication\nattempts described in Sec. 3.2.2 requires the CSP or verifier to maintain state\ninformation on recent failed authentication attempts, except for activation factors\nverified at the authenticator. The record created by the CSP SHALL contain the date and time of significant\nauthenticator life cycle events (e.g., binding to the subscriber account, renewal, update,\nexpiration). The record SHOULD include information about the source of the binding\n(e.g., IP address, device identifier) of any device associated with the event. As part of the binding process, the CSP MAY require additional information about the\nnew authenticator or its associated endpoint to determine whether it is suitable for the\nrequested AAL. 43",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": "failed authentication attempts"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0078",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A80:E80",
+   "text": "Control Identifier: AC-7(2) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Purge or Wipe Mobile Device | Control Text: Purge or wipe information from [Assignment: organization-defined mobile devices] based on [Assignment: organization-defined purging or wiping requirements and techniques] after [Assignment: organization-defined number] consecutive, unsuccessful device logon attempts. | Discussion: A mobile device is a computing device that has a small form factor such that it can be carried by a single individual; is designed to operate without a physical connection; possesses local, non-removable or removable data storage; and includes a self-contained power source. Purging or wiping the device applies only to mobile devices for which the organization-defined number of unsuccessful logons occurs. The logon is to the mobile device, not to any one account on the device. Successful logons to accounts on mobile devices reset the unsuccessful logon count to zero. Purging or wiping may be unnecessary if the information on the device is protected with sufficiently strong encryption mechanisms. | Related Controls: AC-19, MP-5, MP-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0099",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures. The password or biometric sample\nused for activation and any biometric data derived from the biometric sample (e.g., a\nfingerprint image and feature locations produced by a fingerprint feature extractor)\nSHALL be erased immediately after an authentication operation. 3.1.4. Single-Factor OTP\nA single-factor OTP generates one-time passwords (OTPs). This category includes\nhardware devices and software-based OTP generators that are installed on devices\nsuch as mobile phones. These authenticators have an embedded secret that is used\nas the seed for generating OTPs and do not require activation through a second factor. The OTP is displayed on the authenticator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0160",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "rifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator. Once\nthe limit of attempts is reached, the authenticator SHALL be disabled, and a different\nauthenticator SHALL be required for authentication. For authenticators that are usable at AAL3, verification of activation secrets SHALL be\nperformed in a hardware-protected environment (e.g., a secure element, TPM, or TEE). At AAL2, if a hardware-protected environment is not used, the authenticator SHALL use\nthe activation secret to derive a key used to decrypt the authentication key. 38",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

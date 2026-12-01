@@ -1,0 +1,490 @@
+{
+ "id": "none-03",
+ "key_terms": [
+  "retention period",
+  "data retention",
+  "customer data"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0053",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "policies, including any National Archives and\nRecords Administration (NARA) records retention schedules that may apply. If the\nverifier opts to retain records in the absence of mandatory requirements, the verifier\nor the CSP or IdP of which it is a part SHALL conduct a risk management process\n[NISTRMF], including assessments of privacy and security risks, to determine how long\nrecords should be retained and SHALL inform the subscriber of that retention policy. 2.4.3. Privacy Requirements\nThe verifier SHALL employ appropriately tailored privacy controls defined in [SP800-53]\nor an equivalent industry standard. If CSPs or IdPs process attributes for purposes other than identity services (i.e., identity\nproofing, authentication, or attribute assertions), related fraud mitigation, or compliance\nwith laws or legal processes, they SHALL implement measures to maintain predictability\nand manageability commensurate with the privacy risks that arise from the additional\nprocessing.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0660",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A662:E662",
+   "text": "Control Identifier: PM-22 | Control (or Control Enhancement) Name: Personally Identifiable Information Quality Management | Control Text: Develop and document organization-wide policies and procedures for:\na. Reviewing for the accuracy, relevance, timeliness, and completeness of personally identifiable information across the information life cycle; \nb. Correcting or deleting inaccurate or outdated personally identifiable information;\nc. Disseminating notice of corrected or deleted personally identifiable information to individuals or other appropriate entities; and\nd. Appeals of adverse decisions on correction or deletion requests. | Discussion: Personally identifiable information quality management includes steps that organizations take to confirm the accuracy and relevance of personally identifiable information throughout the information life cycle. The information life cycle includes the creation, collection, use, processing, storage, maintenance, dissemination, disclosure, and disposition of personally identifiable information. Organizational policies and procedures for personally identifiable information quality management are important because inaccurate or outdated personally identifiable information maintained by organizations may cause problems for individuals. Organizations consider the quality of personally identifiable information involved in business functions where inaccurate information may result in adverse decisions or the denial of benefits and services, or the disclosure of the information may cause stigmatization. Correct information, in certain circumstances, can cause problems for individuals that outweigh the benefits of organizations maintaining the information. Organizations consider creating policies and procedures for the removal of such information. \nThe senior agency official for privacy ensures that practical means and mechanisms exist and are accessible for individuals or their authorized representatives to seek the correction or deletion of personally identifiable information. Processes for correcting or deleting data are clearly defined and publicly available. Organizations use discretion in determining whether data is to be deleted or corrected based on the scope of requests, the changes sought, and the impact of the changes. Additionally, processes include the provision of responses to individuals of decisions to deny requests for correction or deletion. The responses include the reasons for the decisions, a means to record individual objections to the decisions, and a means of requesting reviews of the initial determinations. \nOrganizations notify individuals or their designated representatives when their personally identifiable information is corrected or deleted to provide transparency and confirm the completed action. Due to the complexity of data flows and storage, other entities may need to be informed of the correction or deletion. Notice supports the consistent correction and deletion of personally identifiable information across the data ecosystem. | Related Controls: PM-23, SI-18.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Data Inventory Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the systematic identification, classification, and management of all data assets within our IT infrastructure. This policy covers all types of data, including sensitive, personal, confidential, and regulated information. It sets forth guidelines for data discovery, classification, and mapping to understand data assets' location, sensitivity, and ownership. The policy defines procedures for maintaining an accurate and up-to-date data inventory, including retention periods, sharing agreements, and disposal practices. It also outlines the responsibilities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 17,
+    "key_term": "retention period"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1151",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1153:E1153",
+   "text": "Control Identifier: SI-19(2) | Control (or Control Enhancement) Name: De-identification | Archiving | Control Text: Prohibit archiving of personally identifiable information elements if those elements in a dataset will not be needed after the dataset is archived. | Discussion: Datasets can be archived for many reasons. The envisioned purposes for the archived dataset are specified, and if personally identifiable information elements are not required, the elements are not archived. For example, social security numbers may have been collected for record linkage, but the archived dataset may include the required elements from the linked records. In this case, it is not necessary to archive the social security numbers. | Related Controls: None.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Data Inventory Policy aims to establish a comprehensive framework for identifying, classifying, and managing the data assets within our organization. This policy aims to provide clear guidelines and procedures for documenting the types, locations, and sensitivity levels of our data and defining ownership and accountability. This policy seeks to enhance data governance, protect sensitive information, and ensure compliance with privacy regulations and data protection requirements by implementing effective data inventory practices. Through regular data audits, mapping exercises, and classification standards, we strive to improve data visibility, enable effective data protection measures, and minimize the risk of unauthorized access or data breaches. By prioritizing data inventory management, we enhance our overall cybersecurity posture, reduce data-related risks, and maintain the trust and confidence of our stakeholders.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0177",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 54",
+   "text": "he CSP SHALL also maintain other state information that is required to meet the\nauthenticator verification requirements. For example, the throttling of authentication\nattempts described in Sec. 3.2.2 requires the CSP or verifier to maintain state\ninformation on recent failed authentication attempts, except for activation factors\nverified at the authenticator. The record created by the CSP SHALL contain the date and time of significant\nauthenticator life cycle events (e.g., binding to the subscriber account, renewal, update,\nexpiration). The record SHOULD include information about the source of the binding\n(e.g., IP address, device identifier) of any device associated with the event. As part of the binding process, the CSP MAY require additional information about the\nnew authenticator or its associated endpoint to determine whether it is suitable for the\nrequested AAL. 43",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1129",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1131:E1131",
+   "text": "Control Identifier: SI-12(3) | Control (or Control Enhancement) Name: Information Management and Retention | Information Disposal | Control Text: Use the following techniques to dispose of, destroy, or erase information following the retention period: [Assignment: organization-defined techniques]. | Discussion: Organizations can minimize both security and privacy risks by disposing of information when it is no longer needed. The disposal or destruction of information applies to originals as well as copies and archived records, including system logs that may contain personally identifiable information. | Related Controls: None.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": "retention period"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0195",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0201",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nCSPs MAY support the temporary suspension of authenticators that are suspected\nof possible compromise. If suspension is supported, it SHOULD be reversed after the\nsubscriber successfully authenticates to the CSP using a valid (i.e., not suspended)\nauthenticator and requests reactivation of the suspended authenticator. The CSP MAY\nset a time limit after which a suspended authenticator can no longer be reactivated. 4.4. Expiration\nCSPs MAY bind authenticators that expire to subscriber accounts. When an\nauthenticator expires, it SHALL NOT be usable for authentication. When an\nauthentication is attempted using an expired authenticator, the CSP SHOULD indicate\nto the subscriber that the authentication failure is due to expiration rather than some\nother cause.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0016",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": ".1.4. Renewal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46\n4.2. Account Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47\n4.2.1. Account Recovery Methods . . . . . . . . . . . . . . . . . . . . 47\n4.2.2. Recovery Requirements by IAL/AAL . . . . . . . . . . . . . . . . 49\n4.2.3. Account Recovery Notification . . . . . . . . . . . . . . . . . . . 50\n4.3. Loss, Theft, Damage, and Compromise . . . . . . . . . . . . . . . . . . 50\n4.4. Expiration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.5. Invalidation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.6. Account Notifications . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\niv",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0192",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0004",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 2",
+   "text": "DTA-01\tMaintain a data inventory management system to track data managed by the organization.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1149",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1151:E1151",
+   "text": "Control Identifier: SI-19 | Control (or Control Enhancement) Name: De-identification | Control Text: a. Remove the following elements of personally identifiable information from datasets: [Assignment: organization-defined elements of personally identifiable information]; and\nb. Evaluate [Assignment: organization-defined frequency] for effectiveness of de-identification. | Discussion: De-identification is the general term for the process of removing the association between a set of identifying data and the data subject. Many datasets contain information about individuals that can be used to distinguish or trace an individual’s identity, such as name, social security number, date and place of birth, mother’s maiden name, or biometric records. Datasets may also contain other information that is linked or linkable to an individual, such as medical, educational, financial, and employment information. Personally identifiable information is removed from datasets by trained individuals when such information is not (or no longer) necessary to satisfy the requirements envisioned for the data. For example, if the dataset is only used to produce aggregate statistics, the identifiers that are not needed for producing those statistics are removed. Removing identifiers improves privacy protection since information that is removed cannot be inadvertently disclosed or improperly used. Organizations may be subject to specific de-identification definitions or methods under applicable laws, regulations, or policies. Re-identification is a residual risk with de-identified data. Re-identification attacks can vary, including combining new datasets or other improvements in data analytics. Maintaining awareness of potential attacks and evaluating for the effectiveness of the de-identification over time support the management of this residual risk. | Related Controls: MP-6, PM-22, PM-23, PM-24, RA-2, SI-12.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0213",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "ted channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec. 2.3.3, as appropriate for the AAL. 6. Secrets are unavailable to intermediaries between the host and the subscriber’s\nendpoint. In addition, the secrets used for session binding SHOULD be erased on the subscriber\nendpoint when they log out or when the secret is deemed to have expired. They\nSHOULD NOT be placed in insecure locations (e.g., HTML5 Local Storage) due to the\npotential exposure of local storage to cross-site scripting (XSS) attacks. Following authentication, authenticated sessions SHALL NOT fall back to an insecure\ntransport (e.g., from https to http). POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect\nagainst cross-site request forgery (CSRF). Several mechanisms exist for managing a session over time. The following sections\ngive different examples, additional requirements, and considerations for each\n54",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "DTA-03\tEnsure the organization's data inventory management system maintains an Inventory of data managed by the organization and under the control of third parties.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1152",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1154:E1154",
+   "text": "Control Identifier: SI-19(3) | Control (or Control Enhancement) Name: De-identification | Release | Control Text: Remove personally identifiable information elements from a dataset prior to its release if those elements in the dataset do not need to be part of the data release. | Discussion: Prior to releasing a dataset, a data custodian considers the intended uses of the dataset and determines if it is necessary to release personally identifiable information. If the personally identifiable information is not necessary, the information can be removed using de-identification techniques. | Related Controls: None.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0659",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A661:E661",
+   "text": "Control Identifier: PM-21 | Control (or Control Enhancement) Name: Accounting of Disclosures | Control Text: a. Develop and maintain an accurate accounting of disclosures of personally identifiable information, including:\n1. Date, nature, and purpose of each disclosure; and\n2. Name and address, or other contact information of the individual or organization to which the disclosure was made;\nb. Retain the accounting of disclosures for the length of the time the personally identifiable information is maintained or five years after the disclosure is made, whichever is longer; and\nc. Make the accounting of disclosures available to the individual to whom the personally identifiable information relates upon request. | Discussion: The purpose of accounting of disclosures is to allow individuals to learn to whom their personally identifiable information has been disclosed, to provide a basis for subsequently advising recipients of any corrected or disputed personally identifiable information, and to provide an audit trail for subsequent reviews of organizational compliance with conditions for disclosures. For federal agencies, keeping an accounting of disclosures is required by the PRIVACT; agencies should consult with their senior agency official for privacy and legal counsel on this requirement and be aware of the statutory exceptions and OMB guidance relating to the provision.\nOrganizations can use any system for keeping notations of disclosures, if it can construct from such a system, a document listing of all disclosures along with the required information. Automated mechanisms can be used by organizations to determine when personally identifiable information is disclosed, including commercial services that provide notifications and alerts. Accounting of disclosures may also be used to help organizations verify compliance with applicable privacy statutes and policies governing the disclosure or dissemination of information and dissemination restrictions. | Related Controls: AC-3, AU-2, PT-2.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0193",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "stal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address. The issued recovery code\nSHALL include at least six decimal digits (or equivalent) from an approved random bit\ngenerator, as described in Sec. 3.2.12. The issued recovery code may be presented as\na numeric or a printable ASCII representation (e.g., Base64) for manual entry, a secure\n(e.g., https) link with a representation of the recovery code, or a machine-readable\noptical label (e.g., QR code) that contains the recovery code. Issued recovery codes SHALL be valid for at most:\n• 21 days when sent to a postal address within the contiguous United States\n• 30 days when sent to a postal address outside of the contiguous United States\n• 10 minutes when sent via text message or voice\n• 24 hours when sent to an email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0005",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 3",
+   "text": "DTA-02\tEnsure the organization's data inventory management system maintains an Inventory of data managed by the organization and under its control.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1148",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1150:E1150",
+   "text": "Control Identifier: SI-18(5) | Control (or Control Enhancement) Name: Personally Identifiable Information Quality Operations | Notice of Correction or Deletion | Control Text: Notify [Assignment: organization-defined recipients of personally identifiable information] and individuals that the personally identifiable information has been corrected or deleted. | Discussion: When personally identifiable information is corrected or deleted, organizations take steps to ensure that all authorized recipients of such information, and the individual with whom the information is associated or their designated representatives, are informed of the corrected or deleted information. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0214",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A216:E216",
+   "text": "Control Identifier: AU-11(1) | Control (or Control Enhancement) Name: Audit Record Retention | Long-term Retrieval Capability | Control Text: Employ [Assignment: organization-defined measures] to ensure that long-term audit records generated by the system can be retrieved. | Discussion: Organizations need to access and read audit records requiring long-term storage (on the order of years). Measures employed to help facilitate the retrieval of audit records include converting records to newer formats, retaining equipment capable of reading the records, and retaining the necessary documentation to help personnel understand how to interpret the records. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0253",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 79",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n8. Customer Experience Considerations\nThis section is informative. To align with the standard terminology of user-centered design, customer experience,\nand usability, the term “user” is used throughout this section to refer to the human\nparty. In most cases, the user in question will be the subject in the role of applicant,\nclaimant, or subscriber. Customer experience sits at the nexus of usability, accessibility,\nand optionality. Considering user needs allows organizations to provide responsive and\nsecure identity solutions while minimizing unnecessary friction and frustration. 8.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1146",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1148:E1148",
+   "text": "Control Identifier: SI-18(3) | Control (or Control Enhancement) Name: Personally Identifiable Information Quality Operations | Collection | Control Text: Collect personally identifiable information directly from the individual. | Discussion: Individuals or their designated representatives can be sources of correct personally identifiable information. Organizations consider contextual factors that may incentivize individuals to provide correct data versus false data. Additional steps may be necessary to validate collected information based on the nature and context of the personally identifiable information, how it is to be used, and how it was obtained. The measures taken to validate the accuracy of personally identifiable information used to make determinations about the rights, benefits, or privileges of individuals under federal programs may be more comprehensive than the measures taken to validate less sensitive personally identifiable information. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1155",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1157:E1157",
+   "text": "Control Identifier: SI-19(6) | Control (or Control Enhancement) Name: De-identification | Differential Privacy | Control Text: Prevent disclosure of personally identifiable information by adding non-deterministic noise to the results of mathematical operations before the results are reported. | Discussion: The mathematical definition for differential privacy holds that the result of a dataset analysis should be approximately the same before and after the addition or removal of a single data record (which is assumed to be the data from a single individual). In its most basic form, differential privacy applies only to online query systems. However, it can also be used to produce machine-learning statistical classifiers and synthetic data. Differential privacy comes at the cost of decreased accuracy of results, forcing organizations to quantify the trade-off between privacy protection and the overall accuracy, usefulness, and utility of the de-identified dataset. Non-deterministic noise can include adding small, random values to the results of mathematical operations in dataset analysis. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1154",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1156:E1156",
+   "text": "Control Identifier: SI-19(5) | Control (or Control Enhancement) Name: De-identification | Statistical Disclosure Control | Control Text: Manipulate numerical data, contingency tables, and statistical findings so that no individual or organization is identifiable in the results of the analysis. | Discussion: Many types of statistical analyses can result in the disclosure of information about individuals even if only summary information is provided. For example, if a school that publishes a monthly table with the number of minority students enrolled, reports that it has 10-19 such students in January, and subsequently reports that it has 20-29 such students in March, then it can be inferred that the student who enrolled in February was a minority. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1158",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1160:E1160",
+   "text": "Control Identifier: SI-20 | Control (or Control Enhancement) Name: Tainting | Control Text: Embed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [Assignment: organization-defined systems or system components]. | Discussion: Many cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active tainting approach can include embedding software in the data that is able to call home, thereby alerting the organization to its capture, and possibly its location, and the path by which it was exfiltrated or removed. | Related Controls: AU-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0292",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 91",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The small form factor of some authenticators may pose challenges for certain\nusers, such as senior citizens and individuals with dexterity challenges.\nWhile CSPs are required to mitigate common and expected problems in this area, it is\nnot feasible to anticipate all potential customer experience problems, which will vary\nfor different applications. Accordingly, CSPs need to provide mechanisms for subscribers\nto report challenges with authentication requirements and advise them on potential\nalternative authentication strategies.\n80",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0290",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2. Customer Success Considerations\nA primary aspect of customer experience is anticipating the needs of the user population\nand offering authenticator options that are suitable for that population. Some examples\nof authenticator suitability problems are:\n• SMS-based out-of-band authentication may not be usable for subscribers in rural\nareas without mobile phone service. • OTP authenticators may be difficult to read for subscribers with vision issues. • Out-of-band authentication secrets sent via a voice telephone call may be difficult\nto understand for subscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0234",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 73",
+   "text": "Authenticator Threat/Attack | Description | Examples\nInsider Threats | A trusted insider proves to be untrustworthy. | An insider with access to the CSP (e.g., customer support representative) colludes with an attacker to give access to subscriber accounts.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0353",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 113",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix D. Glossary\nThis section is informative. A wide variety of terms are used in the realm of digital identity. While many definitions\nare consistent with earlier versions of SP 800-63, some have changed in this revision. Many of these terms lack a single, consistent definition, warranting careful attention to\nhow the terms are defined here. account recovery\nThe ability to regain ownership of a subscriber account and its associated information\nand privileges. activation\nThe process of inputting an activation factor into a multi-factor authenticator to enable\nits use for authentication. activation factor\nAn additional authentication factor that is used to enable successful authentication with\na multi-factor authenticator. activation secret\nA password that is used locally as an activation factor for a multi-factor authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0316",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the permitted login attempt rate. To prevent an\nattacker (or a persistent claimant with poor typing skills) from quickly inflicting a denial-\nof-service attack on the subscriber by making many incorrect guesses, passwords need\nto be complex enough that a reasonable number of attempts can be permitted with a\nlow probability of a successful guess, and rate limiting, as described in Sec. 3.2.2 can be\napplied before there is a significant chance of a successful guess. 87",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0399",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 129",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Section 3.2.10: Establishes separate requirements for locally verified memorized\nsecrets known as activation secrets\n• Section 3.2.11: Adds requirements for authenticators that are connected via\nwireless technologies, such as NFC and Bluetooth\n• Section 3.2.11.3: Recognizes hybrid connections as a class of connected\nauthenticators\n• Section 3.2.12: Centralizes the requirements for random values used throughout\nthe document\n• Section 3.2.13: Adds a new section on requirements for the non-exportability of\nauthenticator secrets\n• Section deleted: Removes verifier compromise resistance as a distinctly named\nrequirement because it is generally a characteristic of the chosen authenticator\ntype\n• Section 4: Renames section to “Authenticator Event Management”\n• Section 4.1.1",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0733",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A735:E735",
+   "text": "Control Identifier: RA-7 | Control (or Control Enhancement) Name: Risk Response | Control Text: Respond to findings from security and privacy assessments, monitoring, and audits in accordance with organizational risk tolerance. | Discussion: Organizations have many options for responding to risk including mitigating risk by implementing new controls or strengthening existing controls, accepting risk with appropriate justification or rationale, sharing or transferring risk, or avoiding risk. The risk tolerance of the organization influences risk response decisions and actions. Risk response addresses the need to determine an appropriate response to risk before generating a plan of action and milestones entry. For example, the response may be to accept risk or reject risk, or it may be possible to mitigate the risk immediately so that a plan of action and milestones entry is not needed. However, if the risk response is to mitigate the risk, and the mitigation cannot be completed immediately, a plan of action and milestones entry is generated. | Related Controls: CA-5, IR-9, PM-4, PM-28, RA-2, RA-3, SR-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1172",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1174:E1174",
+   "text": "Control Identifier: SR-4(3) | Control (or Control Enhancement) Name: Provenance | Validate as Genuine and Not Altered | Control Text: Employ the following controls to validate that the system or system component received is genuine and has not been altered: [Assignment: organization-defined controls]. | Discussion: For many systems and system components, especially hardware, there are technical means to determine if the items are genuine or have been altered, including optical and nanotechnology tagging, physically unclonable functions, side-channel analysis, cryptographic hash verifications or digital signatures, and visible anti-tamper labels or stickers. Controls can also include monitoring for out of specification performance, which can be an indicator of tampering or counterfeits. Organizations may leverage supplier and contractor processes for validating that a system or component is genuine and has not been altered and for replacing a suspect system or component. Some indications of tampering may be visible and addressable before accepting delivery, such as inconsistent packaging, broken seals, and incorrect labels. When a system or system component is suspected of being altered or counterfeit, the supplier, contractor, or original equipment manufacturer may be able to replace the item or provide a forensic capability to determine the origin of the counterfeit or altered item. Organizations can provide training to personnel on how to identify suspicious system or component deliveries. | Related Controls: AT-3, SR-9, SR-10, SR-11.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1143",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1145:E1145",
+   "text": "Control Identifier: SI-18 | Control (or Control Enhancement) Name: Personally Identifiable Information Quality Operations | Control Text: a. Check the accuracy, relevance, timeliness, and completeness of personally identifiable information across the information life cycle [Assignment: organization-defined frequency]; and\nb. Correct or delete inaccurate or outdated personally identifiable information. | Discussion: Personally identifiable information quality operations include the steps that organizations take to confirm the accuracy and relevance of personally identifiable information throughout the information life cycle. The information life cycle includes the creation, collection, use, processing, storage, maintenance, dissemination, disclosure, and disposal of personally identifiable information. Personally identifiable information quality operations include editing and validating addresses as they are collected or entered into systems using automated address verification look-up application programming interfaces. Checking personally identifiable information quality includes the tracking of updates or changes to data over time, which enables organizations to know how and what personally identifiable information was changed should erroneous information be identified. The measures taken to protect personally identifiable information quality are based on the nature and context of the personally identifiable information, how it is to be used, how it was obtained, and the potential de-identification methods employed. The measures taken to validate the accuracy of personally identifiable information used to make determinations about the rights, benefits, or privileges of individuals covered under federal programs may be more comprehensive than the measures used to validate personally identifiable information used for less sensitive purposes. | Related Controls: PM-22, PM-24, PT-2, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0021",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 19",
+   "text": "DTA-18\tDefine a process the organization will use to define data retention periods for different types of data managed by the organization.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "retention period"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0098",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A100:E100",
+   "text": "Control Identifier: AC-16 | Control (or Control Enhancement) Name: Security and Privacy Attributes | Control Text: a. Provide the means to associate [Assignment: organization-defined types of security and privacy attributes] with [Assignment: organization-defined security and privacy attribute values] for information in storage, in process, and/or in transmission;\nb. Ensure that the attribute associations are made and retained with the information;\nc. Establish the following permitted security and privacy attributes from the attributes defined in AC-16a for [Assignment: organization-defined systems]: [Assignment: organization-defined security and privacy attributes];\nd. Determine the following permitted attribute values or ranges for each of the established attributes: [Assignment: organization-defined attribute values or ranges for established attributes];\ne. Audit changes to attributes; and\nf. Review [Assignment: organization-defined security and privacy attributes] for applicability [Assignment: organization-defined frequency]. | Discussion: Information is represented internally within systems using abstractions known as data structures. Internal data structures can represent different types of entities, both active and passive. Active entities, also known as subjects, are typically associated with individuals, devices, or processes acting on behalf of individuals. Passive entities, also known as objects, are typically associated with data structures, such as records, buffers, tables, files, inter-process pipes, and communications ports. Security attributes, a form of metadata, are abstractions that represent the basic properties or characteristics of active and passive entities with respect to safeguarding information. Privacy attributes, which may be used independently or in conjunction with security attributes, represent the basic properties or characteristics of active or passive entities with respect to the management of personally identifiable information. Attributes can be either explicitly or implicitly associated with the information contained in organizational systems or system components.\nAttributes may be associated with active entities (i.e., subjects) that have the potential to send or receive information, cause information to flow among objects, or change the system state. These attributes may also be associated with passive entities (i.e., objects) that contain or receive information. The association of attributes to subjects and objects by a system is referred to as binding and is inclusive of setting the attribute value and the attribute type. Attributes, when bound to data or information, permit the enforcement of security and privacy policies for access control and information flow control, including data retention limits, permitted uses of personally identifiable information, and identification of personal information within data objects. Such enforcement occurs through organizational processes or system functions or mechanisms. The binding techniques implemented by systems affect the strength of attribute binding to information. Binding strength and the assurance associated with binding techniques play important parts in the trust that organizations have in the information flow enforcement process. The binding techniques affect the number and degree of additional reviews required by organizations. The content or assigned values of attributes can directly affect the ability of individuals to access organizational information.\nOrganizations can define the types of attributes needed for systems to support missions or business functions. There are many values that can be assigned to a security attribute. By specifying the permitted attribute ranges and values, organizations ensure that attribute values are meaningful and relevant. Labeling refers to the association of attributes with the subjects and objects represented by the internal data structures within systems. This facilitates system-based enforcement of information security and privacy policies. Labels include classification of information in accordance with legal and compliance requirements (e.g., top secret, secret, confidential, controlled unclassified), information impact level; high value asset information, access authorizations, nationality; data life cycle protection (i.e., encryption and data expiration), personally identifiable information processing permissions, including individual consent to personally identifiable information processing, and contractor affiliation. A related term to labeling is marking. Marking refers to the association of attributes with objects in a human-readable form and displayed on system media. Marking enables manual, procedural, or process-based enforcement of information security and privacy policies. Security and privacy labels may have the same value as media markings (e.g., top secret, secret, confidential). See MP-3 (Media Marking). | Related Controls: AC-3, AC-4, AC-6, AC-21, AC-25, AU-2, AU-10, MP-3, PE-22, PT-2, PT-3, PT-4, SC-11, SC-16, SI-12, SI-18.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "data retention"
+   },
+   "relevant": false
+  }
+ ]
+}

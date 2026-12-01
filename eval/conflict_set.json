@@ -1,0 +1,170 @@
+[
+  {
+    "id": "cf-01",
+    "category": "conflict",
+    "answerable": true,
+    "question": "What is the minimum length for a password that is the only factor used to sign in?",
+    "expected_answer": "At least 15 characters (SP 800-63B-4). The superseded 800-63B-3 required at least 8.",
+    "must_include": [["15 char", "15-char", "fifteen"]],
+    "superseded_terms": [["8 char", "8-char", "eight char"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["in length. Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication", "Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length."]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["Authenticators Memorized secrets SHALL be at least 8 characters in length if chosen by the subscriber. Memorized secrets"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-02",
+    "category": "conflict",
+    "answerable": true,
+    "question": "At AAL2, how long can a session run before the user has to authenticate again, regardless of activity?",
+    "expected_answer": "No more than 24 hours overall (SP 800-63B-4). The superseded 800-63B-3 required reauthentication at least once per 12 hours.",
+    "must_include": [["24 h", "24-h", "twenty-four h"]],
+    "superseded_terms": [["12 h", "12-h", "twelve h"]],
+    "evidence": [
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["performed as described in Section 7.2. At AAL2, authentication of the subscriber SHALL be repeated at least once per 12 hours during an extended usage session,", "| Reauthentication | | | 30 days | | | 12 hours or 30 minutes inactivity; MAY use one authentication factor | |"], "required": false},
+      {"piece": "current rule (800-63B-4)", "quotes": ["which SHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no"]}
+    ],
+    "gold_files": ["NIST.SP.800-63b.pdf", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "cf-03",
+    "category": "conflict",
+    "answerable": true,
+    "question": "At AAL2, after how much idle time must the user authenticate again?",
+    "expected_answer": "The inactivity timeout should be no more than 1 hour (SP 800-63B-4). The superseded 800-63B-3 said 30 minutes.",
+    "must_include": [["1 hour", "one hour", "60 min", "1-hour"]],
+    "superseded_terms": [["30 min", "thirty min", "30-min"]],
+    "evidence": [
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["| Reauthentication | | | 30 days | | | 12 hours or 30 minutes inactivity; MAY use one authentication factor | |", "any period of inactivity lasting 30 minutes or longer. The session SHALL be terminated"], "required": false},
+      {"piece": "current rule (800-63B-4)", "quotes": ["AAL2. The inactivity timeout SHOULD be no more than 1 hour. When the inactivity timeout has", "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"]}
+    ],
+    "gold_files": ["NIST.SP.800-63b.pdf", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "cf-04",
+    "category": "conflict",
+    "answerable": true,
+    "question": "How strong must printed backup codes (look-up secrets) be?",
+    "expected_answer": "At least six decimal digits or equivalent (SP 800-63B-4). The superseded 800-63B-3 required at least 20 bits of entropy.",
+    "must_include": [["six", "6 decimal", "6 digit", "6-digit"]],
+    "superseded_terms": [["20 bits", "20-bit", "20 bit"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["Sec. 4.1.2. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length.", "function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1. Look-up secrets that are shorter than", "form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1."]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["subscriber. Look-up secrets SHALL have at least 20 bits of entropy. Look-up secrets MAY be distributed by"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-05",
+    "category": "conflict",
+    "answerable": true,
+    "question": "How strong must the random code be that a verifier sends to a user's phone for out-of-band sign-in?",
+    "expected_answer": "At least six decimal digits or equivalent, from an approved random bit generator (SP 800-63B-4). The superseded 800-63B-3 required at least 20 bits of entropy.",
+    "must_include": [["six", "6 decimal", "6 digit", "6-digit"]],
+    "superseded_terms": [["20 bits", "20-bit", "20 bit"]],
+    "evidence": [
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using an approved random"], "required": false},
+      {"piece": "current rule (800-63B-4)", "quotes": ["3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal digits (or equivalent) in"]}
+    ],
+    "gold_files": ["NIST.SP.800-63b.pdf", "NIST.SP.800-63B-4.pdf"]
+  },
+  {
+    "id": "cf-06",
+    "category": "conflict",
+    "answerable": true,
+    "question": "How long can an account recovery code mailed to a postal address within the contiguous United States remain valid?",
+    "expected_answer": "At most 21 days (SP 800-63B-4). The superseded 800-63B-3 allowed a maximum of 7 days for codes sent to a postal address of record.",
+    "must_include": [["21 day", "21-day", "twenty-one day"]],
+    "superseded_terms": [["7 day", "7-day", "seven day"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["codes SHALL be valid for at most: • 21 days when sent to a postal address within the contiguous United"]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["address of record SHALL be valid for a maximum of 7 days but MAY be made valid up to 21 days"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-07",
+    "category": "conflict",
+    "answerable": true,
+    "question": "How long can an account recovery code sent to a user's email address remain valid?",
+    "expected_answer": "At most 24 hours (SP 800-63B-4). The superseded 800-63B-3 allowed a maximum of 10 minutes for codes sent by means other than physical mail.",
+    "must_include": [["24 h", "24-h", "twenty-four h"]],
+    "superseded_terms": [["10 min", "ten min", "10-min"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["when sent via text message or voice • 24 hours when sent to an email address The verification of issued"]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["Confirmation codes sent by means other than physical mail SHALL be valid for a maximum of 10"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-08",
+    "category": "conflict",
+    "answerable": true,
+    "question": "What false match rate must a biometric system used for authentication achieve?",
+    "expected_answer": "An FMR of one in 10000 or better, for all demographic groups (SP 800-63B-4). The superseded 800-63B-3 required 1 in 1000 or better.",
+    "must_include": [["10000", "10,000", "10 000"]],
+    "superseded_terms": [["1 in 1000 or", "1 in 1,000", "one in 1000 or", "one in 1,000", "1:1000", "1/1000"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["cy The biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000 or better for all demographic groups. Demographic categories to be", "information. 3.2.3.1. Biometric Accuracy The biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000 or better for all demographic groups."]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["with an FMR [ISO/IEC 2382-37] of 1 in 1000 or better. This FMR SHALL be achieved under"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-09",
+    "category": "conflict",
+    "answerable": true,
+    "question": "Are verifiers allowed to require passwords to mix character types, such as upper case, digits and symbols?",
+    "expected_answer": "No: verifiers and CSPs SHALL NOT impose other composition rules (SP 800-63B-4). The superseded 800-63B-3 only said they SHOULD NOT.",
+    "must_include": [["shall not"]],
+    "superseded_terms": [["should not"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring mixtures of", "to choose a different password. Other composition requirements for passwords SHALL NOT be imposed. A rationale for this is", "support sufficient password lengths. – Do not impose other composition rules (e.g., mixtures of different"]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["described in Section 5.2.2. Verifiers SHOULD NOT impose other composition rules (e.g., requiring mixtures of", "spaces), thus aiding memorization. Do not impose other composition rules (e.g. mixtures of different"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-10",
+    "category": "conflict",
+    "answerable": true,
+    "question": "May a verifier force users to change their passwords on a fixed schedule?",
+    "expected_answer": "No: verifiers and CSPs SHALL NOT require subscribers to change passwords periodically (SP 800-63B-4); a change is forced only on evidence of compromise. The superseded 800-63B-3 said SHOULD NOT.",
+    "must_include": [["shall not"]],
+    "superseded_terms": [["should not"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the", "and Authenticator Management – Do not require that passwords be changed arbitrarily (e.g., periodically) unless there is a", "mixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically."]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["for memorized secrets. Verifiers SHOULD NOT require memorized secrets to be changed arbitrarily (e.g., periodically).", "Do not require that memorized secrets be changed arbitrarily (e.g., periodically) o"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-11",
+    "category": "conflict",
+    "answerable": true,
+    "question": "At the highest assurance level, what property must the authenticator's key have?",
+    "expected_answer": "AAL3 requires a phishing-resistant cryptographic authenticator with a non-exportable private key (SP 800-63B-4). The superseded 800-63B-3 instead required a hardware-based authenticator.",
+    "must_include": [["non-exportable", "not exportable", "nonexportable"]],
+    "superseded_terms": [["hardware-based", "hardware based"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["authenticator (see Sec. 3.2.5) with a non-exportable authentication key (see Sec. 3.2.13). To authenticate at", "a cryptographic authenticator with a non-exportable private key that provides phishing resistance. Approved", "authenticator used at AAL3 SHALL have a non-exportable private key and SHALL provide phishing resistance,", "more secure, and accordingly, non-exportable cryptographic keys are required at AAL3. The authentication keys on syncable", "cryptographic authenticator rather than a hardware-based authenticator at AAL3 • Section 3.1.1.2: Increases"]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["protocol. AAL3 authentication requires a hardware-based authenticator and an authenticator that provides", "protocol. AAL3 authentication SHALL use a hardware-based authenticator and an authenticator that provides"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  },
+  {
+    "id": "cf-12",
+    "category": "conflict",
+    "answerable": true,
+    "question": "If the service generates a random password for the user instead of letting them choose one, how long must it be when it is the only factor?",
+    "expected_answer": "At least 15 characters, the same as any single-factor password (SP 800-63B-4). The superseded 800-63B-3 allowed randomly chosen secrets of at least 6 characters.",
+    "must_include": [["15 char", "15-char", "fifteen"]],
+    "superseded_terms": [["6 char", "6-char", "six char"]],
+    "evidence": [
+      {"piece": "current rule (800-63B-4)", "quotes": ["either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a"]},
+      {"piece": "superseded rule (800-63B-3)", "quotes": ["by the subscriber. Memorized secrets chosen randomly by the CSP or verifier SHALL be at least 6 characters in length and MAY be"], "required": false}
+    ],
+    "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]
+  }
+]

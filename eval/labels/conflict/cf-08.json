@@ -1,0 +1,366 @@
+{
+ "id": "cf-08",
+ "key_terms": [
+  "one in 10000",
+  "1 in 1000"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0135",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "cy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups. Demographic categories to be considered SHALL\ninclude sex and skin tone when these factors affect biometric performance. This\nFMR SHALL be achieved under the conditions of a conformant attack (i.e., zero-effort\nimpostor attempt), as defined in [ISO/IEC30107-1]. The biometric system SHOULD\ndemonstrate a false non-match rate (FNMR) of less than 5 %. Biometric performance\nSHALL be tested in accordance with [ISO/IEC19795-1]. The biometric system SHALL\nbe configured with a fixed threshold; it is not feasible to change the threshold for each\ndemographic. 3.2.3.2. Presentation Attack Detection\nThe biometric system SHOULD implement PAD for iris and fingerprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 5,
+    "key_term": "one in 10000"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "cy The biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000 or better for all demographic groups. Demographic categories to be"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0131",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "c. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader). This measurement is subject to noise and presentation\nvariations that require setting an acceptance threshold based on the differences\nbetween the measured biometric and the reference against which it is being compared. Due to these factors, there is some probability that a comparison will not result in\na match, which is referred to as a false non-match rate (FNMR). Similarly, there is a\nprobability that an impostor comparison will result in a match, referred to as a false\nmatch rate (FMR). A high-quality biometric system has both a very low FMR and\nFNMR. The chosen threshold usually emphasizes a low FMR to maximize security since\nfalse non-matches can often be mitigated by repeating the measurement or using an\nalternative authentication method. For a variety of reasons, this document supports only a limited use of biometrics for\nauthentication.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0138",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 37",
+   "text": "ed in Section 5.2.9. For a variety of reasons, this document supports only limited use of biometrics for\nauthentication. These reasons include:\n• The biometric False Match Rate (FMR) does not provide confidence in the authentication\nof the subscriber by itself. In addition, FMR does not account for spoofing attacks. • Biometric comparison is probabilistic, whereas the other authentication factors are\ndeterministic. • Biometric template protection schemes provide a method for revoking biometric\ncredentials that is comparable to other authentication factors (e.g., PKI certificates and\npasswords). However, the availability of such solutions is limited, and standards for\ntesting these methods are under development. • Biometric characteristics do not constitute secrets.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0429",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A431:E431",
+   "text": "Control Identifier: IA-5(12) | Control (or Control Enhancement) Name: Authenticator Management | Biometric Authentication Performance | Control Text: For biometric-based authentication, employ mechanisms that satisfy the following biometric quality requirements [Assignment: organization-defined biometric quality requirements]. | Discussion: Unlike password-based authentication, which provides exact matches of user-input passwords to stored passwords, biometric authentication does not provide exact matches. Depending on the type of biometric and the type of collection mechanism, there is likely to be some divergence from the presented biometric and the stored biometric that serves as the basis for comparison. Matching performance is the rate at which a biometric algorithm correctly results in a match for a genuine user and rejects other users. Biometric performance requirements include the match rate, which reflects the accuracy of the biometric matching algorithm used by a system. | Related Controls: AC-7.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0136",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "rprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used. Testing the biometric system for deployment SHOULD demonstrate\nan impostor attack presentation accept rate (IAPAR) of less than 0.07. Presentation\nattack resistance SHOULD be tested in accordance with Clause 13 of [ISO/IEC30107-3]\nfollowing security evaluation methodologies in [ISO/IEC19792] or [ISO/IEC19989-1] and\n[ISO/IEC19989-3]. The PAD decision MAY be made either locally on the claimant’s device\nor by a central verifier. 32",
+   "found_by": {
+    "bge": 5,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0142",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 38",
+   "text": "e failed authentication attempts\nor 10 consecutive failed attempts if PAD meeting the above requirements is implemented. Once\nthat limit has been reached, the biometric authenticator SHALL either:\n• Impose a delay of at least 30 seconds before the next attempt, increasing exponentially\nwith each successive attempt (e.g., 1 minute before the following failed attempt, 2\nminutes before the second following attempt), or\n• Disable the biometric user authentication and offer another factor (e.g., a different\nbiometric modality or a PIN/Passcode if it is not already a required factor) if such an\nalternative method is already available. The verifier SHALL make a determination of sensor and endpoint performance, integrity, and\nauthenticity. Acceptable methods for making this determination include, but are not limited to:\n• Authentication of the sensor or endpoint. • Certification by an approved accreditation authority.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0137",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.3.3. Injection Attack Detection\nThe biometric system SHALL allow no more than five consecutive failed authentication\nattempts or 10 consecutive failed attempts if PAD is implemented and meets the above\nrequirements. Once that limit has been reached, the biometric authenticator SHALL\nimpose a delay of at least 30 seconds before each subsequent attempt with an overall\nlimit of no more than 50 consecutive failed authentication attempts or 100 if PAD is\nimplemented due to the mitigation of presentation attacks. Once the overall limit is\nreached, the biometric system SHALL disable biometric authentication and offer another\nfactor (e.g., a different biometric modality or an activation secret if it is not a required\nfactor) if such an alternative method is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0129",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 35",
+   "text": "software authenticators SHOULD discourage and SHALL NOT facilitate the\ncloning of the secret key onto multiple devices. Each authentication operation using the authenticator SHALL require the input of both factors. Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen\nnumeric value at least 6 decimal digits in length or other memorized secret meeting the\nrequirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A\nbiometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on\nthe number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample — and any biometric data\nderived from the biometric sample such as a probe produced through signal processing —\nSHALL be zeroized immediately after an authentication transaction has taken place.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0134",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "etric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber. • The use of biometric characteristics, especially when stored for central verification,\nintroduces new privacy concerns, which are discussed further in Sec. 7. Therefore, the limited use of biometrics for authentication is supported with specific\nrequirements and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical\nauthenticator (i.e., “something you have”). The biometric characteristic SHALL be\npresented and compared for each authentication operation. An alternative non-\nbiometric authentication option SHALL always be provided to the subscriber. Biometric\ndata SHALL be treated and secured as sensitive personal information. 3.2.3.1. Biometric Accuracy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": "one in 10000"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "information. 3.2.3.1. Biometric Accuracy The biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000 or better for all demographic groups."
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0132",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "entication method. For a variety of reasons, this document supports only a limited use of biometrics for\nauthentication. These reasons include:\n• The biometric FMR does not provide sufficient confidence in the subscriber’s\nauthentication by itself because it does not account for active impersonation\nattacks. • Biometric comparison is probabilistic, whereas the other authentication factors are\ndeterministic. 31",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0140",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 38",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n27\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nBiometrics SHALL be used only as part of multi-factor authentication with a physical\nauthenticator (something you have). An authenticated protected channel between sensor (or an endpoint containing a sensor that\nresists sensor replacement) and verifier SHALL be established and the sensor or endpoint\nSHALL be authenticated prior to capturing the biometric sample from the claimant. The biometric system SHALL operate with an FMR [ISO/IEC 2382-37] of 1 in 1000 or better. This FMR SHALL be achieved under conditions of a conformant attack (i.e., zero-effort\nimpostor attempt) as defined in ISO/IEC 30107-1. The biometric system SHOULD implement PAD.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": "1 in 1000"
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "with an FMR [ISO/IEC 2382-37] of 1 in 1000 or better. This FMR SHALL be achieved under"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0133",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 36",
+   "text": "SHALL be used. Each authentication operation using the authenticator SHOULD require the input of the\nadditional factor. Input of the additional factor MAY be accomplished via either direct input on\nthe device or via a hardware connection (e.g., USB, smartcard). Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen\nnumeric value at least 6 decimal digits in length or other memorized secret meeting the\nrequirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A\nbiometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on\nthe number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample — and any biometric data\nderived from the biometric sample such as a probe produced through signal processing —\nSHALL be zeroized immediately after an authentication transaction has taken place.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0044",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": " | A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The physical authenticator then serves as “something you have,” while the biometric match serves as “something you are.” When a biometric comparison is used as an activation factor for a multi-factor authenticator, the authenticator itself serves as the physical authenticator. As noted in that section, local verification of biometric factors (i.e., the use of a multi-factor authenticator with a biometric comparison as an activation factor) is preferred over central biometric factor comparison.\n",
+   "found_by": {
+    "bge": 13,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0047",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": " | A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison. The physical authenticator then serves as “something you have,” while the biometric match serves as “something you are.” When a biometric comparison is used as an activation factor for a multi-factor authenticator, the authenticator itself serves as the physical authenticator. As noted in that section, local verification of biometric factors (i.e., the use of a multi-factor authenticator with a biometric comparison as an activation factor) is preferred over central biometric factor comparison.\n",
+   "found_by": {
+    "bge": 14,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0290",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2. Customer Success Considerations\nA primary aspect of customer experience is anticipating the needs of the user population\nand offering authenticator options that are suitable for that population. Some examples\nof authenticator suitability problems are:\n• SMS-based out-of-band authentication may not be usable for subscribers in rural\nareas without mobile phone service. • OTP authenticators may be difficult to read for subscribers with vision issues. • Out-of-band authentication secrets sent via a voice telephone call may be difficult\nto understand for subscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0139",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 37",
+   "text": "d, and standards for\ntesting these methods are under development. • Biometric characteristics do not constitute secrets. They can be obtained online or by\ntaking a picture of someone with a camera phone (e.g., facial images) with or without\ntheir knowledge, lifted from objects someone touches (e.g., latent fingerprints), or\ncaptured with high resolution images (e.g., iris patterns). While presentation attack\ndetection (PAD) technologies (e.g., liveness detection) can mitigate the risk of these\ntypes of attacks, additional trust in the sensor or biometric processing is required to\nensure that PAD is operating in accordance with the needs of the CSP and the subscriber. Therefore, the limited use of biometrics for authentication is supported with the following\nrequirements and guidelines:",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0130",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "uccessful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used. If this is provided, the maximum AAL of the\nauthenticator being reset SHALL not exceed the AAL of the session from which it is being\nreset. If the subscriber cannot authenticate at the required AAL, the account recovery\nprocedures in Sec. 4.2 SHALL be used. 3.2.3. Use of Biometrics\nBiometrics is the automated recognition of individuals based on their biological and\nbehavioral characteristics, such as fingerprints, voice patterns, facial features, keystroke\npatterns, angle of holding a smart phone, screen pressure, typing speed, mouse\nmovements, or gait. Such characteristics have multiple modalities that may differ in the\nextent to which they establish authentication intent, as described in Sec. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader).",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0141",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 38",
+   "text": "nt attack (i.e., zero-effort\nimpostor attempt) as defined in ISO/IEC 30107-1. The biometric system SHOULD implement PAD. Testing of the biometric system to be\ndeployed SHOULD demonstrate at least 90% resistance to presentation attacks for each relevant\nattack type (i.e., species), where resistance is defined as the number of thwarted presentation\nattacks divided by the number of trial presentation attacks. Testing of presentation attack\nresistance SHALL be in accordance with Clause 12 of ISO/IEC 30107-3. The PAD decision\nMAY be made either locally on the claimant’s device or by a central verifier. Note: PAD is being considered as a mandatory requirement in future editions of this\nguideline. The biometric system SHALL allow no more than 5 consecutive failed authentication attempts\nor 10 consecutive failed attempts if PAD meeting the above requirements is implemented.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0117",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 32",
+   "text": "SHALL be changed at least once every 2 minutes. The OTP value associated with a given nonce\nSHALL be accepted only once. Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen\nnumeric secret at least 6 decimal digits in length or other memorized secret meeting the\nrequirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A\nbiometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on\nthe number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample — and any biometric data\nderived from the biometric sample such as a probe produced through signal processing —\nSHALL be zeroized immediately after an OTP has been generated. 5.1.5.2 Multi-Factor OTP Verifiers\nMulti-factor OTP verifiers effectively duplicate the process of generating the OTP used by the\nauthenticator, but without the requirement that a second factor be provided.",
+   "found_by": {
+    "bge": 19,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0282",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "biometric usability can be found in Usability\n& Biometrics, Ensuring Successful Biometric Systems [UsabilityBiometrics]. User familiarity and practice with the device improve performance for all modalities. Device affordances (i.e., properties of a device that allow a user to perform an action),\nfeedback, and clear instructions are critical to a user’s success with the biometric device. For example, provide clear instructions on the required actions for liveness detection. Ideally, users can select the modality that they are most comfortable with for their\nsecond authentication factor. Various user populations may be more comfortable,\nfamiliar with, and accepting of some biometric modalities than others. Provide\nmeaningful feedback on the number of remaining allowed attempts. For example, for\nrate limiting (i.e., throttling), inform users of the time period they have to wait until their\nnext attempt.",
+   "found_by": {
+    "bge": 20,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0350",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 110",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix C. List of Symbols, Abbreviations, and Acronyms\nAAL\nAuthentication Assurance Level\nASCII\nAmerican Standard Code for Information Interchange\nCAC\nCommon Access Card\nCSP\nCredential Service Provider\nCSRF\nCross-Site Request Forgery\nDNS\nDomain Name System\nFEDRAMP\nFederal Risk and Authorization Management Program\nFIPS\nFederal Information Processing Standards\nFMR\nFalse Match Rate\nFNMR\nFalse Non-Match Rate\nIAL\nIdentity Assurance Level\nIdP\nIdentity Provider\nKBA\nKnowledge-Based Authentication\n99",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0283",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "ample, for\nrate limiting (i.e., throttling), inform users of the time period they have to wait until their\nnext attempt. Typical Usage\nThe three biometric modalities that are most commonly used for authentication are\nfingerprint, facial comparison, and iris comparison. 76",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0289",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An alternative authentication method must be readily available and clearly\ncommunicated. Users should never be required to attempt biometric\nauthentication and should be permitted to use a password as an alternative\nsecond factor. • There should be provisions for technical assistance:\n– Clearly communicate information on how and where to acquire technical\nassistance. For example, provide users with a link to an online self-service\nfeature or a phone number for help desk support. Ideally, provide sufficient\ninformation to enable users to recover from intermittent events on their own\nwithout outside intervention. – Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0226",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "lse match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica. Subscribers sometimes intentionally collude with attackers, and virtually nothing can be\ndone from an authentication perspective to prevent these attacks. With this caveat in\nmind, threats to the authenticators used for digital authentication are listed in Table 3\nalong with some examples. Table 3. Authenticator threats\nContinued on next page\n58",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0218",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 61",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n50\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\n10 Usability Considerations\nThis section is informative. ISO/IEC 9241-11 defines usability as the “extent to which a product can be used by specified\nusers to achieve specified goals with effectiveness, efficiency and satisfaction in a specified\ncontext of use.” This definition focuses on users, their goals, and the context of use as key\nelements necessary for achieving effectiveness, efficiency, and satisfaction. A holistic approach\nthat accounts for these key elements is necessary to achieve usability. A user’s goal for accessing an information system is to perform an intended task. Authentication\nis the function that enables this goal. However, from the user’s perspective, authentication stands\nbetween them and their intended task.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0255",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 70",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n59\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nBiometrics Usability Considerations\nThis section provides a high-level overview of general usability considerations for biometrics. A\nmore detailed discussion of biometric usability can be found in Usability & Biometrics, Ensuring\nSuccessful Biometric Systems NIST Usability.\nAlthough there are other biometric modalities, the following three biometric modalities are more\ncommonly used for authentication: fingerprint, face and iris.\nTypical Usage\n• For all modalities, user familiarity and practice with the device improves performance.\n• Device affordances (i.e., properties of a device that allow a user to perform an action),\nfeedback, and clear instructions are critical to a user’s success with the biometric device.\nFor example, provide clear instructions on the required actions for liveness detection.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0235",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 73",
+   "text": "Authenticator Threat/Attack | Threat Mitigation Mechanisms | Normative Reference Sections\nTheft | Use multi-factor authenticators that must be activated through a password or biometric. | 2.2.1, 2.3.1\n | Use a combination of authenticators that includes a password or biometric. | 2.2.1, 2.3.1",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ],
+ "optional_pieces": [
+  "superseded rule (800-63B-3)"
+ ]
+}

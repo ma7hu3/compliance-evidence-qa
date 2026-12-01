@@ -1,0 +1,569 @@
+{
+ "id": "auth-29",
+ "key_terms": [
+  "authentication intent"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0076",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A78:E78",
+   "text": "Control Identifier: AC-7 | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Control Text: a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded. | Discussion: The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period. If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels. Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address. If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need. | Related Controls: AC-2, AC-9, AU-2, AU-6, IA-5.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0088",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A90:E90",
+   "text": "Control Identifier: AC-11 | Control (or Control Enhancement) Name: Device Lock | Control Text: a. Prevent further access to the system by [Selection (one or more): initiating a device lock after [Assignment: organization-defined time period] of inactivity; requiring the user to initiate a device lock before leaving the system unattended]; and\nb. Retain the device lock until the user reestablishes access using established identification and authentication procedures. | Discussion: Device locks are temporary actions taken to prevent logical access to organizational systems when users stop work and move away from the immediate vicinity of those systems but do not want to log out because of the temporary nature of their absences. Device locks can be implemented at the operating system level or at the application level. A proximity lock may be used to initiate the device lock (e.g., via a Bluetooth-enabled device or dongle). User-initiated device locking is behavior or policy-based and, as such, requires users to take physical action to initiate the device lock. Device locks are not an acceptable substitute for logging out of systems, such as when organizations require users to log out at the end of workdays. | Related Controls: AC-2, AC-7, IA-11, PL-4.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0095",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A97:E97",
+   "text": "Control Identifier: AC-14 | Control (or Control Enhancement) Name: Permitted Actions Without Identification or Authentication | Control Text: a. Identify [Assignment: organization-defined user actions] that can be performed on the system without identification or authentication consistent with organizational mission and business functions; and\nb. Document and provide supporting rationale in the security plan for the system, user actions not requiring identification or authentication. | Discussion: Specific user actions may be permitted without identification or authentication if organizations determine that identification and authentication are not required for the specified user actions. Organizations may allow a limited number of user actions without identification or authentication, including when individuals access public websites or other publicly accessible federal systems, when individuals use mobile phones to receive calls, or when facsimiles are received. Organizations identify actions that normally require identification or authentication but may, under certain circumstances, allow identification or authentication mechanisms to be bypassed. Such bypasses may occur, for example, via a software-readable physical switch that commands bypass of the logon functionality and is protected from accidental or unmonitored use. Permitting actions without identification or authentication does not apply to situations where identification and authentication have already occurred and are not repeated but rather to situations where identification and authentication have not yet occurred. Organizations may decide that there are no user actions that can be performed on organizational systems without identification and authentication, and therefore, the value for the assignment operation can be none. | Related Controls: AC-8, IA-2, PL-2.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0154",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator). Cryptographic authenticators that\nrequire claimant action for each authentication or reauthentication operation can also\nbe used to establish intent (e.g., by pushing a button or reinsertion). The presentation of biometric characteristics does not always establish authentication\nintent. For example, using a front-facing camera on a mobile phone to capture a face\nbiometric does not necessarily constitute intent, as it can be reasonably expected to\ncapture a face image while the device is used for other non-authentication purposes. In these scenarios, an explicit mechanism (e.g., tapping a software or physical button)\nSHALL be provided to establish authentication intent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0265",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Provide clear, meaningful, and actionable feedback on entry errors to reduce\nuser confusion and frustration. Significant usability implications arise when\nusers have no way of knowing that they have entered text incorrectly. – Allow at least 10 entry attempts for authenticators that require the entry of\nthe authenticator output by the user. The longer and more complex the entry\ntext, the greater the likelihood of user entry errors. – Provide clear, meaningful feedback on the number of remaining allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0272",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "lude the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts. There are greater usability\nimplications with larger subsets of secrets that a user is prompted to look\nup. Both the cognitive workload and physical difficulty for entry should be\nconsidered. 8.1.2.3. Out-of-Band\nTypical Usage\nOut-of-band authentication requires that users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage include the following:\n• Notify users of the receipt of a secret on a lockable device. If the out-of-band\ndevice is locked, authentication to the device should be required to access the\nsecret. • Depending on the implementation, consider form-factor constraints, which are\nparticularly problematic when users must enter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0285",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nRemaining allowed attempts - need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nForm factor constraints | • | • | • | • | • | • |  |  | •\nLocation and availability of a direct computer interface, such as a USB port |  |  |  |  |  | • |  |  | •\nPhysical input required (such as pressing a button) |  |  |  |  |  | • |  |  | \nCryptographic keys need for descriptive and meaningful names |  |  |  |  |  | • |  |  | •\nComplexity and size of the prompts |  | • |  |  |  |  |  |  | \nAuthentication to secondary device to access the authentication secret |  |  | • |  |  |  |  |  | \nContinuous hardware connection not required |  |  |  |  |  |  |  |  | •\nIntermittent Events |  |  |  |  |  |  |  |  | \nReauthentication due to user inactivity | • | • | • | • | • | • |  |  | •",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0427",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A429:E429",
+   "text": "Control Identifier: IA-5(10) | Control (or Control Enhancement) Name: Authenticator Management | Dynamic Credential Binding | Control Text: Bind identities and authenticators dynamically using the following rules: [Assignment: organization-defined binding rules]. | Discussion: Authentication requires some form of binding between an identity and the authenticator that is used to confirm the identity. In conventional approaches, binding is established by pre-provisioning both the identity and the authenticator to the system. For example, the binding between a username (i.e., identity) and a password (i.e., authenticator) is accomplished by provisioning the identity and authenticator as a pair in the system. New authentication techniques allow the binding between the identity and the authenticator to be implemented external to a system. For example, with smartcard credentials, the identity and authenticator are bound together on the smartcard. Using these credentials, systems can authenticate identities that have not been pre-provisioned, dynamically provisioning the identity after authentication. In these situations, organizations can anticipate the dynamic provisioning of identities. Pre-established trust relationships and mechanisms with appropriate authorities to validate identities and related credentials are essential. | Related Controls: AU-16, IA-5.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0269",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "morability of the password\n– The likelihood of a recall failure increases if there are more items for users to\nremember. With fewer passwords, users can more easily recall the specific\npassword needed for a particular RP. – The memory burden is greater for a less frequently used password. Usability considerations for typical usage with a password manager include:\n• Ease of entry\n– Support autofill functionality to allow for the safe retrieval of secrets from\npassword managers. – Support copy and paste functionality in fields for entering passwords,\nincluding passphrases. Intermittent Events\nUsability considerations for intermittent events include:\n• When users create and change passwords\n– Clearly communicate information on how to create and change passwords. – Clearly communicate password requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0006",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A8:E8",
+   "text": "Control Identifier: AC-2(5) | Control (or Control Enhancement) Name: Account Management | Inactivity Logout | Control Text: Require that users log out when [Assignment: organization-defined time period of expected inactivity or description of when to log out]. | Discussion: Inactivity logout is behavior- or policy-based and requires users to take physical action to log out when they are expecting inactivity longer than the defined period. Automatic enforcement of inactivity logout is addressed by AC-11. | Related Controls: AC-11.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0260",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "iate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider. Users may understand some authenticators better than others and\nhave different levels of trust based on their understanding and experience. Positive user authentication experiences are integral to achieving desired business\noutcomes. Therefore, organizations should strive to consider authenticators from the\nusers’ perspective. The overarching authentication usability goal is to minimize user\nburden and authentication friction (e.g., the number of times a user has to authenticate,\nthe steps involved, the amount of information they have to track). Single sign-on (SSO)\nexemplifies one such minimization strategy. Usability considerations that are applicable to most authenticators include the following:\n69",
+   "found_by": {
+    "bge": 14,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0276",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "al factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators). Usability considerations for typical usage include:\n• User experience during manual entry of the authenticator output\n– For time-based OTPs, provide a grace period in addition to the time\nduring which the OTP is displayed. Users need adequate time to enter the\nauthenticator output, including looking back and forth between the multi-\nfactor OTP authenticator and the entry screen. – Consider form-factor constraints if users must unlock the multi-factor OTP\nauthenticator via an integral entry pad or enter the authenticator output on\nmobile devices. Typing on small devices is significantly more error-prone and\ntime-consuming than typing on a traditional keyboard. Providing larger touch\nareas improves usability for unlocking the multi-factor OTP authenticator or\nentering the authenticator output on mobile devices. 74",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0343",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "ntion of\nreuse in future transactions) through a random nonce that is incorporated into each\nauthentication transaction. Authentication intent (required)\nAchieved: Syncable authenticators require users to present an activation factor\n(i.e., activation secret, biometric characteristic) to initiate the cryptographic\nauthentication protocol. This serves as authentication intent, as the event cannot\nproceed without the user’s active participation. Multi-factor (required)\nAchieved: The User Verified flag value indicates whether a local authentication\nmechanism (i.e., an activation factor) was used to complete the transaction. Without\nuser verification, the verifier prompts for an additional authentication factor as part\nof the transaction. If the subscriber provides their own authenticator, the verifier may have limited visibility\ninto the features and capabilities of the sync fabric and the devices to which the user\n95",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0027",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A29:E29",
+   "text": "Control Identifier: AC-3(12) | Control (or Control Enhancement) Name: Access Enforcement | Assert and Enforce Application Access | Control Text: (a) Require applications to assert, as part of the installation process, the access needed to the following system applications and functions: [Assignment: organization-defined system applications and functions];\n(b) Provide an enforcement mechanism to prevent unauthorized access; and\n(c) Approve access changes after initial installation of the application. | Discussion: Asserting and enforcing application access is intended to address applications that need to access existing system applications and functions, including user contacts, global positioning systems, cameras, keyboards, microphones, networks, phones, or other files. | Related Controls: CM-7.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0001",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A3:E3",
+   "text": "Control Identifier: AC-2 | Control (or Control Enhancement) Name: Account Management | Control Text: a. Define and document the types of accounts allowed and specifically prohibited for use within the system;\nb. Assign account managers;\nc. Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;\nd. Specify:\n1. Authorized users of the system;\n2. Group and role membership; and\n3. Access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account;\ne. Require approvals by [Assignment: organization-defined personnel or roles] for requests to create accounts;\nf. Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria];\ng. Monitor the use of accounts;\nh. Notify account managers and [Assignment: organization-defined personnel or roles] within:\n1. [Assignment: organization-defined time period] when accounts are no longer required;\n2. [Assignment: organization-defined time period] when users are terminated or transferred; and\n3. [Assignment: organization-defined time period] when system usage or need-to-know changes for an individual;\ni. Authorize access to the system based on:\n1. A valid access authorization;\n2. Intended system usage; and\n3. [Assignment: organization-defined attributes (as required)];\nj. Review accounts for compliance with account management requirements [Assignment: organization-defined frequency];\nk. Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group; and\nl. Align account management processes with personnel termination and transfer processes. | Discussion: Examples of system account types include individual, shared, group, system, guest, anonymous, emergency, developer, temporary, and service. Identification of authorized system users and the specification of access privileges reflect the requirements in other controls in the security plan. Users requiring administrative privileges on system accounts receive additional scrutiny by organizational personnel responsible for approving such accounts and privileged access, including system owner, mission or business owner, senior agency information security officer, or senior agency official for privacy. Types of accounts that organizations may wish to prohibit due to increased risk include shared, group, emergency, anonymous, temporary, and guest accounts.\nWhere access involves personally identifiable information, security programs collaborate with the senior agency official for privacy to establish the specific conditions for group and role membership; specify authorized users, group and role membership, and access authorizations for each account; and create, adjust, or remove system accounts in accordance with organizational policies. Policies can include such information as account expiration dates or other factors that trigger the disabling of accounts. Organizations may choose to define access privileges or other attributes by account, type of account, or a combination of the two. Examples of other attributes required for authorizing access include restrictions on time of day, day of week, and point of origin. In defining other system account attributes, organizations consider system-related requirements and mission/business requirements. Failure to consider these factors could affect system availability.\nTemporary and emergency accounts are intended for short-term use. Organizations establish temporary accounts as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation. Organizations establish emergency accounts in response to crisis situations and with the need for rapid account activation. Therefore, emergency account activation may bypass normal account authorization processes. Emergency and temporary accounts are not to be confused with infrequently used accounts, including local logon accounts used for special tasks or when network resources are unavailable (may also be known as accounts of last resort). Such accounts remain available and are not subject to automatic disabling or removal dates. Conditions for disabling or deactivating accounts include when shared/group, emergency, or temporary accounts are no longer required and when individuals are transferred or terminated. Changing shared/group authenticators when members leave the group is intended to ensure that former group members do not retain access to the shared or group account. Some types of system accounts may require specialized training. | Related Controls: AC-3, AC-5, AC-6, AC-17, AC-18, AC-20, AC-24, AU-2, AU-12, CM-5, IA-2, IA-4, IA-5, IA-8, MA-3, MA-5, PE-2, PL-4, PS-2, PS-4, PS-5, PS-7, PT-2, PT-3, SC-7, SC-12, SC-13, SC-37.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0207",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management\nThis section is normative. Once an authentication event has occurred, it is often desirable to allow the subscriber\nto continue using the application across multiple subsequent interactions without\nrequiring them to repeat the authentication event. This is particularly the case with\nfederation scenarios (see [SP800-63C]) in which the authentication event necessarily\ninvolves the coordination of several components and parties across a network. To facilitate this behavior, a session MAY be started in response to an authentication\nevent and continue until it is terminated. The session MAY be terminated for any\nnumber of reasons, including an inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0449",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A451:E451",
+   "text": "Control Identifier: IA-11 | Control (or Control Enhancement) Name: Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication]. | Discussion: In addition to the re-authentication requirements associated with device locks, organizations may require re-authentication of individuals in certain situations, including when roles, authenticators or credentials change, when security categories of systems change, when the execution of privileged functions occurs, after a fixed time period, or periodically. | Related Controls: AC-3, AC-11, IA-2, IA-3, IA-4, IA-8.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0282",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "biometric usability can be found in Usability\n& Biometrics, Ensuring Successful Biometric Systems [UsabilityBiometrics]. User familiarity and practice with the device improve performance for all modalities. Device affordances (i.e., properties of a device that allow a user to perform an action),\nfeedback, and clear instructions are critical to a user’s success with the biometric device. For example, provide clear instructions on the required actions for liveness detection. Ideally, users can select the modality that they are most comfortable with for their\nsecond authentication factor. Various user populations may be more comfortable,\nfamiliar with, and accepting of some biometric modalities than others. Provide\nmeaningful feedback on the number of remaining allowed attempts. For example, for\nrate limiting (i.e., throttling), inform users of the time period they have to wait until their\nnext attempt.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0398",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A400:E400",
+   "text": "Control Identifier: IA-2(10) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Single Sign-on | Control Text: Provide a single sign-on capability for [Assignment: organization-defined system accounts and services]. | Discussion: Single sign-on enables users to log in once and gain access to multiple system resources. Organizations consider the operational efficiencies provided by single sign-on capabilities with the risk introduced by allowing access to multiple systems via a single authentication event. Single sign-on can present opportunities to improve system security, for example by providing the ability to add multi-factor authentication for applications and systems (existing and new) that may not be able to natively support multi-factor authentication. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1083",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1085:E1085",
+   "text": "Control Identifier: SI-4(20) | Control (or Control Enhancement) Name: System Monitoring | Privileged Users | Control Text: Implement the following additional monitoring of privileged users: [Assignment: organization-defined additional monitoring]. | Discussion: Privileged users have access to more sensitive information, including security-related information, than the general user population. Access to such information means that privileged users can potentially do greater damage to systems and organizations than non-privileged users. Therefore, implementing additional monitoring on privileged users helps to ensure that organizations can identify malicious activity at the earliest possible time and take appropriate actions. | Related Controls: AC-18.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0321",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nblocklist to be excessively large or comprehensive, since its primary purpose is to prevent\nthe use of very common passwords that might be guessed in an online attack before\nthrottling restrictions take effect. An excessively large blocklist will likely frustrate users\nwho attempt to choose a memorable password. Highly complex passwords introduce a new potential vulnerability: they are less likely\nto be memorable and more likely to be written down or stored electronically in an\nunsafe manner. While these practices are not necessarily vulnerable, some methods\nof recording such secrets will be. This is an additional motivation for not requiring\nexcessively long or complex passwords. A.4. Central vs.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0182",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "f at least 112 bits in length SHALL be\nrequired. • The subscriber SHALL transfer the binding code to the other endpoint. This\ntransfer SHALL either be manual or via a local out-of-band method (e.g., QR code). The binding code SHALL NOT be communicated over any insecure channel (e.g.,\nemail). • The binding code SHALL be usable only once and SHALL be valid for a maximum of\n10 minutes. • Following the binding of the new authenticator (or issuance of a certificate, in the\ncase of PKI-based authenticators), the CSP SHOULD encourage the subscriber to\nauthenticate with the new authenticator to confirm that the process has been\ncompleted successfully. • The CSP SHALL provide clear instructions on what the subscriber should do in the\nevent of an authenticator binding mishap (e.g., making a button available to be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0278",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "nput (e.g., pressing a button) to operate a single-factor\ncryptographic authenticator could pose usability difficulties. For example, some\nUSB ports are located on the back of computers, making it difficult for users to\nreach the port. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.2.7. Multi-Factor Cryptographic Authenticator\nTypical Usage\nTo authenticate, users prove possession and control of the cryptographic key and control\nof the activation factor. Usability considerations for the additional factor also apply (see\nSec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used as activation factors).",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0277",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n8.1.2.6. Single-Factor Cryptographic Authenticator\nTypical Usage\nUsers authenticate by proving possession and control of the cryptographic key. Usability considerations for typical usage include the following:\n• Give cryptographic keys appropriately descriptive names that are meaningful to\nusers so that they can recognize and recall which cryptographic key to use for\nwhich authentication task. This prevents users from having to deal with multiple\nsimilarly and ambiguously named cryptographic keys. Requiring the user to select\nfrom multiple cryptographic keys on smaller mobile devices may be particularly\nproblematic if the names of the cryptographic keys are shortened due to reduced\nscreen sizes. • Requiring a physical input (e.g., pressing a button) to operate a single-factor\ncryptographic authenticator could pose usability difficulties.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0028",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A30:E30",
+   "text": "Control Identifier: AC-3(13) | Control (or Control Enhancement) Name: Access Enforcement | Attribute-based Access Control | Control Text: Enforce attribute-based access control policy over defined subjects and objects and control access based upon [Assignment: organization-defined attributes to assume access permissions]. | Discussion: Attribute-based access control is an access control policy that restricts system access to authorized users based on specified organizational attributes (e.g., job function, identity), action attributes (e.g., read, write, delete), environmental attributes (e.g., time of day, location), and resource attributes (e.g., classification of a document). Organizations can create rules based on attributes and the authorizations (i.e., privileges) to perform needed operations on the systems associated with organization-defined attributes and rules. When users are assigned to attributes defined in attribute-based access control policies or rules, they can be provisioned to a system with the appropriate privileges or dynamically granted access to a protected resource. Attribute-based access control can be implemented as either a mandatory or discretionary form of access control. When implemented with mandatory access controls, the requirements in AC-3(3) define the scope of the subjects and objects covered by the policy. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0022",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A24:E24",
+   "text": "Control Identifier: AC-3(7) | Control (or Control Enhancement) Name: Access Enforcement | Role-based Access Control | Control Text: Enforce a role-based access control policy over defined subjects and objects and control access based upon [Assignment: organization-defined roles and users authorized to assume such roles]. | Discussion: Role-based access control (RBAC) is an access control policy that enforces access to objects and system functions based on the defined role (i.e., job function) of the subject. Organizations can create specific roles based on job functions and the authorizations (i.e., privileges) to perform needed operations on the systems associated with the organization-defined roles. When users are assigned to specific roles, they inherit the authorizations or privileges defined for those roles. RBAC simplifies privilege administration for organizations because privileges are not assigned directly to every user (which can be a large number of individuals) but are instead acquired through role assignments. RBAC can also increase privacy and security risk if individuals assigned to a role are given access to information beyond what they need to support organizational missions or business functions. RBAC can be implemented as a mandatory or discretionary form of access control. For organizations implementing RBAC with mandatory access controls, the requirements in AC-3(3) define the scope of the subjects and objects covered by the policy. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0338",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "ers to less secure\nauthentication options that are vulnerable to phishing (e.g., PSTN-based out-of-band\nauthentication). While authentication transaction metadata (e.g., the User Verified\nflag indicating the use of a local activation factor) is available in WebAuthn responses,\nattestation can provide stronger assurance of the characteristics of the authenticator\nused in a transaction. RPs SHOULD use attestation to determine the level of confidence\nthey have in a syncable authenticator when attestations are available. When the RP receives flag and attestation data, the authenticator may provide\ninformation that is incomplete or inconsistent with access to a resource. Agencies SHALL\nevaluate the use cases for syncable authenticators and determine the appropriate access\npolicy decisions that they intend to make based on the returned information. B.4. Sharing\nCybersecurity guidelines have historically cautioned against sharing authenticators\nbetween users.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0019",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A21:E21",
+   "text": "Control Identifier: AC-3(4) | Control (or Control Enhancement) Name: Access Enforcement | Discretionary Access Control | Control Text: Enforce [Assignment: organization-defined discretionary access control policy] over the set of covered subjects and objects specified in the policy, and where the policy specifies that a subject that has been granted access to information can do one or more of the following:\n(a) Pass the information to any other subjects or objects;\n(b) Grant its privileges to other subjects; \n(c) Change security attributes on subjects, objects, the system, or the system’s components;\n(d) Choose the security attributes to be associated with newly created or revised objects; or\n(e) Change the rules governing access control. | Discussion: When discretionary access control policies are implemented, subjects are not constrained with regard to what actions they can take with information for which they have already been granted access. Thus, subjects that have been granted access to information are not prevented from passing the information to other subjects or objects (i.e., subjects have the discretion to pass). Discretionary access control can operate in conjunction with mandatory access control as described in AC-3(3) and AC-3(15). A subject that is constrained in its operation by mandatory access control policies can still operate under the less rigorous constraints of discretionary access control. Therefore, while AC-3(3) imposes constraints that prevent a subject from passing information to another subject operating at a different impact or classification level, AC-3(4) permits the subject to pass the information to any subject at the same impact or classification level. The policy is bounded by the system. Once the information is passed outside of system control, additional means may be required to ensure that the constraints remain in effect. While traditional definitions of discretionary access control require identity-based access control, that limitation is not required for this particular use of discretionary access control. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0357",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "ain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session. authentication\nThe process by which a claimant proves possession and control of one or more\nauthenticators bound to a subscriber account to demonstrate that they are the\nsubscriber associated with that account. authentication assurance level (AAL)\nA category that describes the strength of the authentication process. authentication factor\nThe three types of authentication factors are something you know, something you have,\nand something you are. Every authenticator has one or more authentication factors. 103",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0255",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 79",
+   "text": "process makes it easy to do the right\nthing, hard to do the wrong thing, and easy to recover if the wrong thing happens. Organizations need to be cognizant of the overall implications of their stakeholders’\nentire digital authentication ecosystem. Users often employ multiple authenticators,\neach for a different RP. They then struggle to remember passwords, recall which\nauthenticator goes with which RP, and carry multiple physical authentication devices. Evaluating the usability of authentication is critical, as poor usability often results in\ncoping mechanisms and unintended workarounds that can ultimately degrade the\neffectiveness of security controls. Integrating usability into the development process can lead to authentication solutions\nthat are secure and usable while still addressing users’ authentication needs and\norganizations’ business goals.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0358",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 115",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthentication intent\nThe process of confirming the claimant’s intent to authenticate or reauthenticate by\nrequiring user intervention in the authentication flow. Some authenticators (e.g., OTPs)\nestablish authentication intent as part of their operation. Others require a specific step\nto establish intent, such as pressing a button. Authentication intent is a countermeasure\nagainst malware at the endpoint as a proxy for authenticating an attacker without the\nsubscriber’s knowledge. authentication key\nA private or symmetric key used by an authenticator to generate the authenticator\noutput.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0015",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "6\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . . . . . . . . . . . . . . . . . . . 37\n3.2.10. Activation Secrets . . . . . . . . . . . . . . . . . . . . . . . . . 38\n3.2.11. Connected Authenticators . . . . . . . . . . . . . . . . . . . . . 39\n3.2.12. Random Values . . . . . . . . . . . . . . . . . . . . . . . . . . . 41\n3.2.13. Exportability . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41\n4. Authenticator Event Management . . . . . . . . . . . . . . . . . . . . . . . . 43\n4.1. Authenticator Binding . . . . . . . . . . . . . . . . . . . . . . . . . . . 43\n4.1.1. Binding at Enrollment . . . . . . . . . . . . . . . . . . . . . . . 44\n4.1.2. Post-Enrollment Binding . . . . . . . . . . . . . . . . . . . . . . 44\n4.1.3. Binding to a Subscriber-Provided Authenticator . . . . . . . . . . 46\n4.1.4. Renewal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46\n4.2. Account Recovery . . . . . . . . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0045",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.2.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL2 SHALL use approved cryptography. Cryptographic\nauthenticators procured by federal agencies SHALL be validated to meet the\nrequirements of [FIPS140] Level 1. At least one authenticator used at AAL2 SHALL be\nreplay-resistant, as described in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate\nauthentication intent from at least one authenticator, as discussed in Sec. 3.2.8. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL2\nSHALL be validated to meet the requirements of [FIPS140] Level 1 unless otherwise\nspecified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": true,
+   "piece": "intent recommended at AAL2",
+   "quote": "in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate authentication intent from at least one authenticator, as"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0049",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "hic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL3 SHALL use approved cryptography. Communication\nbetween the claimant and verifier SHALL occur via one or more authenticated\nprotected channels. The cryptographic authenticator used at AAL3 SHALL have a\nnon-exportable private key and SHALL provide phishing resistance, as described in\nSec. 3.2.5. The cryptographic authentication protocol SHALL be replay-resistant,\nas described in Sec. 3.2.7. All authentication and reauthentication processes at\nAAL3 SHALL demonstrate authentication intent from at least one authenticator, as\ndescribed in Sec. 3.2.8. Cryptographic authenticators used at AAL3 SHALL use public-key\ncryptography to protect the authentication secrets from compromise of the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": true,
+   "piece": "intent required at AAL3",
+   "quote": "and reauthentication processes at AAL3 SHALL demonstrate authentication intent from at least one authenticator, as"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": true,
+   "piece": [
+    "intent required at AAL3",
+    "intent recommended at AAL2"
+   ],
+   "quote": "| Not required | Required | Required Authentication Intent | Not required | Recommended | Required Key"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0114",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "ized disclosure with access controls that\nlimit access to the key to only those software components that require access. Non-\nexportable authentication keys (usable at AAL3 or below) SHALL be stored in an isolated\nexecution environment that is protected by hardware or in a separate processor with a\ncontrolled interface to the central processing unit of the user endpoint. Some cryptographic authenticators, referred to as syncable authenticators, can\nmanage their authentication keys using a sync fabric (e.g., a cloud provider). Additional\nrequirements for using syncable authenticators are in Appendix B. External (i.e., non-embedded) cryptographic authenticators SHALL meet the\nrequirements for connected authenticators in Sec. 3.2.11. As required by Sec. 2.3.2, single-factor cryptographic authenticators that are being used\nat AAL3 must meet the authentication intent requirements of Sec. 3.2.8. 3.1.6.2.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0115",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "phic authenticators that are being used\nat AAL3 must meet the authentication intent requirements of Sec. 3.2.8. 3.1.6.2. Single-Factor Cryptographic Verifiers\nSingle-factor cryptographic verifiers generate a challenge nonce, send it to the\ncorresponding authenticator, and use the authenticator output to verify possession\nof the authenticator. The authenticator output is highly dependent on the specific\ncryptographic authenticator and protocol used but is generally some type of signed\nmessage. The verifier has a public cryptographic key that corresponds to each authenticator. While\nboth types of keys SHALL be protected against modification, symmetric keys SHALL\nadditionally be protected against unauthorized disclosure by access controls that limit\naccess to the key to only those software components that require access.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0130",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "uccessful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used. If this is provided, the maximum AAL of the\nauthenticator being reset SHALL not exceed the AAL of the session from which it is being\nreset. If the subscriber cannot authenticate at the required AAL, the account recovery\nprocedures in Sec. 4.2 SHALL be used. 3.2.3. Use of Biometrics\nBiometrics is the automated recognition of individuals based on their biological and\nbehavioral characteristics, such as fingerprints, voice patterns, facial features, keystroke\npatterns, angle of holding a smart phone, screen pressure, typing speed, mouse\nmovements, or gait. Such characteristics have multiple modalities that may differ in the\nextent to which they establish authentication intent, as described in Sec. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0153",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.8. Authentication Intent\nAn authentication process demonstrates intent if it requires the claimant to respond\nexplicitly to each authentication or reauthentication request. The goal of authentication\nintent is to make it more difficult for authenticators (e.g., multi-factor cryptographic\nauthenticators) to be used without the claimant’s knowledge, such as by malware on\nthe endpoint. The authenticator itself SHALL establish authentication intent. Multi-\nfactor authenticators MAY establish intent by reentry of the activation factor for the\nauthenticator. Authentication intent MAY be established in several ways. Authentication processes that\nrequire the claimant’s intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0208",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "n inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec. 5.2) in which\nthe subscriber repeats some of the initial authentication process or performs a full\nauthentication, thereby reestablishing the authenticated session. Session management is preferable to the continual presentation of credentials, as the\npoor usability of continual presentation often creates incentives for workarounds (e.g.,\ncaching activation factors), thereby negating authentication intent and obscuring the\nfreshness of the authentication event. 5.1. Session Bindings\nA session occurs between the software (i.e., the session subject) that a subscriber\nis running (e.g., browser, application, operating system) and the RP or CSP that the\nsubscriber is accessing (i.e., the session host). A session secret SHALL be shared between\nthe subscriber’s software and the accessed service.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0333",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nwhether it meets the RP’s access policies. This section describes certain flags in the\nWebAuthn specification that federal agencies acting as RPs should understand and\ninterrogate when building their syncable authenticator implementations to align with\nAAL2 guidelines. The following requirements apply to WebAuthn Level 3 flags:\nUser Present (UP)\nThe User Present flag indicates that a “presence” test confirmed that the user has\ninteracted with the authenticator (e.g., tapping a hardware token inserted into a\nUSB port). This supports authentication intent, as described in Sec. 3.2.8. Verifiers\nSHOULD confirm that the User Present flag has been set. User Verified (UV)\nThe User Verified flag indicates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "authentication intent"
+   },
+   "relevant": false
+  }
+ ]
+}

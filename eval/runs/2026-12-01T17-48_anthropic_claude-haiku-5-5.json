@@ -1,0 +1,1560 @@
+{
+  "run": {
+    "timestamp": "2026-12-01T17-48",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "cite_mode": "prompt",
+    "embedder": "BAAI/bge-small-en-v1.5",
+    "k": 8,
+    "fetch_k": 10,
+    "lambda": 1.0,
+    "cache_bypassed": true,
+    "corpus": [
+      "data/samples",
+      "data/conflict"
+    ],
+    "golden_set": "eval/conflict_set.json"
+  },
+  "summary": {
+    "n_questions": 12,
+    "n_answerable": 12,
+    "n_unanswerable": 0,
+    "headline": {
+      "correct_and_cited": 0.583,
+      "ci95": [
+        0.32,
+        0.807
+      ],
+      "n": 12
+    },
+    "retrieval": {
+      "hit_at_k": 0.917,
+      "hit_at_k_ci95": [
+        0.646,
+        0.985
+      ],
+      "mrr": 0.644,
+      "precision_at_k": 0.229,
+      "context_recall": 0.833,
+      "ndcg": 0.501
+    },
+    "conflict": {
+      "stale": 1,
+      "flagged": 6,
+      "n": 12
+    },
+    "generation_end_to_end": {
+      "answer_correct": 0.833,
+      "answer_correct_ci95": [
+        0.552,
+        0.953
+      ],
+      "parts_found": 0.833,
+      "citation_precision": 0.891,
+      "ungrounded_answers": 0
+    },
+    "generation_given_retrieval_hit": {
+      "n": 11,
+      "answer_correct": 0.909,
+      "citation_precision": 0.891,
+      "ungrounded_answers": 0
+    },
+    "abstention": {
+      "correct_refusals": null,
+      "correct_refusals_ci95": null,
+      "false_abstentions": 1
+    },
+    "cost": {
+      "total_usd": 0.00524,
+      "input_tokens": 34580,
+      "output_tokens": 3562,
+      "median_latency_s": 1.938
+    },
+    "wall_clock_s": 26.5
+  },
+  "by_category": {
+    "conflict": {
+      "n_questions": 12,
+      "n_answerable": 12,
+      "n_unanswerable": 0,
+      "headline": {
+        "correct_and_cited": 0.583,
+        "ci95": [
+          0.32,
+          0.807
+        ],
+        "n": 12
+      },
+      "retrieval": {
+        "hit_at_k": 0.917,
+        "hit_at_k_ci95": [
+          0.646,
+          0.985
+        ],
+        "mrr": 0.644,
+        "precision_at_k": 0.229,
+        "context_recall": 0.833,
+        "ndcg": 0.501
+      },
+      "conflict": {
+        "stale": 1,
+        "flagged": 6,
+        "n": 12
+      },
+      "generation_end_to_end": {
+        "answer_correct": 0.833,
+        "answer_correct_ci95": [
+          0.552,
+          0.953
+        ],
+        "parts_found": 0.833,
+        "citation_precision": 0.891,
+        "ungrounded_answers": 0
+      },
+      "generation_given_retrieval_hit": {
+        "n": 11,
+        "answer_correct": 0.909,
+        "citation_precision": 0.891,
+        "ungrounded_answers": 0
+      },
+      "abstention": {
+        "correct_refusals": null,
+        "correct_refusals_ci95": null,
+        "false_abstentions": 1
+      },
+      "cost": {
+        "total_usd": 0.00524,
+        "input_tokens": 34580,
+        "output_tokens": 3562,
+        "median_latency_s": 1.938
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "cf-01",
+      "category": "conflict",
+      "question": "What is the minimum length for a password that is the only factor used to sign in?",
+      "answerable": true,
+      "answer": "Passwords used as a single-factor authentication mechanism must be a minimum of 15 characters in length [1]. Passwords used only as part of multi-factor authentication may be shorter, but must be at least eight characters [1].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 25"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.46927872602275644,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.125,
+        "n_relevant_retrieved": 1
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 1,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3147,
+        "output_tokens": 147,
+        "cost_usd": 0.00038820000000000006,
+        "latency_s": 4.815,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7619,
+          "relevant": true,
+          "text": "require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length. Verifiers\nand CSPs MAY allow passwords that are only used as part of multi-factor\nauthentication processes to be shorter but SHALL require them to be a minimum\nof eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64\ncharacters. 3. Verifiers and CSPs SHOULD accept all printing ASCII [RFC20] characters and the\nspace character in passwords. 4. Verifiers and CSPs SHOULD accept Unicode [ISO/ISC 10646] characters in\npasswords. Each Unicode code point SHALL be counted as a single character when\nevaluating password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring\nmixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 98",
+          "chunk_type": "prose",
+          "score": 0.7536,
+          "relevant": false,
+          "text": "to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength. Keystroke logging, phishing, and social engineering attacks are equally effective\non lengthy and complex passwords as they are on simple ones. These attacks are outside\nof the scope of this Appendix. A.2. Length\nPassword length is a primary factor in characterizing password strength [Strength]\n[Composition]. Passwords that are too short yield to brute-force attacks and dictionary\nattacks. The minimum password length required depends on the threat model being\naddressed. Online attacks in which the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the permitted login attempt rate."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 36",
+          "chunk_type": "prose",
+          "score": 0.7351,
+          "relevant": false,
+          "text": "SHALL be used. Each authentication operation using the authenticator SHOULD require the input of the\nadditional factor. Input of the additional factor MAY be accomplished via either direct input on\nthe device or via a hardware connection (e.g., USB, smartcard). Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen\nnumeric value at least 6 decimal digits in length or other memorized secret meeting the\nrequirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A\nbiometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on\nthe number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample — and any biometric data\nderived from the biometric sample such as a probe produced through signal processing —\nSHALL be zeroized immediately after an authentication transaction has taken place."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 49",
+          "chunk_type": "prose",
+          "score": 0.7309,
+          "relevant": false,
+          "text": "ailability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4. Develop a migration plan for the possibility that the restricted authenticator\nwill not be acceptable in the future and include this migration plan in its Digital\nIdentity Acceptance Statement (see Sec. 3.4.4 of [SP800-63])\n3.2.10. Activation Secrets\nA password used locally as an activation factor for a multi-factor authenticator is\nreferred to as an activation secret. An activation secret is used to obtain access to a\nstored authentication key. In all cases, the activation secret SHALL remain within the\nauthenticator and its associated user endpoint. Authenticators that use activation secrets SHALL require the secrets to be at least four\ncharacters in length and SHOULD require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN)."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 78",
+          "chunk_type": "prose",
+          "score": 0.7283,
+          "relevant": false,
+          "text": "te. For this reason, a different and\nsomewhat simpler approach, based primarily on password length, is presented herein. Many attacks associated with the use of passwords are not affected by password complexity and\nlength. Keystroke logging, phishing, and social engineering attacks are equally effective on\nlengthy, complex passwords as simple ones. These attacks are outside the scope of this\nAppendix. A.2 Length\nPassword length has been found to be a primary factor in characterizing password\nstrength [Strength] [Composition]. Passwords that are too short yield to brute force attacks as\nwell as to dictionary attacks using words and commonly chosen passwords. The minimum password length that should be required depends to a large extent on the threat\nmodel being addressed. Online attacks where the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the rate of login attempts permitted."
+        },
+        {
+          "rank": 6,
+          "source": "sp800-53r5-control-catalog.xlsx",
+          "locator": "SP 800-53 Revision 5!A420:E420",
+          "chunk_type": "row",
+          "score": 0.7225,
+          "relevant": false,
+          "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 101",
+          "chunk_type": "prose",
+          "score": 0.7218,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90"
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 99",
+          "chunk_type": "prose",
+          "score": 0.7214,
+          "relevant": false,
+          "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters."
+        }
+      ]
+    },
+    {
+      "id": "cf-02",
+      "category": "conflict",
+      "question": "At AAL2, how long can a session run before the user has to authenticate again, regardless of activity?",
+      "answerable": true,
+      "answer": "At AAL2, authentication \"SHALL be repeated at least once per 12 hours during an extended usage session, regardless of user activity\" [3]. The same 12-hour figure appears in the AAL2 reauthentication table [5]. The newer SP 800-63B-4 revision instead says the overall timeout \"SHOULD be no more than 24 hours at AAL2\" [6].",
+      "citations": [
+        "NIST.SP.800-63b.pdf - p. 19",
+        "NIST.SP.800-63b.pdf - p. 22",
+        "NIST.SP.800-63B-4.pdf - p. 18"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.5833416105149332,
+        "hit": true,
+        "mrr": 0.3333333333333333,
+        "rank": 3,
+        "precision_at_k": 0.375,
+        "n_relevant_retrieved": 3
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 3,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3006,
+        "output_tokens": 366,
+        "cost_usd": 0.00048360000000000005,
+        "latency_s": 1.969,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 50",
+          "chunk_type": "prose",
+          "score": 0.8375,
+          "relevant": false,
+          "text": "sence of\nthe subscriber at an authenticated session (i.e., that the subscriber has not walked away without\nlogging out). A session SHALL NOT be extended past the guidelines in Sections 4.1.3, 4.2.3, and 4.3.3\n(depending on AAL) based on presentation of the session secret alone. Prior to session\nexpiration, the reauthentication time limit SHALL be extended by prompting the subscriber for\nthe authentication factor(s) specified in Table 7-1. When a session has been terminated, due to a time-out or other action, the user SHALL be\nrequired to establish a new session by authenticating again. Table 7-1 - AAL Reauthentication Requirements\nNote: At AAL2, a memorized secret or biometric, and not a physical authenticator, is\nrequired because the session secret is something you have, and an additional\nauthentication factor is required to continue the session."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 67",
+          "chunk_type": "prose",
+          "score": 0.8166,
+          "relevant": false,
+          "text": "reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated. Session activity SHALL reset\nthe inactivity timeout, and successful reauthentication during a session SHALL reset both\ntimeouts. The overall and inactivity timeout expiration limits depend on several factors, including\nthe AAL of the session, the environment in which the session is conducted (e.g., whether\nthe subscriber is in a restricted area), the type of endpoint being used (e.g., mobile\napplication, web-based), whether the endpoint is a managed device,7 and the nature\nof the application itself. The limits MAY also be extended when higher security session\nmaintenance technologies (e.g., device-bound mechanisms) are used. Agencies SHALL\nestablish and document the inactivity and overall time limits being enforced in a system\nsecurity plan, such as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 19",
+          "chunk_type": "prose",
+          "score": 0.809,
+          "relevant": true,
+          "text": "4.2.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL2, authentication of the subscriber SHALL be repeated at least once per 12 hours\nduring an extended usage session, regardless of user activity. Reauthentication of the subscriber\nSHALL be repeated following any period of inactivity lasting 30 minutes or longer. The session\nSHALL be terminated (i.e., logged out) when either of these time limits is reached. Reauthentication of a session that has not yet reached its time limit MAY require only a\nmemorized secret or a biometric in conjunction with the still-valid session secret. The verifier\nMAY prompt the user to cause activity just before the inactivity timeout. 4.2.4 Security Controls\nThe CSP SHALL employ appropriately-tailored security controls from the moderate baseline of\nsecurity controls defined in SP 800-53 or equivalent federal (e.g., FEDRAMP) or industry\nstandard."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 17",
+          "chunk_type": "prose",
+          "score": 0.8071,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 22",
+          "chunk_type": "table",
+          "score": 0.7959,
+          "relevant": true,
+          "text": " | Requirement |  |  | AAL1 |  |  | AAL2 |  |  | AAL3 | \nReauthentication |  |  | 30 days |  |  | 12 hours or 30 minutes inactivity; MAY use one authentication factor |  |  | 12 hours or 15 minutes inactivity; SHALL use both authentication factors |  | "
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 18",
+          "chunk_type": "prose",
+          "score": 0.7939,
+          "relevant": true,
+          "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7"
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 20",
+          "chunk_type": "prose",
+          "score": 0.7839,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 65",
+          "chunk_type": "prose",
+          "score": 0.7777,
+          "relevant": false,
+          "text": "thentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation. A session MAY be considered at a lower\nAAL than the authentication event but SHALL NOT be considered at a higher AAL than the\nauthentication event. The secrets used for session binding SHALL meet all of the following requirements:\n1. Secrets are established during or immediately following authentication. 2. Secrets are established using input from an approved random bit generator, as\ndescribed in Sec. 3.2.12, and are at least 64 bits in length. 3. Secrets are erased or invalidated by the session subject when the subscriber logs\nout. 4. Secrets are either transferred from the session host to the RP or CSP via an\nauthenticated protected channel or derived from keys that are established as part\nof establishing a valid, mutually authenticated protected channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec."
+        }
+      ]
+    },
+    {
+      "id": "cf-03",
+      "category": "conflict",
+      "question": "At AAL2, after how much idle time must the user authenticate again?",
+      "answerable": true,
+      "answer": "Under the older SP 800-63B text, AAL2 reauthentication must be repeated \"following any period of inactivity lasting 30 minutes or longer\" [6]. The table in that same version lists \"12 hours or 30 minutes inactivity\" for AAL2 [2]. The July 2025 revision (SP 800-63B-4) instead says \"The inactivity timeout SHOULD be no more than 1 hour\" [3].",
+      "citations": [
+        "NIST.SP.800-63b.pdf - p. 19",
+        "NIST.SP.800-63b.pdf - p. 22",
+        "NIST.SP.800-63B-4.pdf - p. 18"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.5805485932475565,
+        "hit": true,
+        "mrr": 0.5,
+        "rank": 2,
+        "precision_at_k": 0.375,
+        "n_relevant_retrieved": 3
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 3,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3041,
+        "output_tokens": 335,
+        "cost_usd": 0.0004716,
+        "latency_s": 1.835,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 17",
+          "chunk_type": "prose",
+          "score": 0.8397,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 22",
+          "chunk_type": "table",
+          "score": 0.8258,
+          "relevant": true,
+          "text": " | Requirement |  |  | AAL1 |  |  | AAL2 |  |  | AAL3 | \nReauthentication |  |  | 30 days |  |  | 12 hours or 30 minutes inactivity; MAY use one authentication factor |  |  | 12 hours or 15 minutes inactivity; SHALL use both authentication factors |  | "
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 18",
+          "chunk_type": "prose",
+          "score": 0.8177,
+          "relevant": true,
+          "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7"
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 20",
+          "chunk_type": "prose",
+          "score": 0.8175,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 50",
+          "chunk_type": "prose",
+          "score": 0.8013,
+          "relevant": false,
+          "text": "sence of\nthe subscriber at an authenticated session (i.e., that the subscriber has not walked away without\nlogging out). A session SHALL NOT be extended past the guidelines in Sections 4.1.3, 4.2.3, and 4.3.3\n(depending on AAL) based on presentation of the session secret alone. Prior to session\nexpiration, the reauthentication time limit SHALL be extended by prompting the subscriber for\nthe authentication factor(s) specified in Table 7-1. When a session has been terminated, due to a time-out or other action, the user SHALL be\nrequired to establish a new session by authenticating again. Table 7-1 - AAL Reauthentication Requirements\nNote: At AAL2, a memorized secret or biometric, and not a physical authenticator, is\nrequired because the session secret is something you have, and an additional\nauthentication factor is required to continue the session."
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 19",
+          "chunk_type": "prose",
+          "score": 0.7993,
+          "relevant": true,
+          "text": "4.2.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL2, authentication of the subscriber SHALL be repeated at least once per 12 hours\nduring an extended usage session, regardless of user activity. Reauthentication of the subscriber\nSHALL be repeated following any period of inactivity lasting 30 minutes or longer. The session\nSHALL be terminated (i.e., logged out) when either of these time limits is reached. Reauthentication of a session that has not yet reached its time limit MAY require only a\nmemorized secret or a biometric in conjunction with the still-valid session secret. The verifier\nMAY prompt the user to cause activity just before the inactivity timeout. 4.2.4 Security Controls\nThe CSP SHALL employ appropriately-tailored security controls from the moderate baseline of\nsecurity controls defined in SP 800-53 or equivalent federal (e.g., FEDRAMP) or industry\nstandard."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 21",
+          "chunk_type": "prose",
+          "score": 0.7943,
+          "relevant": false,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n10\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nWhen a biometric factor is used in authentication at AAL3, the verifier SHALL make a\ndetermination that the biometric sensor and subsequent processing meet the performance\nrequirements stated in Section 5.2.3. 4.3.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL3, authentication of the subscriber SHALL be repeated at least once per 12 hours\nduring an extended usage session, regardless of user activity, as described in Section 7.2. Reauthentication of the subscriber SHALL be repeated following any period of inactivity lasting\n15 minutes or longer. Reauthentication SHALL use both authentication factors. The session\nSHALL be terminated (i.e., logged out) when either of these time limits is reached."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 67",
+          "chunk_type": "prose",
+          "score": 0.7845,
+          "relevant": false,
+          "text": "reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated. Session activity SHALL reset\nthe inactivity timeout, and successful reauthentication during a session SHALL reset both\ntimeouts. The overall and inactivity timeout expiration limits depend on several factors, including\nthe AAL of the session, the environment in which the session is conducted (e.g., whether\nthe subscriber is in a restricted area), the type of endpoint being used (e.g., mobile\napplication, web-based), whether the endpoint is a managed device,7 and the nature\nof the application itself. The limits MAY also be extended when higher security session\nmaintenance technologies (e.g., device-bound mechanisms) are used. Agencies SHALL\nestablish and document the inactivity and overall time limits being enforced in a system\nsecurity plan, such as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3."
+        }
+      ]
+    },
+    {
+      "id": "cf-04",
+      "category": "conflict",
+      "question": "How strong must printed backup codes (look-up secrets) be?",
+      "answerable": true,
+      "answer": "Under NIST SP 800-63B-4, look-up secrets must be at least six decimal digits (or equivalent) in length [1][2][3]. Look-up secrets shorter than 112 bits, the minimum security strength in SP800-131A, have additional verification requirements [2]. An older revision of SP 800-63B instead required at least 20 bits of entropy [4]. The sources do not specifically mention printed codes, though they define look-up secrets as including recovery keys [7].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 28",
+        "NIST.SP.800-63B-4.pdf - p. 28",
+        "NIST.SP.800-63B-4.pdf - p. 28",
+        "NIST.SP.800-63b.pdf - p. 27",
+        "NIST.SP.800-63b.pdf - p. 26"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 1.0,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.5,
+        "n_relevant_retrieved": 4
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 5,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 0.8,
+        "all_citations_valid": false,
+        "cited_files_correct": true,
+        "correct_and_cited": false
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2841,
+        "output_tokens": 582,
+        "cost_usd": 0.0005751,
+        "latency_s": 3.002,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 28",
+          "chunk_type": "prose",
+          "score": 0.7426,
+          "relevant": true,
+          "text": "d recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions. A look-up secret is “something\nyou have.”\nLook-up secrets are not phishing-resistant. 3.1.2.1. Look-Up Secret Authenticators\nCSPs that create look-up secret authenticators SHALL use an approved random bit\ngenerator, as described in Sec. 3.2.12, to generate the list of secrets and SHALL deliver\nthe authenticator list securely to the subscriber (e.g., in an in-person session, via an\nonline session, through the postal mail to a contact address). If delivered via an online\nsession, the session SHALL be authenticated by the subscriber at AAL2 or higher and\nSHALL deliver the secrets through an authenticated protected channel and in accordance\nwith the post-enrollment binding requirements in Sec. 4.1.2. Look-up secrets SHALL be\nat least six decimal digits (or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 28",
+          "chunk_type": "prose",
+          "score": 0.7393,
+          "relevant": true,
+          "text": "function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1. Look-up secrets that are shorter than specified lengths have additional\nverification requirements as follows:\n• Look-up secrets that are shorter than the minimum security strength specified in\nthe latest revision of [SP800-131A] (i.e., 112 bits as of the date of this publication)\n17"
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 28",
+          "chunk_type": "prose",
+          "score": 0.7259,
+          "relevant": true,
+          "text": "(or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length. 3.1.2.2. Look-Up Secret Verifiers\nVerifiers of look-up secrets SHALL prompt the claimant for a secret from their\nauthenticator. A secret from a look-up secret authenticator SHALL be used successfully\nonly once. If the look-up secret is derived from a grid card, each grid cell SHOULD be\nused only once, which limits the number of authentications that can be accomplished\nusing look-up secrets. A very long list of secrets is potentially required. Verifiers SHALL store look-up secrets in a form that is resistant to offline attacks. All look-\nup secrets SHALL be stored in a hashed form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 27",
+          "chunk_type": "prose",
+          "score": 0.7099,
+          "relevant": true,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n16\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\n5.1.2.1 Look-Up Secret Authenticators\nCSPs creating look-up secret authenticators SHALL use an approved random bit generator [SP\n800-90Ar1] to generate the list of secrets and SHALL deliver the authenticator securely to the\nsubscriber. Look-up secrets SHALL have at least 20 bits of entropy. Look-up secrets MAY be distributed by the CSP in person, by postal mail to the subscriber’s\naddress of record, or by online distribution. If distributed online, look-up secrets SHALL be\ndistributed over a secure channel in accordance with the post-enrollment binding requirements\nin Section 6.1.2. If the authenticator uses look-up secrets sequentially from a list, the subscriber MAY dispose of\nused secrets, but only after a successful authentication."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 80",
+          "chunk_type": "prose",
+          "score": 0.6999,
+          "relevant": false,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n69\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nA.4 Randomly-Chosen Secrets\nAnother factor that determines the strength of memorized secrets is the process by which they\nare generated. Secrets that are randomly chosen (in most cases by the verifier or CSP) and are\nuniformly distributed will be more difficult to guess or brute-force attack than user-chosen\nsecrets meeting the same length and complexity requirements. Accordingly, at LOA2, SP 800-\n63-2 permitted the use of randomly generated PINs with 6 or more digits while requiring user-\nchosen memorized secrets to be a minimum of 8 characters long. As discussed above, the threat model being addressed with memorized secret length\nrequirements includes rate-limited online attacks, but not offline attacks. With this limitation, 6\ndigit randomly-generated PINs are still considered adequate for memorized secrets."
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 79",
+          "chunk_type": "prose",
+          "score": 0.6979,
+          "relevant": false,
+          "text": "s reason, it is recommended that\npasswords chosen by users be compared against a “black list” of unacceptable passwords. This\nlist should include passwords from previous breach corpuses, dictionary words, and specific\nwords (such as the name of the service itself) that users are likely to choose. Since user choice of\npasswords will also be governed by a minimum length requirement, this dictionary need only\ninclude entries meeting that requirement. Highly complex memorized secrets introduce a new potential vulnerability: they are less likely to\nbe memorable, and it is more likely that they will be written down or stored electronically in an\nunsafe manner. While these practices are not necessarily vulnerable, statistically some methods\nof recording such secrets will be. This is an additional motivation not to require excessively long\nor complex memorized secrets."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 26",
+          "chunk_type": "prose",
+          "score": 0.6926,
+          "relevant": false,
+          "text": "be stored separately from the hashed\nmemorized secrets (e.g., in a specialized device like a hardware security module). With this\nadditional iteration, brute-force attacks on the hashed memorized secrets are impractical as long\nas the secret salt value remains secret. 5.1.2 Look-Up Secrets\nA look-up secret authenticator is a physical or electronic record that stores a set\nof secrets shared between the claimant and the CSP. The claimant uses the\nauthenticator to look up the appropriate secret(s) needed to respond to a prompt\nfrom the verifier. For example, the verifier may ask a claimant to provide a\nspecific subset of the numeric or character strings printed on a card in table\nformat. A common application of look-up secrets is the use of \"recovery keys\"\nstored by the subscriber for use in the event another authenticator is lost or malfunctions. A look-\nup secret is something you have."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 80",
+          "chunk_type": "prose",
+          "score": 0.6913,
+          "relevant": false,
+          "text": "line attacks. With this limitation, 6\ndigit randomly-generated PINs are still considered adequate for memorized secrets. A.5 Summary\nLength and complexity requirements beyond those recommended here significantly increase the\ndifficulty of memorized secrets and increase user frustration. As a result, users often work\naround these restrictions in a way that is counterproductive. Furthermore, other mitigations such\nas blacklists, secure hashed storage, and rate limiting are more effective at preventing modern\nbrute-force attacks. Therefore, no additional complexity requirements are imposed."
+        }
+      ]
+    },
+    {
+      "id": "cf-05",
+      "category": "conflict",
+      "question": "How strong must the random code be that a verifier sends to a user's phone for out-of-band sign-in?",
+      "answerable": true,
+      "answer": "The verifier SHALL generate random authentication secrets with at least 20 bits of entropy, using an approved random bit generator [5]. If the secret has less than 64 bits of entropy, the verifier must also rate-limit failed attempts [5].",
+      "citations": [
+        "NIST.SP.800-63b.pdf - p. 29"
+      ],
+      "retrieval": {
+        "context_recall": 0.0,
+        "ndcg": 0.23719771276929622,
+        "hit": true,
+        "mrr": 0.2,
+        "rank": 5,
+        "precision_at_k": 0.125,
+        "n_relevant_retrieved": 1
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 1,
+        "answer_correct": false,
+        "missing_terms": [
+          [
+            "six",
+            "6 decimal",
+            "6 digit",
+            "6-digit"
+          ]
+        ],
+        "parts_found": 0.0,
+        "ungrounded": false,
+        "stale": true,
+        "flagged": false,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": false
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2923,
+        "output_tokens": 253,
+        "cost_usd": 0.0004188,
+        "latency_s": 1.779,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 29",
+          "chunk_type": "prose",
+          "score": 0.7812,
+          "relevant": false,
+          "text": "nel: The verifier MAY signal the device containing the\nsubscriber’s authenticator to indicate readiness to authenticate. It SHALL then transmit a\nrandom secret to the out-of-band authenticator. The verifier SHALL then wait for the\nsecret to be returned on the primary communication channel. • Transfer of secret to secondary channel: The verifier SHALL display a random\nauthentication secret to the claimant via the primary channel. It SHALL then wait for the\nsecret to be returned on the secondary channel from the claimant’s out-of-band\nauthenticator. • Verification of secrets by claimant: The verifier SHALL display a random authentication\nsecret to the claimant via the primary channel, and SHALL send the same secret to the\nout-of-band authenticator via the secondary channel for presentation to the claimant. It\nSHALL then wait for an approval (or disapproval) message via the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 29",
+          "chunk_type": "prose",
+          "score": 0.7786,
+          "relevant": false,
+          "text": "ifier. 5.1.3.2 Out-of-Band Verifiers\nFor additional verification requirements specific to the PSTN, see Section 5.1.3.3. If out-of-band verification is to be made using a secure application, such as on a smart phone, the\nverifier MAY send a push notification to that device. The verifier then waits for the\nestablishment of an authenticated protected channel and verifies the authenticator’s identifying\nkey. The verifier SHALL NOT store the identifying key itself, but SHALL use a verification\nmethod (e.g., an approved hash function or proof of possession of the identifying key) to\nuniquely identify the authenticator. Once authenticated, the verifier transmits the authentication\nsecret to the authenticator. Depending on the type of out-of-band authenticator, one of the following SHALL take place:\n• Transfer of secret to primary channel: The verifier MAY signal the device containing the\nsubscriber’s authenticator to indicate readiness to authenticate."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 27",
+          "chunk_type": "prose",
+          "score": 0.774,
+          "relevant": false,
+          "text": "ALL be at least 32 in bits in length and arbitrarily chosen so as to\nminimize salt value collisions among stored hashes. Both the salt value and the resulting hash\nSHALL be stored for each look-up secret. For look-up secrets that have less than 64 bits of entropy, the verifier SHALL implement a rate-\nlimiting mechanism that effectively limits the number of failed authentication attempts that can\nbe made on the subscriber’s account as described in Section 5.2.2. The verifier SHALL use approved encryption and an authenticated protected channel when\nrequesting look-up secrets in order to provide resistance to eavesdropping and MitM attacks. 5.1.3 Out-of-Band Devices\nAn out-of-band authenticator is a physical device that is uniquely addressable\nand can communicate securely with the verifier over a distinct communications\nchannel, referred to as the secondary channel."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 33",
+          "chunk_type": "prose",
+          "score": 0.7666,
+          "relevant": false,
+          "text": "ount\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count. Out-of-band verifiers that send a push notification to a subscriber device SHOULD\nimplement a reasonable limit on the rate or total number of push notifications that will\nbe sent since the last successful authentication. For additional verification requirements that are specific to the PSTN, see Sec. 3.1.3.3. 3.1.3.3. Authentication Using the Public Switched Telephone Network\nUse of the PSTN for out-of-band verification is restricted as described in this section and\nSHALL satisfy the requirements of Sec. 3.2.9. Setting or changing the pre-registered\ntelephone number is considered to be the binding of a new authenticator and SHALL\nonly occur as described in Sec. 4.1.2. Some subscribers may be unable to use PSTN to deliver out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 29",
+          "chunk_type": "prose",
+          "score": 0.7662,
+          "relevant": true,
+          "text": "the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes. In order to provide replay resistance as described in Section 5.2.8, verifiers SHALL accept a\ngiven authentication secret only once during the validity period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using\nan approved random bit generator [SP 800-90Ar1]. If the authentication secret has less than 64\nbits of entropy, the verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber’s account as\ndescribed in Section 5.2.2."
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 28",
+          "chunk_type": "prose",
+          "score": 0.7655,
+          "relevant": false,
+          "text": "ommunication over the\nsecondary channel SHALL be encrypted unless sent via the public switched telephone network\n(PSTN). For additional authenticator requirements specific to the PSTN, see Section 5.1.3.3. Methods that do not prove possession of a specific device, such as voice-over-IP (VOIP) or\nemail, SHALL NOT be used for out-of-band authentication. The out-of-band authenticator SHALL uniquely authenticate itself in one of the following ways\nwhen communicating with the verifier:\n• Establish an authenticated protected channel to the verifier using approved cryptography. The key used SHALL be stored in suitably secure storage available to the authenticator\napplication (e.g., keychain storage, TPM, TEE, secure element). • Authenticate to a public mobile telephone network using a SIM card or equivalent that\nuniquely identifies the device. This method SHALL only be used if a secret is being sent\nfrom the verifier to the out-of-band device via the PSTN (SMS or voice)."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 29",
+          "chunk_type": "prose",
+          "score": 0.763,
+          "relevant": false,
+          "text": "te securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel. The device is possessed and\ncontrolled by the claimant and supports private communication over this separate\nsecondary channel, which is separate from the primary channel for authentication. An out-of-band authenticator is “something you have.” Examples of out-of-band\ndevices include smartphones equipped with applications that allow the verifier to\nindependently communicate with the subscriber or the use of text messaging or audio\ncalls to communicate with the subscriber. Out-of-band authentication uses a short-term secret generated by the verifier. The secret\nsecurely binds the authentication operation on the primary and secondary channels and\nestablishes the claimant’s control of the out-of-band device. Out-of-band authentication is not phishing-resistant."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 33",
+          "chunk_type": "prose",
+          "score": 0.7567,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator to indicate a readiness to authenticate. It SHALL then transmit\na random secret to the out-of-band authenticator and wait for the secret to be\nreturned via the primary communication channel. • Transfer of the secret from the primary to the secondary channel. As shown in\nFig. 2, the verifier SHALL transmit a random authentication secret to the claimant\nvia the primary channel. It SHALL then wait for the secret to be returned via the\nsecondary channel from the claimant’s out-of-band authenticator. The verifier\nMAY additionally display an address, such as a phone number or VoIP address,\nfor the claimant to use in addressing its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes."
+        }
+      ]
+    },
+    {
+      "id": "cf-06",
+      "category": "conflict",
+      "question": "How long can an account recovery code mailed to a postal address within the contiguous United States remain valid?",
+      "answerable": true,
+      "answer": "Issued recovery codes sent to a postal address within the contiguous United States are valid for at most 21 days [1]. A different NIST document gives a 7-day maximum for confirmation codes sent to a postal address of record, but that applies to confirmation codes, not recovery codes [4].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 59",
+        "NIST.SP.800-63b.pdf - p. 46"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.8772153153380493,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.25,
+        "n_relevant_retrieved": 2
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 2,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2832,
+        "output_tokens": 177,
+        "cost_usd": 0.0003717,
+        "latency_s": 2.094,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.7979,
+          "relevant": true,
+          "text": "stal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address. The issued recovery code\nSHALL include at least six decimal digits (or equivalent) from an approved random bit\ngenerator, as described in Sec. 3.2.12. The issued recovery code may be presented as\na numeric or a printable ASCII representation (e.g., Base64) for manual entry, a secure\n(e.g., https) link with a representation of the recovery code, or a machine-readable\noptical label (e.g., QR code) that contains the recovery code. Issued recovery codes SHALL be valid for at most:\n• 21 days when sent to a postal address within the contiguous United States\n• 30 days when sent to a postal address outside of the contiguous United States\n• 10 minutes when sent via text message or voice\n• 24 hours when sent to an email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 60",
+          "chunk_type": "prose",
+          "score": 0.7534,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.739,
+          "relevant": false,
+          "text": "n email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2. When establishing recovery addresses other than those validated or verified as part of\nthe identity proofing process, the address SHALL be verified. To verify an address, the\nCSP SHALL send a confirmation code with the same characteristics as a recovery code to\nthe newly established recovery address. A recovery address SHALL be established only\nafter the subscriber provides the correct confirmation code to the CSP. CSPs SHALL allow\nthe subscriber to establish at least two recovery addresses. 4.2.1.3. Recovery Contacts\nCSPs that support the use of recovery contacts SHALL allow the subscriber to specify\none or more addresses of trusted associates to receive issued recovery codes. The\nrequirements for recovery contacts are very similar to those for issued recovery codes\nwith the following exceptions:\n48"
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 46",
+          "chunk_type": "prose",
+          "score": 0.7223,
+          "relevant": true,
+          "text": "ysical\nauthenticators, along with a confirmation code that has been sent to one of the subscriber’s\naddresses of record. The confirmation code SHALL consist of at least 6 random alphanumeric\ncharacters generated by an approved random bit generator [SP 800-90Ar1]. Those sent to a\npostal address of record SHALL be valid for a maximum of 7 days but MAY be made valid up\nto 21 days via an exception process to accommodate addresses outside the direct reach of the\nU.S. Postal Service. Confirmation codes sent by means other than physical mail SHALL be valid\nfor a maximum of 10 minutes. 6.1.3 Binding to a Subscriber-provided Authenticator\nA subscriber may already possess authenticators suitable for authentication at a particular AAL. For example, they may have a two-factor authenticator from a social network provider,\nconsidered AAL2 and IAL1, and would like to use those credentials at an RP that requires IAL2."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.7142,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address."
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 58",
+          "chunk_type": "prose",
+          "score": 0.7016,
+          "relevant": false,
+          "text": "ber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways. Since account recovery is\nexpected to be invoked infrequently, it is generally less convenient than authentication\nand — depending on the situation and recovery methods offered by the CSP — may\ninvolve extended waiting times. 4.2.1. Account Recovery Methods\nFour general classes of account recovery methods are recognized:\n• Saved recovery codes\n• Issued recovery codes\n• Use of recovery contacts\n• Repeated identity proofing\nCSPs SHALL support one or more of these and MAY support an application-specific\nmethod (e.g., interaction with a CSP agent) to recover a subscriber account. The use of\nalternative methods SHALL be based on a risk analysis and documented by the CSP. 4.2.1.1. Saved Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 31",
+          "chunk_type": "table",
+          "score": 0.6774,
+          "relevant": false,
+          "text": " | Confirmation codes that are sent to validate email addresses or are issued as recovery codes (see Sec. 4.2.1.2) are not authentication processes and not affected by the above prohibition.\n"
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 60",
+          "chunk_type": "prose",
+          "score": 0.6741,
+          "relevant": false,
+          "text": "L/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account. 4.2.2.1. Recovery Without Identity Proofing\nWhen subscribers have not been identity-proofed, a reproofing option is not available to\nsupport account recovery. The recovery of such subscriber accounts SHALL require the\nsuccessful use of a saved recovery code, issued recovery code, or recovery contact. Since identity proofing requires issuing authenticators that are sufficient for multi-factor\nauthentication to allow the subscriber to access personal information about themselves,\nsubscriber accounts that can authenticate at a maximum of AAL1 are without identity\nproofing. 4.2.2.2. Recovery at AAL2\nTo recover an account that can authenticate at a maximum of AAL2, the CSP SHALL\nrequire the subscriber to complete one of the following:\n• Two recovery codes obtained using different methods from the set (i.e., saved,\nissued, and recovery contacts)\n49"
+        }
+      ]
+    },
+    {
+      "id": "cf-07",
+      "category": "conflict",
+      "question": "How long can an account recovery code sent to a user's email address remain valid?",
+      "answerable": true,
+      "answer": "An issued recovery code sent to an email address is valid for at most 24 hours [1]. Recovery codes sent to recovery contacts may be extended by 24 hours, but that applies to recovery contacts rather than the subscriber's own email address [2].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 59",
+        "NIST.SP.800-63B-4.pdf - p. 60"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.8315546295836225,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.25,
+        "n_relevant_retrieved": 2
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 2,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": false,
+        "citation_precision": 0.5,
+        "all_citations_valid": false,
+        "cited_files_correct": true,
+        "correct_and_cited": false
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2766,
+        "output_tokens": 306,
+        "cost_usd": 0.00042960000000000003,
+        "latency_s": 1.832,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.8138,
+          "relevant": true,
+          "text": "stal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address. The issued recovery code\nSHALL include at least six decimal digits (or equivalent) from an approved random bit\ngenerator, as described in Sec. 3.2.12. The issued recovery code may be presented as\na numeric or a printable ASCII representation (e.g., Base64) for manual entry, a secure\n(e.g., https) link with a representation of the recovery code, or a machine-readable\noptical label (e.g., QR code) that contains the recovery code. Issued recovery codes SHALL be valid for at most:\n• 21 days when sent to a postal address within the contiguous United States\n• 30 days when sent to a postal address outside of the contiguous United States\n• 10 minutes when sent via text message or voice\n• 24 hours when sent to an email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 60",
+          "chunk_type": "prose",
+          "score": 0.7988,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.7449,
+          "relevant": false,
+          "text": "n email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2. When establishing recovery addresses other than those validated or verified as part of\nthe identity proofing process, the address SHALL be verified. To verify an address, the\nCSP SHALL send a confirmation code with the same characteristics as a recovery code to\nthe newly established recovery address. A recovery address SHALL be established only\nafter the subscriber provides the correct confirmation code to the CSP. CSPs SHALL allow\nthe subscriber to establish at least two recovery addresses. 4.2.1.3. Recovery Contacts\nCSPs that support the use of recovery contacts SHALL allow the subscriber to specify\none or more addresses of trusted associates to receive issued recovery codes. The\nrequirements for recovery contacts are very similar to those for issued recovery codes\nwith the following exceptions:\n48"
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 31",
+          "chunk_type": "table",
+          "score": 0.735,
+          "relevant": false,
+          "text": " | Confirmation codes that are sent to validate email addresses or are issued as recovery codes (see Sec. 4.2.1.2) are not authentication processes and not affected by the above prohibition.\n"
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 59",
+          "chunk_type": "prose",
+          "score": 0.7335,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address."
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 46",
+          "chunk_type": "prose",
+          "score": 0.7215,
+          "relevant": true,
+          "text": "ysical\nauthenticators, along with a confirmation code that has been sent to one of the subscriber’s\naddresses of record. The confirmation code SHALL consist of at least 6 random alphanumeric\ncharacters generated by an approved random bit generator [SP 800-90Ar1]. Those sent to a\npostal address of record SHALL be valid for a maximum of 7 days but MAY be made valid up\nto 21 days via an exception process to accommodate addresses outside the direct reach of the\nU.S. Postal Service. Confirmation codes sent by means other than physical mail SHALL be valid\nfor a maximum of 10 minutes. 6.1.3 Binding to a Subscriber-provided Authenticator\nA subscriber may already possess authenticators suitable for authentication at a particular AAL. For example, they may have a two-factor authenticator from a social network provider,\nconsidered AAL2 and IAL1, and would like to use those credentials at an RP that requires IAL2."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 58",
+          "chunk_type": "prose",
+          "score": 0.7159,
+          "relevant": false,
+          "text": "ber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways. Since account recovery is\nexpected to be invoked infrequently, it is generally less convenient than authentication\nand — depending on the situation and recovery methods offered by the CSP — may\ninvolve extended waiting times. 4.2.1. Account Recovery Methods\nFour general classes of account recovery methods are recognized:\n• Saved recovery codes\n• Issued recovery codes\n• Use of recovery contacts\n• Repeated identity proofing\nCSPs SHALL support one or more of these and MAY support an application-specific\nmethod (e.g., interaction with a CSP agent) to recover a subscriber account. The use of\nalternative methods SHALL be based on a risk analysis and documented by the CSP. 4.2.1.1. Saved Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 58",
+          "chunk_type": "prose",
+          "score": 0.7033,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.2. Account Recovery\nAccount recovery is when a subscriber recovers from losing control of the authenticators\nthat are needed to authenticate at a desired AAL. This may be accomplished by\nrepeating portions of the identity proofing process, using a prearranged recovery\ncontact, or presenting one or more recovery codes, perhaps in conjunction with using an\nauthenticator that is still available to the subscriber bound to their subscriber account. Once this is completed, the subscriber can bind one or more new authenticators to their\nsubscriber account. An account recovery event always causes one or more notifications\nto be sent to the subscriber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways."
+        }
+      ]
+    },
+    {
+      "id": "cf-08",
+      "category": "conflict",
+      "question": "What false match rate must a biometric system used for authentication achieve?",
+      "answerable": true,
+      "answer": "A biometric system used for authentication must operate with an FMR of \"one in 10000 or better for all demographic groups\" [1]. This FMR must be achieved under the conditions of a conformant attack (i.e., zero-effort impostor attempt) [1].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 43"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.46927872602275644,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.125,
+        "n_relevant_retrieved": 1
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 1,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": false,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2886,
+        "output_tokens": 224,
+        "cost_usd": 0.00040060000000000003,
+        "latency_s": 1.359,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 43",
+          "chunk_type": "prose",
+          "score": 0.8278,
+          "relevant": true,
+          "text": "cy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups. Demographic categories to be considered SHALL\ninclude sex and skin tone when these factors affect biometric performance. This\nFMR SHALL be achieved under the conditions of a conformant attack (i.e., zero-effort\nimpostor attempt), as defined in [ISO/IEC30107-1]. The biometric system SHOULD\ndemonstrate a false non-match rate (FNMR) of less than 5 %. Biometric performance\nSHALL be tested in accordance with [ISO/IEC19795-1]. The biometric system SHALL\nbe configured with a fixed threshold; it is not feasible to change the threshold for each\ndemographic. 3.2.3.2. Presentation Attack Detection\nThe biometric system SHOULD implement PAD for iris and fingerprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 42",
+          "chunk_type": "prose",
+          "score": 0.8201,
+          "relevant": false,
+          "text": "c. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader). This measurement is subject to noise and presentation\nvariations that require setting an acceptance threshold based on the differences\nbetween the measured biometric and the reference against which it is being compared. Due to these factors, there is some probability that a comparison will not result in\na match, which is referred to as a false non-match rate (FNMR). Similarly, there is a\nprobability that an impostor comparison will result in a match, referred to as a false\nmatch rate (FMR). A high-quality biometric system has both a very low FMR and\nFNMR. The chosen threshold usually emphasizes a low FMR to maximize security since\nfalse non-matches can often be mitigated by repeating the measurement or using an\nalternative authentication method. For a variety of reasons, this document supports only a limited use of biometrics for\nauthentication."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 37",
+          "chunk_type": "prose",
+          "score": 0.8134,
+          "relevant": false,
+          "text": "ed in Section 5.2.9. For a variety of reasons, this document supports only limited use of biometrics for\nauthentication. These reasons include:\n• The biometric False Match Rate (FMR) does not provide confidence in the authentication\nof the subscriber by itself. In addition, FMR does not account for spoofing attacks. • Biometric comparison is probabilistic, whereas the other authentication factors are\ndeterministic. • Biometric template protection schemes provide a method for revoking biometric\ncredentials that is comparable to other authentication factors (e.g., PKI certificates and\npasswords). However, the availability of such solutions is limited, and standards for\ntesting these methods are under development. • Biometric characteristics do not constitute secrets."
+        },
+        {
+          "rank": 4,
+          "source": "sp800-53r5-control-catalog.xlsx",
+          "locator": "SP 800-53 Revision 5!A431:E431",
+          "chunk_type": "row",
+          "score": 0.791,
+          "relevant": false,
+          "text": "Control Identifier: IA-5(12) | Control (or Control Enhancement) Name: Authenticator Management | Biometric Authentication Performance | Control Text: For biometric-based authentication, employ mechanisms that satisfy the following biometric quality requirements [Assignment: organization-defined biometric quality requirements]. | Discussion: Unlike password-based authentication, which provides exact matches of user-input passwords to stored passwords, biometric authentication does not provide exact matches. Depending on the type of biometric and the type of collection mechanism, there is likely to be some divergence from the presented biometric and the stored biometric that serves as the basis for comparison. Matching performance is the rate at which a biometric algorithm correctly results in a match for a genuine user and rejects other users. Biometric performance requirements include the match rate, which reflects the accuracy of the biometric matching algorithm used by a system. | Related Controls: AC-7."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 43",
+          "chunk_type": "prose",
+          "score": 0.7542,
+          "relevant": false,
+          "text": "rprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used. Testing the biometric system for deployment SHOULD demonstrate\nan impostor attack presentation accept rate (IAPAR) of less than 0.07. Presentation\nattack resistance SHOULD be tested in accordance with Clause 13 of [ISO/IEC30107-3]\nfollowing security evaluation methodologies in [ISO/IEC19792] or [ISO/IEC19989-1] and\n[ISO/IEC19989-3]. The PAD decision MAY be made either locally on the claimant’s device\nor by a central verifier. 32"
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 38",
+          "chunk_type": "prose",
+          "score": 0.744,
+          "relevant": false,
+          "text": "e failed authentication attempts\nor 10 consecutive failed attempts if PAD meeting the above requirements is implemented. Once\nthat limit has been reached, the biometric authenticator SHALL either:\n• Impose a delay of at least 30 seconds before the next attempt, increasing exponentially\nwith each successive attempt (e.g., 1 minute before the following failed attempt, 2\nminutes before the second following attempt), or\n• Disable the biometric user authentication and offer another factor (e.g., a different\nbiometric modality or a PIN/Passcode if it is not already a required factor) if such an\nalternative method is already available. The verifier SHALL make a determination of sensor and endpoint performance, integrity, and\nauthenticity. Acceptable methods for making this determination include, but are not limited to:\n• Authentication of the sensor or endpoint. • Certification by an approved accreditation authority."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 44",
+          "chunk_type": "prose",
+          "score": 0.742,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.3.3. Injection Attack Detection\nThe biometric system SHALL allow no more than five consecutive failed authentication\nattempts or 10 consecutive failed attempts if PAD is implemented and meets the above\nrequirements. Once that limit has been reached, the biometric authenticator SHALL\nimpose a delay of at least 30 seconds before each subsequent attempt with an overall\nlimit of no more than 50 consecutive failed authentication attempts or 100 if PAD is\nimplemented due to the mitigation of presentation attacks. Once the overall limit is\nreached, the biometric system SHALL disable biometric authentication and offer another\nfactor (e.g., a different biometric modality or an activation secret if it is not a required\nfactor) if such an alternative method is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 35",
+          "chunk_type": "prose",
+          "score": 0.7302,
+          "relevant": false,
+          "text": "software authenticators SHOULD discourage and SHALL NOT facilitate the\ncloning of the secret key onto multiple devices. Each authentication operation using the authenticator SHALL require the input of both factors. Any memorized secret used by the authenticator for activation SHALL be a randomly-chosen\nnumeric value at least 6 decimal digits in length or other memorized secret meeting the\nrequirements of Section 5.1.1.2 and SHALL be rate limited as specified in Section 5.2.2. A\nbiometric activation factor SHALL meet the requirements of Section 5.2.3, including limits on\nthe number of consecutive authentication failures. The unencrypted key and activation secret or biometric sample — and any biometric data\nderived from the biometric sample such as a probe produced through signal processing —\nSHALL be zeroized immediately after an authentication transaction has taken place."
+        }
+      ]
+    },
+    {
+      "id": "cf-09",
+      "category": "conflict",
+      "question": "Are verifiers allowed to require passwords to mix character types, such as upper case, digits and symbols?",
+      "answerable": true,
+      "answer": "No. Verifiers and CSPs SHALL NOT impose other composition rules, such as requiring mixtures of different character types, for passwords [2]. The guidance also notes that users respond predictably to composition rules, for example choosing \"Password1\" when required to include an uppercase letter and a number [4].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 25",
+        "NIST.SP.800-63b.pdf - p. 79"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.21398626473452756,
+        "hit": true,
+        "mrr": 0.5,
+        "rank": 2,
+        "precision_at_k": 0.125,
+        "n_relevant_retrieved": 1
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 2,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": false,
+        "citation_precision": 0.5,
+        "all_citations_valid": false,
+        "cited_files_correct": true,
+        "correct_and_cited": false
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2764,
+        "output_tokens": 197,
+        "cost_usd": 0.00037490000000000006,
+        "latency_s": 1.39,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 27",
+          "chunk_type": "prose",
+          "score": 0.7926,
+          "relevant": false,
+          "text": "characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices. Verifiers MAY make limited allowances for mistyping (e.g., removing leading and trailing\nwhitespace characters before verification, allowing the verification of passwords with\ndiffering cases for the leading character) if the password remains at least the required\nminimum length after such processing and the complexity of the resulting password is\nnot significantly reduced. Verifiers and CSPs SHALL use approved encryption and an authenticated protected\nchannel when requesting passwords. Verifiers SHALL store passwords in a form that is resistant to offline attacks. Passwords\nSHALL be salted and hashed using a suitable password hashing scheme. Password\nhashing schemes take a password, a salt, and a cost factor as inputs and generate a\npassword hash."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7809,
+          "relevant": true,
+          "text": "require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length. Verifiers\nand CSPs MAY allow passwords that are only used as part of multi-factor\nauthentication processes to be shorter but SHALL require them to be a minimum\nof eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64\ncharacters. 3. Verifiers and CSPs SHOULD accept all printing ASCII [RFC20] characters and the\nspace character in passwords. 4. Verifiers and CSPs SHOULD accept Unicode [ISO/ISC 10646] characters in\npasswords. Each Unicode code point SHALL be counted as a single character when\nevaluating password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring\nmixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 26",
+          "chunk_type": "prose",
+          "score": 0.7636,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n9. Verifiers SHALL request the password to be provided in full (not a subset of it) and\nSHALL verify the entire submitted password (e.g., not truncate it). If Unicode characters are accepted in passwords, the verifier SHOULD apply the\nnormalization process for stabilized strings using the Normalization Form Canonical\nComposition (NFC) normalization defined in Sec. 12.1 of Unicode Normalization Forms\n[UAX15]. This process is applied before hashing the byte string that represents the\npassword. Subscribers choosing passwords that contain Unicode characters SHOULD\nbe advised that some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 79",
+          "chunk_type": "prose",
+          "score": 0.7453,
+          "relevant": false,
+          "text": "egabytes in length) could conceivably require excessive processing time to hash, so it\nis reasonable to have some limit. A.3 Complexity\nAs noted above, composition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. Research has shown, however, that users respond in very\npredictable ways to the requirements imposed by composition rules [Policies]. For example, a\nuser that might have chosen “password” as their password would be relatively likely to choose\n“Password1” if required to include an uppercase letter and a number, or “Password1!” if a\nsymbol is also required. Users also express frustration when attempts to create complex passwords are rejected by online\nservices. Many services reject passwords with spaces and various special characters. In some\ncases, the special characters that are not accepted might be an effort to avoid attacks like SQL\ninjection that depend on those characters."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7405,
+          "relevant": false,
+          "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14"
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 24",
+          "chunk_type": "prose",
+          "score": 0.7374,
+          "relevant": false,
+          "text": "st 8 characters in\nlength. Verifiers SHOULD permit subscriber-chosen memorized secrets at least 64 characters in\nlength. All printing ASCII [RFC 20] characters as well as the space character SHOULD be\nacceptable in memorized secrets. Unicode [ISO/ISC 10646] characters SHOULD be accepted as\nwell. To make allowances for likely mistyping, verifiers MAY replace multiple consecutive\nspace characters with a single space character prior to verification, provided that the result is at\nleast 8 characters in length. Truncation of the secret SHALL NOT be performed. For purposes of\nthe above length requirements, each Unicode code point SHALL be counted as a single\ncharacter. If Unicode characters are accepted in memorized secrets, the verifier SHOULD apply the\nNormalization Process for Stabilized Strings using either the NFKC or NFKD normalization\ndefined in Section 12.1 of Unicode Standard Annex 15 [UAX 15]. This process is applied before\nhashing the byte string representing the memorized secret."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 27",
+          "chunk_type": "prose",
+          "score": 0.7366,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7346,
+          "relevant": false,
+          "text": "e of the\nauthenticator. Verifiers SHOULD permit claimants to use “paste” functionality when entering a memorized\nsecret. This facilitates the use of password managers, which are widely used and in many cases\nincrease the likelihood that users will choose stronger memorized secrets. In order to assist the claimant in successfully entering a memorized secret, the verifier SHOULD\noffer an option to display the secret — rather than a series of dots or asterisks — until it is\nentered. This allows the claimant to verify their entry if they are in a location where their screen\nis unlikely to be observed. The verifier MAY also permit the user’s device to display individual\nentered characters for a short time after each character is typed to verify correct entry. This is\nparticularly applicable on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": "cf-10",
+      "category": "conflict",
+      "question": "May a verifier force users to change their passwords on a fixed schedule?",
+      "answerable": true,
+      "answer": "No. Under NIST SP 800-63B-4, verifiers and CSPs \"SHALL NOT require subscribers to change passwords periodically\" [1]. The earlier 800-63b text uses weaker wording, saying verifiers \"SHOULD NOT require memorized secrets to be changed arbitrarily (e.g., periodically)\" [2]. Both versions still require a change when there is evidence of compromise [1][2].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 25",
+        "NIST.SP.800-63b.pdf - p. 25"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.5531464700081437,
+        "hit": true,
+        "mrr": 1.0,
+        "rank": 1,
+        "precision_at_k": 0.25,
+        "n_relevant_retrieved": 2
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 2,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": true,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2621,
+        "output_tokens": 321,
+        "cost_usd": 0.0004226,
+        "latency_s": 1.938,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.77,
+          "relevant": true,
+          "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14"
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7316,
+          "relevant": true,
+          "text": "to the subscriber, such as a password-strength meter [Meters],\nto assist the user in choosing a strong memorized secret. This is particularly important following\nthe rejection of a memorized secret on the above list as it discourages trivial modification of\nlisted (and likely very weak) memorized secrets [Blacklists]. Verifiers SHALL implement a rate-limiting mechanism that effectively limits the number of\nfailed authentication attempts that can be made on the subscriber’s account as described\nin Section 5.2.2. Verifiers SHOULD NOT impose other composition rules (e.g., requiring mixtures of different\ncharacter types or prohibiting consecutively repeated characters) for memorized secrets. Verifiers SHOULD NOT require memorized secrets to be changed arbitrarily (e.g., periodically). However, verifiers SHALL force a change if there is evidence of compromise of the\nauthenticator. Verifiers SHOULD permit claimants to use “paste” functionality when entering a memorized\nsecret."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 26",
+          "chunk_type": "prose",
+          "score": 0.7206,
+          "relevant": false,
+          "text": "iber account, as\ndescribed in Sec. 3.2.2. Verifiers SHALL allow the use of password managers and autofill functionality. Verifiers\nSHOULD permit claimants to use the “paste” function when entering a password to\nfacilitate password manager use when password autofill APIs are unavailable. Password\nmanagers have been shown to increase the likelihood that subscribers will choose\n15"
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 25",
+          "chunk_type": "prose",
+          "score": 0.7187,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nunlock passwords or PINs on many devices) are not sent to the verifier and instead used\nlocally to gain access to the authentication secret. Passwords are not phishing-resistant. 3.1.1.1. Password Authenticators\nPasswords SHALL either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a chosen password because it is on a blocklist of commonly used,\nexpected, or compromised values (see Sec. 3.1.1.2), the subscriber SHALL be required to\nchoose a different password. Other composition requirements for passwords SHALL NOT\nbe imposed. A rationale for this is presented in Appendix A, Strength of Passwords. 3.1.1.2. Password Verifiers\nThe following requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 36",
+          "chunk_type": "prose",
+          "score": 0.7089,
+          "relevant": false,
+          "text": "coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent. If the nonce used to generate the authenticator output is based on a real-time clock, the\nnonce SHALL be changed at least once every two minutes. Authenticator activation secrets SHALL meet the requirements of Sec. 3.2.10. A\nbiometric activation factor SHALL meet the requirements of Sec. 3.2.3, including\nlimits on the number of consecutive authentication failures. The unencrypted key and\n25"
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 27",
+          "chunk_type": "prose",
+          "score": 0.7079,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 18",
+          "chunk_type": "prose",
+          "score": 0.7062,
+          "relevant": false,
+          "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7"
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 100",
+          "chunk_type": "prose",
+          "score": 0.7022,
+          "relevant": false,
+          "text": ", an online resource)\nto store salted and iteratively hashed verification secrets for all of the subscribers’\npasswords. Although the salting and hashing process increases the computational effort\nto determine the passwords from the hashes, the verifier is an attractive target for\nattackers, particularly those interested in compromising an arbitrary subscriber rather\nthan a specific one. Local verifiers do not have the same concerns with large-scale attacks on a central online\nverifier but depend on the physical security of the authenticator and the integrity of its\nassociated endpoint. To the extent that the authenticator stores the activation factor,\nthat factor must be protected against physical and side-channel (e.g., power and timing\nanalysis) attacks on the authenticator. When the activation factor is entered through\nthe associated endpoint, the endpoint needs to be free of malware (e.g., key-logging\nsoftware)."
+        }
+      ]
+    },
+    {
+      "id": "cf-11",
+      "category": "conflict",
+      "question": "At the highest assurance level, what property must the authenticator's key have?",
+      "answerable": true,
+      "answer": "At the highest assurance level (AAL3), the authenticator must have a non-exportable authentication key [5]. The authenticator must also be a cryptographic authenticator with a non-exportable private key that provides phishing resistance [7].",
+      "citations": [
+        "NIST.SP.800-63B-4.pdf - p. 13",
+        "NIST.SP.800-63B-4.pdf - p. 19"
+      ],
+      "retrieval": {
+        "context_recall": 1.0,
+        "ndcg": 0.19796212533499347,
+        "hit": true,
+        "mrr": 0.2,
+        "rank": 5,
+        "precision_at_k": 0.25,
+        "n_relevant_retrieved": 2
+      },
+      "generation": {
+        "abstained": false,
+        "abstention_correct": true,
+        "n_citations": 2,
+        "answer_correct": true,
+        "missing_terms": [],
+        "parts_found": 1.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": false,
+        "citation_precision": 1.0,
+        "all_citations_valid": true,
+        "cited_files_correct": true,
+        "correct_and_cited": true
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 3087,
+        "output_tokens": 221,
+        "cost_usd": 0.00041920000000000005,
+        "latency_s": 1.322,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 14",
+          "chunk_type": "prose",
+          "score": 0.764,
+          "relevant": false,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n3\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nauthentication requires that the claimant prove possession and control of the authenticator\nthrough a secure authentication protocol. Authenticator Assurance Level 2: AAL2 provides high confidence that the claimant controls\nauthenticator(s) bound to the subscriber’s account. Proof of possession and control of two\ndifferent authentication factors is required through secure authentication protocol(s). Approved\ncryptographic techniques are required at AAL2 and above. Authenticator Assurance Level 3: AAL3 provides very high confidence that the claimant\ncontrols authenticator(s) bound to the subscriber’s account. Authentication at AAL3 is based on\nproof of possession of a key through a cryptographic protocol."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 15",
+          "chunk_type": "prose",
+          "score": 0.7628,
+          "relevant": false,
+          "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4"
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 39",
+          "chunk_type": "prose",
+          "score": 0.7572,
+          "relevant": false,
+          "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 13",
+          "chunk_type": "prose",
+          "score": 0.7546,
+          "relevant": false,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 13",
+          "chunk_type": "prose",
+          "score": 0.7508,
+          "relevant": true,
+          "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors."
+        },
+        {
+          "rank": 6,
+          "source": "sp800-53r5-control-catalog.xlsx",
+          "locator": "SP 800-53 Revision 5!A512:E512",
+          "chunk_type": "row",
+          "score": 0.7461,
+          "relevant": false,
+          "text": "Control Identifier: MA-4 | Control (or Control Enhancement) Name: Nonlocal Maintenance | Control Text: a. Approve and monitor nonlocal maintenance and diagnostic activities;\nb. Allow the use of nonlocal maintenance and diagnostic tools only as consistent with organizational policy and documented in the security plan for the system;\nc. Employ strong authentication in the establishment of nonlocal maintenance and diagnostic sessions;\nd. Maintain records for nonlocal maintenance and diagnostic activities; and\ne. Terminate session and network connections when nonlocal maintenance is completed. | Discussion: Nonlocal maintenance and diagnostic activities are conducted by individuals who communicate through either an external or internal network. Local maintenance and diagnostic activities are carried out by individuals who are physically present at the system location and not communicating across a network connection. Authentication techniques used to establish nonlocal maintenance and diagnostic sessions reflect the network access requirements in IA-2. Strong authentication requires authenticators that are resistant to replay attacks and employ multi-factor authentication. Strong authenticators include PKI where certificates are stored on a token protected by a password, passphrase, or biometric. Enforcing requirements in MA-4 is accomplished, in part, by other controls. SP 800-63B provides additional guidance on strong authentication and authenticators. | Related Controls: AC-2, AC-3, AC-6, AC-17, AU-2, AU-3, IA-2, IA-4, IA-5, IA-8, MA-2, MA-5, PL-2, SC-7, SC-10."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 19",
+          "chunk_type": "prose",
+          "score": 0.7444,
+          "relevant": true,
+          "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.3. Authentication Assurance Level 3\nAAL3 provides very high confidence that the claimant controls authenticators that\nare bound to the subscriber account. Authentication at AAL3 is based on the proof of\npossession of a key through the use of a cryptographic protocol along with either an\nactivation factor or a password. AAL3 authentication requires the use of a cryptographic\nauthenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required. 2.3.1. Permitted Authenticator Types\nAAL3 authentication SHALL require one of the following authenticator combinations:\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\n• Single-factor cryptographic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 13",
+          "chunk_type": "prose",
+          "score": 0.741,
+          "relevant": false,
+          "text": "ccessfully subvert the authentication\nprocess. Authentication at higher AALs can effectively reduce the risk of attacks. A high-level\nsummary of the technical requirements for each of the AALs is provided below; see Sections\n4 and 5 of this document for specific normative requirements. Authenticator Assurance Level 1: AAL1 provides some assurance that the claimant controls an\nauthenticator bound to the subscriber’s account. AAL1 requires either single-factor or multi-\nfactor authentication using a wide range of available authentication technologies. Successful"
+        }
+      ]
+    },
+    {
+      "id": "cf-12",
+      "category": "conflict",
+      "question": "If the service generates a random password for the user instead of letting them choose one, how long must it be when it is the only factor?",
+      "answerable": true,
+      "answer": "The provided sources do not answer this question.",
+      "citations": [],
+      "retrieval": {
+        "context_recall": 0.0,
+        "ndcg": 0.0,
+        "hit": false,
+        "mrr": 0.0,
+        "rank": null,
+        "precision_at_k": 0.0,
+        "n_relevant_retrieved": 0
+      },
+      "generation": {
+        "abstained": true,
+        "abstention_correct": false,
+        "n_citations": 0,
+        "answer_correct": false,
+        "missing_terms": [
+          [
+            "15 char",
+            "15-char",
+            "fifteen"
+          ]
+        ],
+        "parts_found": 0.0,
+        "ungrounded": false,
+        "stale": false,
+        "flagged": false,
+        "correct_and_cited": false
+      },
+      "usage": {
+        "provider": "anthropic",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 2666,
+        "output_tokens": 433,
+        "cost_usd": 0.00048310000000000003,
+        "latency_s": 2.823,
+        "source": "api"
+      },
+      "retrieved": [
+        {
+          "rank": 1,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 33",
+          "chunk_type": "prose",
+          "score": 0.7457,
+          "relevant": false,
+          "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count."
+        },
+        {
+          "rank": 2,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 29",
+          "chunk_type": "prose",
+          "score": 0.7252,
+          "relevant": false,
+          "text": "the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes. In order to provide replay resistance as described in Section 5.2.8, verifiers SHALL accept a\ngiven authentication secret only once during the validity period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using\nan approved random bit generator [SP 800-90Ar1]. If the authentication secret has less than 64\nbits of entropy, the verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber’s account as\ndescribed in Section 5.2.2."
+        },
+        {
+          "rank": 3,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 99",
+          "chunk_type": "prose",
+          "score": 0.7157,
+          "relevant": false,
+          "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters."
+        },
+        {
+          "rank": 4,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 79",
+          "chunk_type": "prose",
+          "score": 0.6927,
+          "relevant": false,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n68\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nwith a random value and hashed, preferably using a computationally expensive algorithm. Even\nwith such measures, the current ability of attackers to compute many billions of hashes per\nsecond with no rate limiting requires passwords intended to resist such attacks to be orders of\nmagnitude more complex than those that are expected to resist only online attacks. Users should be encouraged to make their passwords as lengthy as they want, within reason. Since the size of a hashed password is independent of its length, there is no reason not to permit\nthe use of lengthy passwords (or pass phrases) if the user wishes. Extremely long passwords\n(perhaps megabytes in length) could conceivably require excessive processing time to hash, so it\nis reasonable to have some limit."
+        },
+        {
+          "rank": 5,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 98",
+          "chunk_type": "prose",
+          "score": 0.6924,
+          "relevant": false,
+          "text": "the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the permitted login attempt rate. To prevent an\nattacker (or a persistent claimant with poor typing skills) from quickly inflicting a denial-\nof-service attack on the subscriber by making many incorrect guesses, passwords need\nto be complex enough that a reasonable number of attempts can be permitted with a\nlow probability of a successful guess, and rate limiting, as described in Sec. 3.2.2 can be\napplied before there is a significant chance of a successful guess. 87"
+        },
+        {
+          "rank": 6,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 80",
+          "chunk_type": "prose",
+          "score": 0.692,
+          "relevant": false,
+          "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n69\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nA.4 Randomly-Chosen Secrets\nAnother factor that determines the strength of memorized secrets is the process by which they\nare generated. Secrets that are randomly chosen (in most cases by the verifier or CSP) and are\nuniformly distributed will be more difficult to guess or brute-force attack than user-chosen\nsecrets meeting the same length and complexity requirements. Accordingly, at LOA2, SP 800-\n63-2 permitted the use of randomly generated PINs with 6 or more digits while requiring user-\nchosen memorized secrets to be a minimum of 8 characters long. As discussed above, the threat model being addressed with memorized secret length\nrequirements includes rate-limited online attacks, but not offline attacks. With this limitation, 6\ndigit randomly-generated PINs are still considered adequate for memorized secrets."
+        },
+        {
+          "rank": 7,
+          "source": "NIST.SP.800-63b.pdf",
+          "locator": "p. 48",
+          "chunk_type": "prose",
+          "score": 0.6915,
+          "relevant": false,
+          "text": "ing:\n1. SHALL be generated by the session host during an interaction, typically immediately\nfollowing authentication. 2. SHALL be generated by an approved random bit generator [SP 800-90Ar1] and\ncontain at least 64 bits of entropy. 3. SHALL be erased or invalidated by the session subject when the subscriber logs out. 4. SHOULD be erased on the subscriber endpoint when the user logs out or when the\nsecret is deemed to have expired."
+        },
+        {
+          "rank": 8,
+          "source": "NIST.SP.800-63B-4.pdf",
+          "locator": "p. 34",
+          "chunk_type": "prose",
+          "score": 0.69,
+          "relevant": false,
+          "text": "factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures. The password or biometric sample\nused for activation and any biometric data derived from the biometric sample (e.g., a\nfingerprint image and feature locations produced by a fingerprint feature extractor)\nSHALL be erased immediately after an authentication operation. 3.1.4. Single-Factor OTP\nA single-factor OTP generates one-time passwords (OTPs). This category includes\nhardware devices and software-based OTP generators that are installed on devices\nsuch as mobile phones. These authenticators have an embedded secret that is used\nas the seed for generating OTPs and do not require activation through a second factor. The OTP is displayed on the authenticator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator."
+        }
+      ]
+    }
+  ]
+}

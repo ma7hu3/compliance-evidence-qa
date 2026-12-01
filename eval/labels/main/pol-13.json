@@ -1,0 +1,385 @@
+{
+ "id": "pol-13",
+ "key_terms": [
+  "DTA-07",
+  "DTA-10"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Data Inventory Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the systematic identification, classification, and management of all data assets within our IT infrastructure. This policy covers all types of data, including sensitive, personal, confidential, and regulated information. It sets forth guidelines for data discovery, classification, and mapping to understand data assets' location, sensitivity, and ownership. The policy defines procedures for maintaining an accurate and up-to-date data inventory, including retention periods, sharing agreements, and disposal practices. It also outlines the responsibilities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Data Inventory Policy aims to establish a comprehensive framework for identifying, classifying, and managing the data assets within our organization. This policy aims to provide clear guidelines and procedures for documenting the types, locations, and sensitivity levels of our data and defining ownership and accountability. This policy seeks to enhance data governance, protect sensitive information, and ensure compliance with privacy regulations and data protection requirements by implementing effective data inventory practices. Through regular data audits, mapping exercises, and classification standards, we strive to improve data visibility, enable effective data protection measures, and minimize the risk of unauthorized access or data breaches. By prioritizing data inventory management, we enhance our overall cybersecurity posture, reduce data-related risks, and maintain the trust and confidence of our stakeholders.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0005",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 3",
+   "text": "DTA-02\tEnsure the organization's data inventory management system maintains an Inventory of data managed by the organization and under its control.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0013",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 11",
+   "text": "DTA-10\tEnsure the organization's data inventory management system documents the location of all data managed during the processing lifecycle.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": "DTA-10"
+   },
+   "relevant": true,
+   "piece": "location",
+   "quote": "data inventory management system documents the location of all data managed during the"
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0009",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 7",
+   "text": "DTA-06\tEnsure the organization's data inventory management system tracks the necessity of the data managed by the organization when the organization's data owners approve it.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0010",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 8",
+   "text": "DTA-07\tEnsure the organization's data inventory management system tracks the business purpose of all data managed by the organization.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": "DTA-07"
+   },
+   "relevant": true,
+   "piece": "business purpose",
+   "quote": "inventory management system tracks the business purpose of all data managed by the"
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0004",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 2",
+   "text": "DTA-01\tMaintain a data inventory management system to track data managed by the organization.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "lities of individuals involved in data inventory processes, including data owners, IT administrators, and data stewards. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for data inventory and cybersecurity governance.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0008",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 6",
+   "text": "DTA-05\tEnsure the organization's data inventory management system defines data owners for all data the organization manages.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "DTA-03\tEnsure the organization's data inventory management system maintains an Inventory of data managed by the organization and under the control of third parties.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0007",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 5",
+   "text": "DTA-04\tEnsure the organization's data inventory management system maintains documented definitions of the categories of data it manages.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0309",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A311:E311",
+   "text": "Control Identifier: CM-8 | Control (or Control Enhancement) Name: System Component Inventory | Control Text: a. Develop and document an inventory of system components that:\n1. Accurately reflects the system;\n2. Includes all components within the system;\n3. Does not include duplicate accounting of components or components assigned to any other system;\n4. Is at the level of granularity deemed necessary for tracking and reporting; and\n5. Includes the following information to achieve system component accountability: [Assignment: organization-defined information deemed necessary to achieve effective system component accountability]; and\nb. Review and update the system component inventory [Assignment: organization-defined frequency]. | Discussion: System components are discrete, identifiable information technology assets that include hardware, software, and firmware. Organizations may choose to implement centralized system component inventories that include components from all organizational systems. In such situations, organizations ensure that the inventories include system-specific information required for component accountability. The information necessary for effective accountability of system components includes the system name, software owners, software version numbers, hardware inventory specifications, software license information, and for networked components, the machine names and network addresses across all implemented protocols (e.g., IPv4, IPv6). Inventory specifications include date of receipt, cost, model, serial number, manufacturer, supplier information, component type,  and physical location.\nPreventing duplicate accounting of system components addresses the lack of accountability that occurs when component ownership and system association is not known, especially in large or complex connected systems. Effective prevention of duplicate accounting of system components necessitates use of a unique identifier for each component. For software inventory, centrally managed software that is accessed via other systems is addressed as a component of the system on which it is installed and managed. Software installed on multiple organizational systems and managed at the system level is addressed for each individual system and may appear more than once in a centralized component inventory, necessitating a system association for each software instance in the centralized inventory to avoid duplicate accounting of components. Scanning systems implementing multiple network protocols (e.g., IPv4 and IPv6) can result in duplicate components being identified in different address spaces. The implementation of CM-8(7) can help to eliminate duplicate accounting of components. | Related Controls: CM-2, CM-7, CM-9, CM-10, CM-11, CM-13, CP-2, CP-9, MA-2, MA-6, PE-20, PL-9, PM-5, SA-4, SA-5, SI-2, SR-4.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0663",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A665:E665",
+   "text": "Control Identifier: PM-25 | Control (or Control Enhancement) Name: Minimization of Personally Identifiable Information Used in Testing, Training, and Research | Control Text: a. Develop, document, and implement policies and procedures that address the use of personally identifiable information for internal testing, training, and research;\nb. Limit or minimize the amount of personally identifiable information used for internal testing, training, and research purposes;\nc. Authorize the use of personally identifiable information when such information is required for internal testing, training, and research; and\nd. Review and update policies and procedures [Assignment: organization-defined frequency]. | Discussion: The use of personally identifiable information in testing, research, and training increases the risk of unauthorized disclosure or misuse of such information. Organizations consult with the senior agency official for privacy and/or legal counsel to ensure that the use of personally identifiable information in testing, training, and research is compatible with the original purpose for which it was collected. When possible, organizations use placeholder data to avoid exposure of personally identifiable information when conducting testing, training, and research. | Related Controls: PM-23, PT-3, SA-3, SA-8, SI-12.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0022",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 20",
+   "text": "DTA-19\tDefine a process the organization will use to archive data managed by the organization whenever possible.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0019",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 17",
+   "text": "DTA-16\tEnsure that the organization's data inventory system logs and alerts events related to the data it manages (such as access, changes, and deletions).",
+   "found_by": {
+    "bge": 15,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0016",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 14",
+   "text": "DTA-13\tEnsure that the organization's data inventory system automatically classifies and labels data managed by the organization (whether onsite or located at a third party).",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0201",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A203:E203",
+   "text": "Control Identifier: AU-9(2) | Control (or Control Enhancement) Name: Protection of Audit Information | Store on Separate Physical Systems or Components | Control Text: Store audit records [Assignment: organization-defined frequency] in a repository that is part of a physically different system or system component than the system or component being audited. | Discussion: Storing audit records in a repository separate from the audited system or system component helps to ensure that a compromise of the system being audited does not also result in a compromise of the audit records. Storing audit records on separate physical systems or components also preserves the confidentiality and integrity of audit records and facilitates the management of audit records as an organization-wide activity. Storing audit records on separate systems or components applies to initial generation as well as backup or long-term storage of audit records. | Related Controls: AU-4, AU-5.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0020",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 18",
+   "text": "DTA-17\tEnsure that the organization's data inventory system logs and alerts events related to the system configuration files managed by the organization (such as access, changes, and deletions).",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0018",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 16",
+   "text": "DTA-15\tEnsure that the organization's data inventory system is integrated with the organization's asset inventory system.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1011",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1013:E1013",
+   "text": "Control Identifier: SC-36 | Control (or Control Enhancement) Name: Distributed Processing and Storage | Control Text: Distribute the following processing and storage components across multiple [Selection: physical locations; logical domains]: [Assignment: organization-defined processing and storage components]. | Discussion: Distributing processing and storage across multiple physical locations or logical domains provides a degree of redundancy or overlap for organizations. The redundancy and overlap increase the work factor of adversaries to adversely impact organizational operations, assets, and individuals. The use of distributed processing and storage does not assume a single primary processing or storage location. Therefore, it allows for parallel processing and storage. | Related Controls: CP-6, CP-7, PL-8, SC-32.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0029",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A31:E31",
+   "text": "Control Identifier: AC-3(14) | Control (or Control Enhancement) Name: Access Enforcement | Individual Access | Control Text: Provide [Assignment: organization-defined mechanisms] to enable individuals to have access to the following elements of their personally identifiable information: [Assignment: organization-defined elements]. | Discussion: Individual access affords individuals the ability to review personally identifiable information about them held within organizational records, regardless of format. Access helps individuals to develop an understanding about how their personally identifiable information is being processed. It can also help individuals ensure that their data is accurate. Access mechanisms can include request forms and application interfaces. For federal agencies, PRIVACT processes can be located in systems of record notices and on agency websites. Access to certain types of records may not be appropriate (e.g., for federal agencies, law enforcement records within a system of records may be exempt from disclosure under the PRIVACT) or may require certain levels of authentication assurance. Organizational personnel consult with the senior agency official for privacy and legal counsel to determine appropriate mechanisms and access rights or limitations. | Related Controls: IA-8, PM-22, PM-20, PM-21, PT-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0057",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A59:E59",
+   "text": "Control Identifier: AC-4(26) | Control (or Control Enhancement) Name: Information Flow Enforcement | Audit Filtering Actions | Control Text: When transferring information between different security domains, record and audit content filtering actions and results for the information being filtered. | Discussion: Content filtering is the process of inspecting information as it traverses a cross-domain solution and determines if the information meets a predefined policy. Content filtering actions and the results of filtering actions are recorded for individual messages to ensure that the correct filter actions were applied. Content filter reports are used to assist in troubleshooting actions by, for example, determining why message content was modified and/or why it failed the filtering process. Audit events are defined in AU-2. Audit records are generated in AU-12. | Related Controls: AU-2, AU-3, AU-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0329",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A331:E331",
+   "text": "Control Identifier: CM-13 | Control (or Control Enhancement) Name: Data Action Mapping | Control Text: Develop and document a map of system data actions. | Discussion: Data actions are system operations that process personally identifiable information. The processing of such information encompasses the full information life cycle, which includes collection, generation, transformation, use, disclosure, retention, and disposal. A map of system data actions includes discrete data actions, elements of personally identifiable information being processed in the data actions, system components involved in the data actions, and the owners or operators of the system components. Understanding what personally identifiable information is being processed (e.g., the sensitivity of the personally identifiable information), how personally identifiable information is being processed (e.g., if the data action is visible to the individual or is processed in another part of the system), and by whom (e.g., individuals may have different privacy perceptions based on the entity that is processing the personally identifiable information) provides a number of contextual factors that are important to assessing the degree of privacy risk created by the system. Data maps can be illustrated in different ways, and the level of detail may vary based on the mission and business needs of the organization. The data map may be an overlay of any system design artifact that the organization is using. The development of this map may necessitate coordination between the privacy and security programs regarding the covered data actions and the components that are identified as part of the system. | Related Controls: AC-3, CM-4, CM-12, PM-5, PM-27, PT-2, PT-3, RA-3, RA-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0012",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 10",
+   "text": "DTA-09\tEnsure the organization's data inventory management system tracks the classification, criticality, and sensitivity of all data it manages.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0193",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A195:E195",
+   "text": "Control Identifier: AU-7 | Control (or Control Enhancement) Name: Audit Record Reduction and Report Generation | Control Text: Provide and implement an audit record reduction and report generation capability that:\na. Supports on-demand audit record review, analysis, and reporting requirements and after-the-fact investigations of incidents; and\nb. Does not alter the original content or time ordering of audit records. | Discussion: Audit record reduction is a process that manipulates collected audit log information and organizes it into a summary format that is more meaningful to analysts. Audit record reduction and report generation capabilities do not always emanate from the same system or from the same organizational entities that conduct audit logging activities. The audit record reduction capability includes modern data mining techniques with advanced data filters to identify anomalous behavior in audit records. The report generation capability provided by the system can generate customizable reports. Time ordering of audit records can be an issue if the granularity of the timestamp in the record is insufficient. | Related Controls: AC-2, AU-2, AU-3, AU-4, AU-5, AU-6, AU-12, AU-16, CM-5, IA-5, IR-4, PM-12, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0327",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A329:E329",
+   "text": "Control Identifier: CM-12 | Control (or Control Enhancement) Name: Information Location | Control Text: a. Identify and document the location of [Assignment: organization-defined information] and the specific system components on which the information is processed and stored;\nb. Identify and document the users who have access to the system and system components where the information is processed and stored; and\nc. Document changes to the location (i.e., system or system components) where the information is processed and stored. | Discussion: Information location addresses the need to understand where information is being processed and stored. Information location includes identifying where specific information types and information reside in system components and how information is being processed so that information flow can be understood and adequate protection and policy management provided for such information and system components. The security category of the information is also a factor in determining the controls necessary to protect the information and the system component where the information resides (see FIPS 199). The location of the information and system components is also a factor in the architecture and design of the system (see SA-4, SA-8, SA-17). | Related Controls: AC-2, AC-3, AC-4, AC-6, AC-23, CM-8, PM-5, RA-2, SA-4, SA-8, SA-17, SC-4, SC-16, SC-28, SI-4, SI-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0187",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A189:E189",
+   "text": "Control Identifier: AU-6(5) | Control (or Control Enhancement) Name: Audit Record Review, Analysis, and Reporting | Integrated Analysis of Audit Records | Control Text: Integrate analysis of audit records with analysis of [Selection (one or more): vulnerability scanning information; performance data; system monitoring information; [Assignment: organization-defined data/information collected from other sources]] to further enhance the ability to identify inappropriate or unusual activity. | Discussion: Integrated analysis of audit records does not require vulnerability scanning, the generation of performance data, or system monitoring. Rather, integrated analysis requires that the analysis of information generated by scanning, monitoring, or other data collection activities is integrated with the analysis of audit record information. Security Information and Event Management tools can facilitate audit record aggregation or consolidation from multiple system components as well as audit record correlation and analysis. The use of standardized audit record analysis scripts developed by organizations (with localized script adjustments, as necessary) provides more cost-effective approaches for analyzing audit record information collected. The correlation of audit record information with vulnerability scanning information is important in determining the veracity of vulnerability scans of the system and in correlating attack detection events with scanning results. Correlation with performance data can uncover denial-of-service attacks or other types of attacks that result in the unauthorized use of resources. Correlation with system monitoring information can assist in uncovering attacks and in better relating audit information to operational situations. | Related Controls: AU-12, IR-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0805",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A807:E807",
+   "text": "Control Identifier: SA-9(7) | Control (or Control Enhancement) Name: External System Services | Organization-controlled Integrity Checking | Control Text: Provide the capability to check the integrity of information while it resides in the external system. | Discussion: Storage of organizational information in an external system could limit visibility into the security status of its data. The ability of the organization to verify and validate the integrity of its stored data without transferring it out of the external system provides such visibility. | Related Controls: SI-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0043",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A45:E45",
+   "text": "Control Identifier: AC-4(12) | Control (or Control Enhancement) Name: Information Flow Enforcement | Data Type Identifiers | Control Text: When transferring information between different security domains, use [Assignment: organization-defined data type identifiers] to validate data essential for information flow decisions. | Discussion: Data type identifiers include filenames, file types, file signatures or tokens, and multiple internal file signatures or tokens. Systems only allow transfer of data that is compliant with data type format specifications. Identification and validation of data types is based on defined specifications associated with each allowed data format. The filename and number alone are not used for data type identification. Content is validated syntactically and semantically against its specification to ensure that it is the proper data type. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1026",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1028:E1028",
+   "text": "Control Identifier: SC-42 | Control (or Control Enhancement) Name: Sensor Capability and Data | Control Text: a. Prohibit [Selection (one or more): the use of devices possessing [Assignment: organization-defined environmental sensing capabilities] in [Assignment: organization-defined facilities, areas, or systems]; the remote activation of environmental sensing capabilities on organizational systems or system components with the following exceptions: [Assignment: organization-defined exceptions where remote activation of sensors is allowed]]; and\nb. Provide an explicit indication of sensor use to [Assignment: organization-defined group of users]. | Discussion: Sensor capability and data applies to types of systems or system components characterized as mobile devices, such as cellular telephones, smart phones, and tablets. Mobile devices often include sensors that can collect and record data regarding the environment where the system is in use. Sensors that are embedded within mobile devices include microphones, cameras, Global Positioning System (GPS) mechanisms, and accelerometers. While the sensors on mobiles devices provide an important function, if activated covertly, such devices can potentially provide a means for adversaries to learn valuable information about individuals and organizations. For example, remotely activating the GPS function on a mobile device could provide an adversary with the ability to track the movements of an individual. Organizations may prohibit individuals from bringing cellular telephones or digital cameras into certain designated facilities or controlled areas within facilities where classified information is stored or sensitive conversations are taking place. | Related Controls: SC-15.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0367",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 117",
+   "text": "by the target\nwebsite to compromise the confidentiality and integrity of data transfers between the\nwebsite and clients. Websites are vulnerable if they display user-supplied data from\nrequests or forms without sanitizing the data so that it is not executable. cryptographic authenticator\nAn authenticator that proves possession of an authentication secret through direct\ncommunication with a verifier through a cryptographic authentication protocol. cryptographic key\nA value used to control cryptographic operations, such as decryption, encryption,\nsignature generation, or signature verification. For the purposes of these guidelines,\nkey requirements shall meet the minimum requirements stated in Table 2 of\n[SP800-57Part1]. See asymmetric keys or symmetric keys. cryptographic module\nA set of hardware, software, or firmware that implements approved security functions,\nincluding cryptographic algorithms and key generation. 106",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

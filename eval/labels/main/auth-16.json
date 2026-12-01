@@ -1,0 +1,511 @@
+{
+ "id": "auth-16",
+ "key_terms": [
+  "24 hours overall",
+  "1 hour inactivity"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0218",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated. Session activity SHALL reset\nthe inactivity timeout, and successful reauthentication during a session SHALL reset both\ntimeouts. The overall and inactivity timeout expiration limits depend on several factors, including\nthe AAL of the session, the environment in which the session is conducted (e.g., whether\nthe subscriber is in a restricted area), the type of endpoint being used (e.g., mobile\napplication, web-based), whether the endpoint is a managed device,7 and the nature\nof the application itself. The limits MAY also be extended when higher security session\nmaintenance technologies (e.g., device-bound mechanisms) are used. Agencies SHALL\nestablish and document the inactivity and overall time limits being enforced in a system\nsecurity plan, such as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": true,
+   "piece": [
+    "24 hours overall",
+    "1 hour idle"
+   ],
+   "quote": "which SHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0212",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "thentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation. A session MAY be considered at a lower\nAAL than the authentication event but SHALL NOT be considered at a higher AAL than the\nauthentication event. The secrets used for session binding SHALL meet all of the following requirements:\n1. Secrets are established during or immediately following authentication. 2. Secrets are established using input from an approved random bit generator, as\ndescribed in Sec. 3.2.12, and are at least 64 bits in length. 3. Secrets are erased or invalidated by the session subject when the subscriber logs\nout. 4. Secrets are either transferred from the session host to the RP or CSP via an\nauthenticated protected channel or derived from keys that are established as part\nof establishing a valid, mutually authenticated protected channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0210",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "ion\nsecret that is issued by the session host at the time of authentication and optionally\nrefreshed during the session. The nature of a session depends on the application, such\nas:\n• A web browser session with a “session” cookie\n• An instance of a mobile application that retains a session secret\nSession secrets that are used as bearer tokens for session management SHOULD NOT\nbe persistent (i.e., retained across a restart of the associated application or a reboot of\nthe host device) because they are tied to specific sessions that a restart or reboot would\nend. Cookies and similar “remember my browser” features SHALL NOT be used instead\nof authentication except as provided for reauthentication at AAL2 in Sec. 2.2.3 when the\ninactivity limit has been exceeded but the time limit has not. 53",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0040",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 16",
+   "text": "ted by or on behalf of federal agencies at AAL1\nSHALL be validated to meet the requirements of [FIPS140] Level 1. 2.1.3. Reauthentication\nThese guidelines provide for two types of timeouts, which are further described in\nSec. 5.2:\n1. An overall timeout limits the duration of an authenticated session to a specified\nperiod following authentication or a previous reauthentication. 2. An inactivity timeout terminates a session that has not had activity from the\nsubscriber for a specified period. 5",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0213",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "ted channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec. 2.3.3, as appropriate for the AAL. 6. Secrets are unavailable to intermediaries between the host and the subscriber’s\nendpoint. In addition, the secrets used for session binding SHOULD be erased on the subscriber\nendpoint when they log out or when the secret is deemed to have expired. They\nSHOULD NOT be placed in insecure locations (e.g., HTML5 Local Storage) due to the\npotential exposure of local storage to cross-site scripting (XSS) attacks. Following authentication, authenticated sessions SHALL NOT fall back to an insecure\ntransport (e.g., from https to http). POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect\nagainst cross-site request forgery (CSRF). Several mechanisms exist for managing a session over time. The following sections\ngive different examples, additional requirements, and considerations for each\n54",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0127",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "henticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated. Browser cookies do not\nsatisfy this requirement except as short-term secrets for session maintenance (not\nauthentication), as described in Sec. 5.1.1. 3.2.2. Rate Limiting (Throttling)\nWhen required by the authenticator type descriptions in Sec. 3.1, the verifier SHALL\nimplement controls to protect against online guessing attacks. Unless otherwise\nspecified in the description of a given authenticator, the verifier SHALL limit consecutive\nfailed authentication attempts using a specific authenticator on a single subscriber\naccount to no more than 100 by disabling that authenticator. If more than one\nauthenticator is involved with an excessive number of authentication attempts (e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0217",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5.2. Reauthentication\nThe periodic reauthentication of sessions SHALL be performed to confirm the\nsubscriber’s continued presence at an authenticated session (e.g., that the subscriber\nhas not walked away without logging out). Session management uses two types of timeouts. An overall timeout limits the duration\nof an authenticated session to a specific period following authentication or a previous\nreauthentication. An inactivity timeout terminates a session without activity from\nthe subscriber for a specific period. For both types of timeouts, the RP MAY alert the\nsubscriber that the session is about to be terminated and allow the subscriber to make\nthe session active or reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0179",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "n on replacing passwords. Accordingly, CSPs SHALL permit the binding of multiple authenticators to a subscriber\naccount. When any new authenticator is bound to a subscriber account, the CSP SHALL\nensure that the process requires authentication at either the maximum AAL currently\navailable in the subscriber account or the maximum AAL at which the new authenticator\nwill be used, whichever is lower. For example, binding an authenticator that is suitable\nfor use at AAL2 requires authentication at AAL2 unless the subscriber account currently\nhas only AAL1 authentication capabilities. When an authenticator is added, the CSP\nSHALL notify the subscriber via a mechanism independent of the transaction binding\nthe new authenticator, as described in Sec. 4.6. 4.1.2.2. Binding Across Endpoints\nIt may be necessary for a subscriber to bind an authenticator to a subscriber account\nusing a device that is different from the authenticated endpoint (i.e., the endpoint\nfor the session being authenticated).",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0030",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors. When a session has been authenticated at a given AAL and a higher AAL is required, an\nauthentication process may also provide step-up authentication to raise the session’s\nAAL. 1.1. Notations\nThis guideline uses the following typographical conventions in text:\n• Specific terms in CAPITALS represent normative requirements. When these same\nterms are not in CAPITALS, the term does not represent a normative requirement. – The terms “SHALL” and “SHALL NOT” indicate requirements to be followed\nstrictly in order to conform to the publication and from which no deviation is\npermitted.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0208",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "n inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec. 5.2) in which\nthe subscriber repeats some of the initial authentication process or performs a full\nauthentication, thereby reestablishing the authenticated session. Session management is preferable to the continual presentation of credentials, as the\npoor usability of continual presentation often creates incentives for workarounds (e.g.,\ncaching activation factors), thereby negating authentication intent and obscuring the\nfreshness of the authentication event. 5.1. Session Bindings\nA session occurs between the software (i.e., the session subject) that a subscriber\nis running (e.g., browser, application, operating system) and the RP or CSP that the\nsubscriber is accessing (i.e., the session host). A session secret SHALL be shared between\nthe subscriber’s software and the accessed service.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0220",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "ikewise, the subscriber’s sessions at multiple different\nRPs are established and terminated independently of each other. Consequently, when an RP session expires and the RP requires reauthentication, it is\npossible that the session at the IdP has not expired and that a new assertion could be\ngenerated from this session at the IdP without explicitly reauthenticating the subscriber. The IdP can communicate the time and details of the authentication event to the RP, but\nthe RP SHALL be authoritative as to whether the reauthentication requirements have\n7Managed devices include personal computers, laptops, mobile devices, virtual machines, or infrastructure\ncomponents that are equipped with a management agent that allows information technology staff to\ndiscover, maintain, and control them. 56",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0215",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 66",
+   "text": "ion. Cookies used for session maintenance:\n1. SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions. 2. SHALL be accessible to the minimum practical hostnames and paths. 3. SHOULD be tagged as inaccessible via JavaScript (i.e., HttpOnly). 4. SHOULD be tagged to expire at or soon after the session’s validity period. This\nrequirement is intended to limit the accumulation of cookies but SHALL NOT be\nrelied upon to enforce session timeouts. 5. SHOULD have the “__Host-“ prefix and set “Path=/”. 6. SHOULD set “SameSite=Lax” or “SameSite=Strict”. 7. SHOULD contain only an opaque string (e.g., a session identifier) and SHALL NOT\ncontain cleartext personal information. 5.1.2. Access Tokens\nAn access token (e.g., OAuth [RFC6749]) is used to allow an application to access a set of\nservices on a subscriber’s behalf following an authentication event.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0400",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 129",
+   "text": "ristic of the chosen authenticator\ntype\n• Section 4: Renames section to “Authenticator Event Management”\n• Section 4.1.1 : Moves binding at enrollment to SP 800-63A\n• Section 4.1.2.1: Generalizes binding an additional authenticator to all AALs\n• Section 4.1.2.2: Adds requirements for binding authenticators that are not\nconnected to an endpoint\n• Section 4.2: Revises the requirements and methods for account recovery\n• Section 4.6: Revises the requirements for notifications sent to subscribers\n• Section 5.1: Recognizes the use of device-bound session credentials\n• Section 5.1.1: Adds requirements for browser cookies used for session\nmaintenance\n• Section 5.2: Revises reauthentication requirements to define the overall structure\nof reauthentication here and specify timeout values in the AAL requirements\n• Section 5.3: Adds guidelines for the use of session monitoring (continuous\nauthentication)\n118",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0006",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A8:E8",
+   "text": "Control Identifier: AC-2(5) | Control (or Control Enhancement) Name: Account Management | Inactivity Logout | Control Text: Require that users log out when [Assignment: organization-defined time period of expected inactivity or description of when to log out]. | Discussion: Inactivity logout is behavior- or policy-based and requires users to take physical action to log out when they are expecting inactivity longer than the defined period. Automatic enforcement of inactivity logout is addressed by AC-11. | Related Controls: AC-11.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0219",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3. Special considerations apply to session management and reauthentication when using a\nfederation protocol and IdP to authenticate at the RP, as described in [SP800-63C]. The\nfederation protocol communicates an authentication event at the IdP to the RP using\nan assertion, and the RP then begins an authenticated session based on the successful\nvalidation of this assertion. Since the IdP and RP manage sessions separately from\neach other and the federation protocol does not connect the session management\nbetween the IdP and RP, the termination of the subscriber’s sessions at an IdP and RP\nare independent of each other. Likewise, the subscriber’s sessions at multiple different\nRPs are established and terminated independently of each other.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0214",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A216:E216",
+   "text": "Control Identifier: AU-11(1) | Control (or Control Enhancement) Name: Audit Record Retention | Long-term Retrieval Capability | Control Text: Employ [Assignment: organization-defined measures] to ensure that long-term audit records generated by the system can be retrieved. | Discussion: Organizations need to access and read audit records requiring long-term storage (on the order of years). Measures employed to help facilitate the retrieval of audit records include converting records to newer formats, retaining equipment capable of reading the records, and retaining the necessary documentation to help personnel understand how to interpret the records. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0263",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors. To enhance legibility, consider the use of:\n* High contrast (i.e., black on white)\n* Sans serif fonts for electronic displays and serif fonts for printed\nmaterials\n* Fonts that clearly distinguish between characters that are easily\nconfused (e.g., the capital letter “O” and the number zero “0”)\n* A minimum font size of 12 points as long as the text fits for display on\nthe device\n– Avoid using icons (e.g., padlocks or shields) that might be confused with\nsecurity indicators in browsers. • Consider user experience during authenticator entry:\n– Offer the option to display text during entry, as masked text entry is error-\nprone. Once a given character is displayed long enough for the user to see, it\ncan be hidden.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0342",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "trade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5. Example\nA common use of syncable authenticators is in an AAL2 authentication transaction. The\nfollowing items summarize how WebAuthn syncable authenticators satisfy aspects of\nAAL2 requirements:\nPhishing resistance (recommended, required for federal enterprise)\nAchieved: Properly configured syncable authenticators create a unique public or\nprivate key pair whose use is constrained to the domain in which it was created (i.e.,\nthe key can only be used with a specific website or RP). This prevents a falsified web\npage from being able to capture and reuse an authenticator output. Replay resistance (required)\nAchieved: Syncable authenticators prevent replay resistance (i.e., prevention of\nreuse in future transactions) through a random nonce that is incorporated into each\nauthentication transaction.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0265",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Provide clear, meaningful, and actionable feedback on entry errors to reduce\nuser confusion and frustration. Significant usability implications arise when\nusers have no way of knowing that they have entered text incorrectly. – Allow at least 10 entry attempts for authenticators that require the entry of\nthe authenticator output by the user. The longer and more complex the entry\ntext, the greater the likelihood of user entry errors. – Provide clear, meaningful feedback on the number of remaining allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0224",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A226:E226",
+   "text": "Control Identifier: AU-14 | Control (or Control Enhancement) Name: Session Audit | Control Text: a. Provide and implement the capability for [Assignment: organization-defined users or roles] to [Selection (one or more): record; view; hear; log] the content of a user session under [Assignment: organization-defined circumstances]; and\nb. Develop, integrate, and use session auditing activities in consultation with legal counsel and in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Discussion: Session audits can include monitoring keystrokes, tracking websites visited, and recording information and/or file transfers. Session audit capability is implemented in addition to event logging and may involve implementation of specialized session capture technology. Organizations consider how session auditing can reveal information about individuals that may give rise to privacy risk as well as how to mitigate those risks. Because session auditing can impact system and network performance, organizations activate the capability under well-defined situations (e.g., the organization is suspicious of a specific individual). Organizations consult with legal counsel, civil liberties officials, and privacy officials to ensure that any legal, privacy, civil rights, or civil liberties issues, including the use of personally identifiable information, are appropriately addressed. | Related Controls: AC-3, AC-8, AU-2, AU-3, AU-4, AU-5, AU-8, AU-9, AU-11, AU-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0062",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "Type of Secret | Purpose | Reference Section\nOne-time passcodes (OTP) | A secret generated by an authenticator and used only once to prove possession of the authenticator | 3.1.4, 3.1.5\nActivation secret | A password that is used locally as an activation factor for a multi-factor authenticator | 3.2.10\nLong-term authenticator secret | A secret embedded in a physical authenticator to allow it to function for authentication | 4.1\nRecovery code | A secret issued to the subscriber to allow them to recover an account at which they are no longer able to authenticate | 4.2\nSession secret | A secret issued by the verifier at authentication and used to establish the continuity of authenticated sessions | 5.1",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0053",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "policies, including any National Archives and\nRecords Administration (NARA) records retention schedules that may apply. If the\nverifier opts to retain records in the absence of mandatory requirements, the verifier\nor the CSP or IdP of which it is a part SHALL conduct a risk management process\n[NISTRMF], including assessments of privacy and security risks, to determine how long\nrecords should be retained and SHALL inform the subscriber of that retention policy. 2.4.3. Privacy Requirements\nThe verifier SHALL employ appropriately tailored privacy controls defined in [SP800-53]\nor an equivalent industry standard. If CSPs or IdPs process attributes for purposes other than identity services (i.e., identity\nproofing, authentication, or attribute assertions), related fraud mitigation, or compliance\nwith laws or legal processes, they SHALL implement measures to maintain predictability\nand manageability commensurate with the privacy risks that arise from the additional\nprocessing.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0418",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A420:E420",
+   "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0360",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 115",
+   "text": "d long-term\nauthentication secrets, which allow an attacker to impersonate the subscriber until\nthey are manually reset. The authenticator secret is the canonical example of a long-\nterm authentication secret, while the authenticator output — if it is different from the\nauthenticator secret — is usually a short-term authentication secret. authenticator\nSomething that the subscriber possesses and controls (e.g., a cryptographic module or\npassword) and that is used to authenticate a claimant’s identity. See authenticator type\nand multi-factor authenticator. authenticator binding\nThe establishment of an association between a specific authenticator and a subscriber\naccount that allows the authenticator to authenticate the subscriber associated with the\naccount, possibly in conjunction with other authenticators. authenticator output\nThe output value generated by an authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0216",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 66",
+   "text": "is used to allow an application to access a set of\nservices on a subscriber’s behalf following an authentication event. The RP SHALL NOT\ninterpret the presence of an access token as an indicator of the subscriber’s presence in\nthe absence of other signals. The access token and any associated refresh tokens could\nbe valid long after the authentication session has ended and the subscriber has left the\napplication. 55",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0264",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "asked text entry is error-\nprone. Once a given character is displayed long enough for the user to see, it\ncan be hidden. Consider the device when determining masking delay time,\nas it takes longer to enter passwords on mobile devices (e.g., tablets and\nsmartphones) than on traditional desktop computers. Ensure that masking\ndelay durations are consistent with user needs. – Ensure that the time allowed for text entry is adequate (i.e., the entry screen\ndoes not time out prematurely). Ensure that the allowed text entry times are\nconsistent with user needs. 70",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0317",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nOffline attacks are possible when the attacker obtains one or more hashed passwords\nthrough a database breach. The ability of the attacker to determine one or more\nusers’ passwords depends on how the password is stored. Commonly, passwords are\nsalted with a random value and hashed, preferably using a computationally expensive\nalgorithm. Even with such measures, the current ability of attackers to compute many\nbillions of hashes per second in an offline environment that is not subject to rate limiting\nrequires passwords to be orders of magnitude more complex than those expected to\nresist only online attacks. Users should be encouraged to make their passwords as long as they want within reason. Since the size of a hashed password is independent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0242",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Physical security mechanisms may be employed to protect a stolen authenticator\nfrom duplication. Physical security mechanisms can provide tamper evidence,\ndetection, and response. • Requiring long passwords that do not appear in common dictionaries may force\nattackers to try every possible value. • System and network security controls may be employed to prevent an attacker\nfrom gaining access to a system or installing malicious software. • Periodic training may be performed to ensure that subscribers understand when\nand how to report a compromise or a suspicion of compromise and to recognize\npatterns of behavior that may signify that an attacker is attempting to compromise\nthe authentication process. • Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0150",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A152:E152",
+   "text": "Control Identifier: AT-2(2) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Insider Threat | Control Text: Provide literacy training on recognizing and reporting potential indicators of insider threat. | Discussion: Potential indicators and possible precursors of insider threat can include behaviors such as inordinate, long-term job dissatisfaction; attempts to gain access to information not required for job performance; unexplained access to financial resources; bullying or harassment of fellow employees; workplace violence; and other serious violations of policies, procedures, directives, regulations, rules, or practices. Literacy training includes how to communicate the concerns of employees and management regarding potential indicators of insider threat through channels established by the organization and in accordance with established policies and procedures. Organizations may consider tailoring insider threat awareness topics to the role. For example, training for managers may be focused on changes in the behavior of team members, while training for employees may be focused on more general observations. | Related Controls: PM-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0699",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A701:E701",
+   "text": "Control Identifier: PT-4(2) | Control (or Control Enhancement) Name: Consent | Just-in-time Consent | Control Text: Present [Assignment: organization-defined consent mechanisms] to individuals at [Assignment: organization-defined frequency] and in conjunction with [Assignment: organization-defined personally identifiable information processing]. | Discussion: Just-in-time consent enables individuals to participate in how their personally identifiable information is being processed at the time or in conjunction with specific types of data processing when such participation may be most useful to the individual. Individual assumptions about how personally identifiable information is being processed might not be accurate or reliable if time has passed since the individual last gave consent or the type of processing creates significant privacy risk. Organizations use discretion to determine when to use just-in-time consent and may use supporting information on demographics, focus groups, or surveys to learn more about individuals’ privacy interests and concerns. | Related Controls: PT-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0237",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 74",
+   "text": "Authenticator Threat/Attack | Threat Mitigation Mechanisms | Normative Reference Sections\nDuplication | Use authenticators from which it is difficult to extract and duplicate long-term authentication secrets. | 2.2.2, 2.3.2, 3.1.6.1\n | Enforce AAL2 requirements for access to sync fabrics that contain exported authentication keys, and only allow them to be imported into trusted devices. | 3.1.7.1\nEavesdropping | Ensure the endpoint’s security before use, especially with respect to freedom from malware (e.g., key loggers). | 2.2.2\n | Avoid using unauthenticated and unencrypted communication channels to send out-of-band authenticator secrets. | 3.1.3.1\n | Authenticate over authenticated protected channels (e.g., observe the lock icon in the browser window). | 2.1.2, 2.2.2, 2.3.2\n | Use authentication protocols that are resistant to replay attacks (e.g., pass-the-hash). | 3.2.7\n | Use authentication endpoints that employ trusted input and display capabilities. | 3.1.6.1, 3.1.7.1",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "24 hours overall"
+   },
+   "relevant": true,
+   "piece": [
+    "24 hours overall",
+    "1 hour idle"
+   ],
+   "quote": "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"
+  }
+ ]
+}

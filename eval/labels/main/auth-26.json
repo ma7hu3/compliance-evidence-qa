@@ -1,0 +1,445 @@
+{
+ "id": "auth-26",
+ "key_terms": [
+  "30 days overall",
+  "30 days at AAL1"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": "30 days at AAL1"
+   },
+   "relevant": true,
+   "piece": "30 days at AAL1",
+   "quote": "which SHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0128",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled. Authenticators that have been disabled SHALL be\nrequired to rebind to the subscriber account, as described in Sec. 4.1, to be usable in the\nfuture. Additional techniques MAY be used to reduce the likelihood that an attacker will lock\nthe legitimate claimant out due to rate limiting. These include:\n• Requiring the claimant to complete a bot detection and mitigation challenge\nbefore attempting authentication\n1Invalidation can take several forms, including the revocation of a public-key infrastructure (PKI)-based\nauthenticator and removal from the subscriber account. 30",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": 5,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0012",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "cator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 7\n2.2.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 7\n2.3. Authentication Assurance Level 3 . . . . . . . . . . . . . . . . . . . . . 8\n2.3.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 8\n2.3.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 8\n2.3.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4. General Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.1. Security Controls . . . . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.2. Records Retention Policy . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.3. Privacy Requirements . . . . . . . . . . . . . . . . . . . . . . . 9\n2.4.4. Redress Requirements . . . . . . . . . . . . . . . . . . . . . . . 10\n2.5. Summary of Requirements . . . . . . . . . . . . . . . . . . . . . . . . . 11\n3.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0265",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Provide clear, meaningful, and actionable feedback on entry errors to reduce\nuser confusion and frustration. Significant usability implications arise when\nusers have no way of knowing that they have entered text incorrectly. – Allow at least 10 entry attempts for authenticators that require the entry of\nthe authenticator output by the user. The longer and more complex the entry\ntext, the greater the likelihood of user entry errors. – Provide clear, meaningful feedback on the number of remaining allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0196",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "covery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4. Repeated Identity Proofing\nWhen the subscriber account has been identity-proofed at a minimum of identity\nassurance level 1 (IAL1), CSPs SHOULD support account recovery by repeating a portion\nof the identity proofing process. The CSP SHALL repeat the necessary steps of identity\nproofing consistent with the level of initial identity proofing and SHALL confirm that the\nclaimant’s identity is consistent with the previously established account. If the CSP has\nretained a biometric sample from the user or a copy of the evidence used during the\ninitial proofing that is of sufficient quality and resolution, the CSP MAY repeat only the\nverification portion of the identity proofing process, as described in [SP800-63A]. 4.2.2. Recovery Requirements by IAL/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0260",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "iate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider. Users may understand some authenticators better than others and\nhave different levels of trust based on their understanding and experience. Positive user authentication experiences are integral to achieving desired business\noutcomes. Therefore, organizations should strive to consider authenticators from the\nusers’ perspective. The overarching authentication usability goal is to minimize user\nburden and authentication friction (e.g., the number of times a user has to authenticate,\nthe steps involved, the amount of information they have to track). Single sign-on (SSO)\nexemplifies one such minimization strategy. Usability considerations that are applicable to most authenticators include the following:\n69",
+   "found_by": {
+    "bge": 11,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0127",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "henticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated. Browser cookies do not\nsatisfy this requirement except as short-term secrets for session maintenance (not\nauthentication), as described in Sec. 5.1.1. 3.2.2. Rate Limiting (Throttling)\nWhen required by the authenticator type descriptions in Sec. 3.1, the verifier SHALL\nimplement controls to protect against online guessing attacks. Unless otherwise\nspecified in the description of a given authenticator, the verifier SHALL limit consecutive\nfailed authentication attempts using a specific authenticator on a single subscriber\naccount to no more than 100 by disabling that authenticator. If more than one\nauthenticator is involved with an excessive number of authentication attempts (e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0243",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3. Authenticator Recovery\nThe weak point in many authentication mechanisms is the process followed when a\nsubscriber loses control of one or more authenticators and needs to replace them. In\nmany cases, the options for authenticating the subscriber are limited, and economic\nconcerns (e.g., the cost of maintaining call centers) motivate the use of inexpensive\nand often less secure backup authentication methods. To the extent that authenticator\nrecovery is human-assisted, social engineering attacks also pose risks. To maintain the integrity of the authentication factors, it is essential that one\nauthentication factor cannot be leveraged to obtain an authenticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0220",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "ikewise, the subscriber’s sessions at multiple different\nRPs are established and terminated independently of each other. Consequently, when an RP session expires and the RP requires reauthentication, it is\npossible that the session at the IdP has not expired and that a new assertion could be\ngenerated from this session at the IdP without explicitly reauthenticating the subscriber. The IdP can communicate the time and details of the authentication event to the RP, but\nthe RP SHALL be authoritative as to whether the reauthentication requirements have\n7Managed devices include personal computers, laptops, mobile devices, virtual machines, or infrastructure\ncomponents that are equipped with a management agent that allows information technology staff to\ndiscover, maintain, and control them. 56",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": "30 days overall"
+   },
+   "relevant": true,
+   "piece": "30 days at AAL1",
+   "quote": "Reauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0207",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management\nThis section is normative. Once an authentication event has occurred, it is often desirable to allow the subscriber\nto continue using the application across multiple subsequent interactions without\nrequiring them to repeat the authentication event. This is particularly the case with\nfederation scenarios (see [SP800-63C]) in which the authentication event necessarily\ninvolves the coordination of several components and parties across a network. To facilitate this behavior, a session MAY be started in response to an authentication\nevent and continue until it is terminated. The session MAY be terminated for any\nnumber of reasons, including an inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0456",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A458:E458",
+   "text": "Control Identifier: IA-12(6) | Control (or Control Enhancement) Name: Identity Proofing | Accept Externally-proofed Identities | Control Text: Accept externally-proofed identities at [Assignment: organization-defined identity assurance level]. | Discussion: To limit unnecessary re-proofing of identities, particularly of non-PIV users, organizations accept proofing conducted at a commensurate level of assurance by other agencies or organizations. Proofing is consistent with organizational security policy and the identity assurance level appropriate for the system, application, or information accessed. Accepting externally-proofed identities is a fundamental component of managing federated identities across agencies and organizations. | Related Controls: IA-3, IA-4, IA-5, IA-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0449",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A451:E451",
+   "text": "Control Identifier: IA-11 | Control (or Control Enhancement) Name: Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication]. | Discussion: In addition to the re-authentication requirements associated with device locks, organizations may require re-authentication of individuals in certain situations, including when roles, authenticators or credentials change, when security categories of systems change, when the execution of privileged functions occurs, after a fixed time period, or periodically. | Related Controls: AC-3, AC-11, IA-2, IA-3, IA-4, IA-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0034",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2. Authentication Assurance Levels\nThis section is normative. To satisfy the requirements of a given AAL and be recognized as a subscriber, a claimant\nSHALL authenticate to an RP (or IdP, as described in [SP800-63C]) with a process whose\nstrength is equal to or greater than the requirements at that level. The authentication\nprocess results in an identifier that uniquely identifies the subscriber each time they\nauthenticate to that RP. The identifier MAY be pseudonymous. Other attributes that\nidentify the subscriber as a unique subject MAY also be provided. Detailed normative\nrequirements for authenticators and verifiers at each AAL are provided in Sec. 3. See\n[SP800-63] Sec. 3 for details on how to choose the most appropriate AAL.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0259",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "r goals, and their contexts of use. A single authenticator type does not usually suffice for the entire user population. Therefore, whenever possible and based on AAL requirements, CSPs should support\nalternative authenticator types and allow users to choose the type that best meets\ntheir needs. Task immediacy, perceived cost-benefit trade-offs, and unfamiliarity with\ncertain authenticators often impact choices. Users tend to choose options that incur the\nleast burden or cost at that moment. For example, if a task requires immediate access\nto an information system, a user may prefer to create a new subscriber account and\npassword rather than select an authenticator that requires more steps. Alternatively,\nusers may choose a federated identity option that is approved at the appropriate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0938",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A940:E940",
+   "text": "Control Identifier: SC-11 | Control (or Control Enhancement) Name: Trusted Path | Control Text: a. Provide a [Selection: physically; logically] isolated trusted communications path for communications between the user and the trusted components of the system; and\nb. Permit users to invoke the trusted communications path for communications between the user and the following security functions of the system, including at a minimum, authentication and re-authentication: [Assignment: organization-defined security functions]. | Discussion: Trusted paths are mechanisms by which users can communicate (using input devices such as keyboards) directly with the security functions of systems with the requisite assurance to support security policies. Trusted path mechanisms can only be activated by users or the security functions of organizational systems. User responses that occur via trusted paths are protected from modification by and disclosure to untrusted applications. Organizations employ trusted paths for trustworthy, high-assurance connections between security functions of systems and users, including during system logons. The original implementations of trusted paths employed an out-of-band signal to initiate the path, such as using the <BREAK> key, which does not transmit characters that can be spoofed. In later implementations, a key combination that could not be hijacked was used (e.g., the <CTRL> + <ALT> + <DEL> keys). Such key combinations, however, are platform-specific and may not provide a trusted path implementation in every case. The enforcement of trusted communications paths is provided by a specific implementation that meets the reference monitor concept. | Related Controls: AC-16, AC-25, SC-12, SC-23.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0278",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "nput (e.g., pressing a button) to operate a single-factor\ncryptographic authenticator could pose usability difficulties. For example, some\nUSB ports are located on the back of computers, making it difficult for users to\nreach the port. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.2.7. Multi-Factor Cryptographic Authenticator\nTypical Usage\nTo authenticate, users prove possession and control of the cryptographic key and control\nof the activation factor. Usability considerations for the additional factor also apply (see\nSec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used as activation factors).",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0289",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An alternative authentication method must be readily available and clearly\ncommunicated. Users should never be required to attempt biometric\nauthentication and should be permitted to use a password as an alternative\nsecond factor. • There should be provisions for technical assistance:\n– Clearly communicate information on how and where to acquire technical\nassistance. For example, provide users with a link to an online self-service\nfeature or a phone number for help desk support. Ideally, provide sufficient\ninformation to enable users to recover from intermittent events on their own\nwithout outside intervention. – Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0372",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 119",
+   "text": "., individual, device, or\nsession) within a given context and is never assigned to any other entity within that\ncontext. identity\nSee digital identity. identity assurance level (IAL)\nA category that conveys the degree of confidence that the subject’s claimed identity is\ntheir real identity. identity evidence\nInformation or documentation that supports the real-world existence of the claimed\nidentity. Identity evidence may be physical (e.g., a driver’s license) or digital (e.g., a\nmobile driver’s license or digital assertion). Evidence must support both validation (i.e.,\nconfirming authenticity and accuracy) and verification (i.e., confirming that the applicant\nis the true owner of the evidence). identity proofing\nThe processes used to collect, validate, and verify information about a subject to\nestablish assurance in the subject’s claimed identity.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0624",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A626:E626",
+   "text": "Control Identifier: PL-4 | Control (or Control Enhancement) Name: Rules of Behavior | Control Text: a. Establish and provide to individuals requiring access to the system, the rules that describe their responsibilities and expected behavior for information and system usage, security, and privacy;\nb. Receive a documented acknowledgment from such individuals, indicating that they have read, understand, and agree to abide by the rules of behavior, before authorizing access to information and the system;\nc. Review and update the rules of behavior [Assignment: organization-defined frequency]; and\nd. Require individuals who have acknowledged a previous version of the rules of behavior to read and re-acknowledge [Selection (one or more): [Assignment: organization-defined frequency]; when the rules are revised or updated]. | Discussion: Rules of behavior represent a type of access agreement for organizational users. Other types of access agreements include nondisclosure agreements, conflict-of-interest agreements, and acceptable use agreements (see PS-6). Organizations consider rules of behavior based on individual user roles and responsibilities and differentiate between rules that apply to privileged users and rules that apply to general users. Establishing rules of behavior for some types of non-organizational users, including individuals who receive information from federal systems, is often not feasible given the large number of such users and the limited nature of their interactions with the systems. Rules of behavior for organizational and non-organizational users can also be established in AC-8. The related controls section provides a list of controls that are relevant to organizational rules of behavior. PL-4b, the documented acknowledgment portion of the control, may be satisfied by the literacy training and awareness and role-based training programs conducted by organizations if such training includes rules of behavior. Documented acknowledgements for rules of behavior include electronic or physical signatures and electronic agreement check boxes or radio buttons. | Related Controls: AC-2, AC-6, AC-8, AC-9, AC-17, AC-18, AC-19, AC-20, AT-2, AT-3, CM-11, IA-2, IA-4, IA-5, MP-7, PS-6, PS-8, SA-5, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0774",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A776:E776",
+   "text": "Control Identifier: SA-8(10) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Hierarchical Trust | Control Text: Implement the security design principle of hierarchical trust in [Assignment: organization-defined systems or system components]. | Discussion: The principle of hierarchical trust for components builds on the principle of trusted components and states that the security dependencies in a system will form a partial ordering if they preserve the principle of trusted components. The partial ordering provides the basis for trustworthiness reasoning or an assurance case (assurance argument) when composing a secure system from heterogeneously trustworthy components. To analyze a system composed of heterogeneously trustworthy components for its trustworthiness, it is essential to eliminate circular dependencies with regard to the trustworthiness. If a more trustworthy component located in a lower layer of the system were to depend on a less trustworthy component in a higher layer, this would, in effect, put the components in the same less trustworthy equivalence class per the principle of trusted components. Trust relationships, or chains of trust, can have various manifestations. For example, the root certificate of a certificate hierarchy is the most trusted node in the hierarchy, whereas the leaves in the hierarchy may be the least trustworthy nodes. Another example occurs in a layered high-assurance system where the security kernel (including the hardware base), which is located at the lowest layer of the system, is the most trustworthy component. The principle of hierarchical trust, however, does not prohibit the use of overly trustworthy components. There may be cases in a system of low trustworthiness where it is reasonable to employ a highly trustworthy component rather than one that is less trustworthy (e.g., due to availability or other cost-benefit driver). For such a case, any dependency of the highly trustworthy component upon a less trustworthy component does not degrade the trustworthiness of the resulting low-trust system. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0255",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 79",
+   "text": "process makes it easy to do the right\nthing, hard to do the wrong thing, and easy to recover if the wrong thing happens. Organizations need to be cognizant of the overall implications of their stakeholders’\nentire digital authentication ecosystem. Users often employ multiple authenticators,\neach for a different RP. They then struggle to remember passwords, recall which\nauthenticator goes with which RP, and carry multiple physical authentication devices. Evaluating the usability of authentication is critical, as poor usability often results in\ncoping mechanisms and unintended workarounds that can ultimately degrade the\neffectiveness of security controls. Integrating usability into the development process can lead to authentication solutions\nthat are secure and usable while still addressing users’ authentication needs and\norganizations’ business goals.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0107",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A109:E109",
+   "text": "Control Identifier: AC-16(9) | Control (or Control Enhancement) Name: Security and Privacy Attributes | Attribute Reassignment — Regrading Mechanisms | Control Text: Change security and privacy attributes associated with information only via regrading mechanisms validated using [Assignment: organization-defined techniques or procedures]. | Discussion: A regrading mechanism is a trusted process authorized to re-classify and re-label data in accordance with a defined policy exception. Validated regrading mechanisms are used by organizations to provide the requisite levels of assurance for attribute reassignment activities. The validation is facilitated by ensuring that regrading mechanisms are single purpose and of limited function. Since security and privacy attribute changes can directly affect policy enforcement actions, implementing trustworthy regrading mechanisms is necessary to help ensure that such mechanisms perform in a consistent and correct mode of operation. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0822",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A824:E824",
+   "text": "Control Identifier: SA-11(7) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Verify Scope of Testing and Evaluation | Control Text: Require the developer of the system, system component, or system service to verify that the scope of testing and evaluation provides complete coverage of the required controls at the following level of rigor: [Assignment: organization-defined breadth and depth of testing and evaluation]. | Discussion: Verifying that testing and evaluation provides complete coverage of required controls can be accomplished by a variety of analytic techniques ranging from informal to formal. Each of these techniques provides an increasing level of assurance that corresponds to the degree of formality of the analysis. Rigorously demonstrating control coverage at the highest levels of assurance can be achieved using formal modeling and analysis techniques, including correlation between control implementation and corresponding test cases. | Related Controls: SA-15.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0401",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A403:E403",
+   "text": "Control Identifier: IA-2(13) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Out-of-band Authentication | Control Text: Implement the following out-of-band authentication mechanisms under [Assignment: organization-defined conditions]: [Assignment: organization-defined out-of-band authentication]. | Discussion: Out-of-band authentication refers to the use of two separate communication paths to identify and authenticate users or devices to an information system. The first path (i.e., the in-band path) is used to identify and authenticate users or devices and is generally the path through which information flows. The second path (i.e., the out-of-band path) is used to independently verify the authentication and/or requested action. For example, a user authenticates via a notebook computer to a remote server to which the user desires access and requests some action of the server via that communication path. Subsequently, the server contacts the user via the user’s cell phone to verify that the requested action originated from the user. The user may confirm the intended action to an individual on the telephone or provide an authentication code via the telephone. Out-of-band authentication can be used to mitigate actual or suspected man-in the-middle attacks. The conditions or criteria for activation include suspicious activities, new threat indicators, elevated threat levels, or the impact or classification level of information in requested transactions. | Related Controls: IA-10, IA-11, SC-37.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0000",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Purpose, para 1",
+   "text": "This policy states the requirements for securely storing and retrieving database usernames and passwords (i.e., database credentials) for use by a program that will access a database running on one of <Company Name>'s networks. Software applications running on <Company Name>'s networks may require access to one of the many internal database servers. In order to access these databases, a program must authenticate to the database by presenting acceptable credentials.  If the credentials are improperly stored, the credentials may be compromised leading to a compromise of the database.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0458",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A460:E460",
+   "text": "Control Identifier: IR-2 | Control (or Control Enhancement) Name: Incident Response Training | Control Text: a. Provide incident response training to system users consistent with assigned roles and responsibilities:\n1. Within [Assignment: organization-defined time period] of assuming an incident response role or responsibility or acquiring system access;\n2. When required by system changes; and\n3. [Assignment: organization-defined frequency] thereafter; and\nb. Review and update incident response training content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Incident response training is associated with the assigned roles and responsibilities of organizational personnel to ensure that the appropriate content and level of detail are included in such training. For example, users may only need to know who to call or how to recognize an incident; system administrators may require additional training on how to handle incidents; and incident responders may receive more specific training on forensics, data collection techniques, reporting, system recovery, and system restoration. Incident response training includes user training in identifying and reporting suspicious activities from external and internal sources. Incident response training for users may be provided as part of AT-2 or AT-3. Events that may precipitate an update to incident response training content include, but are not limited to, incident response plan testing or response to an actual incident (lessons learned), assessment or audit findings, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: AT-2, AT-3, AT-4, CP-3, IR-3, IR-4, IR-8, IR-9.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

@@ -1,0 +1,1053 @@
+{
+ "id": "none-12",
+ "key_terms": [
+  "breach",
+  "notification"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0199",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "00-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3. Account Recovery Notification\nIn all cases, account recovery SHALL cause a notification to be sent to the subscriber or\ntheir designee, as described in Sec. 4.6. 4.3. Loss, Theft, Damage, and Compromise\nCompromised authenticators include those that have been lost, stolen, or subject\nto unauthorized duplication or that have activation factors that are no longer in\nthe subscriber’s control. Generally, one must assume that a lost authenticator\nhas been stolen or compromised by someone other than the legitimate holder of\nthe authenticator. Damaged or malfunctioning authenticators are also considered\ncompromised to guard against any possibility of the extraction of the authenticator’s\nsecret. The CSP SHALL suspend, invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0203",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "thenticator is compromised, or when the CSP determines\nthat the subscriber no longer meets its eligibility requirements. The CSP SHALL make a\nrisk-based determination of the authenticity of invalidation requests from the subscriber. The consequences of not invalidating a compromised authenticator are usually more\nsignificant than the denial-of-service potential of invalidating one in error. The CSP SHOULD retrieve any authenticator that contains personal information or\nprovide for its erasure or destruction promptly following invalidation. The CSP SHOULD\nnotify the subscriber when an authenticator is invalidated, as described in Sec. 4.6. Further requirements on the invalidation of PIV authenticators are found in [FIPS201]. 4.6. Account Notifications\nCertain subscriber account events (e.g., the binding of an authenticator, account\nrecovery) require the subscriber or someone designated by them to be independently\nnotified.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0017",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Policy Sanctions, para 1",
+   "text": "Non-compliance with this policy may result in disciplinary action in line with our corporation's human resources procedures. Consequences may range from mandatory refresher training and written warnings to temporary suspension of remote access privileges and, in severe cases, termination of employment or contractual obligations. Individuals could be subject to legal consequences under applicable laws if violations involve illegal activities. These sanctions emphasize the critical importance of cybersecurity, the individual's role in protecting our digital assets, and the potential risks associated with policy violations. Enforcement will be consistent and impartial, with the severity of the action corresponding directly to the seriousness of the breach.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0023",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Policy Sanctions, para 1",
+   "text": "Non-compliance with this policy may result in disciplinary action in line with our corporation's human resources procedures. Consequences may range from mandatory refresher training and written warnings to temporary suspension of remote access privileges and, in severe cases, termination of employment or contractual obligations. Individuals could be subject to legal consequences under applicable laws if violations involve illegal activities. These sanctions emphasize the critical importance of cybersecurity, the individual's role in protecting our digital assets, and the potential risks associated with policy violations. Enforcement will be consistent and impartial, with the severity of the action corresponding directly to the seriousness of the breach.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0016",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Policy Sanctions, para 1",
+   "text": "Non-compliance with this policy may result in disciplinary action in line with our corporation's human resources procedures. Consequences may range from mandatory refresher training and written warnings to temporary suspension of remote access privileges and, in severe cases, termination of employment or contractual obligations. Individuals could be subject to legal consequences under applicable laws if violations involve illegal activities. These sanctions emphasize the critical importance of cybersecurity, the individual's role in protecting our digital assets, and the potential risks associated with policy violations. Enforcement will be consistent and impartial, with the severity of the action corresponding directly to the seriousness of the breach.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0016",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Policy Sanctions, para 1",
+   "text": "Non-compliance with this policy may result in disciplinary action in line with our corporation's human resources procedures. Consequences may range from mandatory refresher training and written warnings to temporary suspension of remote access privileges and, in severe cases, termination of employment or contractual obligations. Individuals could be subject to legal consequences under applicable laws if violations involve illegal activities. These sanctions emphasize the critical importance of cybersecurity, the individual's role in protecting our digital assets, and the potential risks associated with policy violations. Enforcement will be consistent and impartial, with the severity of the action corresponding directly to the seriousness of the breach.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0195",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0466",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A468:E468",
+   "text": "Control Identifier: IR-4 | Control (or Control Enhancement) Name: Incident Handling | Control Text: a. Implement an incident handling capability for incidents that is consistent with the incident response plan and includes preparation, detection and analysis, containment, eradication, and recovery;\nb. Coordinate incident handling activities with contingency planning activities;\nc. Incorporate lessons learned from ongoing incident handling activities into incident response procedures, training, and testing, and implement the resulting changes accordingly; and\nd. Ensure the rigor, intensity, scope, and results of incident handling activities are comparable and predictable across the organization. | Discussion: Organizations recognize that incident response capabilities are dependent on the capabilities of organizational systems and the mission and business processes being supported by those systems. Organizations consider incident response as part of the definition, design, and development of mission and business processes and systems. Incident-related information can be obtained from a variety of sources, including audit monitoring, physical access monitoring, and network monitoring; user or administrator reports; and reported supply chain events. An effective incident handling capability includes coordination among many organizational entities (e.g., mission or business owners, system owners, authorizing officials, human resources offices, physical security offices, personnel security offices, legal departments, risk executive [function], operations personnel, procurement offices). Suspected security incidents include the receipt of suspicious email communications that can contain malicious code. Suspected supply chain incidents include the insertion of counterfeit hardware or malicious code into organizational systems or system components. For federal agencies, an incident that involves personally identifiable information is considered a breach. A breach results in unauthorized disclosure, the loss of control, unauthorized acquisition, compromise, or a similar occurrence where a person other than an authorized user accesses or potentially accesses personally identifiable information or an authorized user accesses or potentially accesses such information for other than authorized purposes. | Related Controls: AC-19, AU-6, AU-7, CM-6, CP-2, CP-3, CP-4, IR-2, IR-3, IR-5, IR-6, IR-8, PE-6, PL-2, PM-12, SA-8, SC-5, SC-7, SI-3, SI-4, SI-7.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0204",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "f an authenticator, account\nrecovery) require the subscriber or someone designated by them to be independently\nnotified. These notifications help the subscriber detect possible fraud associated with\ntheir subscriber account. 51",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0660",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A662:E662",
+   "text": "Control Identifier: PM-22 | Control (or Control Enhancement) Name: Personally Identifiable Information Quality Management | Control Text: Develop and document organization-wide policies and procedures for:\na. Reviewing for the accuracy, relevance, timeliness, and completeness of personally identifiable information across the information life cycle; \nb. Correcting or deleting inaccurate or outdated personally identifiable information;\nc. Disseminating notice of corrected or deleted personally identifiable information to individuals or other appropriate entities; and\nd. Appeals of adverse decisions on correction or deletion requests. | Discussion: Personally identifiable information quality management includes steps that organizations take to confirm the accuracy and relevance of personally identifiable information throughout the information life cycle. The information life cycle includes the creation, collection, use, processing, storage, maintenance, dissemination, disclosure, and disposition of personally identifiable information. Organizational policies and procedures for personally identifiable information quality management are important because inaccurate or outdated personally identifiable information maintained by organizations may cause problems for individuals. Organizations consider the quality of personally identifiable information involved in business functions where inaccurate information may result in adverse decisions or the denial of benefits and services, or the disclosure of the information may cause stigmatization. Correct information, in certain circumstances, can cause problems for individuals that outweigh the benefits of organizations maintaining the information. Organizations consider creating policies and procedures for the removal of such information. \nThe senior agency official for privacy ensures that practical means and mechanisms exist and are accessible for individuals or their authorized representatives to seek the correction or deletion of personally identifiable information. Processes for correcting or deleting data are clearly defined and publicly available. Organizations use discretion in determining whether data is to be deleted or corrected based on the scope of requests, the changes sought, and the impact of the changes. Additionally, processes include the provision of responses to individuals of decisions to deny requests for correction or deletion. The responses include the reasons for the decisions, a means to record individual objections to the decisions, and a means of requesting reviews of the initial determinations. \nOrganizations notify individuals or their designated representatives when their personally identifiable information is corrected or deleted to provide transparency and confirm the completed action. Due to the complexity of data flows and storage, other entities may need to be informed of the correction or deletion. Notice supports the consistent correction and deletion of personally identifiable information across the data ecosystem. | Related Controls: PM-23, SI-18.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0491",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A493:E493",
+   "text": "Control Identifier: IR-8 | Control (or Control Enhancement) Name: Incident Response Plan | Control Text: a. Develop an incident response plan that:\n1. Provides the organization with a roadmap for implementing its incident response capability;\n2. Describes the structure and organization of the incident response capability;\n3. Provides a high-level approach for how the incident response capability fits into the overall organization;\n4. Meets the unique requirements of the organization, which relate to mission, size, structure, and functions;\n5. Defines reportable incidents;\n6. Provides metrics for measuring the incident response capability within the organization;\n7. Defines the resources and management support needed to effectively maintain and mature an incident response capability;\n8. Addresses the sharing of incident information;\n9. Is reviewed and approved by [Assignment: organization-defined personnel or roles] [Assignment: organization-defined frequency]; and\n10. Explicitly designates responsibility for incident response to [Assignment: organization-defined entities, personnel, or roles].\nb. Distribute copies of the incident response plan to [Assignment: organization-defined incident response personnel (identified by name and/or by role) and organizational elements];\nc. Update the incident response plan to address system and organizational changes or problems encountered during plan implementation, execution, or testing;\nd. Communicate incident response plan changes to [Assignment: organization-defined incident response personnel (identified by name and/or by role) and organizational elements]; and\ne. Protect the incident response plan from unauthorized disclosure and modification. | Discussion: It is important that organizations develop and implement a coordinated approach to incident response. Organizational mission and business functions determine the structure of incident response capabilities. As part of the incident response capabilities, organizations consider the coordination and sharing of information with external organizations, including external service providers and other organizations involved in the supply chain. For incidents involving personally identifiable information (i.e., breaches), include a process to determine whether notice to oversight organizations or affected individuals is appropriate and provide that notice accordingly. | Related Controls: AC-2, CP-2, CP-4, IR-4, IR-7, IR-9, PE-6, PL-2, SA-15, SI-12, SR-8.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0461",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A463:E463",
+   "text": "Control Identifier: IR-2(3) | Control (or Control Enhancement) Name: Incident Response Training | Breach | Control Text: Provide incident response training on how to identify and respond to a breach, including the organization’s process for reporting a breach. | Discussion: For federal agencies, an incident that involves personally identifiable information is considered a breach. A breach results in the loss of control, compromise, unauthorized disclosure, unauthorized acquisition, or a similar occurrence where a person other than an authorized user accesses or potentially accesses personally identifiable information or an authorized user accesses or potentially accesses such information for other than authorized purposes. The incident response training emphasizes the obligation of individuals to report both confirmed and suspected breaches involving information in any medium or form, including paper, oral, and electronic. Incident response training includes tabletop exercises that simulate a breach. See IR-2(1). | Related Controls: None.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0803",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A805:E805",
+   "text": "Control Identifier: SA-9(5) | Control (or Control Enhancement) Name: External System Services | Processing, Storage, and Service Location | Control Text: Restrict the location of [Selection (one or more): information processing; information or data; system services] to [Assignment: organization-defined locations] based on [Assignment: organization-defined requirements or conditions]. | Discussion: The location of information processing, information and data storage, or system services can have a direct impact on the ability of organizations to successfully execute their mission and business functions. The impact occurs when external providers control the location of processing, storage, or services. The criteria that external providers use for the selection of processing, storage, or service locations may be different from the criteria that organizations use. For example, organizations may desire that data or information storage locations be restricted to certain locations to help facilitate incident response activities in case of information security incidents or breaches. Incident response activities, including forensic analyses and after-the-fact investigations, may be adversely affected by the governing laws, policies, or protocols in the locations where processing and storage occur and/or the locations from which system services emanate. | Related Controls: SA-5, SR-4.",
+   "found_by": {
+    "bge": 16,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0016",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": ".1.4. Renewal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46\n4.2. Account Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47\n4.2.1. Account Recovery Methods . . . . . . . . . . . . . . . . . . . . 47\n4.2.2. Recovery Requirements by IAL/AAL . . . . . . . . . . . . . . . . 49\n4.2.3. Account Recovery Notification . . . . . . . . . . . . . . . . . . . 50\n4.3. Loss, Theft, Damage, and Compromise . . . . . . . . . . . . . . . . . . 50\n4.4. Expiration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.5. Invalidation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.6. Account Notifications . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\niv",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0213",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "ted channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec. 2.3.3, as appropriate for the AAL. 6. Secrets are unavailable to intermediaries between the host and the subscriber’s\nendpoint. In addition, the secrets used for session binding SHOULD be erased on the subscriber\nendpoint when they log out or when the secret is deemed to have expired. They\nSHOULD NOT be placed in insecure locations (e.g., HTML5 Local Storage) due to the\npotential exposure of local storage to cross-site scripting (XSS) attacks. Following authentication, authenticated sessions SHALL NOT fall back to an insecure\ntransport (e.g., from https to http). POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect\nagainst cross-site request forgery (CSRF). Several mechanisms exist for managing a session over time. The following sections\ngive different examples, additional requirements, and considerations for each\n54",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0317",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nOffline attacks are possible when the attacker obtains one or more hashed passwords\nthrough a database breach. The ability of the attacker to determine one or more\nusers’ passwords depends on how the password is stored. Commonly, passwords are\nsalted with a random value and hashed, preferably using a computationally expensive\nalgorithm. Even with such measures, the current ability of attackers to compute many\nbillions of hashes per second in an offline environment that is not subject to rate limiting\nrequires passwords to be orders of magnitude more complex than those expected to\nresist only online attacks. Users should be encouraged to make their passwords as long as they want within reason. Since the size of a hashed password is independent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0481",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A483:E483",
+   "text": "Control Identifier: IR-4(15) | Control (or Control Enhancement) Name: Incident Handling | Public Relations and Reputation Repair | Control Text: (a) Manage public relations associated with an incident; and\n(b) Employ measures to repair the reputation of the organization. | Discussion: It is important for an organization to have a strategy in place for addressing incidents that have been brought to the attention of the general public, have cast the organization in a negative light, or have affected the organization’s constituents (e.g., partners, customers). Such publicity can be extremely harmful to the organization and affect its ability to carry out its mission and business functions. Taking proactive steps to repair the organization’s reputation is an essential aspect of reestablishing the trust and confidence of its constituents. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0781",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A783:E783",
+   "text": "Control Identifier: SA-8(17) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Secure Distributed Composition | Control Text: Implement the security design principle of secure distributed composition in [Assignment: organization-defined systems or system components]. | Discussion: The principle of secure distributed composition states that the composition of distributed components that enforce the same system security policy result in a system that enforces that policy at least as well as the individual components do. Many of the design principles for secure systems deal with how components can or should interact. The need to create or enable a capability from the composition of distributed components can magnify the relevancy of these principles. In particular, the translation of security policy from a stand-alone to a distributed system or a system-of-systems can have unexpected or emergent results. Communication protocols and distributed data consistency mechanisms help to ensure consistent policy enforcement across a distributed system. To ensure a system-wide level of assurance of correct policy enforcement, the security architecture of a distributed composite system is thoroughly analyzed. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0765",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A767:E767",
+   "text": "Control Identifier: SA-8(1) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Clear Abstractions | Control Text: Implement the security design principle of clear abstractions. | Discussion: The principle of clear abstractions states that a system has simple, well-defined interfaces and functions that provide a consistent and intuitive view of the data and how the data is managed. The clarity, simplicity, necessity, and sufficiency of the system interfaces— combined with a precise definition of their functional behavior—promotes ease of analysis, inspection, and testing as well as the correct and secure use of the system. The clarity of an abstraction is subjective. Examples that reflect the application of this principle include avoidance of redundant, unused interfaces; information hiding; and avoidance of semantic overloading of interfaces or their parameters. Information hiding (i.e., representation-independent programming), is a design discipline used to ensure that the internal representation of information in one system component is not visible to another system component invoking or calling the first component, such that the published abstraction is not influenced by how the data may be managed internally. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1097",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1099:E1099",
+   "text": "Control Identifier: SI-7(2) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Automated Notifications of Integrity Violations | Control Text: Employ automated tools that provide notification to [Assignment: organization-defined personnel or roles] upon discovering discrepancies during integrity verification. | Discussion: The employment of automated tools to report system and information integrity violations and to notify organizational personnel in a timely matter is essential to effective risk response. Personnel with an interest in system and information integrity violations include mission and business owners, system owners, senior agency information security official, senior agency official for privacy, system administrators, software developers, systems integrators, information security officers, and privacy officers. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0314",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol). However, analyses of breached password databases reveal that the benefit of\nsuch rules is less significant than initially thought [Policies], and the impacts on usability\nand memorability are severe. The effective strength of user-chosen passwords has often been characterized using\nthe information theory concept of entropy [Shannon]. While entropy can be readily\ncalculated for data with deterministic distribution functions, estimating entropy for\nuser-chosen passwords is challenging. For this reason, a different and somewhat more\nstraightforward approach based primarily on password length is presented herein. The\nuse of passphrases (i.e., passwords with multiple words) is often an effective way to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0806",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A808:E808",
+   "text": "Control Identifier: SA-9(8) | Control (or Control Enhancement) Name: External System Services | Processing and Storage Location — U.S. Jurisdiction | Control Text: Restrict the geographic location of information processing and data storage to facilities located within in the legal jurisdictional boundary of the United States. | Discussion: The geographic location of information processing and data storage can have a direct impact on the ability of organizations to successfully execute their mission and business functions. A compromise or breach of high impact information and systems can have severe or catastrophic adverse impacts on organizational assets and operations, individuals, other organizations, and the Nation. Restricting the processing and storage of high-impact information to facilities within the legal jurisdictional boundary of the United States provides greater control over such processing and storage. | Related Controls: SA-5, SR-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0681",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A683:E683",
+   "text": "Control Identifier: PS-4(2) | Control (or Control Enhancement) Name: Personnel Termination | Automated Actions | Control Text: Use [Assignment: organization-defined automated mechanisms] to [Selection (one or more): notify [Assignment: organization-defined personnel or roles] of individual termination actions; disable access to system resources]. | Discussion: In organizations with many employees, not all personnel who need to know about termination actions receive the appropriate notifications, or if such notifications are received, they may not occur in a timely manner. Automated mechanisms can be used to send automatic alerts or notifications to organizational personnel or roles when individuals are terminated. Such automatic alerts or notifications can be conveyed in a variety of ways, including via telephone, electronic mail, text message, or websites. Automated mechanisms can also be employed to quickly and thoroughly disable access to system resources after an employee is terminated. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0186",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 57",
+   "text": "unlock the wallet. CSPs SHOULD consider\nthis metadata when choosing how to support a subscriber-provided authenticator. In many cases, such information will not be available, and CSPs SHOULD evaluate the\ncharacteristics of commercially available authenticators that are likely to be used by their\nsubscribers and make determinations about what authenticators they will accept. The\ntypes of authenticators accepted by the CSP SHALL be documented in the CSP practice\nstatement. In some high assurance use cases, CSPs may desire additional confidence in the\nattributes of the authenticators registered by their subscribers. Some authenticators\nsupport attestation features that can be used to determine the capabilities and\nmanufacturers of specific authenticators. However, such attestation features are not\nwidely available in authenticators that are likely to be used by public users.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0357",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "ain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session. authentication\nThe process by which a claimant proves possession and control of one or more\nauthenticators bound to a subscriber account to demonstrate that they are the\nsubscriber associated with that account. authentication assurance level (AAL)\nA category that describes the strength of the authentication process. authentication factor\nThe three types of authentication factors are something you know, something you have,\nand something you are. Every authenticator has one or more authentication factors. 103",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0391",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 125",
+   "text": "e similarly compromised. shared secret\nA secret used in authentication that is known to the subscriber and the verifier. side-channel attack\nAn attack enabled by the leakage of information from a physical cryptosystem. Characteristics that could be exploited in a side-channel attack include timing, power\nconsumption, electromagnetic emissions, and acoustic emissions. single-factor\nA characteristic of an authentication system or an authenticator that requires only one\nauthentication factor (i.e., something you know, something you have, or something you\nare) for successful authentication. 114",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0389",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A391:E391",
+   "text": "Control Identifier: IA-2(1) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Multi-factor Authentication to Privileged Accounts | Control Text: Implement multi-factor authentication for access to privileged accounts. | Discussion: Multi-factor authentication requires the use of two or more different factors to achieve authentication. The authentication factors are defined as follows: something you know (e.g., a personal identification number [PIN]), something you have (e.g., a physical authenticator such as a cryptographic private key), or something you are (e.g., a biometric). Multi-factor authentication solutions that feature physical authenticators include hardware authenticators that provide time-based or challenge-response outputs and smart cards such as the U.S. Government Personal Identity Verification (PIV) card or the Department of Defense (DoD) Common Access Card (CAC). In addition to authenticating users at the system level (i.e., at logon), organizations may employ authentication mechanisms at the application level, at their discretion, to provide increased security. Regardless of the type of access (i.e., local, network, remote), privileged accounts are authenticated using multi-factor options appropriate for the level of risk. Organizations can add additional security measures, such as additional or more rigorous authentication mechanisms, for specific types of access. | Related Controls: AC-5, AC-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0390",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A392:E392",
+   "text": "Control Identifier: IA-2(2) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Multi-factor Authentication to Non-privileged Accounts | Control Text: Implement multi-factor authentication for access to non-privileged accounts. | Discussion: Multi-factor authentication requires the use of two or more different factors to achieve authentication. The authentication factors are defined as follows: something you know (e.g., a personal identification number [PIN]), something you have (e.g., a physical authenticator such as a cryptographic private key), or something you are (e.g., a biometric). Multi-factor authentication solutions that feature physical authenticators include hardware authenticators that provide time-based or challenge-response outputs and smart cards such as the U.S. Government Personal Identity Verification card or the DoD Common Access Card. In addition to authenticating users at the system level, organizations may also employ authentication mechanisms at the application level, at their discretion, to provide increased information security. Regardless of the type of access (i.e., local, network, remote), non-privileged accounts are authenticated using multi-factor options appropriate for the level of risk. Organizations can provide additional security measures, such as additional or more rigorous authentication mechanisms, for specific types of access. | Related Controls: AC-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0353",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 113",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix D. Glossary\nThis section is informative. A wide variety of terms are used in the realm of digital identity. While many definitions\nare consistent with earlier versions of SP 800-63, some have changed in this revision. Many of these terms lack a single, consistent definition, warranting careful attention to\nhow the terms are defined here. account recovery\nThe ability to regain ownership of a subscriber account and its associated information\nand privileges. activation\nThe process of inputting an activation factor into a multi-factor authenticator to enable\nits use for authentication. activation factor\nAn additional authentication factor that is used to enable successful authentication with\na multi-factor authenticator. activation secret\nA password that is used locally as an activation factor for a multi-factor authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1038",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1040:E1040",
+   "text": "Control Identifier: SC-47 | Control (or Control Enhancement) Name: Alternate Communications Paths | Control Text: Establish [Assignment: organization-defined alternate communications paths] for system operations organizational command and control. | Discussion: An incident, whether adversarial- or nonadversarial-based, can disrupt established communications paths used for system operations and organizational command and control. Alternate communications paths reduce the risk of all communications paths being affected by the same incident. To compound the problem, the inability of organizational officials to obtain timely information about disruptions or to provide timely direction to operational elements after a communications path incident, can impact the ability of the organization to respond to such incidents in a timely manner. Establishing alternate communications paths for command and control purposes, including designating alternative decision makers if primary decision makers are unavailable and establishing the extent and limitations of their actions, can greatly facilitate the organization’s ability to continue to operate and take appropriate actions during an incident. | Related Controls: CP-2, CP-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0315",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength. Keystroke logging, phishing, and social engineering attacks are equally effective\non lengthy and complex passwords as they are on simple ones. These attacks are outside\nof the scope of this Appendix. A.2. Length\nPassword length is a primary factor in characterizing password strength [Strength]\n[Composition]. Passwords that are too short yield to brute-force attacks and dictionary\nattacks. The minimum password length required depends on the threat model being\naddressed. Online attacks in which the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the permitted login attempt rate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0070",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully. When processing a request to establish or change a password, verifiers SHALL compare\nthe prospective secret against a blocklist that contains known commonly used, expected,\nor compromised passwords. The entire password SHALL be subject to comparison, not\nsubstrings or words that might be contained therein. For example, the list may include:\n• Passwords obtained from previous breach corpuses\n• Dictionary words\n• Context-specific words, such as the name of the service, the username, and\nderivatives thereof\nIf the chosen password is found on the blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0319",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "t their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters. Characters that are not accepted are sometimes the result of an effort\nto avoid attacks that depend on those characters (e.g., SQL injection). However, an\nunhashed password would not be sent intact to a database, so such precautions are\nunnecessary. Users should also be able to include space characters to allow the use of\nphrases. Repeated space characters add little to the effective strength of passwords and\nmay introduce usability issues (e.g., the undetected use of two spaces rather than one),\nso removing repeated spaces in typed passwords may be beneficial if initial verification\nfails. Since users’ password choices are often predictable, attackers are likely to guess\npasswords that have previously proven successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0320",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist\nof unacceptable passwords. This list should include passwords from previous breach\ncorpuses, dictionary words used as passwords, and specific words (e.g., the name of\nthe service itself) that users are likely to choose. Since a minimum length requirement\nwill also govern the user’s choice of passwords, this dictionary only needs to include\nentries that meet that requirement. As noted in Sec. 3.1.1.2, it is not beneficial for the\n88",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Configuration Management Policy aims to establish a structured and standardized approach for managing and controlling the configuration of our organization's information systems, networks, and devices. This policy aims to provide clear guidelines and procedures for identifying, documenting, tracking, and maintaining system configurations to ensure their integrity, availability, and security. By implementing effective configuration management practices, this policy seeks to minimize the risk of unauthorized access, data breaches, and system disruptions caused by misconfigurations or vulnerabilities. Through configuration baselines, change management processes, and regular audits, we strive to enforce consistent and secure configurations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Data Inventory Policy aims to establish a comprehensive framework for identifying, classifying, and managing the data assets within our organization. This policy aims to provide clear guidelines and procedures for documenting the types, locations, and sensitivity levels of our data and defining ownership and accountability. This policy seeks to enhance data governance, protect sensitive information, and ensure compliance with privacy regulations and data protection requirements by implementing effective data inventory practices. Through regular data audits, mapping exercises, and classification standards, we strive to improve data visibility, enable effective data protection measures, and minimize the risk of unauthorized access or data breaches. By prioritizing data inventory management, we enhance our overall cybersecurity posture, reduce data-related risks, and maintain the trust and confidence of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0000",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A2:E2",
+   "text": "Control Identifier: AC-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] access control policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the access control policy and the associated access controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the access control policy and procedures; and\nc. Review and update the current access control:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Access control policy and procedures address the controls in the AC family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of access control policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies reflecting the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to access control policy and procedures include assessment or audit findings, security incidents or breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: IA-1, PM-9, PM-24, PS-8, SI-12 .",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0147",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A149:E149",
+   "text": "Control Identifier: AT-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] awareness and training policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the awareness and training policy and the associated awareness and training controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the awareness and training policy and procedures; and\nc. Review and update the current awareness and training:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Awareness and training policy and procedures address the controls in the AT family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of awareness and training policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to awareness and training policy and procedures include assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0148",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A150:E150",
+   "text": "Control Identifier: AT-2 | Control (or Control Enhancement) Name: Literacy Training and Awareness | Control Text: a. Provide security and privacy literacy training to system users (including managers, senior executives, and contractors):\n1. As part of initial training for new users and [Assignment: organization-defined frequency] thereafter; and\n2. When required by system changes or following [Assignment: organization-defined events];\nb. Employ the following techniques to increase the security and privacy awareness of system users [Assignment: organization-defined awareness techniques];\nc. Update literacy training and awareness content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\nd. Incorporate lessons learned from internal or external security incidents or breaches into literacy training and awareness techniques. | Discussion: Organizations provide basic and advanced levels of literacy training to system users, including measures to test the knowledge level of users. Organizations determine the content of literacy training and awareness based on specific organizational requirements, the systems to which personnel have authorized access, and work environments (e.g., telework). The content includes an understanding of the need for security and privacy as well as actions by users to maintain security and personal privacy and to respond to suspected incidents. The content addresses the need for operations security and the handling of personally identifiable information.\nAwareness techniques include displaying posters, offering supplies inscribed with security and privacy reminders, displaying logon screen messages, generating email advisories or notices from organizational officials, and conducting awareness events. Literacy training after the initial training described in AT-2a.1 is conducted at a minimum frequency consistent with applicable laws, directives, regulations, and policies. Subsequent literacy training may be satisfied by one or more short ad hoc sessions and include topical information on recent attack schemes, changes to organizational security and privacy policies, revised security and privacy expectations, or a subset of topics from the initial training. Updating literacy training and awareness content on a regular basis helps to ensure that the content remains relevant. Events that may precipitate an update to literacy training and awareness content include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: AC-3, AC-17, AC-22, AT-3, AT-4, CP-3, IA-4, IR-2, IR-7, IR-9, PL-4, PM-13, PM-21, PS-7, PT-2, SA-8, SA-16.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0151",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A153:E153",
+   "text": "Control Identifier: AT-2(3) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Social Engineering and Mining | Control Text: Provide literacy training on recognizing and reporting potential and actual instances of social engineering and social mining. | Discussion: Social engineering is an attempt to trick an individual into revealing information or taking an action that can be used to breach, compromise, or otherwise adversely impact a system. Social engineering includes phishing, pretexting, impersonation, baiting, quid pro quo, thread-jacking, social media exploitation, and tailgating. Social mining is an attempt to gather information about the organization that may be used to support future attacks. Literacy training includes information on how to communicate the concerns of employees and management regarding potential and actual instances of social engineering and data mining through organizational channels based on established policies and procedures. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0155",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A157:E157",
+   "text": "Control Identifier: AT-3 | Control (or Control Enhancement) Name: Role-based Training | Control Text: a. Provide role-based security and privacy training to personnel with the following roles and responsibilities: [Assignment: organization-defined roles and responsibilities]:\n1. Before authorizing access to the system, information, or performing assigned duties, and [Assignment: organization-defined frequency] thereafter; and\n2. When required by system changes;\nb. Update role-based training content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\nc. Incorporate lessons learned from internal or external security incidents or breaches into role-based training. | Discussion: Organizations determine the content of training based on the assigned roles and responsibilities of individuals as well as the security and privacy requirements of organizations and the systems to which personnel have authorized access, including technical training specifically tailored for assigned duties. Roles that may require role-based training include senior leaders or management officials (e.g., head of agency/chief executive officer, chief information officer, senior accountable official for risk management, senior agency information security officer, senior agency official for privacy), system owners; authorizing officials; system security officers; privacy officers; acquisition and procurement officials; enterprise architects; systems engineers; software developers; systems security engineers; privacy engineers; system, network, and database administrators; auditors; personnel conducting configuration management activities; personnel performing verification and validation activities; personnel with access to system-level software; control assessors; personnel with contingency planning and incident response duties; personnel with privacy management responsibilities; and personnel with access to personally identifiable information.\nComprehensive role-based training addresses management, operational, and technical roles and responsibilities covering physical, personnel, and technical controls. Role-based training also includes policies, procedures, tools, methods, and artifacts for the security and privacy roles defined. Organizations provide the training necessary for individuals to fulfill their responsibilities related to operations and supply chain risk management within the context of organizational security and privacy programs. Role-based training also applies to contractors who provide services to federal agencies. Types of training include web-based and computer-based training, classroom-style training, and hands-on training (including micro-training). Updating role-based training on a regular basis helps to ensure that the content remains relevant and effective. Events that may precipitate an update to role-based training content include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: AC-3, AC-17, AC-22, AT-2, AT-4, CP-3, IR-2, IR-4, IR-7, IR-9, PL-4, PM-13, PM-23, PS-7, PS-9, SA-3, SA-8, SA-11, SA-16, SR-5, SR-6, SR-11.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0164",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A166:E166",
+   "text": "Control Identifier: AU-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] audit and accountability policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the audit and accountability policy and the associated audit and accountability controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the audit and accountability policy and procedures; and\nc. Review and update the current audit and accountability:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Audit and accountability policy and procedures address the controls in the AU family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of audit and accountability policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to audit and accountability policy and procedures include assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0233",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A235:E235",
+   "text": "Control Identifier: CA-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] assessment, authorization, and monitoring policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the assessment, authorization, and monitoring policy and the associated assessment, authorization, and monitoring controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the assessment, authorization, and monitoring policy and procedures; and\nc. Review and update the current assessment, authorization, and monitoring:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Assessment, authorization, and monitoring policy and procedures address the controls in the CA family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of assessment, authorization, and monitoring policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to assessment, authorization, and monitoring policy and procedures include assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0265",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A267:E267",
+   "text": "Control Identifier: CM-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] configuration management policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the configuration management policy and the associated configuration management controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the configuration management policy and procedures; and\nc. Review and update the current configuration management:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Configuration management policy and procedures address the controls in the CM family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of configuration management policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission/business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to configuration management policy and procedures include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SA-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0313",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A315:E315",
+   "text": "Control Identifier: CM-8(4) | Control (or Control Enhancement) Name: System Component Inventory | Accountability Information | Control Text: Include in the system component inventory information, a means for identifying by [Selection (one or more): name; position; role], individuals responsible and accountable for administering those components. | Discussion: Identifying individuals who are responsible and accountable for administering system components ensures that the assigned components are properly administered and that organizations can contact those individuals if some action is required (e.g., when the component is determined to be the source of a breach, needs to be recalled or replaced, or needs to be relocated). | Related Controls: AC-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0316",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A318:E318",
+   "text": "Control Identifier: CM-8(7) | Control (or Control Enhancement) Name: System Component Inventory | Centralized Repository | Control Text: Provide a centralized repository for the inventory of system components. | Discussion: Organizations may implement centralized system component inventories that include components from all organizational systems. Centralized repositories of component inventories provide opportunities for efficiencies in accounting for organizational hardware, software, and firmware assets. Such repositories may also help organizations rapidly identify the location and responsible individuals of components that have been compromised, breached, or are otherwise in need of mitigation actions. Organizations ensure that the resulting centralized inventories include system-specific information required for proper component accountability. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0317",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A319:E319",
+   "text": "Control Identifier: CM-8(8) | Control (or Control Enhancement) Name: System Component Inventory | Automated Location Tracking | Control Text: Support the tracking of system components by geographic location using [Assignment: organization-defined automated mechanisms]. | Discussion: The use of automated mechanisms to track the location of system components can increase the accuracy of component inventories. Such capability may help organizations rapidly identify the location and responsible individuals of system components that have been compromised, breached, or are otherwise in need of mitigation actions. The use of tracking mechanisms can be coordinated with senior agency officials for privacy if there are implications that affect individual privacy. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0331",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A333:E333",
+   "text": "Control Identifier: CP-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] contingency planning policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the contingency planning policy and the associated contingency planning controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the contingency planning policy and procedures; and\nc. Review and update the current contingency planning:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Contingency planning policy and procedures address the controls in the CP family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of contingency planning policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to contingency planning policy and procedures include assessment or audit findings, security incidents or breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0332",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A334:E334",
+   "text": "Control Identifier: CP-2 | Control (or Control Enhancement) Name: Contingency Plan | Control Text: a. Develop a contingency plan for the system that:\n1. Identifies essential mission and business functions and associated contingency requirements;\n2. Provides recovery objectives, restoration priorities, and metrics;\n3. Addresses contingency roles, responsibilities, assigned individuals with contact information;\n4. Addresses maintaining essential mission and business functions despite a system disruption, compromise, or failure; \n5. Addresses eventual, full system restoration without deterioration of the controls originally planned and implemented;\n6. Addresses the sharing of contingency information; and\n7. Is reviewed and approved by [Assignment: organization-defined personnel or roles];\nb. Distribute copies of the contingency plan to [Assignment: organization-defined key contingency personnel (identified by name and/or by role) and organizational elements];\nc. Coordinate contingency planning activities with incident handling activities;\nd. Review the contingency plan for the system [Assignment: organization-defined frequency];\ne. Update the contingency plan to address changes to the organization, system, or environment of operation and problems encountered during contingency plan implementation, execution, or testing;\nf. Communicate contingency plan changes to [Assignment: organization-defined key contingency personnel (identified by name and/or by role) and organizational elements];\ng. Incorporate lessons learned from contingency plan testing, training, or actual contingency activities into contingency testing and training; and\nh. Protect the contingency plan from unauthorized disclosure and modification. | Discussion: Contingency planning for systems is part of an overall program for achieving continuity of operations for organizational mission and business functions. Contingency planning addresses system restoration and implementation of alternative mission or business processes when systems are compromised or breached. Contingency planning is considered throughout the system development life cycle and is a fundamental part of the system design. Systems can be designed for redundancy, to provide backup capabilities, and for resilience. Contingency plans reflect the degree of restoration required for organizational systems since not all systems need to fully recover to achieve the level of continuity of operations desired. System recovery objectives reflect applicable laws, executive orders, directives, regulations, policies, standards, guidelines, organizational risk tolerance, and system impact level.\nActions addressed in contingency plans include orderly system degradation, system shutdown, fallback to a manual mode, alternate information flows, and operating in modes reserved for when systems are under attack. By coordinating contingency planning with incident handling activities, organizations ensure that the necessary planning activities are in place and activated in the event of an incident. Organizations consider whether continuity of operations during an incident conflicts with the capability to automatically disable the system, as specified in IR-4(5). Incident response planning is part of contingency planning for organizations and is addressed in the IR (Incident Response) family. | Related Controls: CP-3, CP-4, CP-6, CP-7, CP-8, CP-9, CP-10, CP-11, CP-13, IR-4, IR-6, IR-8, IR-9, MA-6, MP-2, MP-4, MP-5, PL-2, PM-8, PM-11, SA-15, SA-20, SC-7, SC-23, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0333",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A335:E335",
+   "text": "Control Identifier: CP-2(1) | Control (or Control Enhancement) Name: Contingency Plan | Coordinate with Related Plans | Control Text: Coordinate contingency plan development with organizational elements responsible for related plans. | Discussion: Plans that are related to contingency plans include Business Continuity Plans, Disaster Recovery Plans, Critical Infrastructure Plans, Continuity of Operations Plans, Crisis Communications Plans, Insider Threat Implementation Plans, Data Breach Response Plans, Cyber Incident Response Plans, Breach Response Plans, and Occupant Emergency Plans. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0341",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A343:E343",
+   "text": "Control Identifier: CP-3 | Control (or Control Enhancement) Name: Contingency Training | Control Text: a. Provide contingency training to system users consistent with assigned roles and responsibilities: \n1. Within [Assignment: organization-defined time period] of assuming a contingency role or responsibility;\n2. When required by system changes; and\n3. [Assignment: organization-defined frequency] thereafter; and\nb. Review and update contingency training content [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Contingency training provided by organizations is linked to the assigned roles and responsibilities of organizational personnel to ensure that the appropriate content and level of detail is included in such training. For example, some individuals may only need to know when and where to report for duty during contingency operations and if normal duties are affected; system administrators may require additional training on how to establish systems at alternate processing and storage sites; and organizational officials may receive more specific training on how to conduct mission-essential functions in designated off-site locations and how to establish communications with other governmental entities for purposes of coordination on contingency-related activities. Training for contingency roles or responsibilities reflects the specific continuity requirements in the contingency plan. Events that may precipitate an update to contingency training content include, but are not limited to, contingency plan testing or an actual contingency (lessons learned), assessment or audit findings, security incidents or breaches, or changes in laws, executive orders, directives, regulations, policies, standards, and guidelines. At the discretion of the organization, participation in a contingency plan test or exercise, including lessons learned sessions subsequent to the test or exercise, may satisfy contingency plan training requirements. | Related Controls: AT-2, AT-3, AT-4, CP-2, CP-4, CP-8, IR-2, IR-4, IR-9.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0377",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A379:E379",
+   "text": "Control Identifier: CP-10 | Control (or Control Enhancement) Name: System Recovery and Reconstitution | Control Text: Provide for the recovery and reconstitution of the system to a known state within [Assignment: organization-defined time period consistent with recovery time and recovery point objectives] after a disruption, compromise, or failure. | Discussion: Recovery is executing contingency plan activities to restore organizational mission and business functions. Reconstitution takes place following recovery and includes activities for returning systems to fully operational states. Recovery and reconstitution operations reflect mission and business priorities; recovery point, recovery time, and reconstitution objectives; and organizational metrics consistent with contingency plan requirements. Reconstitution includes the deactivation of interim system capabilities that may have been needed during recovery operations. Reconstitution also includes assessments of fully restored system capabilities, reestablishment of continuous monitoring activities, system reauthorization (if required), and activities to prepare the system and organization for future disruptions, breaches, compromises, or failures. Recovery and reconstitution capabilities can include automated mechanisms and manual procedures. Organizations establish recovery time and recovery point objectives as part of contingency planning. | Related Controls: CP-2, CP-4, CP-6, CP-7, CP-9, IR-4, SA-8, SC-24, SI-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0387",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A389:E389",
+   "text": "Control Identifier: IA-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] identification and authentication policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the identification and authentication policy and the associated identification and authentication controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the identification and authentication policy and procedures; and\nc. Review and update the current identification and authentication:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Identification and authentication policy and procedures address the controls in the IA family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of identification and authentication policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission or business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to identification and authentication policy and procedures include assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: AC-1, PM-9, PS-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0418",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A420:E420",
+   "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "breach"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0092",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "n authenticated protected channel to be established with the\nout-of-band authenticator and verifies its identifying key. The verifier SHALL NOT\nstore the identifying key itself but SHALL use a verification method (e.g., an approved\nhash function or proof of possession of the identifying key) to uniquely identify the\nauthenticator. Once authenticated, the verifier transmits the authentication secret to\nthe authenticator. The connection with the out-of-band authenticator MAY be either\nmanually initiated or prompted by a mechanism, such as a push notification. Depending on the type of out-of-band authenticator, one of the following SHALL take\nplace:\n• Transfer of the secret from the secondary to the primary channel. As shown\nin Fig. 1, the verifier MAY signal the device that contains the subscriber’s\n21",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0095",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "ount\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count. Out-of-band verifiers that send a push notification to a subscriber device SHOULD\nimplement a reasonable limit on the rate or total number of push notifications that will\nbe sent since the last successful authentication. For additional verification requirements that are specific to the PSTN, see Sec. 3.1.3.3. 3.1.3.3. Authentication Using the Public Switched Telephone Network\nUse of the PSTN for out-of-band verification is restricted as described in this section and\nSHALL satisfy the requirements of Sec. 3.2.9. Setting or changing the pre-registered\ntelephone number is considered to be the binding of a new authenticator and SHALL\nonly occur as described in Sec. 4.1.2. Some subscribers may be unable to use PSTN to deliver out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0126",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2. General Authenticator Requirements\nThe following requirements apply to all types of authentication. 3.2.1. Physical Authenticators\nCSPs SHALL provide subscriber instructions for appropriately protecting the\nauthenticator against theft or loss. The CSP SHALL provide a mechanism to invalidate1\nthe authenticator immediately upon notification from a subscriber that the\nauthenticator’s loss, theft, or compromise is suspected. Possession and control of a physical authenticator are based on proof of possession\nof a secret associated with the authenticator. When an embedded secret (typically a\ncertificate and associated private key) is in the endpoint, its “device identity” can be\nconsidered a physical authenticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0183",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate. This MAY be provided in the authenticated\nsession in addition to the binding notification described in Sec. 4.6. The binding of an external authenticator may introduce risks due to the potential for the\nsubscriber to be tricked into using a binding code by an attacker or supplying a binding\ncode to an attacker. In some cases, representations (e.g., QR codes) obtained from a\ntrusted source (e.g., an authenticated session, especially when that authentication is\nphishing-resistant) are considered to be more robust against such attacks because they\ntypically contain the URL of the CSP in addition to the binding code. As a result, there is\nless potential for the subscriber to be fooled into entering a binding code at a phishing\nsite. 45",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0189",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.2. Account Recovery\nAccount recovery is when a subscriber recovers from losing control of the authenticators\nthat are needed to authenticate at a desired AAL. This may be accomplished by\nrepeating portions of the identity proofing process, using a prearranged recovery\ncontact, or presenting one or more recovery codes, perhaps in conjunction with using an\nauthenticator that is still available to the subscriber bound to their subscriber account. Once this is completed, the subscriber can bind one or more new authenticators to their\nsubscriber account. An account recovery event always causes one or more notifications\nto be sent to the subscriber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0191",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "d Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber. The recovery code SHALL include at least 64 bits from an approved\nrandom bit generator. The saved recovery code may be presented as numeric or a\nprintable ASCII representation (e.g., Base64) for manual entry or as a machine-readable\noptical label (e.g., QR code) that contains the recovery code. At any point following\nenrollment, the subscriber MAY request a replacement recovery code. The issuance\nof a replacement recovery code SHALL result in an account recovery notification, as\ndescribed in Sec. 4.6. 47",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0205",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nEvents that require notification SHALL cause a notification to be sent to the notification\naddresses stored in the subscriber account. Notification addresses may be any means by\nwhich the subscriber can be reliably contacted, such as:\n• Postal address\n• Email address\n• Address (e.g., telephone number) to which a text message or voice message may\nbe sent\n• Reference to the subscriber in a push notification service\nCSPs SHALL support at least two notification addresses per subscriber account. For\nsubscriber accounts that have undergone identity proofing, at least one address SHALL\nhave been validated during the identity proofing process. The CSP SHOULD allow\nsubscribers with authentication at AAL2 or higher (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0206",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "her (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses. The\nCSP SHOULD encourage the subscriber to maintain multiple notification addresses to\nimprove the likelihood of contacting them if a contact address changes. Notifications SHALL be sent to all notification addresses except postal addresses. However, notifications SHALL be sent to postal addresses if no other form of notification\naddress is stored in the subscriber account or if the notification is for account recovery at\nAAL3. Account recovery notifications SHALL also be sent to a postal address if the only\nother notification address in the subscriber account is the address to which an issued\nrecovery code was sent. The notification SHALL provide clear instructions, including contact information, in case\nthe recipient repudiates the event associated with the notification. 52",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0262",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator. • Consider the characteristics of user-facing text:\n– Write user-facing text (e.g., instructions, prompts, notifications, error\nmessages) in plain language for the intended audience. Avoid technical\njargon, and write for the audience’s expected literacy level. – Consider the legibility of user-facing and user-entered text, including font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0274",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Messages and notifications to out-of-band devices should contain contextual\ninformation for the user, such as the name of the service being accessed. • Out-of-band messages should be delivered in a consistent manner and style to\nhelp the subscriber identify potentially suspicious authentication requests. 8.1.2.4. Single-Factor OTP\nTypical Usage\nUsers access the OTP generated by the single-factor OTP authenticator. The\nauthenticator output is typically displayed on the authenticator, and the user enters it\nduring the session being authenticated. Usability considerations for typical usage include the following:\n• Authenticator output allows at least one minute between changes but ideally\nallows users two full minutes, as specified in Sec. 3.1.4.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0284",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nTypical Usage |  |  |  |  |  |  |  |  | \nAuthenticator availability - authenticators readily in user’s possession | • | • | • | • | • | • |  |  | •\nPlain language for user-facing text (e.g., instructions, prompts, notifications, error messages) | • | • | • | • | • | • |  |  | •\nLegibility of user-facing text or text entered by users | • | • | • | • | • | • |  |  | •\nUnmasked text entry |  | • | • | • | • |  |  |  | \nSupport text entry - length of 64 characters, copy and paste | • |  |  |  |  |  |  |  | \nDelayed masking during text entry | • |  |  |  |  |  |  |  | \nAdequate time allowed for text entry | • | • | • | • | • |  |  |  | \nEntry errors - Need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nMinimum of 10 attempts allowed | • | • | • | • | • |  |  |  | ",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0400",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 129",
+   "text": "ristic of the chosen authenticator\ntype\n• Section 4: Renames section to “Authenticator Event Management”\n• Section 4.1.1 : Moves binding at enrollment to SP 800-63A\n• Section 4.1.2.1: Generalizes binding an additional authenticator to all AALs\n• Section 4.1.2.2: Adds requirements for binding authenticators that are not\nconnected to an endpoint\n• Section 4.2: Revises the requirements and methods for account recovery\n• Section 4.6: Revises the requirements for notifications sent to subscribers\n• Section 5.1: Recognizes the use of device-bound session credentials\n• Section 5.1.1: Adds requirements for browser cookies used for session\nmaintenance\n• Section 5.2: Revises reauthentication requirements to define the overall structure\nof reauthentication here and specify timeout values in the AAL requirements\n• Section 5.3: Adds guidelines for the use of session monitoring (continuous\nauthentication)\n118",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0002",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A4:E4",
+   "text": "Control Identifier: AC-2(1) | Control (or Control Enhancement) Name: Account Management | Automated System Account Management | Control Text: Support the management of system accounts using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated system account management includes using automated mechanisms to create, enable, modify, disable, and remove accounts; notify account managers when an account is created, enabled, modified, disabled, or removed, or when users are terminated or transferred; monitor system account usage; and report atypical system account usage. Automated mechanisms can include internal system functions and email, telephonic, and text messaging notifications. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0081",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A83:E83",
+   "text": "Control Identifier: AC-8 | Control (or Control Enhancement) Name: System Use Notification | Control Text: a. Display [Assignment: organization-defined system use notification message or banner] to users before granting access to the system that provides privacy and security notices consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines and state that:\n1. Users are accessing a U.S. Government system;\n2. System usage may be monitored, recorded, and subject to audit;\n3. Unauthorized use of the system is prohibited and subject to criminal and civil penalties; and\n4. Use of the system indicates consent to monitoring and recording;\nb. Retain the notification message or banner on the screen until users acknowledge the usage conditions and take explicit actions to log on to or further access the system; and\nc. For publicly accessible systems:\n1. Display system use information [Assignment: organization-defined conditions], before granting further access to the publicly accessible system;\n2. Display references, if any, to monitoring, recording, or auditing that are consistent with privacy accommodations for such systems that generally prohibit those activities; and\n3. Include a description of the authorized uses of the system. | Discussion: System use notifications can be implemented using messages or warning banners displayed before individuals log in to systems. System use notifications are used only for access via logon interfaces with human users. Notifications are not required when human interfaces do not exist. Based on an assessment of risk, organizations consider whether or not a secondary system use notification is needed to access applications or other system resources after the initial network logon. Organizations consider system use notification messages or banners displayed in multiple languages based on organizational needs and the demographics of system users. Organizations consult with the privacy office for input regarding privacy messaging and the Office of the General Counsel or organizational equivalent for legal review and approval of warning banner content. | Related Controls: AC-14, PL-4, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0082",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A84:E84",
+   "text": "Control Identifier: AC-9 | Control (or Control Enhancement) Name: Previous Logon Notification | Control Text: Notify the user, upon successful logon to the system, of the date and time of the last logon. | Discussion: Previous logon notification is applicable to system access via human user interfaces and access to systems that occurs in other types of architectures. Information about the last successful logon allows the user to recognize if the date and time provided is not consistent with the user’s last access. | Related Controls: AC-7, PL-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0083",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A85:E85",
+   "text": "Control Identifier: AC-9(1) | Control (or Control Enhancement) Name: Previous Logon Notification | Unsuccessful Logons | Control Text: Notify the user, upon successful logon, of the number of unsuccessful logon attempts since the last successful logon. | Discussion: Information about the number of unsuccessful logon attempts since the last successful logon allows the user to recognize if the number of unsuccessful logon attempts is consistent with the user’s actual logon attempts. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0084",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A86:E86",
+   "text": "Control Identifier: AC-9(2) | Control (or Control Enhancement) Name: Previous Logon Notification | Successful and Unsuccessful Logons | Control Text: Notify the user, upon successful logon, of the number of [Selection: successful logons; unsuccessful logon attempts; both] during [Assignment: organization-defined time period]. | Discussion: Information about the number of successful and unsuccessful logon attempts within a specified time period allows the user to recognize if the number and type of logon attempts are consistent with the user’s actual logon attempts. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0085",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A87:E87",
+   "text": "Control Identifier: AC-9(3) | Control (or Control Enhancement) Name: Previous Logon Notification | Notification of Account Changes | Control Text: Notify the user, upon successful logon, of changes to [Assignment: organization-defined security-related characteristics or parameters of the user’s account] during [Assignment: organization-defined time period]. | Discussion: Information about changes to security-related account characteristics within a specified time period allows users to recognize if changes were made without their knowledge. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0086",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A88:E88",
+   "text": "Control Identifier: AC-9(4) | Control (or Control Enhancement) Name: Previous Logon Notification | Additional Logon Information | Control Text: Notify the user, upon successful logon, of the following additional information: [Assignment: organization-defined additional information]. | Discussion: Organizations can specify additional information to be provided to users upon logon, including the location of the last logon. User location is defined as information that can be determined by systems, such as Internet Protocol (IP) addresses from which network logons occurred, notifications of local logons, or device identifiers. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0221",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A223:E223",
+   "text": "Control Identifier: AU-13(1) | Control (or Control Enhancement) Name: Monitoring for Information Disclosure | Use of Automated Tools | Control Text: Monitor open-source information and information sites using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated mechanisms include commercial services that provide notifications and alerts to organizations and automated scripts to monitor new posts on websites. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0275",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A277:E277",
+   "text": "Control Identifier: CM-3(1) | Control (or Control Enhancement) Name: Configuration Change Control | Automated Documentation, Notification, and Prohibition of Changes | Control Text: Use [Assignment: organization-defined automated mechanisms] to:\n(a) Document proposed changes to the system;\n(b) Notify [Assignment: organization-defined approval authorities] of proposed changes to the system and request change approval;\n(c) Highlight proposed changes to the system that have not been approved or disapproved within [Assignment: organization-defined time period];\n(d) Prohibit changes to the system until designated approvals are received;\n(e) Document all changes to the system; and\n(f) Notify [Assignment: organization-defined personnel] when approved changes to the system are completed. | Discussion: None. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0279",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A281:E281",
+   "text": "Control Identifier: CM-3(5) | Control (or Control Enhancement) Name: Configuration Change Control | Automated Security Response | Control Text: Implement the following security responses automatically if baseline configurations are changed in an unauthorized manner: [Assignment: organization-defined security responses]. | Discussion: Automated security responses include halting selected system functions, halting system processing, and issuing alerts or notifications to organizational personnel when there is an unauthorized modification of a configuration item. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0515",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A517:E517",
+   "text": "Control Identifier: MA-4(5) | Control (or Control Enhancement) Name: Nonlocal Maintenance | Approvals and Notifications | Control Text: (a) Require the approval of each nonlocal maintenance session by [Assignment: organization-defined personnel or roles]; and\n(b) Notify the following personnel or roles of the date and time of planned nonlocal maintenance: [Assignment: organization-defined personnel or roles]. | Discussion: Notification may be performed by maintenance personnel. Approval of nonlocal maintenance is accomplished by personnel with sufficient information security and system knowledge to determine the appropriateness of the proposed maintenance. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0580",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A582:E582",
+   "text": "Control Identifier: PE-6(2) | Control (or Control Enhancement) Name: Monitoring Physical Access | Automated Intrusion Recognition and Responses | Control Text: Recognize [Assignment: organization-defined classes or types of intrusions] and initiate [Assignment: organization-defined response actions] using [Assignment: organization-defined automated mechanisms]. | Discussion: Response actions can include notifying selected organizational personnel or law enforcement personnel. Automated mechanisms implemented to initiate response actions include system alert notifications, email and text messages, and activating door locking mechanisms. Physical access monitoring can be coordinated with intrusion detection systems and system monitoring capabilities to provide integrated threat coverage for the organization. | Related Controls: SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0599",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A601:E601",
+   "text": "Control Identifier: PE-13(1) | Control (or Control Enhancement) Name: Fire Protection | Detection Systems — Automatic Activation and Notification | Control Text: Employ fire detection systems that activate automatically and notify [Assignment: organization-defined personnel or roles] and [Assignment: organization-defined emergency responders] in the event of a fire. | Discussion: Organizations can identify personnel, roles, and emergency responders if individuals on the notification list need to have access authorizations or clearances (e.g., to enter to facilities where access is restricted due to the classification or impact level of information within the facility). Notification mechanisms may require independent energy sources to ensure that the notification capability is not adversely affected by the fire. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0600",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A602:E602",
+   "text": "Control Identifier: PE-13(2) | Control (or Control Enhancement) Name: Fire Protection | Suppression Systems — Automatic Activation and Notification | Control Text: (a) Employ fire suppression systems that activate automatically and notify [Assignment: organization-defined personnel or roles] and [Assignment: organization-defined emergency responders]; and\n(b) Employ an automatic fire suppression capability when the facility is not staffed on a continuous basis. | Discussion: Organizations can identify specific personnel, roles, and emergency responders if individuals on the notification list need to have appropriate access authorizations and/or clearances (e.g., to enter to facilities where access is restricted due to the impact level or classification of information within the facility). Notification mechanisms may require independent energy sources to ensure that the notification capability is not adversely affected by the fire. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "notification"
+   },
+   "relevant": false
+  }
+ ]
+}

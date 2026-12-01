@@ -1,0 +1,418 @@
+{
+ "id": "pol-18",
+ "key_terms": [
+  "memory containing the user name and password"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0005",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 7",
+   "text": "Database credentials may be stored as part of an authentication server (i.e., an entitlement directory), such as an LDAP server used for user authentication. Database authentication may occur on behalf of a program as part of the user authentication process at the authentication server. In this case, there is no need for programmatic use of database credentials.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0004",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 6",
+   "text": "Database credentials may reside on the database server. In this case, a hash function number identifying the credentials may be stored in the executing body of the program's code.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0008",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 11",
+   "text": "Retrieval of Database User Names and Passwords\nIf stored in a file that is not source code, then database user names and passwords must be read from the file immediately prior to use. Immediately following database authentication, the memory containing the user name and password must be released or cleared.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 13,
+    "key_term": "memory containing the user name and password"
+   },
+   "relevant": true,
+   "piece": "memory released or cleared",
+   "quote": "the user name and password must be released or cleared."
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0011",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 15",
+   "text": "Access to Database Usernames and Passwords\nEvery program or every collection of programs implementing a single business function must have unique database credentials. Sharing of credentials between programs is not allowed.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0000",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Purpose, para 1",
+   "text": "This policy states the requirements for securely storing and retrieving database usernames and passwords (i.e., database credentials) for use by a program that will access a database running on one of <Company Name>'s networks. Software applications running on <Company Name>'s networks may require access to one of the many internal database servers. In order to access these databases, a program must authenticate to the database by presenting acceptable credentials.  If the credentials are improperly stored, the credentials may be compromised leading to a compromise of the database.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0012",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 16",
+   "text": "Database passwords used by programs are system-level passwords as defined by the Password Policy.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0211",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSome technologies (e.g., the emerging device bound session credentials specification\n[DBSC]) mitigate the risk of theft of session secrets by using cryptographic protocols\nthat prove the possession of a session secret rather than using them as bearer tokens. These technologies might additionally store and use these session secrets in protected\nkeystores to reduce the risk of exfiltration by malware. Session secrets used with such\nproof of possession techniques MAY persist. However, RPs and CSPs SHALL ensure that\nthe session lifetime limits described in Sec. 2.2.3 are enforced even when a knowledge of\nthe session secret is demonstrated. The secret used for session binding SHALL be generated by the session host in direct\nresponse to an authentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0208",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "n inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec. 5.2) in which\nthe subscriber repeats some of the initial authentication process or performs a full\nauthentication, thereby reestablishing the authenticated session. Session management is preferable to the continual presentation of credentials, as the\npoor usability of continual presentation often creates incentives for workarounds (e.g.,\ncaching activation factors), thereby negating authentication intent and obscuring the\nfreshness of the authentication event. 5.1. Session Bindings\nA session occurs between the software (i.e., the session subject) that a subscriber\nis running (e.g., browser, application, operating system) and the RP or CSP that the\nsubscriber is accessing (i.e., the session host). A session secret SHALL be shared between\nthe subscriber’s software and the accessed service.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0003",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 5",
+   "text": "Specific Requirements\nStorage of Data Base Usernames and Passwords\nDatabase usernames and passwords may be stored in a file separate from the executing body of the program's code. This file must not be world readable or writeable.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0210",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "ion\nsecret that is issued by the session host at the time of authentication and optionally\nrefreshed during the session. The nature of a session depends on the application, such\nas:\n• A web browser session with a “session” cookie\n• An instance of a mobile application that retains a session secret\nSession secrets that are used as bearer tokens for session management SHOULD NOT\nbe persistent (i.e., retained across a restart of the associated application or a reboot of\nthe host device) because they are tied to specific sessions that a restart or reboot would\nend. Cookies and similar “remember my browser” features SHALL NOT be used instead\nof authentication except as provided for reauthentication at AAL2 in Sec. 2.2.3 when the\ninactivity limit has been exceeded but the time limit has not. 53",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0209",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "g (i.e., the session host). A session secret SHALL be shared between\nthe subscriber’s software and the accessed service. This secret binds the two ends of\nthe session and allows the subscriber to continue using the service over time. The secret\nSHALL be directly presented by the subscriber’s software, or possession of the secret\nSHALL be proven using a cryptographic mechanism. The continuity of authenticated sessions SHALL be based on the possession of a session\nsecret that is issued by the session host at the time of authentication and optionally\nrefreshed during the session.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0010",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 13",
+   "text": "For languages that execute from source code, the credentials' source file must not reside in the same browsable or executable file directory tree in which the executing body of code resides.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0207",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management\nThis section is normative. Once an authentication event has occurred, it is often desirable to allow the subscriber\nto continue using the application across multiple subsequent interactions without\nrequiring them to repeat the authentication event. This is particularly the case with\nfederation scenarios (see [SP800-63C]) in which the authentication event necessarily\ninvolves the coordination of several components and parties across a network. To facilitate this behavior, a session MAY be started in response to an authentication\nevent and continue until it is terminated. The session MAY be terminated for any\nnumber of reasons, including an inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0390",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 125",
+   "text": "s privacy risks, and considers the privacy impacts of all agency actions and\npolicies that involve personal information. session\nA persistent interaction between a subscriber and an endpoint, either an RP or a CSP. A\nsession begins with an authentication event and ends with a session termination event. A session is bound by the use of a session secret that the subscriber’s software (e.g.,\nbrowser, application, OS) can present to the RP to prove association of the session with\nthe authentication event. session hijack attack\nAn attack in which the attacker is able to insert themselves between a claimant and a\nverifier after a successful authentication exchange between the latter two parties. The\nattacker is able to pose as a subscriber to the verifier or vice versa to control session data\nexchange. Sessions between the claimant and the RP can be similarly compromised. shared secret\nA secret used in authentication that is known to the subscriber and the verifier.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0417",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A419:E419",
+   "text": "Control Identifier: IA-5 | Control (or Control Enhancement) Name: Authenticator Management | Control Text: Manage system authenticators by:\na. Verifying, as part of the initial authenticator distribution, the identity of the individual, group, role, service, or device receiving the authenticator;\nb. Establishing initial authenticator content for any authenticators issued by the organization;\nc. Ensuring that authenticators have sufficient strength of mechanism for their intended use;\nd. Establishing and implementing administrative procedures for initial authenticator distribution, for lost or compromised or damaged authenticators, and for revoking authenticators;\ne. Changing default authenticators prior to first use;\nf. Changing or refreshing authenticators [Assignment: organization-defined time period by authenticator type] or when [Assignment: organization-defined events] occur;\ng. Protecting authenticator content from unauthorized disclosure and modification;\nh. Requiring individuals to take, and having devices implement, specific controls to protect authenticators; and\ni. Changing authenticators for group or role accounts when membership to those accounts changes. | Discussion: Authenticators include passwords, cryptographic devices, biometrics, certificates, one-time password devices, and ID badges. Device authenticators include certificates and passwords. Initial authenticator content is the actual content of the authenticator (e.g., the initial password). In contrast, the requirements for authenticator content contain specific criteria or characteristics (e.g., minimum password length). Developers may deliver system components with factory default authentication credentials (i.e., passwords) to allow for initial installation and configuration. Default authentication credentials are often well known, easily discoverable, and present a significant risk. The requirement to protect individual authenticators may be implemented via control PL-4 or PS-6 for authenticators in the possession of individuals and by controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including passwords stored in hashed or encrypted formats or files containing encrypted or hashed passwords accessible with administrator privileges.\nSystems support authenticator management by organization-defined settings and restrictions for various authenticator characteristics (e.g., minimum password length, validation time window for time synchronous one-time tokens, and number of allowed rejections during the verification stage of biometric authentication). Actions can be taken to safeguard individual authenticators, including maintaining possession of authenticators, not sharing authenticators with others, and immediately reporting lost, stolen, or compromised authenticators. Authenticator management includes issuing and revoking authenticators for temporary access when no longer needed. | Related Controls: AC-3, AC-6, CM-6, IA-2, IA-4, IA-7, IA-8, IA-9, MA-4, PE-2, PL-4, SC-12, SC-13.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0214",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 66",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nexample technology. Additional informative guidance is available in the Open\nWorldwide Application Security Project (OWASP) Session Management Cheat Sheet\n[OWASP-session]. Sessions SHOULD provide a readily accessible mechanism for subscribers to terminate\n(i.e., log off) their session when their interaction is complete. Session logoff gives\nthe subscriber additional confidence and control over the security of their session,\nparticularly if the endpoint might be accessible to others. 5.1.1. Browser Cookies\nBrowser cookies are the predominant mechanism by which a session is created and\ntracked when a subscriber accesses a service. Cookies are not authenticators but are\nsuitable as short-term secrets for the duration of a session. Cookies used for session maintenance:\n1. SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions. 2.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0212",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "thentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation. A session MAY be considered at a lower\nAAL than the authentication event but SHALL NOT be considered at a higher AAL than the\nauthentication event. The secrets used for session binding SHALL meet all of the following requirements:\n1. Secrets are established during or immediately following authentication. 2. Secrets are established using input from an approved random bit generator, as\ndescribed in Sec. 3.2.12, and are at least 64 bits in length. 3. Secrets are erased or invalidated by the session subject when the subscriber logs\nout. 4. Secrets are either transferred from the session host to the RP or CSP via an\nauthenticated protected channel or derived from keys that are established as part\nof establishing a valid, mutually authenticated protected channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1158",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1160:E1160",
+   "text": "Control Identifier: SI-20 | Control (or Control Enhancement) Name: Tainting | Control Text: Embed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [Assignment: organization-defined systems or system components]. | Discussion: Many cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active tainting approach can include embedding software in the data that is able to call home, thereby alerting the organization to its capture, and possibly its location, and the path by which it was exfiltrated or removed. | Related Controls: AU-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0182",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "f at least 112 bits in length SHALL be\nrequired. • The subscriber SHALL transfer the binding code to the other endpoint. This\ntransfer SHALL either be manual or via a local out-of-band method (e.g., QR code). The binding code SHALL NOT be communicated over any insecure channel (e.g.,\nemail). • The binding code SHALL be usable only once and SHALL be valid for a maximum of\n10 minutes. • Following the binding of the new authenticator (or issuance of a certificate, in the\ncase of PKI-based authenticators), the CSP SHOULD encourage the subscriber to\nauthenticate with the new authenticator to confirm that the process has been\ncompleted successfully. • The CSP SHALL provide clear instructions on what the subscriber should do in the\nevent of an authenticator binding mishap (e.g., making a button available to be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0769",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A771:E771",
+   "text": "Control Identifier: SA-8(5) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Efficiently Mediated Access | Control Text: Implement the security design principle of efficiently mediated access in [Assignment: organization-defined systems or system components]. | Discussion: The principle of efficiently mediated access states that policy enforcement mechanisms utilize the least common mechanism available while satisfying stakeholder requirements within expressed constraints. The mediation of access to system resources (i.e., CPU, memory, devices, communication ports, services, infrastructure, data, and information) is often the predominant security function of secure systems. It also enables the realization of protections for the capability provided to stakeholders by the system. Mediation of resource access can result in performance bottlenecks if the system is not designed correctly. For example, by using hardware mechanisms, efficiently mediated access can be achieved. Once access to a low-level resource such as memory has been obtained, hardware protection mechanisms can ensure that out-of-bounds access does not occur. | Related Controls: AC-25.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0823",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A825:E825",
+   "text": "Control Identifier: SA-11(8) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Dynamic Code Analysis | Control Text: Require the developer of the system, system component, or system service to employ dynamic code analysis tools to identify common flaws and document the results of the analysis. | Discussion: Dynamic code analysis provides runtime verification of software programs using tools capable of monitoring programs for memory corruption, user privilege issues, and other potential security problems. Dynamic code analysis employs runtime tools to ensure that security functionality performs in the way it was designed. A type of dynamic analysis, known as fuzz testing, induces program failures by deliberately introducing malformed or random data into software programs. Fuzz testing strategies are derived from the intended use of applications and the functional and design specifications for the applications. To understand the scope of dynamic code analysis and the assurance provided, organizations may also consider conducting code coverage analysis (i.e., checking the degree to which the code has been tested using metrics such as percent of subroutines tested or percent of program statements called during execution of the test suite) and/or concordance analysis (i.e., checking for words that are out of place in software code, such as non-English language words or derogatory terms). | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0103",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "rized disclosure\nby access controls that limit access to the keys to only those software components that\nrequire access. When binding a single-factor OTP authenticator to a subscriber account, the verifier or\nassociated CSP SHALL use approved cryptography for key establishment to generate and\nexchange keys or to obtain the secrets required to duplicate the authenticator output. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen collecting the OTP. Verifiers SHALL accept a given OTP only once while it is valid\nto provide replay resistance, as described in Sec. 3.2.7. If a claimant’s authentication is\ndenied due to the duplicate use of an OTP, verifiers MAY warn the claimant if an attacker\nhas been able to authenticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0110",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "rized disclosure by access controls that limit access to the keys to only those\nsoftware components that require access. When binding a multi-factor OTP authenticator to a subscriber account, the verifier or\nassociated CSP SHALL use approved cryptography for key establishment to generate and\nexchange keys or to obtain the secrets required to duplicate the authenticator output. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen collecting the OTP. Verifiers SHALL accept a given OTP only once while it is valid\nto provide replay resistance, as described in Sec. 3.2.7. If a claimant’s authentication is\ndenied due to the duplicate use of an OTP, verifiers MAY warn the claimant if an attacker\nhas been able to authenticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0662",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A664:E664",
+   "text": "Control Identifier: PM-24 | Control (or Control Enhancement) Name: Data Integrity Board | Control Text: Establish a Data Integrity Board to:\na. Review proposals to conduct or participate in a matching program; and\nb. Conduct an annual review of all matching programs in which the agency has participated. | Discussion: A Data Integrity Board is the board of senior officials designated by the head of a federal agency and is responsible for, among other things, reviewing the agency’s proposals to conduct or participate in a matching program and conducting an annual review of all matching programs in which the agency has participated. As a general matter, a matching program is a computerized comparison of records from two or more automated PRIVACT systems of records or an automated system of records and automated records maintained by a non-federal agency (or agent thereof). A matching program either pertains to Federal benefit programs or Federal personnel or payroll records. At a minimum, the Data Integrity Board includes the Inspector General of the agency, if any, and the senior agency official for privacy. | Related Controls: AC-4, PM-19, PM-23, PT-2, PT-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0363",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 116",
+   "text": "re not limited to fingerprints, palm\nprints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral\ncharacteristics include keystroke cadence, the angle of holding a smartphone, screen\npressure, typing speed, mouse or mobile phone movements, and gyroscope position,\namong others. blocklist\nA documented list of specific elements that are blocked, per policy decision. This\nconcept has historically been known as a “blacklist.”\nchallenge-response protocol\nAn authentication protocol in which the verifier sends the claimant a challenge (e.g.,\na random value or nonce) that the claimant combines with a secret (e.g., by hashing\nthe challenge and a shared secret together or by applying a private-key operation\nto the challenge) to generate a response that is sent to the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0332",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 103",
+   "text": "ning that not all deployments of WebAuthn credentials will meet the requirements\nof federal agencies for implementation. The specification has a series of flags that the RP application can request from the\nauthenticator to provide additional context for the authentication event and determine\n8Federal enterprise systems include those considered in scope for PIV guidance, such as government\ncontractors, government employees, and mission partners. It does not include government-to-consumer\nor public-facing use cases. 92",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0771",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A773:E773",
+   "text": "Control Identifier: SA-8(7) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Reduced Complexity | Control Text: Implement the security design principle of reduced complexity in [Assignment: organization-defined systems or system components]. | Discussion: The principle of reduced complexity states that the system design is as simple and small as possible. A small and simple design is more understandable, more analyzable, and less prone to error. The reduced complexity principle applies to any aspect of a system, but it has particular importance for security due to the various analyses performed to obtain evidence about the emergent security property of the system. For such analyses to be successful, a small and simple design is essential. Application of the principle of reduced complexity contributes to the ability of system developers to understand the correctness and completeness of system security functions. It also facilitates the identification of potential vulnerabilities. The corollary of reduced complexity states that the simplicity of the system is directly related to the number of vulnerabilities it will contain; that is, simpler systems contain fewer vulnerabilities. An benefit of reduced complexity is that it is easier to understand whether the intended security policy has been captured in the system design and that fewer vulnerabilities are likely to be introduced during engineering development. An additional benefit is that any such conclusion about correctness, completeness, and the existence of vulnerabilities can be reached with a higher degree of assurance in contrast to conclusions reached in situations where the system design is inherently more complex. Transitioning from older technologies to newer technologies (e.g., transitioning from IPv4 to IPv6) may require implementing the older and newer technologies simultaneously during the transition period. This may result in a temporary increase in system complexity during the transition. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0019",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A21:E21",
+   "text": "Control Identifier: AC-3(4) | Control (or Control Enhancement) Name: Access Enforcement | Discretionary Access Control | Control Text: Enforce [Assignment: organization-defined discretionary access control policy] over the set of covered subjects and objects specified in the policy, and where the policy specifies that a subject that has been granted access to information can do one or more of the following:\n(a) Pass the information to any other subjects or objects;\n(b) Grant its privileges to other subjects; \n(c) Change security attributes on subjects, objects, the system, or the system’s components;\n(d) Choose the security attributes to be associated with newly created or revised objects; or\n(e) Change the rules governing access control. | Discussion: When discretionary access control policies are implemented, subjects are not constrained with regard to what actions they can take with information for which they have already been granted access. Thus, subjects that have been granted access to information are not prevented from passing the information to other subjects or objects (i.e., subjects have the discretion to pass). Discretionary access control can operate in conjunction with mandatory access control as described in AC-3(3) and AC-3(15). A subject that is constrained in its operation by mandatory access control policies can still operate under the less rigorous constraints of discretionary access control. Therefore, while AC-3(3) imposes constraints that prevent a subject from passing information to another subject operating at a different impact or classification level, AC-3(4) permits the subject to pass the information to any subject at the same impact or classification level. The policy is bounded by the system. Once the information is passed outside of system control, additional means may be required to ensure that the constraints remain in effect. While traditional definitions of discretionary access control require identity-based access control, that limitation is not required for this particular use of discretionary access control. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0333",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nwhether it meets the RP’s access policies. This section describes certain flags in the\nWebAuthn specification that federal agencies acting as RPs should understand and\ninterrogate when building their syncable authenticator implementations to align with\nAAL2 guidelines. The following requirements apply to WebAuthn Level 3 flags:\nUser Present (UP)\nThe User Present flag indicates that a “presence” test confirmed that the user has\ninteracted with the authenticator (e.g., tapping a hardware token inserted into a\nUSB port). This supports authentication intent, as described in Sec. 3.2.8. Verifiers\nSHOULD confirm that the User Present flag has been set. User Verified (UV)\nThe User Verified flag indicates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

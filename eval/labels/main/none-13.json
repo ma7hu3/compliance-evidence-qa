@@ -1,0 +1,801 @@
+{
+ "id": "none-13",
+ "key_terms": [
+  "backup",
+  "Cryptographic Protection"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0368",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A370:E370",
+   "text": "Control Identifier: CP-9 | Control (or Control Enhancement) Name: System Backup | Control Text: a. Conduct backups of user-level information contained in [Assignment: organization-defined system components] [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives];\nb. Conduct backups of system-level information contained in the system [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives];\nc. Conduct backups of system documentation, including security- and privacy-related documentation [Assignment: organization-defined frequency consistent with recovery time and recovery point objectives]; and  \nd. Protect the confidentiality, integrity, and availability of backup information. | Discussion: System-level information includes system state information, operating system software, middleware, application software, and licenses. User-level information includes information other than system-level information. Mechanisms employed to protect the integrity of system backups include digital signatures and cryptographic hashes. Protection of system backup information while in transit is addressed by MP-5 and SC-8. System backups reflect the requirements in contingency plans as well as other organizational requirements for backing up information. Organizations may be subject to laws, executive orders, directives, regulations, or policies with requirements regarding specific categories of information (e.g., personal health information). Organizational personnel consult with the senior agency official for privacy and legal counsel regarding such requirements. | Related Controls: CP-2, CP-6, CP-10, MP-4, MP-5, SC-8, SC-12, SC-13, SI-4, SI-13.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 1,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0118",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "fier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1. Multi-Factor Cryptographic Authenticators\nMulti-factor cryptographic authenticators encapsulate one or more authentication keys\nthat SHALL only be accessible through the presentation and verification of an activation\nfactor (i.e., a password or a biometric characteristic). Non-exportable authentication\nkeys, suitable for use at AAL3, SHALL be stored in an isolated execution environment\nthat is protected by hardware or in a separate processor with a controlled interface to\nthe central processing unit of the user endpoint. Exportable authentication keys (usable\nat AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage).",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0335",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "ewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced. Verifiers MAY use this flag to establish policies that restrict the use\nof syncable authenticators. This flag is necessary to distinguish authenticators that\nare device-bound from those that may be cloned to more than one device. Backup State\nThe Backup State flag indicates whether an authenticator has been synced\nto a different device. Verifiers MAY use this flag to establish restrictions on\nauthenticators that are synced to other devices. Agencies SHOULD NOT condition\nacceptance based on this flag for public-facing applications due to user experience\nconcerns. In addition to the flags specified above, agencies may wish to gain additional information\non the origins and capabilities of the syncable authenticators that they choose to\nimplement and accept.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0078",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "d recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions. A look-up secret is “something\nyou have.”\nLook-up secrets are not phishing-resistant. 3.1.2.1. Look-Up Secret Authenticators\nCSPs that create look-up secret authenticators SHALL use an approved random bit\ngenerator, as described in Sec. 3.2.12, to generate the list of secrets and SHALL deliver\nthe authenticator list securely to the subscriber (e.g., in an in-person session, via an\nonline session, through the postal mail to a contact address). If delivered via an online\nsession, the session SHALL be authenticated by the subscriber at AAL2 or higher and\nSHALL deliver the secrets through an authenticated protected channel and in accordance\nwith the post-enrollment binding requirements in Sec. 4.1.2. Look-up secrets SHALL be\nat least six decimal digits (or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0172",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "authentication keys are considered more secure, and accordingly, non-exportable\ncryptographic keys are required at AAL3. The authentication keys on syncable\nauthenticators are inherently exportable (see Appendix B). 5Detailed information on generating random values may be found in [SP800-90A], [SP800-90B], and\n[SP800-90C]. 41",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0347",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 108",
+   "text": "Threat or Challenge | Description | Mitigations\n |  | Implement sync fabric access controls that prevent anyone other than the authenticated user from accessing the authentication key.\n |  | Evaluate cloud services for baseline security features (e.g., FISMA moderate protections or comparable).\n |  | Leverage hardware security modules to protect encrypted keys.\nUnauthorized access to sync fabric and recovery | Synced keys are accessible via cloud-based account recovery processes, which represent a potential weakness to the authenticators. | Implement authentication recovery processes that are consistent with SP 800-63B.\n |  | Restrict recovery capabilities for federal enterprise keys through device management or managed account capabilities.\n |  | Bind multiple authenticators at AAL2 and above to support recovery.\n |  | Require AAL2 authentication to add any new authenticators for user access to the sync fabric.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0371",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A373:E373",
+   "text": "Control Identifier: CP-9(3) | Control (or Control Enhancement) Name: System Backup | Separate Storage for Critical Information | Control Text: Store backup copies of [Assignment: organization-defined critical system software and other security-related information] in a separate facility or in a fire rated container that is not collocated with the operational system. | Discussion: Separate storage for critical information applies to all critical information regardless of the type of backup storage media. Critical system software includes operating systems, middleware, cryptographic key management systems, and intrusion detection systems. Security-related information includes inventories of system hardware, software, and firmware components. Alternate storage sites, including geographically distributed architectures, serve as separate storage facilities for organizations. Organizations may provide separate storage by implementing automated backup processes at alternative storage sites (e.g., data centers). The General Services Administration (GSA) establishes standards and specifications for security and fire rated containers. | Related Controls: CM-2, CM-6, CM-8.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0329",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 103",
+   "text": " | Syncing authentication keys inherently means that the key can be exported. Authentication at AAL2 may be supported subject to the above requirements. However, syncing violates the non-exportability requirements of AAL3. Similar protocols using keys not stored in an exportable manner that meet the other requirements of AAL3 may be used.\n",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0376",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A378:E378",
+   "text": "Control Identifier: CP-9(8) | Control (or Control Enhancement) Name: System Backup | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of [Assignment: organization-defined backup information]. | Discussion: The selection of cryptographic mechanisms is based on the need to protect the confidentiality and integrity of backup information. The strength of mechanisms selected is commensurate with the security category or classification of the information. Cryptographic protection applies to system backup information in storage at both primary and alternate locations. Organizations that implement cryptographic mechanisms to protect information at rest also consider cryptographic key management solutions. | Related Controls: SC-12, SC-13, SC-28.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1158",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1160:E1160",
+   "text": "Control Identifier: SI-20 | Control (or Control Enhancement) Name: Tainting | Control Text: Embed data or capabilities in the following systems or system components to determine if organizational data has been exfiltrated or improperly removed from the organization: [Assignment: organization-defined systems or system components]. | Discussion: Many cyber-attacks target organizational information, or information that the organization holds on behalf of other entities (e.g., personally identifiable information), and exfiltrate that data. In addition, insider attacks and erroneous user procedures can remove information from the system that is in violation of the organizational policies. Tainting approaches can range from passive to active. A passive tainting approach can be as simple as adding false email names and addresses to an internal database. If the organization receives email at one of the false email addresses, it knows that the database has been compromised. Moreover, the organization knows that the email was sent by an unauthorized entity, so any packets it includes potentially contain malicious code, and that the unauthorized entity may have potentially obtained a copy of the database. Another tainting approach can include embedding false data or steganographic data in files to enable the data to be found via open-source analysis. Finally, an active tainting approach can include embedding software in the data that is able to call home, thereby alerting the organization to its capture, and possibly its location, and the path by which it was exfiltrated or removed. | Related Controls: AU-13.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0074",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices. Verifiers MAY make limited allowances for mistyping (e.g., removing leading and trailing\nwhitespace characters before verification, allowing the verification of passwords with\ndiffering cases for the leading character) if the password remains at least the required\nminimum length after such processing and the complexity of the resulting password is\nnot significantly reduced. Verifiers and CSPs SHALL use approved encryption and an authenticated protected\nchannel when requesting passwords. Verifiers SHALL store passwords in a form that is resistant to offline attacks. Passwords\nSHALL be salted and hashed using a suitable password hashing scheme. Password\nhashing schemes take a password, a salt, and a cost factor as inputs and generate a\npassword hash.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0086",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": " | Confirmation codes that are sent to validate email addresses or are issued as recovery codes (see Sec. 4.2.1.2) are not authentication processes and not affected by the above prohibition.\n",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0121",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 40",
+   "text": " | Cloud-hosted wallets are not considered cryptographic multi-factor authenticators because access is maintained through authentication over the internet rather than locally. All authentication information from hosted wallets is treated as an assertion, as addressed in Sec. 5 of [SP800-63C].\n",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0898",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A900:E900",
+   "text": "Control Identifier: SC-5(3) | Control (or Control Enhancement) Name: Denial-of-service Protection | Detection and Monitoring | Control Text: (a) Employ the following monitoring tools to detect indicators of denial-of-service attacks against, or launched from, the system: [Assignment: organization-defined monitoring tools]; and\n(b) Monitor the following system resources to determine if sufficient resources exist to prevent effective denial-of-service attacks: [Assignment: organization-defined system resources]. | Discussion: Organizations consider the utilization and capacity of system resources when managing risk associated with a denial of service due to malicious attacks. Denial-of-service attacks can originate from external or internal sources. System resources that are sensitive to denial of service include physical disk storage, memory, and CPU cycles. Techniques used to prevent denial-of-service attacks related to storage utilization and capacity include instituting disk quotas, configuring systems to automatically alert administrators when specific storage capacity thresholds are reached, using file compression technologies to maximize available storage space, and imposing separate partitions for system and user data. | Related Controls: CA-7, SI-4.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0327",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 102",
+   "text": "g\nrequirements apply to keys that are managed in this manner:\n• All keys SHALL be generated using approved cryptography. • Authentication keys that are cloned or exported from a device to a sync fabric\nSHALL only be stored in an encrypted form using a key with the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the\ndate of this publication). These keys SHOULD be encrypted using a method that\nemploys a user-controlled secret. • All authentication transactions SHALL perform private-key operations on the local\ndevice using cryptographic keys that are generated on-device or recovered from\nthe sync fabric. • Authentication keys stored in the sync fabric SHALL be protected by access control\nmechanisms such that only the authenticated user can access their authentication\nkeys in the sync fabric.",
+   "found_by": {
+    "bge": 16,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0006",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 8",
+   "text": "Database credentials may not reside in the documents tree of a web server.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0369",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A371:E371",
+   "text": "Control Identifier: CP-9(1) | Control (or Control Enhancement) Name: System Backup | Testing for Reliability and Integrity | Control Text: Test backup information [Assignment: organization-defined frequency] to verify media reliability and information integrity. | Discussion: Organizations need assurance that backup information can be reliably retrieved. Reliability pertains to the systems and system components where the backup information is stored, the operations used to retrieve the information, and the integrity of the information being retrieved. Independent and specialized tests can be used for each of the aspects of reliability. For example, decrypting and transporting (or transmitting) a random sample of backup files from the alternate storage or backup site and comparing the information to the same information at the primary processing site can provide such assurance. | Related Controls: CP-4.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0165",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": " | Encrypting only the activation secret and not the entire authentication transaction may expose sensitive information (e.g., the identity of the RP), although this would require the attacker to be very close to the subscriber. Special care should be taken with authenticators that contain personal information but do not require authenticated pairing. Encryption SHOULD be used to protect that information against eavesdropping attacks.\n",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0015",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 20",
+   "text": "Coding Techniques for Implementing this Policy\n[Add references to your site-specific guidelines for the different coding languages such as Perl, JAVA, C and/or Cpro.]",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1073",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1075:E1075",
+   "text": "Control Identifier: SI-4(10) | Control (or Control Enhancement) Name: System Monitoring | Visibility of Encrypted Communications | Control Text: Make provisions so that [Assignment: organization-defined encrypted communications traffic] is visible to [Assignment: organization-defined system monitoring tools and mechanisms]. | Discussion: Organizations balance the need to encrypt communications traffic to protect data confidentiality with the need to maintain visibility into such traffic from a monitoring perspective. Organizations determine whether the visibility requirement applies to internal encrypted traffic, encrypted traffic intended for external destinations, or a subset of the traffic types. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0035",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A37:E37",
+   "text": "Control Identifier: AC-4(4) | Control (or Control Enhancement) Name: Information Flow Enforcement | Flow Control of Encrypted Information | Control Text: Prevent encrypted information from bypassing [Assignment: organization-defined information flow control mechanisms] by [Selection (one or more): decrypting the information; blocking the flow of the encrypted information; terminating communications sessions attempting to pass encrypted information; [Assignment: organization-defined procedure or method]]. | Discussion: Flow control mechanisms include content checking, security policy filters, and data type identifiers. The term encryption is extended to cover encoded data not recognized by filtering mechanisms. | Related Controls: SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0384",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 123",
+   "text": "s that were encrypted by the corresponding public key, or\n4. Compute a shared secret during a key-agreement transaction. protected session\nA session in which messages between two participants are encrypted and integrity is\nprotected using a set of shared secrets called “session keys.” A protected session is said\nto be authenticated if one participant proves possession of one or more authenticators\nin addition to the session keys and if the other party can verify the identity associated\nwith the authenticators during the session. If both participants are authenticated, the\nprotected session is said to be mutually authenticated. pseudonym\nA name other than a legal name. pseudonymous identifier\nA meaningless but unique identifier that does not allow the RP to infer anything\nregarding the subscriber but that does permit the RP to associate multiple interactions\nwith a single subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0109",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A111:E111",
+   "text": "Control Identifier: AC-17 | Control (or Control Enhancement) Name: Remote Access | Control Text: a. Establish and document usage restrictions, configuration/connection requirements, and implementation guidance for each type of remote access allowed; and\nb. Authorize each type of remote access to the system prior to allowing such connections. | Discussion: Remote access is access to organizational systems (or processes acting on behalf of users) that communicate through external networks such as the Internet. Types of remote access include dial-up, broadband, and wireless. Organizations use encrypted virtual private networks (VPNs) to enhance confidentiality and integrity for remote connections. The use of encrypted VPNs provides sufficient assurance to the organization that it can effectively treat such connections as internal networks if the cryptographic mechanisms used are implemented in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Still, VPN connections traverse external networks, and the encrypted VPN does not enhance the availability of remote connections. VPNs with encrypted tunnels can also affect the ability to adequately monitor network communications traffic for malicious code. Remote access controls apply to systems other than public web servers or systems designed for public access. Authorization of each remote access type addresses authorization prior to allowing remote access without specifying the specific formats for such authorization. While organizations may use information exchange and system connection security agreements to manage remote access connections to other systems, such agreements are addressed as part of CA-3. Enforcing access restrictions for remote access is addressed via AC-3. | Related Controls: AC-2, AC-3, AC-4, AC-18, AC-19, AC-20, CA-3, CM-10, IA-2, IA-3, IA-8, MA-4, PE-17, PL-2, PL-4, SC-10, SC-12, SC-13, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0167",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "onveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated. When using a wireless technology with an effective range of less than 1 meter (e.g.,\nNFC), any activation secret transmitted from the endpoint to the authenticator SHALL\nbe encrypted using a key that is established between the devices. An authenticated\nconnection SHOULD be used. A pairing code SHALL be used if the authenticator is\nconfigured to require authenticated pairing. Network connections and wireless technologies with an effective range of 1 meter or\nmore (e.g., Bluetooth Low Energy [BLE]) SHALL use an authenticated protected channel\nbetween the authenticator and endpoint. The entire authentication transaction SHALL\nbe encrypted. The key established by the association process may be either temporary (i.e., valid\nfor a limited number of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0424",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A426:E426",
+   "text": "Control Identifier: IA-5(7) | Control (or Control Enhancement) Name: Authenticator Management | No Embedded Unencrypted Static Authenticators | Control Text: Ensure that unencrypted static authenticators are not embedded in applications or other forms of static storage. | Discussion: In addition to applications, other forms of static storage include access scripts and function keys. Organizations exercise caution when determining whether embedded or stored authenticators are in encrypted or unencrypted form. If authenticators are used in the manner stored, then those representations are considered unencrypted authenticators. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0356",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "nel that uses approved cryptography in which the\nconnection initiator (client) has authenticated the recipient (server). Authenticated\nprotected channels are encrypted to provide confidentiality and protection against\nactive intermediaries and are frequently used in the user authentication process. Transport Layer Security (TLS) and Datagram Transport Layer Security (DTLS) [RFC9325]\nare examples of authenticated protected channels in which the certificate presented\nby the recipient is verified by the initiator. Unless otherwise specified, authenticated\nprotected channels do not require the server to authenticate the client. Authentication\nof the server is often accomplished through a certificate chain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0164",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "oustic technologies. The potential for such attacks on wireless connections depends on the technology’s\neffective range. To minimize the attack surface for threats to the authenticator-endpoint\nconnection, the authentication process SHALL require physical proximity between the\nauthenticator and endpoint by establishing a wireless connection with a range of no\nmore than 240 meters.3\nWireless connections SHALL establish a key for encrypted communication between the\nauthenticator and endpoint in one of the following ways:\n3The limit of 240 meters was chosen based on the maximum expected range of a Bluetooth connection. 39",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0946",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A948:E948",
+   "text": "Control Identifier: SC-12(6) | Control (or Control Enhancement) Name: Cryptographic Key Establishment and Management | Physical Control of Keys | Control Text: Maintain physical control of cryptographic keys when stored information is encrypted by external service providers. | Discussion: For organizations that use external service providers (e.g., cloud service or data center providers), physical control of cryptographic keys provides additional assurance that information stored by such external providers is not subject to unauthorized disclosure or modification. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0355",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nattestation\nInformation conveyed to the CSP, generally at the time that an authenticator is bound, to\ndescribe the characteristics of a connected authenticator or the endpoint involved in an\nauthentication operation. attribute\nA quality or characteristic ascribed to someone or something. An identity attribute is an\nattribute about the identity of a subscriber (e.g., name, date of birth, address). attribute validation\nThe process or act of confirming that a set of attributes are accurate and associated with\na real-life identity. See validation. authenticate\nSee authentication. authenticated protected channel\nAn encrypted communication channel that uses approved cryptography in which the\nconnection initiator (client) has authenticated the recipient (server).",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1014",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1016:E1016",
+   "text": "Control Identifier: SC-37 | Control (or Control Enhancement) Name: Out-of-band Channels | Control Text: Employ the following out-of-band channels for the physical delivery or electronic transmission of [Assignment: organization-defined information, system components, or devices] to [Assignment: organization-defined individuals or systems]: [Assignment: organization-defined out-of-band channels]. | Discussion: Out-of-band channels include local, non-network accesses to systems; network paths physically separate from network paths used for operational traffic; or non-electronic paths, such as the U.S. Postal Service. The use of out-of-band channels is contrasted with the use of in-band channels (i.e., the same channels) that carry routine operational traffic. Out-of-band channels do not have the same vulnerability or exposure as in-band channels. Therefore, the confidentiality, integrity, or availability compromises of in-band channels will not compromise or adversely affect the out-of-band channels. Organizations may employ out-of-band channels in the delivery or transmission of organizational items, including authenticators and credentials; cryptographic key management information; system and data backups; configuration management changes for hardware, firmware, or software; security updates; maintenance information; and malicious code protection updates. | Related Controls: AC-2, CM-3, CM-5, CM-7, IA-2, IA-4, IA-5, MA-4, SC-12, SI-3, SI-4, SI-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0344",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 107",
+   "text": "Threat or Challenge | Description | Mitigations\nUnauthorized key use or loss of control | Some syncable authenticator deployments support sharing authentication keys to devices that belong to other users who can then misuse the key. | Enforce enterprise device management features or managed profiles that prevent synced keys from being shared.\n |  | Provide mechanisms for users to view keys, key statuses, and whether/where keys have been shared.\n |  | Educate users about the risks of unauthorized key use through existing awareness and training mechanisms.\nSync fabric compromise | To support key syncing, most implementations clone keys to a sync fabric (i.e., a cloud- based service connected to multiple devices associated with an account). | Store only encrypted key material.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1088",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1090:E1090",
+   "text": "Control Identifier: SI-4(25) | Control (or Control Enhancement) Name: System Monitoring | Optimize Network Traffic Analysis | Control Text: Provide visibility into network traffic at external and key internal system interfaces to optimize the effectiveness of monitoring devices. | Discussion: Encrypted traffic, asymmetric routing architectures, capacity and latency limitations, and transitioning from older to newer technologies (e.g., IPv4 to IPv6 network protocol transition) may result in blind spots for organizations when analyzing network traffic. Collecting, decrypting, pre-processing, and distributing only relevant traffic to monitoring devices can streamline the efficiency and use of devices and optimize traffic analysis. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0243",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3. Authenticator Recovery\nThe weak point in many authentication mechanisms is the process followed when a\nsubscriber loses control of one or more authenticators and needs to replace them. In\nmany cases, the options for authenticating the subscriber are limited, and economic\nconcerns (e.g., the cost of maintaining call centers) motivate the use of inexpensive\nand often less secure backup authentication methods. To the extent that authenticator\nrecovery is human-assisted, social engineering attacks also pose risks. To maintain the integrity of the authentication factors, it is essential that one\nauthentication factor cannot be leveraged to obtain an authenticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0200",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A202:E202",
+   "text": "Control Identifier: AU-9(1) | Control (or Control Enhancement) Name: Protection of Audit Information | Hardware Write-once Media | Control Text: Write audit trails to hardware-enforced, write-once media. | Discussion: Writing audit trails to hardware-enforced, write-once media applies to the initial generation of audit trails (i.e., the collection of audit records that represents the information to be used for detection, analysis, and reporting purposes) and to the backup of those audit trails. Writing audit trails to hardware-enforced, write-once media does not apply to the initial generation of audit records prior to being written to an audit trail. Write-once, read-many (WORM) media includes Compact Disc-Recordable (CD-R), Blu-Ray Disc Recordable (BD-R), and Digital Versatile Disc-Recordable (DVD-R). In contrast, the use of switchable write-protection media, such as tape cartridges, Universal Serial Bus (USB) drives, Compact Disc Re-Writeable (CD-RW), and Digital Versatile Disc-Read Write (DVD-RW) results in write-protected but not write-once media. | Related Controls: AU-4, AU-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0201",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A203:E203",
+   "text": "Control Identifier: AU-9(2) | Control (or Control Enhancement) Name: Protection of Audit Information | Store on Separate Physical Systems or Components | Control Text: Store audit records [Assignment: organization-defined frequency] in a repository that is part of a physically different system or system component than the system or component being audited. | Discussion: Storing audit records in a repository separate from the audited system or system component helps to ensure that a compromise of the system being audited does not also result in a compromise of the audit records. Storing audit records on separate physical systems or components also preserves the confidentiality and integrity of audit records and facilitates the management of audit records as an organization-wide activity. Storing audit records on separate systems or components applies to initial generation as well as backup or long-term storage of audit records. | Related Controls: AU-4, AU-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0332",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A334:E334",
+   "text": "Control Identifier: CP-2 | Control (or Control Enhancement) Name: Contingency Plan | Control Text: a. Develop a contingency plan for the system that:\n1. Identifies essential mission and business functions and associated contingency requirements;\n2. Provides recovery objectives, restoration priorities, and metrics;\n3. Addresses contingency roles, responsibilities, assigned individuals with contact information;\n4. Addresses maintaining essential mission and business functions despite a system disruption, compromise, or failure; \n5. Addresses eventual, full system restoration without deterioration of the controls originally planned and implemented;\n6. Addresses the sharing of contingency information; and\n7. Is reviewed and approved by [Assignment: organization-defined personnel or roles];\nb. Distribute copies of the contingency plan to [Assignment: organization-defined key contingency personnel (identified by name and/or by role) and organizational elements];\nc. Coordinate contingency planning activities with incident handling activities;\nd. Review the contingency plan for the system [Assignment: organization-defined frequency];\ne. Update the contingency plan to address changes to the organization, system, or environment of operation and problems encountered during contingency plan implementation, execution, or testing;\nf. Communicate contingency plan changes to [Assignment: organization-defined key contingency personnel (identified by name and/or by role) and organizational elements];\ng. Incorporate lessons learned from contingency plan testing, training, or actual contingency activities into contingency testing and training; and\nh. Protect the contingency plan from unauthorized disclosure and modification. | Discussion: Contingency planning for systems is part of an overall program for achieving continuity of operations for organizational mission and business functions. Contingency planning addresses system restoration and implementation of alternative mission or business processes when systems are compromised or breached. Contingency planning is considered throughout the system development life cycle and is a fundamental part of the system design. Systems can be designed for redundancy, to provide backup capabilities, and for resilience. Contingency plans reflect the degree of restoration required for organizational systems since not all systems need to fully recover to achieve the level of continuity of operations desired. System recovery objectives reflect applicable laws, executive orders, directives, regulations, policies, standards, guidelines, organizational risk tolerance, and system impact level.\nActions addressed in contingency plans include orderly system degradation, system shutdown, fallback to a manual mode, alternate information flows, and operating in modes reserved for when systems are under attack. By coordinating contingency planning with incident handling activities, organizations ensure that the necessary planning activities are in place and activated in the event of an incident. Organizations consider whether continuity of operations during an incident conflicts with the capability to automatically disable the system, as specified in IR-4(5). Incident response planning is part of contingency planning for organizations and is addressed in the IR (Incident Response) family. | Related Controls: CP-3, CP-4, CP-6, CP-7, CP-8, CP-9, CP-10, CP-11, CP-13, IR-4, IR-6, IR-8, IR-9, MA-6, MP-2, MP-4, MP-5, PL-2, PM-8, PM-11, SA-15, SA-20, SC-7, SC-23, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0351",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A353:E353",
+   "text": "Control Identifier: CP-6 | Control (or Control Enhancement) Name: Alternate Storage Site | Control Text: a. Establish an alternate storage site, including necessary agreements to permit the storage and retrieval of system backup information; and\nb. Ensure that the alternate storage site provides controls equivalent to that of the primary site. | Discussion: Alternate storage sites are geographically distinct from primary storage sites and maintain duplicate copies of information and data if the primary storage site is not available. Similarly, alternate processing sites provide processing capability if the primary processing site is not available. Geographically distributed architectures that support contingency requirements may be considered alternate storage sites. Items covered by alternate storage site agreements include environmental conditions at the alternate sites, access rules for systems and facilities, physical and environmental protection requirements, and coordination of delivery and retrieval of backup media. Alternate storage sites reflect the requirements in contingency plans so that organizations can maintain essential mission and business functions despite compromise, failure, or disruption in organizational systems. | Related Controls: CP-2, CP-7, CP-8, CP-9, CP-10, MP-4, MP-5, PE-3, SC-36, SI-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0354",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A356:E356",
+   "text": "Control Identifier: CP-6(3) | Control (or Control Enhancement) Name: Alternate Storage Site | Accessibility | Control Text: Identify potential accessibility problems to the alternate storage site in the event of an area-wide disruption or disaster and outline explicit mitigation actions. | Discussion: Area-wide disruptions refer to those types of disruptions that are broad in geographic scope with such determinations made by organizations based on organizational assessments of risk. Explicit mitigation actions include duplicating backup information at other alternate storage sites if access problems occur at originally designated alternate sites or planning for physical access to retrieve backup information if electronic accessibility to the alternate site is disrupted. | Related Controls: RA-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0370",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A372:E372",
+   "text": "Control Identifier: CP-9(2) | Control (or Control Enhancement) Name: System Backup | Test Restoration Using Sampling | Control Text: Use a sample of backup information in the restoration of selected system functions as part of contingency plan testing. | Discussion: Organizations need assurance that system functions can be restored correctly and can support established organizational missions. To ensure that the selected system functions are thoroughly exercised during contingency plan testing, a sample of backup information is retrieved to determine whether the functions are operating as intended. Organizations can determine the sample size for the functions and backup information based on the level of assurance needed. | Related Controls: CP-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0373",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A375:E375",
+   "text": "Control Identifier: CP-9(5) | Control (or Control Enhancement) Name: System Backup | Transfer to Alternate Storage Site | Control Text: Transfer system backup information to the alternate storage site [Assignment: organization-defined time period and transfer rate consistent with the recovery time and recovery point objectives]. | Discussion: System backup information can be transferred to alternate storage sites either electronically or by the physical shipment of storage media. | Related Controls: CP-7, MP-3, MP-4, MP-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0374",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A376:E376",
+   "text": "Control Identifier: CP-9(6) | Control (or Control Enhancement) Name: System Backup | Redundant Secondary System | Control Text: Conduct system backup by maintaining a redundant secondary system that is not collocated with the primary system and that can be activated without loss of information or disruption to operations. | Discussion: The effect of system backup can be achieved by maintaining a redundant secondary system that mirrors the primary system, including the replication of information. If this type of redundancy is in place and there is sufficient geographic separation between the two systems, the secondary system can also serve as the alternate processing site. | Related Controls: CP-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0375",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A377:E377",
+   "text": "Control Identifier: CP-9(7) | Control (or Control Enhancement) Name: System Backup | Dual Authorization for Deletion or Destruction | Control Text: Enforce dual authorization for the deletion or destruction of [Assignment: organization-defined backup information]. | Discussion: Dual authorization ensures that deletion or destruction of backup information cannot occur unless two qualified individuals carry out the task. Individuals deleting or destroying backup information possess the skills or expertise to determine if the proposed deletion or destruction of information reflects organizational policies and procedures. Dual authorization may also be known as two-person control. To reduce the risk of collusion, organizations consider rotating dual authorization duties to other individuals. | Related Controls: AC-3, AC-5, MP-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0382",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A384:E384",
+   "text": "Control Identifier: CP-9(4) | Control (or Control Enhancement) Name: System Backup | Protection from Unauthorized Modification | Control Text: [Withdrawn: Incorporated into CP-9.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0383",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A385:E385",
+   "text": "Control Identifier: CP-10(6) | Control (or Control Enhancement) Name: System Recovery and Reconstitution | Component Protection | Control Text: Protect system components used for recovery and reconstitution. | Discussion: Protection of system recovery and reconstitution components (i.e., hardware, firmware, and software) includes physical and technical controls. Backup and restoration components used for recovery and reconstitution include router tables, compilers, and other system software. | Related Controls: AC-3, AC-6, MP-2, MP-4, PE-3, PE-6.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0593",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A595:E595",
+   "text": "Control Identifier: PE-11 | Control (or Control Enhancement) Name: Emergency Power | Control Text: Provide an uninterruptible power supply to facilitate [Selection (one or more): an orderly shutdown of the system; transition of the system to long-term alternate power] in the event of a primary power source loss. | Discussion: An uninterruptible power supply (UPS) is an electrical system or mechanism that provides emergency power when there is a failure of the main power source. A UPS is typically used to protect computers, data centers, telecommunication equipment, or other electrical equipment where an unexpected power disruption could cause injuries, fatalities, serious mission or business disruption, or loss of data or information. A UPS differs from an emergency power system or backup generator in that the UPS provides near-instantaneous protection from unanticipated power interruptions from the main power source by providing energy stored in batteries, supercapacitors, or flywheels. The battery duration of a UPS is relatively short but provides sufficient time to start a standby power source, such as a backup generator, or properly shut down the system. | Related Controls: AT-3, CP-2, CP-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "backup"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0202",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A204:E204",
+   "text": "Control Identifier: AU-9(3) | Control (or Control Enhancement) Name: Protection of Audit Information | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to protect the integrity of audit information and audit tools. | Discussion: Cryptographic mechanisms used for protecting the integrity of audit information include signed hash functions using asymmetric cryptography. This enables the distribution of the public key to verify the hash information while maintaining the confidentiality of the secret key used to generate the hash. | Related Controls: AU-10, SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0516",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A518:E518",
+   "text": "Control Identifier: MA-4(6) | Control (or Control Enhancement) Name: Nonlocal Maintenance | Cryptographic Protection | Control Text: Implement the following cryptographic mechanisms to protect the integrity and confidentiality of nonlocal maintenance and diagnostic communications: [Assignment: organization-defined cryptographic mechanisms]. | Discussion: Failure to protect nonlocal maintenance and diagnostic communications can result in unauthorized individuals gaining access to organizational information. Unauthorized access during remote maintenance sessions can result in a variety of hostile actions, including malicious code insertion, unauthorized changes to system parameters, and exfiltration of organizational information. Such actions can result in the loss or degradation of mission or business capabilities. | Related Controls: SC-8, SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0532",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A534:E534",
+   "text": "Control Identifier: MP-2(2) | Control (or Control Enhancement) Name: Media Access | Cryptographic Protection | Control Text: [Withdrawn: Incorporated into SC-28(1).]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0535",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A537:E537",
+   "text": "Control Identifier: MP-4(1) | Control (or Control Enhancement) Name: Media Storage | Cryptographic Protection | Control Text: [Withdrawn: Incorporated into SC-28(1).]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0541",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A543:E543",
+   "text": "Control Identifier: MP-5(4) | Control (or Control Enhancement) Name: Media Transport | Cryptographic Protection | Control Text: [Withdrawn: Incorporated into SC-28(1).]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0902",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A904:E904",
+   "text": "Control Identifier: SC-13(1) | Control (or Control Enhancement) Name: Cryptographic Protection | FIPS-validated Cryptography | Control Text: [Withdrawn: Incorporated into SC-13.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0906",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A908:E908",
+   "text": "Control Identifier: SC-13(2) | Control (or Control Enhancement) Name: Cryptographic Protection | NSA-approved Cryptography | Control Text: [Withdrawn: Incorporated into SC-13.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0931",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A933:E933",
+   "text": "Control Identifier: SC-8(1) | Control (or Control Enhancement) Name: Transmission Confidentiality and Integrity | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to [Selection (one or more): prevent unauthorized disclosure of information; detect changes to information] during transmission. | Discussion: Encryption protects information from unauthorized disclosure and modification during transmission. Cryptographic mechanisms that protect the confidentiality and integrity of information during transmission include TLS and IPSec. Cryptographic mechanisms used to protect information integrity include cryptographic hash functions that have applications in digital signatures, checksums, and message authentication codes. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0933",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A935:E935",
+   "text": "Control Identifier: SC-8(3) | Control (or Control Enhancement) Name: Transmission Confidentiality and Integrity | Cryptographic Protection for Message Externals | Control Text: Implement cryptographic mechanisms to protect message externals unless otherwise protected by [Assignment: organization-defined alternative physical controls]. | Discussion: Cryptographic protection for message externals addresses protection from the unauthorized disclosure of information. Message externals include message headers and routing information. Cryptographic protection prevents the exploitation of message externals and applies to internal and external networks or links that may be visible to individuals who are not authorized users. Header and routing information is sometimes transmitted in clear text (i.e., unencrypted) because the information is not identified by organizations as having significant value or because encrypting the information can result in lower network performance or higher costs. Alternative physical controls include protected distribution systems. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0936",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A938:E938",
+   "text": "Control Identifier: SC-13(3) | Control (or Control Enhancement) Name: Cryptographic Protection | Individuals Without Formal Access Approvals | Control Text: [Withdrawn: Incorporated into SC-13.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0944",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A946:E946",
+   "text": "Control Identifier: SC-13(4) | Control (or Control Enhancement) Name: Cryptographic Protection | Digital Signatures | Control Text: [Withdrawn: Incorporated into SC-13.]",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0947",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A949:E949",
+   "text": "Control Identifier: SC-13 | Control (or Control Enhancement) Name: Cryptographic Protection | Control Text: a. Determine the [Assignment: organization-defined cryptographic uses]; and\nb. Implement the following types of cryptography required for each specified cryptographic use: [Assignment: organization-defined types of cryptography for each specified cryptographic use]. | Discussion: Cryptography can be employed to support a variety of security solutions, including the protection of classified information and controlled unclassified information, the provision and implementation of digital signatures, and the enforcement of information separation when authorized individuals have the necessary clearances but lack the necessary formal access approvals. Cryptography can also be used to support random number and hash generation. Generally applicable cryptographic standards include FIPS-validated cryptography and NSA-approved cryptography. For example, organizations that need to protect classified information may specify the use of NSA-approved cryptography. Organizations that need to provision and implement digital signatures may specify the use of FIPS-validated cryptography. Cryptography is implemented in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: AC-2, AC-3, AC-7, AC-17, AC-18, AC-19, AU-9, AU-10, CM-11, CP-9, IA-3, IA-5, IA-7, MA-4, MP-2, MP-4, MP-5, SA-4, SA-8, SA-9, SC-8, SC-12, SC-20, SC-23, SC-28, SC-40, SI-3, SI-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0988",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A990:E990",
+   "text": "Control Identifier: SC-28(1) | Control (or Control Enhancement) Name: Protection of Information at Rest | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to prevent unauthorized disclosure and modification of the following information at rest on [Assignment: organization-defined system components or media]: [Assignment: organization-defined information]. | Discussion: The selection of cryptographic mechanisms is based on the need to protect the confidentiality and integrity of organizational information. The strength of mechanism is commensurate with the security category or classification of the information. Organizations have the flexibility to encrypt information on system components or media or encrypt data structures, including files, records, or fields. | Related Controls: AC-19, SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1101",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1103:E1103",
+   "text": "Control Identifier: SI-7(6) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Cryptographic Protection | Control Text: Implement cryptographic mechanisms to detect unauthorized changes to software, firmware, and information. | Discussion: Cryptographic mechanisms used to protect integrity include digital signatures and the computation and application of signed hashes using asymmetric cryptography, protecting the confidentiality of the key used to generate the hash, and using the public key to verify the hash information. Organizations that employ cryptographic mechanisms also consider cryptographic key management solutions. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Cryptographic Protection"
+   },
+   "relevant": false
+  }
+ ]
+}

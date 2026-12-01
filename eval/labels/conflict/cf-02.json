@@ -1,0 +1,414 @@
+{
+ "id": "cf-02",
+ "key_terms": [
+  "24 hours at AAL2",
+  "once per 12 hours"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0189",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 50",
+   "text": "sence of\nthe subscriber at an authenticated session (i.e., that the subscriber has not walked away without\nlogging out). A session SHALL NOT be extended past the guidelines in Sections 4.1.3, 4.2.3, and 4.3.3\n(depending on AAL) based on presentation of the session secret alone. Prior to session\nexpiration, the reauthentication time limit SHALL be extended by prompting the subscriber for\nthe authentication factor(s) specified in Table 7-1. When a session has been terminated, due to a time-out or other action, the user SHALL be\nrequired to establish a new session by authenticating again. Table 7-1 - AAL Reauthentication Requirements\nNote: At AAL2, a memorized secret or biometric, and not a physical authenticator, is\nrequired because the session secret is something you have, and an additional\nauthentication factor is required to continue the session.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0218",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated. Session activity SHALL reset\nthe inactivity timeout, and successful reauthentication during a session SHALL reset both\ntimeouts. The overall and inactivity timeout expiration limits depend on several factors, including\nthe AAL of the session, the environment in which the session is conducted (e.g., whether\nthe subscriber is in a restricted area), the type of endpoint being used (e.g., mobile\napplication, web-based), whether the endpoint is a managed device,7 and the nature\nof the application itself. The limits MAY also be extended when higher security session\nmaintenance technologies (e.g., device-bound mechanisms) are used. Agencies SHALL\nestablish and document the inactivity and overall time limits being enforced in a system\nsecurity plan, such as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0066",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 19",
+   "text": "4.2.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL2, authentication of the subscriber SHALL be repeated at least once per 12 hours\nduring an extended usage session, regardless of user activity. Reauthentication of the subscriber\nSHALL be repeated following any period of inactivity lasting 30 minutes or longer. The session\nSHALL be terminated (i.e., logged out) when either of these time limits is reached. Reauthentication of a session that has not yet reached its time limit MAY require only a\nmemorized secret or a biometric in conjunction with the still-valid session secret. The verifier\nMAY prompt the user to cause activity just before the inactivity timeout. 4.2.4 Security Controls\nThe CSP SHALL employ appropriately-tailored security controls from the moderate baseline of\nsecurity controls defined in SP 800-53 or equivalent federal (e.g., FEDRAMP) or industry\nstandard.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 1,
+    "key_term": "once per 12 hours"
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "performed as described in Section 7.2. At AAL2, authentication of the subscriber SHALL be repeated at least once per 12 hours during an extended usage session,"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0078",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 22",
+   "text": " | Requirement |  |  | AAL1 |  |  | AAL2 |  |  | AAL3 | \nReauthentication |  |  | 30 days |  |  | 12 hours or 30 minutes inactivity; MAY use one authentication factor |  |  | 12 hours or 15 minutes inactivity; SHALL use both authentication factors |  | ",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "| Reauthentication | | | 30 days | | | 12 hours or 30 minutes inactivity; MAY use one authentication factor | |"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 6,
+    "bm25": 12,
+    "key_term": "24 hours at AAL2"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "which SHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0212",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "thentication event. A session SHOULD inherit the AAL properties of the\nauthentication event that triggered its creation. A session MAY be considered at a lower\nAAL than the authentication event but SHALL NOT be considered at a higher AAL than the\nauthentication event. The secrets used for session binding SHALL meet all of the following requirements:\n1. Secrets are established during or immediately following authentication. 2. Secrets are established using input from an approved random bit generator, as\ndescribed in Sec. 3.2.12, and are at least 64 bits in length. 3. Secrets are erased or invalidated by the session subject when the subscriber logs\nout. 4. Secrets are either transferred from the session host to the RP or CSP via an\nauthenticated protected channel or derived from keys that are established as part\nof establishing a valid, mutually authenticated protected channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0074",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 21",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n10\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nWhen a biometric factor is used in authentication at AAL3, the verifier SHALL make a\ndetermination that the biometric sensor and subsequent processing meet the performance\nrequirements stated in Section 5.2.3. 4.3.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL3, authentication of the subscriber SHALL be repeated at least once per 12 hours\nduring an extended usage session, regardless of user activity, as described in Section 7.2. Reauthentication of the subscriber SHALL be repeated following any period of inactivity lasting\n15 minutes or longer. Reauthentication SHALL use both authentication factors. The session\nSHALL be terminated (i.e., logged out) when either of these time limits is reached.",
+   "found_by": {
+    "bge": 9,
+    "bm25": 17,
+    "key_term": "once per 12 hours"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0210",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "ion\nsecret that is issued by the session host at the time of authentication and optionally\nrefreshed during the session. The nature of a session depends on the application, such\nas:\n• A web browser session with a “session” cookie\n• An instance of a mobile application that retains a session secret\nSession secrets that are used as bearer tokens for session management SHOULD NOT\nbe persistent (i.e., retained across a restart of the associated application or a reboot of\nthe host device) because they are tied to specific sessions that a restart or reboot would\nend. Cookies and similar “remember my browser” features SHALL NOT be used instead\nof authentication except as provided for reauthentication at AAL2 in Sec. 2.2.3 when the\ninactivity limit has been exceeded but the time limit has not. 53",
+   "found_by": {
+    "bge": 10,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0040",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 16",
+   "text": "ted by or on behalf of federal agencies at AAL1\nSHALL be validated to meet the requirements of [FIPS140] Level 1. 2.1.3. Reauthentication\nThese guidelines provide for two types of timeouts, which are further described in\nSec. 5.2:\n1. An overall timeout limits the duration of an authenticated session to a specified\nperiod following authentication or a previous reauthentication. 2. An inactivity timeout terminates a session that has not had activity from the\nsubscriber for a specified period. 5",
+   "found_by": {
+    "bge": 11,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0182",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 48",
+   "text": "., the session host). A session secret SHALL be shared between the\nsubscriber’s software and the service being accessed. This secret binds the two ends of the\nsession, allowing the subscriber to continue using the service over time. The secret SHALL be\npresented directly by the subscriber’s software or possession of the secret SHALL be proven\nusing a cryptographic mechanism. The secret used for session binding SHALL be generated by the session host in direct response to\nan authentication event. A session SHOULD inherit the AAL properties of the authentication\nevent which triggered its creation. A session MAY be considered at a lower AAL than the\nauthentication event but SHALL NOT be considered at a higher AAL than the authentication\nevent. Secrets used for session binding:\n1. SHALL be generated by the session host during an interaction, typically immediately\nfollowing authentication. 2.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0058",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 17",
+   "text": "acks. Verifiers operated by government agencies at AAL1 SHALL be validated to meet the\nrequirements of FIPS 140 Level 1. 4.1.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2. At AAL1, reauthentication of the subscriber SHOULD be repeated at least once per 30 days\nduring an extended usage session, regardless of user activity. The session SHOULD be\nterminated (i.e., logged out) when this time limit is reached. 4.1.4 Security Controls\nThe CSP SHALL employ appropriately-tailored security controls from the low baseline of\nsecurity controls defined in SP 800-53 or equivalent federal (e.g., FEDRAMP) or industry\nstandard. The CSP SHALL ensure that the minimum assurance-related controls for low-\nimpact systems, or equivalent, are satisfied.",
+   "found_by": {
+    "bge": 14,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0165",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 44",
+   "text": "s described in SP 800-63A. As a result,\nauthenticators at the same AAL as the desired IAL SHALL be bound to the account. For\nexample, if the subscriber has successfully completed proofing at IAL2, then AAL2 or AAL3\nauthenticators are appropriate to bind to the IAL2 identity. While a CSP MAY bind an AAL1\nauthenticator to an IAL2 identity, if the subscriber is authenticated at AAL1, the CSP SHALL\nNOT expose personal information, even if self-asserted, to the subscriber. As stated in the\nprevious paragraph, the availability of additional authenticators provides backup methods for\nauthentication if an authenticator is damaged, lost, or stolen. If enrollment and binding cannot be completed in a single physical encounter or electronic\ntransaction (i.e., within a single protected session), the following methods SHALL be used to\nensure that the same party acts as the applicant throughout the processes:\nFor remote transactions:\n1.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0181",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 48",
+   "text": "for any\nnumber of reasons, including but not limited to an inactivity timeout, an explicit logout event, or\nother means. The session MAY be continued through a reauthentication event — described\nin Section 7.2 — wherein the user repeats some or all of the initial authentication event, thereby\nre-establishing the session. Session management is preferable over continual presentation of credentials as the poor usability\nof continual presentation often creates incentives for workarounds such as cached unlocking\ncredentials, negating the freshness of the authentication event. Session Bindings\nA session occurs between the software that a subscriber is running — such as a browser,\napplication, or operating system (i.e., the session subject) — and the RP or CSP that the\nsubscriber is accessing (i.e., the session host). A session secret SHALL be shared between the\nsubscriber’s software and the service being accessed.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0213",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 65",
+   "text": "ted channel. 5. Secrets will time out and are not accepted after the times specified in Sec. 2.1.3,\nSec. 2.2.3, and Sec. 2.3.3, as appropriate for the AAL. 6. Secrets are unavailable to intermediaries between the host and the subscriber’s\nendpoint. In addition, the secrets used for session binding SHOULD be erased on the subscriber\nendpoint when they log out or when the secret is deemed to have expired. They\nSHOULD NOT be placed in insecure locations (e.g., HTML5 Local Storage) due to the\npotential exposure of local storage to cross-site scripting (XSS) attacks. Following authentication, authenticated sessions SHALL NOT fall back to an insecure\ntransport (e.g., from https to http). POST/PUT content SHALL contain a session identifier that the RP SHALL verify to protect\nagainst cross-site request forgery (CSRF). Several mechanisms exist for managing a session over time. The following sections\ngive different examples, additional requirements, and considerations for each\n54",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0127",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "henticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated. Browser cookies do not\nsatisfy this requirement except as short-term secrets for session maintenance (not\nauthentication), as described in Sec. 5.1.1. 3.2.2. Rate Limiting (Throttling)\nWhen required by the authenticator type descriptions in Sec. 3.1, the verifier SHALL\nimplement controls to protect against online guessing attacks. Unless otherwise\nspecified in the description of a given authenticator, the verifier SHALL limit consecutive\nfailed authentication attempts using a specific authenticator on a single subscriber\naccount to no more than 100 by disabling that authenticator. If more than one\nauthenticator is involved with an excessive number of authentication attempts (e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0329",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 103",
+   "text": " | Syncing authentication keys inherently means that the key can be exported. Authentication at AAL2 may be supported subject to the above requirements. However, syncing violates the non-exportability requirements of AAL3. Similar protocols using keys not stored in an exportable manner that meet the other requirements of AAL3 may be used.\n",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0188",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 50",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n39\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nReauthentication\nContinuity of authenticated sessions SHALL be based upon the possession of a session secret\nissued by the verifier at the time of authentication and optionally refreshed during the session. The nature of a session depends on the application, including:\n1. A web browser session with a “session” cookie, or\n2. An instance of a mobile application that retains a session secret. Session secrets SHALL be non-persistent. That is, they SHALL NOT be retained across a restart\nof the associated application or a reboot of the host device. Periodic reauthentication of sessions SHALL be performed to confirm the continued presence of\nthe subscriber at an authenticated session (i.e., that the subscriber has not walked away without\nlogging out).",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0231",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 64",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n53\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\n• To prevent users from needing to reauthenticate due to user inactivity, prompt users in\norder to trigger activity just before (e.g., 2 minutes) an inactivity timeout would otherwise\noccur. • Prompt users with adequate time (e.g., 1 hour) to save their work before the fixed\nperiodic reauthentication event required regardless of user activity. • Clearly communicate how and where to acquire technical assistance. For example,\nprovide users with information such as a link to an online self-service feature, chat\nsessions or a phone number for help desk support. Ideally, sufficient information can be\nprovided to enable users to recover from intermittent events on their own without outside\nintervention.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0217",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5.2. Reauthentication\nThe periodic reauthentication of sessions SHALL be performed to confirm the\nsubscriber’s continued presence at an authenticated session (e.g., that the subscriber\nhas not walked away without logging out). Session management uses two types of timeouts. An overall timeout limits the duration\nof an authenticated session to a specific period following authentication or a previous\nreauthentication. An inactivity timeout terminates a session without activity from\nthe subscriber for a specific period. For both types of timeouts, the RP MAY alert the\nsubscriber that the session is about to be terminated and allow the subscriber to make\nthe session active or reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0198",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• One recovery code from the set (i.e., saved, issued, and recovery contacts) plus\nauthentication with a single-factor authenticator that is bound to the subscriber\naccount\n• Repeated identity proofing (provided that the subscriber account has been\nidentity-proofed)\n4.2.2.3. Recovery at AAL3\nIf an account that can authenticate at AAL3 has been identity-proofed at IAL1 or IAL2,\nthe requirements are the same as those for recovery at AAL2. If an account that can authenticate at AAL3 has been identity-proofed at IAL3, the CSP\nSHALL successfully perform a successful biometric comparison against the biometric\ncharacteristic collected during an initial on-site attended identity proofing session, as\ndescribed in [SP800-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0169",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 45",
+   "text": "of the transaction binding the new authenticator (e.g., email to an address\npreviously associated with the subscriber). The CSP MAY limit the number of authenticators\nthat may be bound in this manner. 6.1.2.2 Adding an Additional Factor to a Single-Factor Account\nIf the subscriber’s account has only one authentication factor bound to it (i.e., at IAL1/AAL1)\nand an additional authenticator of a different authentication factor is to be added, the subscriber\nMAY request that the account be upgraded to AAL2. The IAL would remain at IAL1. Before binding the new authenticator, the CSP SHALL require the subscriber to authenticate at\nAAL1. The CSP SHOULD send a notification of the event to the subscriber via a mechanism\nindependent of the transaction binding the new authenticator (e.g., email to an address previously\nassociated with the subscriber).",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0186",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 49",
+   "text": "inaccessible via JavaScript (HttpOnly). 4. SHOULD be tagged to expire at, or soon after, the session’s validity period. This\nrequirement is intended to limit the accumulation of cookies, but SHALL NOT be\ndepended upon to enforce session timeouts. 7.1.2 Access Tokens\nAn access token — such as found in OAuth — is used to allow an application to access a set of\nservices on a subscriber’s behalf following an authentication event. The presence of an OAuth\naccess token SHALL NOT be interpreted by the RP as presence of the subscriber, in the absence\nof other signals. The OAuth access token, and any associated refresh tokens, MAY be valid long\nafter the authentication session has ended and the subscriber has left the application. 7.1.3 Device Identification\nOther methods of secure device identification — including but not limited to mutual TLS, token\nbinding, or other mechanisms — MAY be used to enact a session between a subscriber and a\nservice.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0216",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 66",
+   "text": "is used to allow an application to access a set of\nservices on a subscriber’s behalf following an authentication event. The RP SHALL NOT\ninterpret the presence of an access token as an indicator of the subscriber’s presence in\nthe absence of other signals. The access token and any associated refresh tokens could\nbe valid long after the authentication session has ended and the subscriber has left the\napplication. 55",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0197",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "L/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account. 4.2.2.1. Recovery Without Identity Proofing\nWhen subscribers have not been identity-proofed, a reproofing option is not available to\nsupport account recovery. The recovery of such subscriber accounts SHALL require the\nsuccessful use of a saved recovery code, issued recovery code, or recovery contact. Since identity proofing requires issuing authenticators that are sufficient for multi-factor\nauthentication to allow the subscriber to access personal information about themselves,\nsubscriber accounts that can authenticate at a maximum of AAL1 are without identity\nproofing. 4.2.2.2. Recovery at AAL2\nTo recover an account that can authenticate at a maximum of AAL2, the CSP SHALL\nrequire the subscriber to complete one of the following:\n• Two recovery codes obtained using different methods from the set (i.e., saved,\nissued, and recovery contacts)\n49",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0062",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "Type of Secret | Purpose | Reference Section\nOne-time passcodes (OTP) | A secret generated by an authenticator and used only once to prove possession of the authenticator | 3.1.4, 3.1.5\nActivation secret | A password that is used locally as an activation factor for a multi-factor authenticator | 3.2.10\nLong-term authenticator secret | A secret embedded in a physical authenticator to allow it to function for authentication | 4.1\nRecovery code | A secret issued to the subscriber to allow them to recover an account at which they are no longer able to authenticate | 4.2\nSession secret | A secret issued by the verifier at authentication and used to establish the continuity of authenticated sessions | 5.1",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0179",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "n on replacing passwords. Accordingly, CSPs SHALL permit the binding of multiple authenticators to a subscriber\naccount. When any new authenticator is bound to a subscriber account, the CSP SHALL\nensure that the process requires authentication at either the maximum AAL currently\navailable in the subscriber account or the maximum AAL at which the new authenticator\nwill be used, whichever is lower. For example, binding an authenticator that is suitable\nfor use at AAL2 requires authentication at AAL2 unless the subscriber account currently\nhas only AAL1 authentication capabilities. When an authenticator is added, the CSP\nSHALL notify the subscriber via a mechanism independent of the transaction binding\nthe new authenticator, as described in Sec. 4.6. 4.1.2.2. Binding Across Endpoints\nIt may be necessary for a subscriber to bind an authenticator to a subscriber account\nusing a device that is different from the authenticated endpoint (i.e., the endpoint\nfor the session being authenticated).",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0356",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "nel that uses approved cryptography in which the\nconnection initiator (client) has authenticated the recipient (server). Authenticated\nprotected channels are encrypted to provide confidentiality and protection against\nactive intermediaries and are frequently used in the user authentication process. Transport Layer Security (TLS) and Datagram Transport Layer Security (DTLS) [RFC9325]\nare examples of authenticated protected channels in which the certificate presented\nby the recipient is verified by the initiator. Unless otherwise specified, authenticated\nprotected channels do not require the server to authenticate the client. Authentication\nof the server is often accomplished through a certificate chain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0030",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors. When a session has been authenticated at a given AAL and a higher AAL is required, an\nauthentication process may also provide step-up authentication to raise the session’s\nAAL. 1.1. Notations\nThis guideline uses the following typographical conventions in text:\n• Specific terms in CAPITALS represent normative requirements. When these same\nterms are not in CAPITALS, the term does not represent a normative requirement. – The terms “SHALL” and “SHALL NOT” indicate requirements to be followed\nstrictly in order to conform to the publication and from which no deviation is\npermitted.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ],
+ "optional_pieces": [
+  "superseded rule (800-63B-3)"
+ ]
+}

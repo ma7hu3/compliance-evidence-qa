@@ -1,0 +1,410 @@
+{
+ "id": "auth-23",
+ "key_terms": [
+  "Look-up secrets SHALL be at least six"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0080",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1. Look-up secrets that are shorter than specified lengths have additional\nverification requirements as follows:\n• Look-up secrets that are shorter than the minimum security strength specified in\nthe latest revision of [SP800-131A] (i.e., 112 bits as of the date of this publication)\n17",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": "Look-up secrets SHALL be at least six"
+   },
+   "relevant": true,
+   "piece": "six decimal digits",
+   "quote": "function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1. Look-up secrets that are shorter than"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0078",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "d recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions. A look-up secret is “something\nyou have.”\nLook-up secrets are not phishing-resistant. 3.1.2.1. Look-Up Secret Authenticators\nCSPs that create look-up secret authenticators SHALL use an approved random bit\ngenerator, as described in Sec. 3.2.12, to generate the list of secrets and SHALL deliver\nthe authenticator list securely to the subscriber (e.g., in an in-person session, via an\nonline session, through the postal mail to a contact address). If delivered via an online\nsession, the session SHALL be authenticated by the subscriber at AAL2 or higher and\nSHALL deliver the secrets through an authenticated protected channel and in accordance\nwith the post-enrollment binding requirements in Sec. 4.1.2. Look-up secrets SHALL be\nat least six decimal digits (or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 1,
+    "key_term": "Look-up secrets SHALL be at least six"
+   },
+   "relevant": true,
+   "piece": "six decimal digits",
+   "quote": "Sec. 4.1.2. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length."
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0079",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "(or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length. 3.1.2.2. Look-Up Secret Verifiers\nVerifiers of look-up secrets SHALL prompt the claimant for a secret from their\nauthenticator. A secret from a look-up secret authenticator SHALL be used successfully\nonly once. If the look-up secret is derived from a grid card, each grid cell SHOULD be\nused only once, which limits the number of authentications that can be accomplished\nusing look-up secrets. A very long list of secrets is potentially required. Verifiers SHALL store look-up secrets in a form that is resistant to offline attacks. All look-\nup secrets SHALL be stored in a hashed form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 4,
+    "key_term": "Look-up secrets SHALL be at least six"
+   },
+   "relevant": true,
+   "piece": "six decimal digits",
+   "quote": "form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified in Sec. 3.1.2.1."
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0193",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "stal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address. The issued recovery code\nSHALL include at least six decimal digits (or equivalent) from an approved random bit\ngenerator, as described in Sec. 3.2.12. The issued recovery code may be presented as\na numeric or a printable ASCII representation (e.g., Base64) for manual entry, a secure\n(e.g., https) link with a representation of the recovery code, or a machine-readable\noptical label (e.g., QR code) that contains the recovery code. Issued recovery codes SHALL be valid for at most:\n• 21 days when sent to a postal address within the contiguous United States\n• 30 days when sent to a postal address outside of the contiguous United States\n• 10 minutes when sent via text message or voice\n• 24 hours when sent to an email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0066",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length. Verifiers\nand CSPs MAY allow passwords that are only used as part of multi-factor\nauthentication processes to be shorter but SHALL require them to be a minimum\nof eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64\ncharacters. 3. Verifiers and CSPs SHOULD accept all printing ASCII [RFC20] characters and the\nspace character in passwords. 4. Verifiers and CSPs SHOULD accept Unicode [ISO/ISC 10646] characters in\npasswords. Each Unicode code point SHALL be counted as a single character when\nevaluating password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring\nmixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0191",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "d Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber. The recovery code SHALL include at least 64 bits from an approved\nrandom bit generator. The saved recovery code may be presented as numeric or a\nprintable ASCII representation (e.g., Base64) for manual entry or as a machine-readable\noptical label (e.g., QR code) that contains the recovery code. At any point following\nenrollment, the subscriber MAY request a replacement recovery code. The issuance\nof a replacement recovery code SHALL result in an account recovery notification, as\ndescribed in Sec. 4.6. 47",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0270",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "rd requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases. Encourage users to make passwords as lengthy as they want and use any\ncharacters that they like (including spaces) to aid memorization. Ensure that\nuser interfaces support sufficient password lengths. – Do not impose other composition rules (e.g., mixtures of different character\ntypes) on passwords. 72",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0076",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "the salt and versioning information, SHOULD be the same as the length of the\nunderlying password hashing scheme output. The salt SHALL be at least 32 bits in length and chosen to minimize salt value collisions\namong stored hashes (i.e., to prevent multiple subscriber accounts from having the same\nhashed password). Both the salt value and the resulting hash SHALL be stored for each\npassword. A reference to the password hashing scheme used, including the cost factor,\nSHOULD be stored for each password to allow migration to new algorithms and work\nfactors. In addition, verifiers SHOULD perform an additional iteration of a keyed hashing or\nencryption operation using a secret key known only to the verifier. If used, this key value\nSHALL be generated by an approved random bit generator, as described in Sec. 3.2.12. The secret key value SHALL be stored separately from the hashed passwords. It SHOULD\nbe stored and used within a hardware-protected area, such as a hardware security\n16",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0320",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist\nof unacceptable passwords. This list should include passwords from previous breach\ncorpuses, dictionary words used as passwords, and specific words (e.g., the name of\nthe service itself) that users are likely to choose. Since a minimum length requirement\nwill also govern the user’s choice of passwords, this dictionary only needs to include\nentries that meet that requirement. As noted in Sec. 3.1.1.2, it is not beneficial for the\n88",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0077",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nmodule or trusted execution environment (TEE), such as a trusted platform module\n(TPM). With this additional iteration, brute-force attacks on the hashed passwords are\nimpractical as long as the secret key value remains secret. 3.1.2. Look-Up Secrets\nA look-up secret authenticator is a physical or electronic record that stores a set of\nsecrets shared between the claimant and the CSP. The claimant uses the authenticator\nto look up the appropriate secrets needed to respond to a prompt from the verifier. For\nexample, the verifier could ask a claimant to provide a specific subset of the numeric\nor character strings printed on a card in table format. A typical application of look-up\nsecrets is for one-time saved recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0195",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0315",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength. Keystroke logging, phishing, and social engineering attacks are equally effective\non lengthy and complex passwords as they are on simple ones. These attacks are outside\nof the scope of this Appendix. A.2. Length\nPassword length is a primary factor in characterizing password strength [Strength]\n[Composition]. Passwords that are too short yield to brute-force attacks and dictionary\nattacks. The minimum password length required depends on the threat model being\naddressed. Online attacks in which the attacker attempts to log in by guessing the\npassword can be mitigated by limiting the permitted login attempt rate.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0192",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address.",
+   "found_by": {
+    "bge": 16,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0116",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "orized disclosure by access controls that limit\naccess to the key to only those software components that require access. The authentication key and its algorithm SHALL provide at least the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of\nthis publication). The challenge nonce SHALL be at least 64 bits in length and SHALL\neither be unique over the authenticator’s lifetime or statistically unique (i.e., generated\nusing an approved random bit generator, as described in Sec. 3.2.12). The verification\noperation SHALL use approved cryptography. 3.1.7. Multi-Factor Cryptographic Authentication\nMulti-factor cryptographic authentication uses an authentication protocol to prove\npossession and control of an authentication key that requires activation through a\n27",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0074",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices. Verifiers MAY make limited allowances for mistyping (e.g., removing leading and trailing\nwhitespace characters before verification, allowing the verification of passwords with\ndiffering cases for the leading character) if the password remains at least the required\nminimum length after such processing and the complexity of the resulting password is\nnot significantly reduced. Verifiers and CSPs SHALL use approved encryption and an authenticated protected\nchannel when requesting passwords. Verifiers SHALL store passwords in a form that is resistant to offline attacks. Passwords\nSHALL be salted and hashed using a suitable password hashing scheme. Password\nhashing schemes take a password, a salt, and a cost factor as inputs and generate a\npassword hash.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0158",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "ailability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4. Develop a migration plan for the possibility that the restricted authenticator\nwill not be acceptable in the future and include this migration plan in its Digital\nIdentity Acceptance Statement (see Sec. 3.4.4 of [SP800-63])\n3.2.10. Activation Secrets\nA password used locally as an activation factor for a multi-factor authenticator is\nreferred to as an activation secret. An activation secret is used to obtain access to a\nstored authentication key. In all cases, the activation secret SHALL remain within the\nauthenticator and its associated user endpoint. Authenticators that use activation secrets SHALL require the secrets to be at least four\ncharacters in length and SHOULD require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN).",
+   "found_by": {
+    "bge": 19,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0272",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "lude the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts. There are greater usability\nimplications with larger subsets of secrets that a user is prompted to look\nup. Both the cognitive workload and physical difficulty for entry should be\nconsidered. 8.1.2.3. Out-of-Band\nTypical Usage\nOut-of-band authentication requires that users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage include the following:\n• Notify users of the receipt of a secret on a lockable device. If the out-of-band\ndevice is locked, authentication to the device should be required to access the\nsecret. • Depending on the implementation, consider form-factor constraints, which are\nparticularly problematic when users must enter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0081",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSHALL be stored in a salted and hashed form using a suitable password hashing\nscheme, as described in Sec. 3.1.1.2. The salt value SHALL be at least 32 bits\nin length and arbitrarily chosen to minimize salt value collisions among stored\nhashes. Both the salt value and the resulting hash SHALL be stored for each look-\nup secret. • The verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber\naccount, as described in Sec. 3.2.2. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen requesting look-up secrets. 3.1.3. Out-of-Band Devices\nAn out-of-band authenticator is a physical device that is uniquely addressable and\ncan communicate securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0243",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3. Authenticator Recovery\nThe weak point in many authentication mechanisms is the process followed when a\nsubscriber loses control of one or more authenticators and needs to replace them. In\nmany cases, the options for authenticating the subscriber are limited, and economic\nconcerns (e.g., the cost of maintaining call centers) motivate the use of inexpensive\nand often less secure backup authentication methods. To the extent that authenticator\nrecovery is human-assisted, social engineering attacks also pose risks. To maintain the integrity of the authentication factors, it is essential that one\nauthentication factor cannot be leveraged to obtain an authenticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0100",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "icator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator. A single-factor OTP\nauthenticator is “something you have.”\nSingle-factor OTPs are similar to look-up secret authenticators except that the secrets are\ncryptographically and independently generated by the authenticator and the verifier and\ncompared by the verifier. The secret is computed based on a nonce that may be time-\nbased or from a counter on the authenticator and verifier. OTP authentication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.4.1. Single-Factor OTP Authenticators\nSingle-factor OTP authenticators and verifiers contain two persistent values: 1) a\nsymmetric key that persists for the authenticator’s lifetime and 2) a nonce that is either\nchanged each time the authenticator is used or is based on a real-time clock. 23",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0152",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 47",
+   "text": "detect when old\nprotocol messages are replayed because they will not contain the appropriate nonces or\ntimeliness data. Examples of replay-resistant authenticators include OTP authenticators,\ncryptographic authenticators, and look-up secrets. In contrast, passwords are not considered replay-resistant because the same\nauthenticator output (i.e., the password itself) is provided for each authentication. 36",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0397",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers. • Changes the name of memorized secrets to passwords\n• Section 2: Describes the use of fraud indicators rather than pre-authentication\nchecks\n• Section 2.3.2: Reduces required FIPS 140 validation level for authenticators at\nAAL3\n• Section 2.3.2: Requires a non-exportable cryptographic authenticator rather than a\nhardware-based authenticator at AAL3\n• Section 3.1.1.2: Increases the minimum length of passwords used as a single\nauthentication factor\n• Section 3.1.3: Disallows the comparison of secrets from primary and secondary\nchannel for out-of-band authentication\n• Section 3.1.3.1: Removes the prohibition on the use of VoIP phone numbers for\nout-of-band authentication\n• Section 3.1.3.4: Recognizes multi-factor out-of-band authenticators that require an\nactivation factor\n• Section 3.1.4 and Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0190",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "ber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways. Since account recovery is\nexpected to be invoked infrequently, it is generally less convenient than authentication\nand — depending on the situation and recovery methods offered by the CSP — may\ninvolve extended waiting times. 4.2.1. Account Recovery Methods\nFour general classes of account recovery methods are recognized:\n• Saved recovery codes\n• Issued recovery codes\n• Use of recovery contacts\n• Repeated identity proofing\nCSPs SHALL support one or more of these and MAY support an application-specific\nmethod (e.g., interaction with a CSP agent) to recover a subscriber account. The use of\nalternative methods SHALL be based on a risk analysis and documented by the CSP. 4.2.1.1. Saved Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0244",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "nticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4. Session Attacks\nHijacking attacks on the session following an authentication event can have similar\nsecurity impacts. The session management guidelines in Sec. 5 are essential to\nmaintaining session integrity against attacks (e.g., XSS). It is also important to sanitize\nall information to be displayed [OWASP-XSS-prevention] to ensure that it does not\ncontain executable content. These guidelines recommend that session secrets be made\ninaccessible to mobile code to provide extra protection against the exfiltration of session\nsecrets. Another post-authentication threat is CSRF, which takes advantage of users’ tendency to\nhave multiple sessions active simultaneously. It is essential to embed and verify a session\nidentifier for web requests to prevent a valid URL or request from being unintentionally\nor maliciously activated. 65",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0042",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors. A multi-factor authenticator requires two factors\nto execute a single authentication event, such as a cryptographically secure device with\nan integrated biometric sensor that is required to activate the device. Authenticator\nrequirements are specified in Sec. 3. When a multi-factor authenticator is used, any of the following MAY be used:\n• Multi-factor out-of-band authenticator (Sec. 3.1.3.4)\n• Multi-factor OTP (Sec. 3.1.5)\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\nWhen a combination of two single-factor authenticators is used, the combination SHALL\ninclude one physical authenticator (i.e., “something you have”) from the following list in\nconjunction with either a password (Sec. 3.1.1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0369",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A371:E371",
+   "text": "Control Identifier: CP-9(1) | Control (or Control Enhancement) Name: System Backup | Testing for Reliability and Integrity | Control Text: Test backup information [Assignment: organization-defined frequency] to verify media reliability and information integrity. | Discussion: Organizations need assurance that backup information can be reliably retrieved. Reliability pertains to the systems and system components where the backup information is stored, the operations used to retrieve the information, and the integrity of the information being retrieved. Independent and specialized tests can be used for each of the aspects of reliability. For example, decrypting and transporting (or transmitting) a random sample of backup files from the alternate storage or backup site and comparing the information to the same information at the primary processing site can provide such assurance. | Related Controls: CP-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

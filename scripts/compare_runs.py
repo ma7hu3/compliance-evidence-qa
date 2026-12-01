@@ -75,8 +75,8 @@ def comparison_table(runs: list[tuple[str, dict, list[dict]]]) -> str:
     """One Markdown row per run. Columns follow the README's metric table."""
     lines = [
         "| run | citations | k | n | correct and cited | answer correct | parts found "
-        "| hit@k | correct refusals | cost (USD) | avg latency (s) |",
-        "|---|---|---|---|---|---|---|---|---|---|---|",
+        "| hit@k | context recall | nDCG | correct refusals | cost (USD) | avg latency (s) |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     for label, meta, rows in runs:
         s = aggregate(rows)
@@ -87,11 +87,21 @@ def comparison_table(runs: list[tuple[str, dict, list[dict]]]) -> str:
             _rate(h["correct_and_cited"], h["ci95"]),
             _fmt(gen["answer_correct"]), _fmt(gen["parts_found"]),
             _rate(ret["hit_at_k"], ret["hit_at_k_ci95"]),
+            _fmt(ret["context_recall"]), _fmt(ret["ndcg"]),
             _fmt(ab["correct_refusals"]),
             f"{s['cost']['total_usd']:.4f}" if rows else None,
             None if latency is None else f"{latency:.2f}",
         ]
         lines.append("| " + " | ".join(_fmt(c) for c in cells) + " |")
+    return "\n".join(lines)
+
+
+def conflict_table(runs: list[tuple[str, dict, list[dict]]]) -> str:
+    """Conflict-test rows: stale = only the superseded rule; flagged = both rules."""
+    lines = ["| run | n | stale | flagged |", "|---|---|---|---|"]
+    for label, _, rows in runs:
+        c = aggregate(rows)["conflict"] or {"n": 0, "stale": 0, "flagged": 0}
+        lines.append(f"| {label} | {c['n']} | {c['stale']} | {c['flagged']} |")
     return "\n".join(lines)
 
 
@@ -133,6 +143,9 @@ def main() -> None:
     if len(runs) > 1:
         print()
         print(paired_table(runs))
+    if any(aggregate(rows)["conflict"] for _, _, rows in runs):
+        print()
+        print(conflict_table(runs))
 
 
 if __name__ == "__main__":

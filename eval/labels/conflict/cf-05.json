@@ -1,0 +1,364 @@
+{
+ "id": "cf-05",
+ "key_terms": [
+  "random authentication secrets that are at least six",
+  "random authentication secrets with at least 20 bits"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0105",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 29",
+   "text": "nel: The verifier MAY signal the device containing the\nsubscriber’s authenticator to indicate readiness to authenticate. It SHALL then transmit a\nrandom secret to the out-of-band authenticator. The verifier SHALL then wait for the\nsecret to be returned on the primary communication channel. • Transfer of secret to secondary channel: The verifier SHALL display a random\nauthentication secret to the claimant via the primary channel. It SHALL then wait for the\nsecret to be returned on the secondary channel from the claimant’s out-of-band\nauthenticator. • Verification of secrets by claimant: The verifier SHALL display a random authentication\nsecret to the claimant via the primary channel, and SHALL send the same secret to the\nout-of-band authenticator via the secondary channel for presentation to the claimant. It\nSHALL then wait for an approval (or disapproval) message via the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0104",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 29",
+   "text": "ifier. 5.1.3.2 Out-of-Band Verifiers\nFor additional verification requirements specific to the PSTN, see Section 5.1.3.3. If out-of-band verification is to be made using a secure application, such as on a smart phone, the\nverifier MAY send a push notification to that device. The verifier then waits for the\nestablishment of an authenticated protected channel and verifies the authenticator’s identifying\nkey. The verifier SHALL NOT store the identifying key itself, but SHALL use a verification\nmethod (e.g., an approved hash function or proof of possession of the identifying key) to\nuniquely identify the authenticator. Once authenticated, the verifier transmits the authentication\nsecret to the authenticator. Depending on the type of out-of-band authenticator, one of the following SHALL take place:\n• Transfer of secret to primary channel: The verifier MAY signal the device containing the\nsubscriber’s authenticator to indicate readiness to authenticate.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0097",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 27",
+   "text": "ALL be at least 32 in bits in length and arbitrarily chosen so as to\nminimize salt value collisions among stored hashes. Both the salt value and the resulting hash\nSHALL be stored for each look-up secret. For look-up secrets that have less than 64 bits of entropy, the verifier SHALL implement a rate-\nlimiting mechanism that effectively limits the number of failed authentication attempts that can\nbe made on the subscriber’s account as described in Section 5.2.2. The verifier SHALL use approved encryption and an authenticated protected channel when\nrequesting look-up secrets in order to provide resistance to eavesdropping and MitM attacks. 5.1.3 Out-of-Band Devices\nAn out-of-band authenticator is a physical device that is uniquely addressable\nand can communicate securely with the verifier over a distinct communications\nchannel, referred to as the secondary channel.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0095",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "ount\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count. Out-of-band verifiers that send a push notification to a subscriber device SHOULD\nimplement a reasonable limit on the rate or total number of push notifications that will\nbe sent since the last successful authentication. For additional verification requirements that are specific to the PSTN, see Sec. 3.1.3.3. 3.1.3.3. Authentication Using the Public Switched Telephone Network\nUse of the PSTN for out-of-band verification is restricted as described in this section and\nSHALL satisfy the requirements of Sec. 3.2.9. Setting or changing the pre-registered\ntelephone number is considered to be the binding of a new authenticator and SHALL\nonly occur as described in Sec. 4.1.2. Some subscribers may be unable to use PSTN to deliver out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0106",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 29",
+   "text": "the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes. In order to provide replay resistance as described in Section 5.2.8, verifiers SHALL accept a\ngiven authentication secret only once during the validity period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using\nan approved random bit generator [SP 800-90Ar1]. If the authentication secret has less than 64\nbits of entropy, the verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber’s account as\ndescribed in Section 5.2.2.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": "random authentication secrets with at least 20 bits"
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using an approved random"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0101",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 28",
+   "text": "ommunication over the\nsecondary channel SHALL be encrypted unless sent via the public switched telephone network\n(PSTN). For additional authenticator requirements specific to the PSTN, see Section 5.1.3.3. Methods that do not prove possession of a specific device, such as voice-over-IP (VOIP) or\nemail, SHALL NOT be used for out-of-band authentication. The out-of-band authenticator SHALL uniquely authenticate itself in one of the following ways\nwhen communicating with the verifier:\n• Establish an authenticated protected channel to the verifier using approved cryptography. The key used SHALL be stored in suitably secure storage available to the authenticator\napplication (e.g., keychain storage, TPM, TEE, secure element). • Authenticate to a public mobile telephone network using a SIM card or equivalent that\nuniquely identifies the device. This method SHALL only be used if a secret is being sent\nfrom the verifier to the out-of-band device via the PSTN (SMS or voice).",
+   "found_by": {
+    "bge": 6,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0082",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "te securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel. The device is possessed and\ncontrolled by the claimant and supports private communication over this separate\nsecondary channel, which is separate from the primary channel for authentication. An out-of-band authenticator is “something you have.” Examples of out-of-band\ndevices include smartphones equipped with applications that allow the verifier to\nindependently communicate with the subscriber or the use of text messaging or audio\ncalls to communicate with the subscriber. Out-of-band authentication uses a short-term secret generated by the verifier. The secret\nsecurely binds the authentication operation on the primary and secondary channels and\nestablishes the claimant’s control of the out-of-band device. Out-of-band authentication is not phishing-resistant.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0093",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator to indicate a readiness to authenticate. It SHALL then transmit\na random secret to the out-of-band authenticator and wait for the secret to be\nreturned via the primary communication channel. • Transfer of the secret from the primary to the secondary channel. As shown in\nFig. 2, the verifier SHALL transmit a random authentication secret to the claimant\nvia the primary channel. It SHALL then wait for the secret to be returned via the\nsecondary channel from the claimant’s out-of-band authenticator. The verifier\nMAY additionally display an address, such as a phone number or VoIP address,\nfor the claimant to use in addressing its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0102",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 28",
+   "text": "od SHALL only be used if a secret is being sent\nfrom the verifier to the out-of-band device via the PSTN (SMS or voice). If a secret is sent by the verifier to the out-of-band device, the device SHOULD NOT display the\nauthentication secret while it is locked by the owner (i.e., requires an entry of a PIN, passcode, or\nbiometric to view). However, authenticators SHOULD indicate the receipt of an authentication\nsecret on a locked device. If the out-of-band authenticator sends an approval message over the secondary communication\nchannel — rather than by the claimant transferring a received secret to the primary\ncommunication channel — it SHALL do one of the following:",
+   "found_by": {
+    "bge": 9,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0096",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice. Accordingly, verifiers SHALL ensure that alternative authenticator types are\navailable to all subscribers and SHOULD remind subscribers of this limitation of PSTN out-\nof-band authenticators before binding one or more devices controlled by the subscriber. Verifiers SHOULD consider risk indicators (e.g., device swap, SIM change, number\nporting, other abnormal behavior) before using the PSTN to deliver an out-of-band\nauthentication secret. 22",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0087",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.3.1. Out-of-Band Authenticators\nThe out-of-band authenticator SHALL establish a separate channel with the verifier to\nretrieve the out-of-band secret or authentication request. This channel is considered to\nbe out-of-band with respect to the primary communication channel (even if it terminates\non the same device), provided that the device does not leak information from one\nchannel to the other without the claimant’s participation. The out-of-band device SHOULD be uniquely addressable by the verifier. Communication\nover the secondary channel SHALL use approved encryption unless sent via the public\nswitched telephone network (PSTN). For additional authenticator requirements that are\nspecific to using the PSTN for out-of-band authentication, see Sec. 3.1.3.3.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": "random authentication secrets that are at least six"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal digits (or equivalent) in"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0092",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "n authenticated protected channel to be established with the\nout-of-band authenticator and verifies its identifying key. The verifier SHALL NOT\nstore the identifying key itself but SHALL use a verification method (e.g., an approved\nhash function or proof of possession of the identifying key) to uniquely identify the\nauthenticator. Once authenticated, the verifier transmits the authentication secret to\nthe authenticator. The connection with the out-of-band authenticator MAY be either\nmanually initiated or prompted by a mechanism, such as a push notification. Depending on the type of out-of-band authenticator, one of the following SHALL take\nplace:\n• Transfer of the secret from the secondary to the primary channel. As shown\nin Fig. 1, the verifier MAY signal the device that contains the subscriber’s\n21",
+   "found_by": {
+    "bge": 13,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0091",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "to view the secret. However,\nauthenticators SHOULD indicate the receipt of an authentication secret on a locked\ndevice. If the out-of-band authenticator requests approval over the secondary communication\nchannel rather than by presenting a secret that the claimant transfers to the primary\ncommunication channel, it SHALL accept a transfer of the secret from the primary\nchannel and send it to the verifier over the secondary channel to associate the approval\nwith the authentication transaction. The claimant MAY perform the transfer manually or\nwith the assistance of a representation, such as a barcode or quick response (QR) code. 3.1.3.2. Out-of-Band Verifiers\nThe verifier waits for an authenticated protected channel to be established with the\nout-of-band authenticator and verifies its identifying key.",
+   "found_by": {
+    "bge": 14,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0085",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": " | Note: A third method of out-of-band authentication compares the secrets received from the primary and secondary channels and requests approval on the secondary channel. This method is no longer considered acceptable because it increases the likelihood that the subscriber would approve an authentication request without actually comparing the secrets as required. This has been observed with “authentication fatigue” attacks in which an attacker generates many out-of-band authentication requests to the subscriber, who might approve one to eliminate the annoyance. For this reason, these guidelines require the transfer of the secret between the out-of-band device and the primary channel to increase assurance that the subject is actively participating in the session with the verifier. Presenting the claimant with a list of secrets to compare is not sufficient to meet this requirement, as the claimant may reasonably guess the secret due to the limited size of the list that can be presented.\n",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0083",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "and\nestablishes the claimant’s control of the out-of-band device. Out-of-band authentication is not phishing-resistant. The out-of-band authenticator can operate in one of the following ways:\n• The claimant transfers a secret received by the out-of-band device via the\nsecondary channel to the verifier using the primary channel. For example, the\nclaimant may receive the secret (typically a 6-digit code) on their mobile device\nand type it into their authentication session. This method is shown in Fig. 1. • The claimant transfers a secret received via the primary channel to the out-of-band\ndevice for transmission to the verifier via the secondary channel. For example, the\nclaimant may view the secret on their authentication session and either type it\ninto an application on their mobile device or use a technology such as a barcode or\nQR code to effect the transfer. This method is shown in Fig. 2. 18",
+   "found_by": {
+    "bge": 16,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0098",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 27",
+   "text": "can communicate securely with the verifier over a distinct communications\nchannel, referred to as the secondary channel. The device is possessed and\ncontrolled by the claimant and supports private communication over this\nsecondary channel, separate from the primary channel for e-authentication. An\nout-of-band authenticator is something you have. The out-of-band authenticator can operate in one of the following ways:",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0088",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": "itional authenticator requirements that are\nspecific to using the PSTN for out-of-band authentication, see Sec. 3.1.3.3. Email SHALL NOT be used for out-of-band authentication because it may be vulnerable\nto:\n• Access using only a password\n• Interception in transit or at intermediate mail servers\n• Rerouting attacks, such as those caused by Domain Name System (DNS) spoofing\nThe out-of-band authenticator SHALL uniquely authenticate itself in one of the following\nways when communicating with the verifier:\n20",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0090",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "messaging service. • Use a wired connection to the PSTN that the verifier can call and dictate the out-\nof-band secret. For the purposes of this definition, “wired connection” includes\nservices such as cable providers that offer PSTN services through other wired\nmedia and fiber via analog telephone adapters. For single-factor out-of-band authenticators, if a secret is sent by the verifier to the\nout-of-band device, the device SHOULD NOT display the authentication secret while\nit is locked by the owner. Rather, the device SHOULD require the presentation and\nverification of a PIN, passcode, or biometric characteristic to view the secret. However,\nauthenticators SHOULD indicate the receipt of an authentication secret on a locked\ndevice.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0100",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 28",
+   "text": "s received from the primary channel and the secondary\nchannel and confirms the authentication via the secondary channel. The secret's purpose is to securely bind the authentication operation on the primary and\nsecondary channel. When the response is via the primary communication channel, the secret also\nestablishes the claimant's control of the out-of-band device. 5.1.3.1 Out-of-Band Authenticators\nThe out-of-band authenticator SHALL establish a separate channel with the verifier in order to\nretrieve the out-of-band secret or authentication request. This channel is considered to be out-of-\nband with respect to the primary communication channel (even if it terminates on the same\ndevice) provided the device does not leak information from one channel to the other without the\nauthorization of the claimant. The out-of-band device SHOULD be uniquely addressable and communication over the\nsecondary channel SHALL be encrypted unless sent via the public switched telephone network\n(PSTN).",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0401",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A403:E403",
+   "text": "Control Identifier: IA-2(13) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Out-of-band Authentication | Control Text: Implement the following out-of-band authentication mechanisms under [Assignment: organization-defined conditions]: [Assignment: organization-defined out-of-band authentication]. | Discussion: Out-of-band authentication refers to the use of two separate communication paths to identify and authenticate users or devices to an information system. The first path (i.e., the in-band path) is used to identify and authenticate users or devices and is generally the path through which information flows. The second path (i.e., the out-of-band path) is used to independently verify the authentication and/or requested action. For example, a user authenticates via a notebook computer to a remote server to which the user desires access and requests some action of the server via that communication path. Subsequently, the server contacts the user via the user’s cell phone to verify that the requested action originated from the user. The user may confirm the intended action to an individual on the telephone or provide an authentication code via the telephone. Out-of-band authentication can be used to mitigate actual or suspected man-in the-middle attacks. The conditions or criteria for activation include suspicious activities, new threat indicators, elevated threat levels, or the impact or classification level of information in requested transactions. | Related Controls: IA-10, IA-11, SC-37.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0363",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 116",
+   "text": "re not limited to fingerprints, palm\nprints, facial features, iris and retina patterns, voice prints, and vein patterns. Behavioral\ncharacteristics include keystroke cadence, the angle of holding a smartphone, screen\npressure, typing speed, mouse or mobile phone movements, and gyroscope position,\namong others. blocklist\nA documented list of specific elements that are blocked, per policy decision. This\nconcept has historically been known as a “blacklist.”\nchallenge-response protocol\nAn authentication protocol in which the verifier sends the claimant a challenge (e.g.,\na random value or nonce) that the claimant combines with a secret (e.g., by hashing\nthe challenge and a shared secret together or by applying a private-key operation\nto the challenge) to generate a response that is sent to the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0199",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 55",
+   "text": " | Authenticator |  | Description | Example\n | Threat/Attack |  |  | \nSocial Engineering |  |  | The attacker establishes a level of trust with a subscriber in order to convince the subscriber to reveal their authenticator secret or authenticator output. | A memorized secret is revealed by the subscriber to an officemate asking for the password on behalf of the subscriber’s boss.\n |  |  |  | A memorized secret is revealed by a subscriber in a telephone inquiry from an attacker masquerading as a system administrator.\n |  |  |  | An out of band secret sent via SMS is received by an attacker who has convinced the mobile operator to redirect the victim’s mobile phone to the attacker.\nOnline Guessing |  |  | The attacker connects to the verifier online and attempts to guess a valid authenticator output in the context of that verifier. | Online dictionary attacks are used to guess memorized secrets.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0290",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2. Customer Success Considerations\nA primary aspect of customer experience is anticipating the needs of the user population\nand offering authenticator options that are suitable for that population. Some examples\nof authenticator suitability problems are:\n• SMS-based out-of-band authentication may not be usable for subscribers in rural\nareas without mobile phone service. • OTP authenticators may be difficult to read for subscribers with vision issues. • Out-of-band authentication secrets sent via a voice telephone call may be difficult\nto understand for subscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0272",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "lude the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts. There are greater usability\nimplications with larger subsets of secrets that a user is prompted to look\nup. Both the cognitive workload and physical difficulty for entry should be\nconsidered. 8.1.2.3. Out-of-Band\nTypical Usage\nOut-of-band authentication requires that users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage include the following:\n• Notify users of the receipt of a secret on a lockable device. If the out-of-band\ndevice is locked, authentication to the device should be required to access the\nsecret. • Depending on the implementation, consider form-factor constraints, which are\nparticularly problematic when users must enter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0231",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 72",
+   "text": "Authenticator Threat/Attack | Description | Examples\nOnline Guessing | The attacker connects to the verifier online and attempts to guess a valid authenticator output in the context of that verifier. | Online dictionary attacks are used to guess passwords.\n |  | Online guessing is used to guess authenticator outputs for an OTP authenticator that is registered to a legitimate subscriber.\nEndpoint Compromise | Malicious code on the endpoint proxies allows remote access to a connected authenticator without the subscriber’s consent. | A cryptographic authenticator connected to the endpoint is used to authenticate remote attackers.\n | Malicious code on the endpoint causes authentication to other than the intended verifier. | Authentication is performed on behalf of an attacker rather than the subscriber.\n |  | A malicious app on the endpoint reads an out-of-band secret sent via SMS, and the attacker uses the secret to authenticate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0235",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 65",
+   "text": "in table format. Usability considerations for typical usage include:\n• User experience during entry of look-up secrets. Consider the prompts’ complexities and sizes. The larger the subset of secrets a\no\nuser is prompted to look up, the greater the usability implications. Both the\ncognitive workload and physical difficulty for entry should be taken into account\nwhen selecting the quantity and complexity of look-up secrets for authentication. 10.2.3 Out-of-Band\nTypical Usage\nOut-of-band authentication requires users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage:\n• Notify users of the receipt of a secret on a locked device. However, if the out of band\ndevice is locked, authentication to the device should be required to access the secret. • Depending on the implementation, consider form-factor constraints as they are\nparticularly problematic when users must enter text on mobile devices.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0455",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A457:E457",
+   "text": "Control Identifier: IA-12(5) | Control (or Control Enhancement) Name: Identity Proofing | Address Confirmation | Control Text: Require that a [Selection: registration code; notice of proofing] be delivered through an out-of-band channel to verify the users address (physical or digital) of record. | Discussion: To make it more difficult for adversaries to pose as legitimate users during the identity proofing process, organizations can use out-of-band methods to ensure that the individual associated with an address of record is the same individual that participated in the registration. Confirmation can take the form of a temporary enrollment code or a notice of proofing. The delivery address for these artifacts is obtained from records and not self-asserted by the user. The address can include a physical or digital address. A home address is an example of a physical address. Email addresses and telephone numbers are examples of digital addresses. | Related Controls: IA-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0002",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 2",
+   "text": "General\nIn order to maintain the security of <Company Name>'s internal databases, access by software programs must be granted only after authentication with credentials. The credentials used for this authentication must not reside in the main, executing body of the program's source code in clear text or easily reversible encryption. Database credentials must not be stored in a location that can be accessed through a web server. Algorithms in use must meet the standards defined for use in NIST publication FIPS 140-2 or any superseding document, according to date of implementation. The use of the RSA and Elliptic Curve Cryptography (ECC) algorithms is strongly recommended for asymmetric encryption.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ],
+ "optional_pieces": [
+  "superseded rule (800-63B-3)"
+ ]
+}

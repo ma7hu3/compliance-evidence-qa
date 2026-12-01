@@ -1,0 +1,373 @@
+{
+ "id": "pol-07",
+ "key_terms": [
+  "CFG-09",
+  "CFG-10"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0012",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 10",
+   "text": "CFG-09\tEnsure that the organization's approved operating system configuration benchmark defines the organization as requiring a secure boot process to verify the integrity of the operating system before loading (such as UEFI).",
+   "found_by": {
+    "bge": 1,
+    "bm25": 13,
+    "key_term": "CFG-09"
+   },
+   "relevant": true,
+   "piece": "CFG-09 secure boot",
+   "quote": "system before loading (such as UEFI)."
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1104",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1106:E1106",
+   "text": "Control Identifier: SI-7(9) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Verify Boot Process | Control Text: Verify the integrity of the boot process of the following system components: [Assignment: organization-defined system components]. | Discussion: Ensuring the integrity of boot processes is critical to starting system components in known, trustworthy states. Integrity verification mechanisms provide a level of assurance that only trusted code is executed during boot processes. | Related Controls: SI-6.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0783",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A785:E785",
+   "text": "Control Identifier: SA-8(19) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Continuous Protection | Control Text: Implement the security design principle of continuous protection in [Assignment: organization-defined systems or system components]. | Discussion: The principle of continuous protection states that components and data used to enforce the security policy have uninterrupted protection that is consistent with the security policy and the security architecture assumptions. No assurances that the system can provide the confidentiality, integrity, availability, and privacy protections for its design capability can be made if there are gaps in the protection. Any assurances about the ability to secure a delivered capability require that data and information are continuously protected. That is, there are no periods during which data and information are left unprotected while under control of the system (i.e., during the creation, storage, processing, or communication of the data and information, as well as during system initialization, execution, failure, interruption, and shutdown). Continuous protection requires adherence to the precepts of the reference monitor concept (i.e., every request is validated by the reference monitor; the reference monitor is able to protect itself from tampering; and sufficient assurance of the correctness and completeness of the mechanism can be ascertained from analysis and testing) and the principle of secure failure and recovery (i.e., preservation of a secure state during error, fault, failure, and successful attack; preservation of a secure state during recovery to normal, degraded, or alternative operational modes).\nContinuous protection also applies to systems designed to operate in varying configurations, including those that deliver full operational capability and degraded-mode configurations that deliver partial operational capability. The continuous protection principle requires that changes to the system security policies be traceable to the operational need that drives the configuration and be verifiable (i.e., it is possible to verify that the proposed changes will not put the system into an insecure state). Insufficient traceability and verification may lead to inconsistent states or protection discontinuities due to the complex or undecidable nature of the problem. The use of pre-verified configuration definitions that reflect the new security policy enables analysis to determine that a transition from old to new policies is essentially atomic and that any residual effects from the old policy are guaranteed to not conflict with the new policy. The ability to demonstrate continuous protection is rooted in the clear articulation of life cycle protection needs as stakeholder security requirements. | Related Controls: AC-25.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0162",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "henticator and the endpoint being authenticated that provides resistance to\neavesdropping, injection, and relay attacks. This connection SHALL be made using\na wired connection (e.g., USB or direct connection with a smartcard), a wireless\ntechnology, or a hybrid of those technologies, including network connections. Approved cryptography SHALL be used for all cases in which cryptographic operations\nare required. All communication of authentication data between authenticators and\nendpoints SHALL occur directly between those devices or through an authenticated\nprotected channel between the authenticator and endpoint. 3.2.11.1. Wired Connections\nWired connections, including those with embedded authenticators, MAY be assumed to\nbe trustworthy because their attack surface is minimal. Claimants SHOULD be advised\nto use trusted hardware (e.g., cables, adapters) to ensure that they have not been\ncompromised. 3.2.11.2.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0009",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 7",
+   "text": "CFG-06\tEnsure that the organization's approved operating system configuration benchmark defines that the organization will enforce cybersecurity services such as Data Execution Protection (DEP), Address Space Layout Randomization (ASLR), and User Account Control (UAC).",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0167",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "onveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated. When using a wireless technology with an effective range of less than 1 meter (e.g.,\nNFC), any activation secret transmitted from the endpoint to the authenticator SHALL\nbe encrypted using a key that is established between the devices. An authenticated\nconnection SHOULD be used. A pairing code SHALL be used if the authenticator is\nconfigured to require authenticated pairing. Network connections and wireless technologies with an effective range of 1 meter or\nmore (e.g., Bluetooth Low Energy [BLE]) SHALL use an authenticated protected channel\nbetween the authenticator and endpoint. The entire authentication transaction SHALL\nbe encrypted. The key established by the association process may be either temporary (i.e., valid\nfor a limited number of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Configuration Management Policy aims to establish a structured and standardized approach for managing and controlling the configuration of our organization's information systems, networks, and devices. This policy aims to provide clear guidelines and procedures for identifying, documenting, tracking, and maintaining system configurations to ensure their integrity, availability, and security. By implementing effective configuration management practices, this policy seeks to minimize the risk of unauthorized access, data breaches, and system disruptions caused by misconfigurations or vulnerabilities. Through configuration baselines, change management processes, and regular audits, we strive to enforce consistent and secure configurations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "CFG-03\tEnsure that the organization's approved operating system configuration benchmark defines that the organization must define configuration benchmarks for each necessary service, including databases, SMB services, tiny services, VoIP, and similar services.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0166",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n1. Through a temporary wired connection between the devices. 2. Through an association process that is similar to a pairing process but does not\nrequire a persistent relationship between devices to establish a key for encrypted\ncommunication between the authenticator and endpoint. The association process\nSHALL employ a pairing code4 or other shared secret between the devices. Either\nthe authenticator or endpoint SHALL have a pairing code that MAY be printed on\nthe device. The pairing code SHALL be at least six decimal digits (or equivalent) in\nlength. It SHALL be conveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0419",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A421:E421",
+   "text": "Control Identifier: IA-5(2) | Control (or Control Enhancement) Name: Authenticator Management | Public Key-based Authentication | Control Text: (a) For public key-based authentication:\n(1) Enforce authorized access to the corresponding private key; and\n(2) Map the authenticated identity to the account of the individual or group; and\n(b) When public key infrastructure (PKI) is used:\n(1) Validate certificates by constructing and verifying a certification path to an accepted trust anchor, including checking certificate status information; and\n(2) Implement a local cache of revocation data to support path discovery and validation. | Discussion: Public key cryptography is a valid authentication mechanism for individuals, machines, and devices. For PKI solutions, status information for certification paths includes certificate revocation lists or certificate status protocol responses. For PIV cards, certificate validation involves the construction and verification of a certification path to the Common Policy Root trust anchor, which includes certificate policy processing. Implementing a local cache of revocation data to support path discovery and validation also supports system availability in situations where organizations are unable to access revocation information via the network. | Related Controls: IA-3, SC-17.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0013",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 11",
+   "text": "CFG-10\tEnsure that the organization's approved operating system configuration benchmark defines that the organization will disable unnecessary wireless protocols and networks on the organization's endpoints.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 1,
+    "key_term": "CFG-10"
+   },
+   "relevant": true,
+   "piece": "CFG-10 wireless",
+   "quote": "organization will disable unnecessary wireless protocols and networks on the organization's"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1105",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1107:E1107",
+   "text": "Control Identifier: SI-7(10) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Protection of Boot Firmware | Control Text: Implement the following mechanisms to protect the integrity of boot firmware in [Assignment: organization-defined system components]: [Assignment: organization-defined mechanisms]. | Discussion: Unauthorized modifications to boot firmware may indicate a sophisticated, targeted attack. These types of targeted attacks can result in a permanent denial of service or a persistent malicious code presence. These situations can occur if the firmware is corrupted or if the malicious code is embedded within the firmware. System components can protect the integrity of boot firmware in organizational systems by verifying the integrity and authenticity of all updates to the firmware prior to applying changes to the system component and preventing unauthorized processes from modifying the boot firmware. | Related Controls: SI-6.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0168",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "r of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided. An example of a wireless connection with an authenticator is the virtual contact interface\nspecified in [SP800-73pt2]. 3.2.11.3. Hybrid Connections\nHybrid connections use a combination of technologies to establish a secure connection\nbetween the authenticator and endpoint via a network tunnel service. A visual\nrepresentation (e.g., QR code) is used to support key establishment between the\n4As used in this section, the term pairing code does not imply that a persistent pairing process (e.g.,\nBluetooth) is necessarily used. 40",
+   "found_by": {
+    "bge": 14,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0169",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator and endpoint, which is supplemented by a wireless technology (e.g.,\nBluetooth LE) to require physical proximity between the parties when the association is\nmade. The requirement for physical proximity of the authenticator reduces the potential\nfor phishing attacks that might otherwise associate the authenticator with an attacker\nendpoint. Hybrid connections (e.g., hybrid transports specified by the CTAP2.2 protocol [FIDO2])\nSHALL be established between authenticators and endpoints in one of the following\nways:\n1. By communicating initial keying information and the identity of the tunnel service\nto be used via a displayed QR code or similar visual representation coupled with\nthe receipt by the endpoint of wireless data containing the additional information\nrequired to establish the tunnel connection.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0862",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A864:E864",
+   "text": "Control Identifier: SA-17(4) | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Informal Correspondence | Control Text: Require the developer of the system, system component, or system service to:\n(a) Produce, as an integral part of the development process, an informal descriptive top-level specification that specifies the interfaces to security-relevant hardware, software, and firmware in terms of exceptions, error messages, and effects;\n(b) Show via [Selection: informal demonstration; convincing argument with formal methods as feasible] that the descriptive top-level specification is consistent with the formal policy model;\n(c) Show via informal demonstration, that the descriptive top-level specification completely covers the interfaces to security-relevant hardware, software, and firmware;\n(d) Show that the descriptive top-level specification is an accurate description of the interfaces to security-relevant hardware, software, and firmware; and\n(e) Describe the security-relevant hardware, software, and firmware mechanisms not addressed in the descriptive top-level specification but strictly internal to the security-relevant hardware, software, and firmware. | Discussion: Correspondence is an important part of the assurance gained through modeling. It demonstrates that the implementation is an accurate transformation of the model, and that additional code or implementation detail has no impact on the behaviors or policies being modeled. Consistency between the descriptive top-level specification (i.e., high-level/low-level design) and the formal policy model is generally not amenable to being fully proven. Therefore, a combination of formal and informal methods may be needed to show such consistency. Hardware, software, and firmware mechanisms strictly internal to security-relevant hardware, software, and firmware include mapping registers and direct memory input and output. | Related Controls: AC-3, AC-4, AC-25, SA-4, SA-5.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0352",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 112",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nRP\nRelying Party\nSAOP\nSenior Agency Official for Privacy\nSF\nSingle-Factor\nSMS\nShort Message Service\nSORN\nSystem of Records Notice\nSSO\nSingle Sign-On\nTEE\nTrusted Execution Environment\nTLS\nTransport Layer Security\nTPM\nTrusted Platform Module\nUSB\nUniversal Serial Bus\nVOIP\nVoice-Over-IP\nXSS\nCross-Site Scripting\n101",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0304",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A306:E306",
+   "text": "Control Identifier: CM-7(5) | Control (or Control Enhancement) Name: Least Functionality | Authorized Software — Allow-by-exception | Control Text: (a) Identify [Assignment: organization-defined software programs authorized to execute on the system];\n(b) Employ a deny-all, permit-by-exception policy to allow the execution of authorized software programs on the system; and\n(c) Review and update the list of authorized software programs [Assignment: organization-defined frequency]. | Discussion: Authorized software programs can be limited to specific versions or from a specific source. To facilitate a comprehensive authorized software process and increase the strength of protection for attacks that bypass application level authorized software, software programs may be decomposed into and monitored at different levels of detail. These levels include applications, application programming interfaces, application modules, scripts, system processes, system services, kernel functions, registries, drivers, and dynamic link libraries. The concept of permitting the execution of authorized software may also be applied to user actions, system ports and protocols, IP addresses/ranges, websites, and MAC addresses. Organizations consider verifying the integrity of authorized software programs using digital signatures, cryptographic checksums, or hash functions. Verification of authorized software can occur either prior to execution or at system startup. The identification of authorized URLs for websites is addressed in CA-3(5) and SC-7. | Related Controls: CM-2, CM-6, CM-8, CM-10, PL-9, PM-5, SA-10, SC-34, SI-7.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0910",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A912:E912",
+   "text": "Control Identifier: SC-7(10) | Control (or Control Enhancement) Name: Boundary Protection | Prevent Exfiltration | Control Text: (a) Prevent the exfiltration of information; and\n(b) Conduct exfiltration tests [Assignment: organization-defined frequency]. | Discussion: Prevention of exfiltration applies to both the intentional and unintentional exfiltration of information. Techniques used to prevent the exfiltration of information from systems may be implemented at internal endpoints, external boundaries, and across managed interfaces and include adherence to protocol formats, monitoring for beaconing activity from systems, disconnecting external network interfaces except when explicitly needed, employing traffic profile analysis to detect deviations from the volume and types of traffic expected, call backs to command and control centers, conducting penetration testing, monitoring for steganography, disassembling and reassembling packet headers, and using data loss and data leakage prevention tools. Devices that enforce strict adherence to protocol formats include deep packet inspection firewalls and Extensible Markup Language (XML) gateways. The devices verify adherence to protocol formats and specifications at the application layer and identify vulnerabilities that cannot be detected by devices that operate at the network or transport layers. The prevention of exfiltration is similar to data loss prevention or data leakage prevention and is closely associated with cross-domain solutions and system guards that enforce information flow requirements. | Related Controls: AC-2, CA-8, SI-3.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0026",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 12",
+   "text": "tion processes,\nincluding choices of authenticators, that may be used at various authentication\nassurance levels (AALs). It also provides recommendations on events that may occur\nduring the lifetime of authenticators, including initial issuance, maintenance, and\ninvalidation in the event of loss or theft of the authenticator. This guideline applies to the digital authentication of subjects to systems over a network. It also requires that verifiers and RPs participating in authentication protocols be\nauthenticated to claimants to assure the identity of the services with which they are\nauthenticating. It does not address the authentication of a person for physical access\n(e.g., to a building). This guideline recognizes that subscribers are responsible for protecting their\nauthentication secrets and not disclosing them to others (e.g., credential sharing).",
+   "found_by": {
+    "bge": 20,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0787",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A789:E789",
+   "text": "Control Identifier: SA-8(23) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Secure Defaults | Control Text: Implement the security design principle of secure defaults in [Assignment: organization-defined systems or system components]. | Discussion: The principle of secure defaults states that the default configuration of a system (including its constituent subsystems, components, and mechanisms) reflects a restrictive and conservative enforcement of security policy. The principle of secure defaults applies to the initial (i.e., default) configuration of a system as well as to the security engineering and design of access control and other security functions that follow a deny unless explicitly authorized strategy. The initial configuration aspect of this principle requires that any as shipped configuration of a system, subsystem, or system component does not aid in the violation of the security policy and can prevent the system from operating in the default configuration for those cases where the security policy itself requires configuration by the operational user.\nRestrictive defaults mean that the system will operate as-shipped with adequate self-protection and be able to prevent security breaches before the intended security policy and system configuration is established. In cases where the protection provided by the as-shipped product is inadequate, stakeholders assess the risk of using it prior to establishing a secure initial state. Adherence to the principle of secure defaults guarantees that a system is established in a secure state upon successfully completing initialization. In situations where the system fails to complete initialization, either it will perform a requested operation using secure defaults or it will not perform the operation. Refer to the principles of continuous protection and secure failure and recovery that parallel this principle to provide the ability to detect and recover from failure.\nThe security engineering approach to this principle states that security mechanisms deny requests unless the request is found to be well-formed and consistent with the security policy. The insecure alternative is to allow a request unless it is shown to be inconsistent with the policy. In a large system, the conditions that are satisfied to grant a request that is denied by default are often far more compact and complete than those that would need to be checked in order to deny a request that is granted by default. | Related Controls: CM-2, CM-6, SA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0265",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A267:E267",
+   "text": "Control Identifier: CM-1 | Control (or Control Enhancement) Name: Policy and Procedures | Control Text: a. Develop, document, and disseminate to [Assignment: organization-defined personnel or roles]:\n1. [Selection (one or more): Organization-level; Mission/business process-level; System-level] configuration management policy that:\n(a) Addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance; and\n(b) Is consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines; and\n2. Procedures to facilitate the implementation of the configuration management policy and the associated configuration management controls;\nb. Designate an [Assignment: organization-defined official] to manage the development, documentation, and dissemination of the configuration management policy and procedures; and\nc. Review and update the current configuration management:\n1. Policy [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]; and\n2. Procedures [Assignment: organization-defined frequency] and following [Assignment: organization-defined events]. | Discussion: Configuration management policy and procedures address the controls in the CM family that are implemented within systems and organizations. The risk management strategy is an important factor in establishing such policies and procedures. Policies and procedures contribute to security and privacy assurance. Therefore, it is important that security and privacy programs collaborate on the development of configuration management policy and procedures. Security and privacy program policies and procedures at the organization level are preferable, in general, and may obviate the need for mission- or system-specific policies and procedures. The policy can be included as part of the general security and privacy policy or be represented by multiple policies that reflect the complex nature of organizations. Procedures can be established for security and privacy programs, for mission/business processes, and for systems, if needed. Procedures describe how the policies or controls are implemented and can be directed at the individual or role that is the object of the procedure. Procedures can be documented in system security and privacy plans or in one or more separate documents. Events that may precipitate an update to configuration management policy and procedures include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Simply restating controls does not constitute an organizational policy or procedure. | Related Controls: PM-9, PS-8, SA-8, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0120",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A122:E122",
+   "text": "Control Identifier: AC-18 | Control (or Control Enhancement) Name: Wireless Access | Control Text: a. Establish configuration requirements, connection requirements, and implementation guidance for each type of wireless access; and\nb. Authorize each type of wireless access to the system prior to allowing such connections. | Discussion: Wireless technologies include microwave, packet radio (ultra-high frequency or very high frequency), 802.11x, and Bluetooth. Wireless networks use authentication protocols that provide authenticator protection and mutual authentication. | Related Controls: AC-2, AC-3, AC-17, AC-19, CA-9, CM-7, IA-2, IA-3, IA-8, PL-4, SC-40, SC-43, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0164",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "oustic technologies. The potential for such attacks on wireless connections depends on the technology’s\neffective range. To minimize the attack surface for threats to the authenticator-endpoint\nconnection, the authentication process SHALL require physical proximity between the\nauthenticator and endpoint by establishing a wireless connection with a range of no\nmore than 240 meters.3\nWireless connections SHALL establish a key for encrypted communication between the\nauthenticator and endpoint in one of the following ways:\n3The limit of 240 meters was chosen based on the maximum expected range of a Bluetooth connection. 39",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0364",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 116",
+   "text": "t together or by applying a private-key operation\nto the challenge) to generate a response that is sent to the verifier. The verifier can\nindependently verify the response generated by the claimant (e.g., by recomputing\nthe hash of the challenge and the shared secret and comparing it to the response or\nperforming a public-key operation on the response) and establish that the claimant\npossesses and controls the secret. claimant\nA subject whose identity is to be verified using one or more authentication protocols. claimed identity\nAn applicant’s declaration of unvalidated and unverified personal attributes. 105",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1078",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1080:E1080",
+   "text": "Control Identifier: SI-4(15) | Control (or Control Enhancement) Name: System Monitoring | Wireless to Wireline Communications | Control Text: Employ an intrusion detection system to monitor wireless communications traffic as the traffic passes from wireless to wireline networks. | Discussion: Wireless networks are inherently less secure than wired networks. For example, wireless networks are more susceptible to eavesdroppers or traffic analysis than wireline networks. When wireless to wireline communications exist, the wireless network could become a port of entry into the wired network. Given the greater facility of unauthorized network access via wireless access points compared to unauthorized wired network access from within the physical boundaries of the system, additional monitoring of transitioning traffic between wireless and wired networks may be necessary to detect malicious activities. Employing intrusion detection systems to monitor wireless communications traffic helps to ensure that the traffic does not contain malicious code prior to transitioning to the wireline network. | Related Controls: AC-18.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1122",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1124:E1124",
+   "text": "Control Identifier: SI-10(4) | Control (or Control Enhancement) Name: Information Input Validation | Timing Interactions | Control Text: Account for timing interactions among system components in determining appropriate responses for invalid inputs. | Discussion: In addressing invalid system inputs received across protocol interfaces, timing interactions become relevant, where one protocol needs to consider the impact of the error response on other protocols in the protocol stack. For example, 802.11 standard wireless network protocols do not interact well with Transmission Control Protocols (TCP) when packets are dropped (which could be due to invalid packet input). TCP assumes packet losses are due to congestion, while packets lost over 802.11 links are typically dropped due to noise or collisions on the link. If TCP makes a congestion response, it takes the wrong action in response to a collision event. Adversaries may be able to use what appear to be acceptable individual behaviors of the protocols in concert to achieve adverse effects through suitable construction of invalid input. The invalid inputs are those related to the information inputs defined by the organization in the base control (SI-10). | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0177",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 54",
+   "text": "he CSP SHALL also maintain other state information that is required to meet the\nauthenticator verification requirements. For example, the throttling of authentication\nattempts described in Sec. 3.2.2 requires the CSP or verifier to maintain state\ninformation on recent failed authentication attempts, except for activation factors\nverified at the authenticator. The record created by the CSP SHALL contain the date and time of significant\nauthenticator life cycle events (e.g., binding to the subscriber account, renewal, update,\nexpiration). The record SHOULD include information about the source of the binding\n(e.g., IP address, device identifier) of any device associated with the event. As part of the binding process, the CSP MAY require additional information about the\nnew authenticator or its associated endpoint to determine whether it is suitable for the\nrequested AAL. 43",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0748",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A750:E750",
+   "text": "Control Identifier: SA-4(5) | Control (or Control Enhancement) Name: Acquisition Process | System, Component, and Service Configurations | Control Text: Require the developer of the system, system component, or system service to:\n(a) Deliver the system, component, or service with [Assignment: organization-defined security configurations] implemented; and\n(b) Use the configurations as the default for any subsequent system, component, or service reinstallation or upgrade. | Discussion: Examples of security configurations include the U.S. Government Configuration Baseline (USGCB), Security Technical Implementation Guides (STIGs), and any limitations on functions, ports, protocols, and services. Security characteristics can include requiring that default passwords have been changed. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

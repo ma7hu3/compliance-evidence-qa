@@ -1,0 +1,813 @@
+{
+ "id": "none-17",
+ "key_terms": [
+  "service level agreement",
+  "availability"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0333",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nwhether it meets the RP’s access policies. This section describes certain flags in the\nWebAuthn specification that federal agencies acting as RPs should understand and\ninterrogate when building their syncable authenticator implementations to align with\nAAL2 guidelines. The following requirements apply to WebAuthn Level 3 flags:\nUser Present (UP)\nThe User Present flag indicates that a “presence” test confirmed that the user has\ninteracted with the authenticator (e.g., tapping a hardware token inserted into a\nUSB port). This supports authentication intent, as described in Sec. 3.2.8. Verifiers\nSHOULD confirm that the User Present flag has been set. User Verified (UV)\nThe User Verified flag indicates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0358",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A360:E360",
+   "text": "Control Identifier: CP-7(3) | Control (or Control Enhancement) Name: Alternate Processing Site | Priority of Service | Control Text: Develop alternate processing site agreements that contain priority-of-service provisions in accordance with availability requirements (including recovery time objectives). | Discussion: Priority of service agreements refer to negotiated agreements with service providers that ensure that organizations receive priority treatment consistent with their availability requirements and the availability of information resources for logical alternate processing and/or at the physical alternate processing site. Organizations establish recovery time objectives as part of contingency planning. | Related Controls: None.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0104",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHOULD implement or, if the authenticator output is less than 64 bits in\nlength, SHALL implement a rate-limiting mechanism that effectively limits the number of\nfailed authentication attempts that can be made on the subscriber account, as described\nin Sec. 3.2.2. 24",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1034",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1036:E1036",
+   "text": "Control Identifier: SC-45 | Control (or Control Enhancement) Name: System Time Synchronization | Control Text: Synchronize system clocks within and between systems and system components. | Discussion: Time synchronization of system clocks is essential for the correct execution of many system services, including identification and authentication processes that involve certificates and time-of-day restrictions as part of access control. Denial of service or failure to deny expired credentials may result without properly synchronized clocks within and between systems and system components. Time is commonly expressed in Coordinated Universal Time (UTC), a modern continuation of Greenwich Mean Time (GMT), or local time with an offset from UTC. The granularity of time measurements refers to the degree of synchronization between system clocks and reference clocks, such as clocks synchronizing within hundreds of milliseconds or tens of milliseconds. Organizations may define different time granularities for system components. Time service can be critical to other security capabilities—such as access control and identification and authentication—depending on the nature of the mechanisms used to support the capabilities. | Related Controls: AC-3, AU-8, IA-2, IA-8.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0357",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "ain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session. authentication\nThe process by which a claimant proves possession and control of one or more\nauthenticators bound to a subscriber account to demonstrate that they are the\nsubscriber associated with that account. authentication assurance level (AAL)\nA category that describes the strength of the authentication process. authentication factor\nThe three types of authentication factors are something you know, something you have,\nand something you are. Every authenticator has one or more authentication factors. 103",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1130",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1132:E1132",
+   "text": "Control Identifier: SI-13 | Control (or Control Enhancement) Name: Predictable Failure Prevention | Control Text: a. Determine mean time to failure (MTTF) for the following system components in specific environments of operation: [Assignment: organization-defined system components]; and\nb. Provide substitute system components and a means to exchange active and standby components in accordance with the following criteria: [Assignment: organization-defined MTTF substitution criteria]. | Discussion: While MTTF is primarily a reliability issue, predictable failure prevention is intended to address potential failures of system components that provide security capabilities. Failure rates reflect installation-specific consideration rather than the industry-average. Organizations define the criteria for the substitution of system components based on the MTTF value with consideration for the potential harm from component failures. The transfer of responsibilities between active and standby components does not compromise safety, operational readiness, or security capabilities. The preservation of system state variables is also critical to help ensure a successful transfer process. Standby components remain available at all times except for maintenance issues or recovery failures in progress. | Related Controls: CP-2, CP-10, CP-13, MA-2, MA-6, SA-8, SC-6.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0260",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "iate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider. Users may understand some authenticators better than others and\nhave different levels of trust based on their understanding and experience. Positive user authentication experiences are integral to achieving desired business\noutcomes. Therefore, organizations should strive to consider authenticators from the\nusers’ perspective. The overarching authentication usability goal is to minimize user\nburden and authentication friction (e.g., the number of times a user has to authenticate,\nthe steps involved, the amount of information they have to track). Single sign-on (SSO)\nexemplifies one such minimization strategy. Usability considerations that are applicable to most authenticators include the following:\n69",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0030",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors. When a session has been authenticated at a given AAL and a higher AAL is required, an\nauthentication process may also provide step-up authentication to raise the session’s\nAAL. 1.1. Notations\nThis guideline uses the following typographical conventions in text:\n• Specific terms in CAPITALS represent normative requirements. When these same\nterms are not in CAPITALS, the term does not represent a normative requirement. – The terms “SHALL” and “SHALL NOT” indicate requirements to be followed\nstrictly in order to conform to the publication and from which no deviation is\npermitted.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0363",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A365:E365",
+   "text": "Control Identifier: CP-8(1) | Control (or Control Enhancement) Name: Telecommunications Services | Priority of Service Provisions | Control Text: (a) Develop primary and alternate telecommunications service agreements that contain priority-of-service provisions in accordance with availability requirements (including recovery time objectives); and\n(b) Request Telecommunications Service Priority for all telecommunications services used for national security emergency preparedness if the primary and/or alternate telecommunications services are provided by a common carrier. | Discussion: Organizations consider the potential mission or business impact in situations where telecommunications service providers are servicing other organizations with similar priority of service provisions. Telecommunications Service Priority (TSP) is a Federal Communications Commission (FCC) program that directs telecommunications service providers (e.g., wireline and wireless phone companies) to give preferential treatment to users enrolled in the program when they need to add new lines or have their lines restored following a disruption of service, regardless of the cause. The FCC sets the rules and policies for the TSP program, and the Department of Homeland Security manages the TSP program. The TSP program is always in effect and not contingent on a major disaster or attack taking place. Federal sponsorship is required to enroll in the TSP program. | Related Controls: None.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1133",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1135:E1135",
+   "text": "Control Identifier: SI-13(3) | Control (or Control Enhancement) Name: Predictable Failure Prevention | Manual Transfer Between Components | Control Text: Manually initiate transfers between active and standby system components when the use of the active component reaches [Assignment: organization-defined percentage] of the mean time to failure. | Discussion: For example, if the MTTF for a system component is 100 days and the MTTF percentage defined by the organization is 90 percent, the manual transfer would occur after 90 days. | Related Controls: None.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1136",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1138:E1138",
+   "text": "Control Identifier: SI-14 | Control (or Control Enhancement) Name: Non-persistence | Control Text: Implement non-persistent [Assignment: organization-defined system components and services] that are initiated in a known state and terminated [Selection (one or more): upon end of session of use; periodically at [Assignment: organization-defined frequency]]. | Discussion: Implementation of non-persistent components and services mitigates risk from advanced persistent threats (APTs) by reducing the targeting capability of adversaries (i.e., window of opportunity and available attack surface) to initiate and complete attacks. By implementing the concept of non-persistence for selected system components, organizations can provide a trusted, known state computing resource for a specific time period that does not give adversaries sufficient time to exploit vulnerabilities in organizational systems or operating environments. Since the APT is a high-end, sophisticated threat with regard to capability, intent, and targeting, organizations assume that over an extended period, a percentage of attacks will be successful. Non-persistent system components and services are activated as required using protected information and terminated periodically or at the end of sessions. Non-persistence increases the work factor of adversaries attempting to compromise or breach organizational systems.\nNon-persistence can be achieved by refreshing system components, periodically reimaging components, or using a variety of common virtualization techniques. Non-persistent services can be implemented by using virtualization techniques as part of virtual machines or as new instances of processes on physical machines (either persistent or non-persistent). The benefit of periodic refreshes of system components and services is that it does not require organizations to first determine whether compromises of components or services have occurred (something that may often be difficult to determine). The refresh of selected system components and services occurs with sufficient frequency to prevent the spread or intended impact of attacks, but not with such frequency that it makes the system unstable. Refreshes of critical components and services may be done periodically to hinder the ability of adversaries to exploit optimum windows of vulnerabilities. | Related Controls: SC-30, SC-34, SI-21.",
+   "found_by": {
+    "bge": 14,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0034",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2. Authentication Assurance Levels\nThis section is normative. To satisfy the requirements of a given AAL and be recognized as a subscriber, a claimant\nSHALL authenticate to an RP (or IdP, as described in [SP800-63C]) with a process whose\nstrength is equal to or greater than the requirements at that level. The authentication\nprocess results in an identifier that uniquely identifies the subscriber each time they\nauthenticate to that RP. The identifier MAY be pseudonymous. Other attributes that\nidentify the subscriber as a unique subject MAY also be provided. Detailed normative\nrequirements for authenticators and verifiers at each AAL are provided in Sec. 3. See\n[SP800-63] Sec. 3 for details on how to choose the most appropriate AAL.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0372",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 119",
+   "text": "., individual, device, or\nsession) within a given context and is never assigned to any other entity within that\ncontext. identity\nSee digital identity. identity assurance level (IAL)\nA category that conveys the degree of confidence that the subject’s claimed identity is\ntheir real identity. identity evidence\nInformation or documentation that supports the real-world existence of the claimed\nidentity. Identity evidence may be physical (e.g., a driver’s license) or digital (e.g., a\nmobile driver’s license or digital assertion). Evidence must support both validation (i.e.,\nconfirming authenticity and accuracy) and verification (i.e., confirming that the applicant\nis the true owner of the evidence). identity proofing\nThe processes used to collect, validate, and verify information about a subject to\nestablish assurance in the subject’s claimed identity.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0111",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHALL implement a rate-limiting mechanism that effectively limits the\nnumber of consecutive failed authentication attempts that can be made on the\nsubscriber account, as required by Sec. 3.2.10. 3.1.6. Single-Factor Cryptographic Authentication\nSingle-factor cryptographic authentication is accomplished by proving the possession\nand control of a cryptographic key via an authentication protocol. Depending on the\nstrength of authentication required, the authentication key may be stored in a manner\nthat is accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0196",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "covery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4. Repeated Identity Proofing\nWhen the subscriber account has been identity-proofed at a minimum of identity\nassurance level 1 (IAL1), CSPs SHOULD support account recovery by repeating a portion\nof the identity proofing process. The CSP SHALL repeat the necessary steps of identity\nproofing consistent with the level of initial identity proofing and SHALL confirm that the\nclaimant’s identity is consistent with the previously established account. If the CSP has\nretained a biometric sample from the user or a copy of the evidence used during the\ninitial proofing that is of sufficient quality and resolution, the CSP MAY repeat only the\nverification portion of the identity proofing process, as described in [SP800-63A]. 4.2.2. Recovery Requirements by IAL/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0238",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A240:E240",
+   "text": "Control Identifier: CA-3 | Control (or Control Enhancement) Name: Information Exchange | Control Text: a. Approve and manage the exchange of information between the system and other systems using [Selection (one or more): interconnection security agreements; information exchange security agreements; memoranda of understanding or agreement; service level agreements; user agreements; nondisclosure agreements; [Assignment: organization-defined type of agreement]];\nb. Document, as part of each exchange agreement, the interface characteristics, security and privacy requirements, controls, and responsibilities for each system, and the impact level of the information communicated; and\nc. Review and update the agreements [Assignment: organization-defined frequency]. | Discussion: System information exchange requirements apply to information exchanges between two or more systems. System information exchanges include connections via leased lines or virtual private networks, connections to internet service providers, database sharing or exchanges of database transaction information, connections and exchanges with cloud services, exchanges via web-based services, or exchanges of files via file transfer protocols, network protocols (e.g., IPv4, IPv6), email, or other organization-to-organization communications. Organizations consider the risk related to new or increased threats that may be introduced when systems exchange information with other systems that may have different security and privacy requirements and controls. This includes systems within the same organization and systems that are external to the organization. A joint authorization of the systems exchanging information, as described in CA-6(1) or CA-6(2), may help to communicate and reduce risk.\nAuthorizing officials determine the risk associated with system information exchange and the controls needed for appropriate risk mitigation. The types of agreements selected are based on factors such as the impact level of the information being exchanged, the relationship between the organizations exchanging information (e.g., government to government, government to business, business to business, government or business to service provider, government or business to individual), or the level of access to the organizational system by users of the other system. If systems that exchange information have the same authorizing official, organizations need not develop agreements. Instead, the interface characteristics between the systems (e.g., how the information is being exchanged. how the information is protected) are described in the respective security and privacy plans. If the systems that exchange information have different authorizing officials within the same organization, the organizations can develop agreements or provide the same information that would be provided in the appropriate agreement type from CA-3a in the respective security and privacy plans for the systems. Organizations may incorporate agreement information into formal contracts, especially for information exchanges established between federal agencies and nonfederal organizations (including service providers, contractors, system developers, and system integrators). Risk considerations include systems that share the same networks. | Related Controls: AC-4, AC-20, AU-16, CA-6, IA-3, IR-4, PL-2, PT-7, RA-3, SA-9, SC-7, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": "service level agreement"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1131",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1133:E1133",
+   "text": "Control Identifier: SI-13(1) | Control (or Control Enhancement) Name: Predictable Failure Prevention | Transferring Component Responsibilities | Control Text: Take system components out of service by transferring component responsibilities to substitute components no later than [Assignment: organization-defined fraction or percentage] of mean time to failure. | Discussion: Transferring primary system component responsibilities to other substitute components prior to primary component failure is important to reduce the risk of degraded or debilitated mission or business functions. Making such transfers based on a percentage of mean time to failure allows organizations to be proactive based on their risk tolerance. However, the premature replacement of system components can result in the increased cost of system operations. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0015",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 20",
+   "text": "Coding Techniques for Implementing this Policy\n[Add references to your site-specific guidelines for the different coding languages such as Perl, JAVA, C and/or Cpro.]",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0384",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 123",
+   "text": "s that were encrypted by the corresponding public key, or\n4. Compute a shared secret during a key-agreement transaction. protected session\nA session in which messages between two participants are encrypted and integrity is\nprotected using a set of shared secrets called “session keys.” A protected session is said\nto be authenticated if one participant proves possession of one or more authenticators\nin addition to the session keys and if the other party can verify the identity associated\nwith the authenticators during the session. If both participants are authenticated, the\nprotected session is said to be mutually authenticated. pseudonym\nA name other than a legal name. pseudonymous identifier\nA meaningless but unique identifier that does not allow the RP to infer anything\nregarding the subscriber but that does permit the RP to associate multiple interactions\nwith a single subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0385",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 123",
+   "text": "ything\nregarding the subscriber but that does permit the RP to associate multiple interactions\nwith a single subscriber. public key\nA cryptographic key used with a public-key cryptographic algorithm that is uniquely\nassociated with an entity and that may be made public. In an asymmetric-key (public-\nkey) cryptosystem, the public key has a corresponding private key. The public key may be\nknown by anyone and, depending on the algorithm, may be used to:\n1. Verify a digital signature that was generated using the corresponding private key,\n2. Encrypt keys that can be decrypted using the corresponding private key, or\n3. Compute a shared secret during a key-agreement transaction. 112",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0801",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A803:E803",
+   "text": "Control Identifier: SA-9(3) | Control (or Control Enhancement) Name: External System Services | Establish and Maintain Trust Relationship with Providers | Control Text: Establish, document, and maintain trust relationships with external service providers based on the following requirements, properties, factors, or conditions: [Assignment: organization-defined security and privacy requirements, properties, factors, or conditions defining acceptable trust relationships]. | Discussion: Trust relationships between organizations and external service providers reflect the degree of confidence that the risk from using external services is at an acceptable level. Trust relationships can help organizations gain increased levels of confidence that service providers are providing adequate protection for the services rendered and can also be useful when conducting incident response or when planning for upgrades or obsolescence. Trust relationships can be complicated due to the potentially large number of entities participating in the consumer-provider interactions, subordinate relationships and levels of trust, and types of interactions between the parties. In some cases, the degree of trust is based on the level of control that organizations can exert on external service providers regarding the controls necessary for the protection of the service, information, or individual privacy and the evidence brought forth as to the effectiveness of the implemented controls. The level of control is established by the terms and conditions of the contracts or service-level agreements. | Related Controls: SR-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0723",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A725:E725",
+   "text": "Control Identifier: RA-5(3) | Control (or Control Enhancement) Name: Vulnerability Monitoring and Scanning | Breadth and Depth of Coverage | Control Text: Define the breadth and depth of vulnerability scanning coverage. | Discussion: The breadth of vulnerability scanning coverage can be expressed as a percentage of components within the system, by the particular types of systems, by the criticality of systems, or by the number of vulnerabilities to be checked. Conversely, the depth of vulnerability scanning coverage can be expressed as the level of the system design that the organization intends to monitor (e.g., component, module, subsystem, element). Organizations can determine the sufficiency of vulnerability scanning coverage with regard to its risk tolerance and other factors. Scanning tools and how the tools are configured may affect the depth and coverage. Multiple scanning tools may be needed to achieve the desired depth and coverage. SP 800-53A provides additional information on the breadth and depth of coverage. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0919",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A921:E921",
+   "text": "Control Identifier: SC-7(19) | Control (or Control Enhancement) Name: Boundary Protection | Block Communication from Non-organizationally Configured Hosts | Control Text: Block inbound and outbound communications traffic between [Assignment: organization-defined communication clients] that are independently configured by end users and external service providers. | Discussion: Communication clients independently configured by end users and external service providers include instant messaging clients and video conferencing software and applications. Traffic blocking does not apply to communication clients that are configured by organizations to perform authorized functions. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0673",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A675:E675",
+   "text": "Control Identifier: PS-2 | Control (or Control Enhancement) Name: Position Risk Designation | Control Text: a. Assign a risk designation to all organizational positions;\nb. Establish screening criteria for individuals filling those positions; and\nc. Review and update position risk designations [Assignment: organization-defined frequency]. | Discussion: Position risk designations reflect Office of Personnel Management (OPM) policy and guidance. Proper position designation is the foundation of an effective and consistent suitability and personnel security program. The Position Designation System (PDS) assesses the duties and responsibilities of a position to determine the degree of potential damage to the efficiency or integrity of the service due to misconduct of an incumbent of a position and establishes the risk level of that position. The PDS assessment also determines if the duties and responsibilities of the position present the potential for position incumbents to bring about a material adverse effect on national security and the degree of that potential effect, which establishes the sensitivity level of a position. The results of the assessment determine what level of investigation is conducted for a position. Risk designations can guide and inform the types of authorizations that individuals receive when accessing organizational information and information systems. Position screening criteria include explicit information security role appointment requirements. Parts 1400 and 731 of Title 5, Code of Federal Regulations, establish the requirements for organizations to evaluate relevant covered positions for a position sensitivity and position risk designation commensurate with the duties and responsibilities of those positions. | Related Controls: AC-5, AT-3, PE-2, PE-3, PL-2, PS-3, PS-6, SA-5, SA-21, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0177",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A179:E179",
+   "text": "Control Identifier: AU-5(1) | Control (or Control Enhancement) Name: Response to Audit Logging Process Failures | Storage Capacity Warning | Control Text: Provide a warning to [Assignment: organization-defined personnel, roles, and/or locations] within [Assignment: organization-defined time period] when allocated audit log storage volume reaches [Assignment: organization-defined percentage] of repository maximum audit log storage capacity. | Discussion: Organizations may have multiple audit log storage repositories distributed across multiple system components with each repository having different storage volume capacities. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0002",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 3",
+   "text": "Certain equipment, instruments, software, or materials, commercial or non-commercial,\nare identified in this paper in order to specify the experimental procedure adequately. Such identification does not imply recommendation or endorsement of any product\nor service by NIST, nor does it imply that the materials or equipment identified are\nnecessarily the best available for the purpose. There may be references in this publication to other publications currently under\ndevelopment by NIST in accordance with its assigned statutory responsibilities. The\ninformation in this publication, including concepts and methodologies, may be used by\nfederal agencies even before the completion of such companion publications. Thus, until\neach publication is completed, current requirements, guidelines, and procedures, where\nthey exist, remain operative. For planning and transition purposes, federal agencies may\nwish to closely follow the development of these new publications by NIST.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0798",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A800:E800",
+   "text": "Control Identifier: SA-9 | Control (or Control Enhancement) Name: External System Services | Control Text: a. Require that providers of external system services comply with organizational security and privacy requirements and employ the following controls: [Assignment: organization-defined controls];\nb. Define and document organizational oversight and user roles and responsibilities with regard to external system services; and\nc. Employ the following processes, methods, and techniques to monitor control compliance by external service providers on an ongoing basis: [Assignment: organization-defined processes, methods, and techniques]. | Discussion: External system services are provided by an external provider, and the organization has no direct control over the implementation of the required controls or the assessment of control effectiveness. Organizations establish relationships with external service providers in a variety of ways, including through business partnerships, contracts, interagency agreements, lines of business arrangements, licensing agreements, joint ventures, and supply chain exchanges. The responsibility for managing risks from the use of external system services remains with authorizing officials. For services external to organizations, a chain of trust requires that organizations establish and retain a certain level of confidence that each provider in the consumer-provider relationship provides adequate protection for the services rendered. The extent and nature of this chain of trust vary based on relationships between organizations and the external providers. Organizations document the basis for the trust relationships so that the relationships can be monitored. External system services documentation includes government, service providers, end user security roles and responsibilities, and service-level agreements. Service-level agreements define the expectations of performance for implemented controls, describe measurable outcomes, and identify remedies and response requirements for identified instances of noncompliance. | Related Controls: AC-20, CA-3, CP-2, IR-4, IR-7, PL-10, PL-11, PS-7, SA-2, SA-4, SR-3, SR-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0258",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "ology and require federal agencies to make electronic and\ninformation technology accessible to people with disabilities. While these guidelines\ndo not directly assert requirements from Section 508, identity service providers are\nexpected to comply with Section 508 provisions. Beyond compliance with Section 508,\nfederal agencies and their service providers are generally expected to design services\nand systems with the experiences of people with disabilities in mind to ensure that\naccessibility is prioritized throughout identity system life cycles. 8.1.1. Common Usability Considerations for Authenticators\nWhen selecting and implementing an authentication system, consider usability across\nthe entire lifetime of the selected authenticators (e.g., their typical use and intermittent\nevents) while being mindful of users, their goals, and their contexts of use. A single authenticator type does not usually suffice for the entire user population.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0350",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 110",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix C. List of Symbols, Abbreviations, and Acronyms\nAAL\nAuthentication Assurance Level\nASCII\nAmerican Standard Code for Information Interchange\nCAC\nCommon Access Card\nCSP\nCredential Service Provider\nCSRF\nCross-Site Request Forgery\nDNS\nDomain Name System\nFEDRAMP\nFederal Risk and Authorization Management Program\nFIPS\nFederal Information Processing Standards\nFMR\nFalse Match Rate\nFNMR\nFalse Non-Match Rate\nIAL\nIdentity Assurance Level\nIdP\nIdentity Provider\nKBA\nKnowledge-Based Authentication\n99",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0685",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A687:E687",
+   "text": "Control Identifier: PS-6(2) | Control (or Control Enhancement) Name: Access Agreements | Classified Information Requiring Special Protection | Control Text: Verify that access to classified information requiring special protection is granted only to individuals who:\n(a) Have a valid access authorization that is demonstrated by assigned official government duties;\n(b) Satisfy associated personnel security criteria; and\n(c) Have read, understood, and signed a nondisclosure agreement. | Discussion: Classified information that requires special protection includes collateral information, Special Access Program (SAP) information, and Sensitive Compartmented Information (SCI). Personnel security criteria reflect applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0867",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A869:E869",
+   "text": "Control Identifier: SA-17(9) | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Design Diversity | Control Text: Use different designs for [Assignment: organization-defined critical systems or system components] to satisfy a common set of requirements or to provide equivalent functionality. | Discussion: Design diversity is achieved by supplying the same requirements specification to multiple developers, each of whom is responsible for developing a variant of the system or system component that meets the requirements. Variants can be in software design, in hardware design, or in both hardware and a software design. Differences in the designs of the variants can result from developer experience (e.g., prior use of a design pattern), design style (e.g., when decomposing a required function into smaller tasks, determining what constitutes a separate task and how far to decompose tasks into sub-tasks), selection of libraries to incorporate into the variant, and the development environment (e.g., different design tools make some design patterns easier to visualize). Hardware design diversity includes making different decisions about what information to keep in analog form and what information to convert to digital form, transmitting the same information at different times, and introducing delays in sampling (temporal diversity). Design diversity is commonly used to support fault tolerance. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0035",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "rifiers at each AAL are provided in Sec. 3. See\n[SP800-63] Sec. 3 for details on how to choose the most appropriate AAL. Personal information collected during and after identity proofing (see [SP800-63A])\nMAY be made available to the subscriber by the digital identity service through the\nsubscriber account. The release or online availability of any personal information by\nfederal agencies requires multi-factor authentication in accordance with [EO13681]. Therefore, federal agencies SHALL select a minimum of AAL2 when personal information\nis made available online. At all AALs, indicators of potential fraud, including applicable indicators described\nin Sec. 5.3, MAY be used to lower the risk of misauthentication. For example,\nauthentication from an unexpected geolocation or IP address block (e.g., a cloud\nservice) might prompt the use of additional risk-based controls.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0133",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Biometric template protection schemes provide a method for revoking biometric\ncharacteristics that are comparable to other authentication factors (e.g., PKI\ncertificates, passwords). However, the availability of such solutions is limited. • Biometric characteristics do not constitute secrets. They can often be obtained\nonline or otherwise without consent. A facial image can be obtained by taking a\npicture; latent fingerprints can be obtained from objects someone touches; and\niris patterns can be captured with high-resolution cameras. While presentation\nattack detection (PAD) technologies can mitigate the risks of these types of attacks,\nadditional trust in the sensor or biometric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0157",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nFurthermore, the risk of an authentication error is typically borne by multiple parties,\nincluding the implementing organization, organizations that rely on the authentication\ndecision, and the subscriber. Because the subscriber may be exposed to additional risks\nwhen an organization accepts a restricted authenticator and the subscriber may have a\nlimited understanding of and ability to control those risks, the CSP SHALL do all of the\nfollowing:\n1. Offer subscribers at least one alternative authenticator that is not restricted and\ncan be used to authenticate at the required AAL\n2. Provide subscribers with meaningful notice regarding the restricted\nauthenticator’s security risks and the availability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0261",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Provide information on the use and maintenance of the authenticator (e.g., what\nto do if the authenticator is lost or stolen) and instructions for use, especially if\nthere are different requirements for first-time use or initialization. • Users will need to remember to have their authenticator readily available. Consider the need for alternative authentication options to protect against loss,\ndamage, or other negative impacts on the original authenticator and the potential\nloss of battery power, if applicable. • Alternative authentication options based on AAL requirements allow users\nto choose an authenticator based on their context, goals, and tasks (e.g., the\nfrequency and immediacy of the task). Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0262",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator. • Consider the characteristics of user-facing text:\n– Write user-facing text (e.g., instructions, prompts, notifications, error\nmessages) in plain language for the intended audience. Avoid technical\njargon, and write for the audience’s expected literacy level. – Consider the legibility of user-facing and user-entered text, including font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0278",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "nput (e.g., pressing a button) to operate a single-factor\ncryptographic authenticator could pose usability difficulties. For example, some\nUSB ports are located on the back of computers, making it difficult for users to\nreach the port. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.2.7. Multi-Factor Cryptographic Authenticator\nTypical Usage\nTo authenticate, users prove possession and control of the cryptographic key and control\nof the activation factor. Usability considerations for the additional factor also apply (see\nSec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used as activation factors).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0280",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Users need to be informed about whether the authenticator is required to\nstay connected or not. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.3. Summary of Usability Considerations\nFigure 3 summarizes the usability considerations for typical usage and intermittent\nevents for each authenticator type. Many of the usability considerations for typical\nusage apply to most of the authenticator types, as demonstrated in the rows. The table\nhighlights common and divergent usability characteristics across the authenticator types. Each column allows readers to easily identify the usability attributes to address for each\nauthenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0284",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nTypical Usage |  |  |  |  |  |  |  |  | \nAuthenticator availability - authenticators readily in user’s possession | • | • | • | • | • | • |  |  | •\nPlain language for user-facing text (e.g., instructions, prompts, notifications, error messages) | • | • | • | • | • | • |  |  | •\nLegibility of user-facing text or text entered by users | • | • | • | • | • | • |  |  | •\nUnmasked text entry |  | • | • | • | • |  |  |  | \nSupport text entry - length of 64 characters, copy and paste | • |  |  |  |  |  |  |  | \nDelayed masking during text entry | • |  |  |  |  |  |  |  | \nAdequate time allowed for text entry | • | • | • | • | • |  |  |  | \nEntry errors - Need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nMinimum of 10 attempts allowed | • | • | • | • | • |  |  |  | ",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0285",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nRemaining allowed attempts - need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nForm factor constraints | • | • | • | • | • | • |  |  | •\nLocation and availability of a direct computer interface, such as a USB port |  |  |  |  |  | • |  |  | •\nPhysical input required (such as pressing a button) |  |  |  |  |  | • |  |  | \nCryptographic keys need for descriptive and meaningful names |  |  |  |  |  | • |  |  | •\nComplexity and size of the prompts |  | • |  |  |  |  |  |  | \nAuthentication to secondary device to access the authentication secret |  |  | • |  |  |  |  |  | \nContinuous hardware connection not required |  |  |  |  |  |  |  |  | •\nIntermittent Events |  |  |  |  |  |  |  |  | \nReauthentication due to user inactivity | • | • | • | • | • | • |  |  | •",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0337",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nspecific authenticators. For federal enterprise use cases, agencies SHOULD implement\nattestation capabilities based on the functionality offered by their platform providers. This would take the form of a manufacturer attestation in which the RP requests\nidentifying information about the authenticator. The unavailability of attestations SHOULD NOT block the use of syncable authenticators\nfor broad public-facing applications. Due to the limited availability of attestations\nin consumer products, requiring their use is likely to divert users to less secure\nauthentication options that are vulnerable to phishing (e.g., PSTN-based out-of-band\nauthentication).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Configuration Management Policy aims to establish a structured and standardized approach for managing and controlling the configuration of our organization's information systems, networks, and devices. This policy aims to provide clear guidelines and procedures for identifying, documenting, tracking, and maintaining system configurations to ensure their integrity, availability, and security. By implementing effective configuration management practices, this policy seeks to minimize the risk of unauthorized access, data breaches, and system disruptions caused by misconfigurations or vulnerabilities. Through configuration baselines, change management processes, and regular audits, we strive to enforce consistent and secure configurations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "ations, reduce the attack surface, and protect the confidentiality, integrity, and availability of our systems and data. By prioritizing configuration management, we enhance our overall cybersecurity posture, maintain compliance with industry standards and regulatory requirements, and safeguard the interests of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Cybersecurity Program Management Policy aims to establish a comprehensive framework that ensures the confidentiality, integrity, and availability of our organization's information assets. This policy seeks to protect our systems, data, and networks from unauthorized access, misuse, and potential threats while promoting responsible and secure practices throughout the organization. By implementing robust governance measures, this policy seeks to mitigate risks, enhance the resilience of our infrastructure, foster a culture of security awareness, and align our cybersecurity efforts with industry best practices and regulatory requirements. Through effective governance, we strive to maintain the trust of our stakeholders, safeguard our reputation, and safeguard the sensitive information entrusted to us.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0001",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Cybersecurity Program Management Policy applies to all our organization's employees, contractors, vendors, and stakeholders, irrespective of their roles or responsibilities. This policy encompasses all aspects of cybersecurity governance, including strategic planning, risk management, compliance, incident response, and continual improvement. It establishes a framework to guide the organization in effectively managing and mitigating cybersecurity risks, protecting critical information assets, and ensuring sensitive data's confidentiality, integrity, and availability. The policy outlines the responsibilities and accountabilities of individuals within the organization for maintaining a robust cybersecurity posture, complying with relevant laws and regulations, and adhering to industry best practices. Compliance with this policy is mandatory for all personnel, and any exceptions or deviations must be approved by the designated authority responsible for cybersecurity governance.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0005",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "PRG-03\tEnsure that the organization's cybersecurity program charter defines the ultimate goal of the cybersecurity program as the confidentiality, integrity, and availability of the organization's information systems.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0001",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A3:E3",
+   "text": "Control Identifier: AC-2 | Control (or Control Enhancement) Name: Account Management | Control Text: a. Define and document the types of accounts allowed and specifically prohibited for use within the system;\nb. Assign account managers;\nc. Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;\nd. Specify:\n1. Authorized users of the system;\n2. Group and role membership; and\n3. Access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account;\ne. Require approvals by [Assignment: organization-defined personnel or roles] for requests to create accounts;\nf. Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria];\ng. Monitor the use of accounts;\nh. Notify account managers and [Assignment: organization-defined personnel or roles] within:\n1. [Assignment: organization-defined time period] when accounts are no longer required;\n2. [Assignment: organization-defined time period] when users are terminated or transferred; and\n3. [Assignment: organization-defined time period] when system usage or need-to-know changes for an individual;\ni. Authorize access to the system based on:\n1. A valid access authorization;\n2. Intended system usage; and\n3. [Assignment: organization-defined attributes (as required)];\nj. Review accounts for compliance with account management requirements [Assignment: organization-defined frequency];\nk. Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group; and\nl. Align account management processes with personnel termination and transfer processes. | Discussion: Examples of system account types include individual, shared, group, system, guest, anonymous, emergency, developer, temporary, and service. Identification of authorized system users and the specification of access privileges reflect the requirements in other controls in the security plan. Users requiring administrative privileges on system accounts receive additional scrutiny by organizational personnel responsible for approving such accounts and privileged access, including system owner, mission or business owner, senior agency information security officer, or senior agency official for privacy. Types of accounts that organizations may wish to prohibit due to increased risk include shared, group, emergency, anonymous, temporary, and guest accounts.\nWhere access involves personally identifiable information, security programs collaborate with the senior agency official for privacy to establish the specific conditions for group and role membership; specify authorized users, group and role membership, and access authorizations for each account; and create, adjust, or remove system accounts in accordance with organizational policies. Policies can include such information as account expiration dates or other factors that trigger the disabling of accounts. Organizations may choose to define access privileges or other attributes by account, type of account, or a combination of the two. Examples of other attributes required for authorizing access include restrictions on time of day, day of week, and point of origin. In defining other system account attributes, organizations consider system-related requirements and mission/business requirements. Failure to consider these factors could affect system availability.\nTemporary and emergency accounts are intended for short-term use. Organizations establish temporary accounts as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation. Organizations establish emergency accounts in response to crisis situations and with the need for rapid account activation. Therefore, emergency account activation may bypass normal account authorization processes. Emergency and temporary accounts are not to be confused with infrequently used accounts, including local logon accounts used for special tasks or when network resources are unavailable (may also be known as accounts of last resort). Such accounts remain available and are not subject to automatic disabling or removal dates. Conditions for disabling or deactivating accounts include when shared/group, emergency, or temporary accounts are no longer required and when individuals are transferred or terminated. Changing shared/group authenticators when members leave the group is intended to ensure that former group members do not retain access to the shared or group account. Some types of system accounts may require specialized training. | Related Controls: AC-3, AC-5, AC-6, AC-17, AC-18, AC-20, AC-24, AU-2, AU-12, CM-5, IA-2, IA-4, IA-5, IA-8, MA-3, MA-5, PE-2, PL-4, PS-2, PS-4, PS-5, PS-7, PT-2, PT-3, SC-7, SC-12, SC-13, SC-37.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0076",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A78:E78",
+   "text": "Control Identifier: AC-7 | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Control Text: a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded. | Discussion: The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period. If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels. Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address. If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need. | Related Controls: AC-2, AC-9, AU-2, AU-6, IA-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0080",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A82:E82",
+   "text": "Control Identifier: AC-7(4) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Use of Alternate Authentication Factor | Control Text: (a) Allow the use of [Assignment: organization-defined authentication factors] that are different from the primary authentication factors after the number of organization-defined consecutive invalid logon attempts have been exceeded; and\n(b) Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts through use of the alternative factors by a user during a [Assignment: organization-defined time period]. | Discussion: The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout. | Related Controls: IA-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0109",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A111:E111",
+   "text": "Control Identifier: AC-17 | Control (or Control Enhancement) Name: Remote Access | Control Text: a. Establish and document usage restrictions, configuration/connection requirements, and implementation guidance for each type of remote access allowed; and\nb. Authorize each type of remote access to the system prior to allowing such connections. | Discussion: Remote access is access to organizational systems (or processes acting on behalf of users) that communicate through external networks such as the Internet. Types of remote access include dial-up, broadband, and wireless. Organizations use encrypted virtual private networks (VPNs) to enhance confidentiality and integrity for remote connections. The use of encrypted VPNs provides sufficient assurance to the organization that it can effectively treat such connections as internal networks if the cryptographic mechanisms used are implemented in accordance with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines. Still, VPN connections traverse external networks, and the encrypted VPN does not enhance the availability of remote connections. VPNs with encrypted tunnels can also affect the ability to adequately monitor network communications traffic for malicious code. Remote access controls apply to systems other than public web servers or systems designed for public access. Authorization of each remote access type addresses authorization prior to allowing remote access without specifying the specific formats for such authorization. While organizations may use information exchange and system connection security agreements to manage remote access connections to other systems, such agreements are addressed as part of CA-3. Enforcing access restrictions for remote access is addressed via AC-3. | Related Controls: AC-2, AC-3, AC-4, AC-18, AC-19, AC-20, CA-3, CM-10, IA-2, IA-3, IA-8, MA-4, PE-17, PL-2, PL-4, SC-10, SC-12, SC-13, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0175",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A177:E177",
+   "text": "Control Identifier: AU-4(1) | Control (or Control Enhancement) Name: Audit Log Storage Capacity | Transfer to Alternate Storage | Control Text: Transfer audit logs [Assignment: organization-defined frequency] to a different system, system component, or media other than the system or system component conducting the logging. | Discussion: Audit log transfer, also known as off-loading, is a common process in systems with limited audit log storage capacity and thus supports availability of the audit logs. The initial audit log storage is only used in a transitory fashion until the system can communicate with the secondary or alternate system allocated to audit log storage, at which point the audit logs are transferred. Transferring audit logs to alternate storage is similar to AU-9(2) in that audit logs are transferred to a different entity. However, the purpose of selecting AU-9(2) is to protect the confidentiality and integrity of audit records. Organizations can select either control enhancement to obtain the benefit of increased audit log storage capacity and preserving the confidentiality, integrity, and availability of audit records and logs. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0213",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A215:E215",
+   "text": "Control Identifier: AU-11 | Control (or Control Enhancement) Name: Audit Record Retention | Control Text: Retain audit records for [Assignment: organization-defined time period consistent with records retention policy] to provide support for after-the-fact investigations of incidents and to meet regulatory and organizational information retention requirements. | Discussion: Organizations retain audit records until it is determined that the records are no longer needed for administrative, legal, audit, or other operational purposes. This includes the retention and availability of audit records relative to Freedom of Information Act (FOIA) requests, subpoenas, and law enforcement actions. Organizations develop standard categories of audit records relative to such types of actions and standard response processes for each type of action. The National Archives and Records Administration (NARA) General Records Schedules provide federal policy on records retention. | Related Controls: AU-2, AU-4, AU-5, AU-6, AU-9, AU-14, MP-6, RA-5, SI-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0248",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A250:E250",
+   "text": "Control Identifier: CA-5(1) | Control (or Control Enhancement) Name: Plan of Action and Milestones | Automation Support for Accuracy and Currency | Control Text: Ensure the accuracy, currency, and availability of the plan of action and milestones for the system using [Assignment: organization-defined automated mechanisms]. | Discussion: Using automated tools helps maintain the accuracy, currency, and availability of the plan of action and milestones and facilitates the coordination and sharing of security and privacy information throughout the organization. Such coordination and information sharing help to identify systemic weaknesses or deficiencies in organizational systems and ensure that appropriate resources are directed at the most critical system vulnerabilities in a timely manner. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0258",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A260:E260",
+   "text": "Control Identifier: CA-7(6) | Control (or Control Enhancement) Name: Continuous Monitoring | Automation Support for Monitoring | Control Text: Ensure the accuracy, currency, and availability of monitoring results for the system using [Assignment: organization-defined automated mechanisms]. | Discussion: Using automated tools for monitoring helps to maintain the accuracy, currency, and availability of monitoring information which in turns helps to increase the level of ongoing awareness of the system security and privacy posture in support of organizational risk management decisions. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0268",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A270:E270",
+   "text": "Control Identifier: CM-2(2) | Control (or Control Enhancement) Name: Baseline Configuration | Automation Support for Accuracy and Currency | Control Text: Maintain the currency, completeness, accuracy, and availability of the baseline configuration of the system using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated mechanisms that help organizations maintain consistent baseline configurations for systems include configuration management tools, hardware, software, firmware inventory tools, and network management tools. Automated tools can be used at the organization level, mission and business process level, or system level on workstations, servers, notebook computers, network components, or mobile devices. Tools can be used to track version numbers on operating systems, applications, types of software installed, and current patch levels. Automation support for accuracy and currency can be satisfied by the implementation of CM-8(2) for organizations that combine system component inventory and baseline configuration activities. | Related Controls: CM-7, IA-3, RA-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0277",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A279:E279",
+   "text": "Control Identifier: CM-3(3) | Control (or Control Enhancement) Name: Configuration Change Control | Automated Change Implementation | Control Text: Implement changes to the current system baseline and deploy the updated baseline across the installed base using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated tools can improve the accuracy, consistency, and availability of configuration baseline information. Automation can also provide data aggregation and data correlation capabilities, alerting mechanisms, and dashboards to support risk-based decision-making within the organization. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0295",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A297:E297",
+   "text": "Control Identifier: CM-6(1) | Control (or Control Enhancement) Name: Configuration Settings | Automated Management, Application, and Verification | Control Text: Manage, apply, and verify configuration settings for [Assignment: organization-defined system components] using [Assignment: organization-defined automated mechanisms]. | Discussion: Automated tools (e.g., hardening tools, baseline configuration tools) can improve the accuracy, consistency, and availability of configuration settings information. Automation can also provide data aggregation and data correlation capabilities, alerting mechanisms, and dashboards to support risk-based decision-making within the organization. | Related Controls: CA-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0311",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A313:E313",
+   "text": "Control Identifier: CM-8(2) | Control (or Control Enhancement) Name: System Component Inventory | Automated Maintenance | Control Text: Maintain the currency, completeness, accuracy, and availability of the inventory of system components using [Assignment: organization-defined automated mechanisms]. | Discussion: Organizations maintain system inventories to the extent feasible. For example, virtual machines can be difficult to monitor because such machines are not visible to the network when not in use. In such cases, organizations maintain as up-to-date, complete, and accurate an inventory as is deemed reasonable. Automated maintenance can be achieved by the implementation of CM-2(2) for organizations that combine system component inventory and baseline configuration activities. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0362",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A364:E364",
+   "text": "Control Identifier: CP-8 | Control (or Control Enhancement) Name: Telecommunications Services | Control Text: Establish alternate telecommunications services, including necessary agreements to permit the resumption of [Assignment: organization-defined system operations] for essential mission and business functions within [Assignment: organization-defined time period] when the primary telecommunications capabilities are unavailable at either the primary or alternate processing or storage sites. | Discussion: Telecommunications services (for data and voice) for primary and alternate processing and storage sites are in scope for CP-8. Alternate telecommunications services reflect the continuity requirements in contingency plans to maintain essential mission and business functions despite the loss of primary telecommunications services. Organizations may specify different time periods for primary or alternate sites. Alternate telecommunications services include additional organizational or commercial ground-based circuits or lines, network-based approaches to telecommunications, or the use of satellites. Organizations consider factors such as availability, quality of service, and access when entering into alternate telecommunications agreements. | Related Controls: CP-2, CP-6, CP-7, CP-11, SC-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "availability"
+   },
+   "relevant": false
+  }
+ ]
+}

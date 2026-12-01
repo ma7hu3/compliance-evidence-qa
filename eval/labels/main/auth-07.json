@@ -1,0 +1,398 @@
+{
+ "id": "auth-07",
+ "key_terms": [
+  "composition rules"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 3,
+    "key_term": "composition rules"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0074",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices. Verifiers MAY make limited allowances for mistyping (e.g., removing leading and trailing\nwhitespace characters before verification, allowing the verification of passwords with\ndiffering cases for the leading character) if the password remains at least the required\nminimum length after such processing and the complexity of the resulting password is\nnot significantly reduced. Verifiers and CSPs SHALL use approved encryption and an authenticated protected\nchannel when requesting passwords. Verifiers SHALL store passwords in a form that is resistant to offline attacks. Passwords\nSHALL be salted and hashed using a suitable password hashing scheme. Password\nhashing schemes take a password, a salt, and a cost factor as inputs and generate a\npassword hash.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0066",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length. Verifiers\nand CSPs MAY allow passwords that are only used as part of multi-factor\nauthentication processes to be shorter but SHALL require them to be a minimum\nof eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64\ncharacters. 3. Verifiers and CSPs SHOULD accept all printing ASCII [RFC20] characters and the\nspace character in passwords. 4. Verifiers and CSPs SHOULD accept Unicode [ISO/ISC 10646] characters in\npasswords. Each Unicode code point SHALL be counted as a single character when\nevaluating password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring\nmixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 7,
+    "key_term": "composition rules"
+   },
+   "relevant": true,
+   "piece": "no composition rules",
+   "quote": "password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring mixtures of"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0314",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol). However, analyses of breached password databases reveal that the benefit of\nsuch rules is less significant than initially thought [Policies], and the impacts on usability\nand memorability are severe. The effective strength of user-chosen passwords has often been characterized using\nthe information theory concept of entropy [Shannon]. While entropy can be readily\ncalculated for data with deterministic distribution functions, estimating entropy for\nuser-chosen passwords is challenging. For this reason, a different and somewhat more\nstraightforward approach based primarily on password length is presented herein. The\nuse of passphrases (i.e., passwords with multiple words) is often an effective way to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0313",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix A. Strength of Passwords\nThis appendix is informative. This appendix uses the word “password” for ease of discussion. Where used, it should be\ninterpreted to include passphrases and PINs. A.1. Introduction\nPasswords are a widely used form of authentication despite concerns about their use\nfrom both a usability and security standpoint [Persistence]. Humans have a limited\nability to memorize complex, arbitrary secrets, so they often choose passwords that\ncan be easily guessed. To address the resultant security concerns, online services have\nintroduced rules that increase the effective strength of these passwords. The most\nnotable form is composition rules, which require users to choose passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol).",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": "composition rules"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0418",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A420:E420",
+   "text": "Control Identifier: IA-5(1) | Control (or Control Enhancement) Name: Authenticator Management | Password-based Authentication | Control Text: For password-based authentication:\n(a) Maintain a list of commonly-used, expected, or compromised passwords and update the list [Assignment: organization-defined frequency] and when organizational passwords are suspected to have been compromised directly or indirectly;\n(b) Verify, when users create or update passwords, that the passwords are not found on the list of commonly-used, expected, or compromised passwords in IA-5(1)(a);\n(c) Transmit passwords only over cryptographically-protected channels;\n(d) Store passwords using an approved salted key derivation function, preferably using a keyed hash;\n(e) Require immediate selection of a new password upon account recovery;\n(f) Allow user selection of long passwords and passphrases, including spaces and all printable characters;\n(g) Employ automated tools to assist the user in selecting strong password authenticators; and\n(h) Enforce the following composition and complexity rules: [Assignment: organization-defined composition and complexity rules]. | Discussion: Password-based authentication applies to passwords regardless of whether they are used in single-factor or multi-factor authentication. Long passwords or passphrases are preferable over shorter passwords. Enforced composition rules provide marginal security benefits while decreasing usability. However, organizations may choose to establish certain rules for password generation (e.g., minimum character length for long passwords) under certain circumstances and can enforce this requirement in IA-5(1)(h). Account recovery can occur, for example, in situations when a password is forgotten. Cryptographically protected passwords include salted one-way cryptographic hashes of passwords. The list of commonly used, compromised, or expected passwords includes passwords obtained from previous breach corpuses, dictionary words, and repetitive or sequential characters. The list includes context-specific words, such as the name of the service, username, and derivatives thereof. | Related Controls: IA-6.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 18,
+    "key_term": "composition rules"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0063",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nContinued from previous page\n3.1. Requirements by Authenticator Type\nThe following requirements apply to specific authenticator types. 3.1.1. Passwords\nA password (sometimes referred to as a passphrase or, if numeric, a personal\nidentification number [PIN]) is a secret value intended to be chosen and either\nmemorized or recorded by the subscriber. Passwords must be of sufficient effective\nstrength and secrecy that it would be impractical for an attacker to guess or otherwise\ndiscover the correct secret value. A password is “something you know.”\nThe requirements in this section apply to centrally verified passwords that are used\nas independent authentication factors and sent over an authenticated protected\nchannel to the verifier.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0270",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "rd requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases. Encourage users to make passwords as lengthy as they want and use any\ncharacters that they like (including spaces) to aid memorization. Ensure that\nuser interfaces support sufficient password lengths. – Do not impose other composition rules (e.g., mixtures of different character\ntypes) on passwords. 72",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": "composition rules"
+   },
+   "relevant": true,
+   "piece": "no composition rules",
+   "quote": "support sufficient password lengths. – Do not impose other composition rules (e.g., mixtures of different"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0319",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "t their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters. Characters that are not accepted are sometimes the result of an effort\nto avoid attacks that depend on those characters (e.g., SQL injection). However, an\nunhashed password would not be sent intact to a database, so such precautions are\nunnecessary. Users should also be able to include space characters to allow the use of\nphrases. Repeated space characters add little to the effective strength of passwords and\nmay introduce usability issues (e.g., the undetected use of two spaces rather than one),\nso removing repeated spaces in typed passwords may be beneficial if initial verification\nfails. Since users’ password choices are often predictable, attackers are likely to guess\npasswords that have previously proven successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0030",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors. When a session has been authenticated at a given AAL and a higher AAL is required, an\nauthentication process may also provide step-up authentication to raise the session’s\nAAL. 1.1. Notations\nThis guideline uses the following typographical conventions in text:\n• Specific terms in CAPITALS represent normative requirements. When these same\nterms are not in CAPITALS, the term does not represent a normative requirement. – The terms “SHALL” and “SHALL NOT” indicate requirements to be followed\nstrictly in order to conform to the publication and from which no deviation is\npermitted.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0320",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist\nof unacceptable passwords. This list should include passwords from previous breach\ncorpuses, dictionary words used as passwords, and specific words (e.g., the name of\nthe service itself) that users are likely to choose. Since a minimum length requirement\nwill also govern the user’s choice of passwords, this dictionary only needs to include\nentries that meet that requirement. As noted in Sec. 3.1.1.2, it is not beneficial for the\n88",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0070",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully. When processing a request to establish or change a password, verifiers SHALL compare\nthe prospective secret against a blocklist that contains known commonly used, expected,\nor compromised passwords. The entire password SHALL be subject to comparison, not\nsubstrings or words that might be contained therein. For example, the list may include:\n• Passwords obtained from previous breach corpuses\n• Dictionary words\n• Context-specific words, such as the name of the service, the username, and\nderivatives thereof\nIf the chosen password is found on the blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0069",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n9. Verifiers SHALL request the password to be provided in full (not a subset of it) and\nSHALL verify the entire submitted password (e.g., not truncate it). If Unicode characters are accepted in passwords, the verifier SHOULD apply the\nnormalization process for stabilized strings using the Normalization Form Canonical\nComposition (NFC) normalization defined in Sec. 12.1 of Unicode Normalization Forms\n[UAX15]. This process is applied before hashing the byte string that represents the\npassword. Subscribers choosing passwords that contain Unicode characters SHOULD\nbe advised that some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0325",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 101",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0065",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nunlock passwords or PINs on many devices) are not sent to the verifier and instead used\nlocally to gain access to the authentication secret. Passwords are not phishing-resistant. 3.1.1.1. Password Authenticators\nPasswords SHALL either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a chosen password because it is on a blocklist of commonly used,\nexpected, or compromised values (see Sec. 3.1.1.2), the subscriber SHALL be required to\nchoose a different password. Other composition requirements for passwords SHALL NOT\nbe imposed. A rationale for this is presented in Appendix A, Strength of Passwords. 3.1.1.2. Password Verifiers\nThe following requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": true,
+   "piece": "no composition rules",
+   "quote": "to choose a different password. Other composition requirements for passwords SHALL NOT be imposed. A rationale for this is"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0052",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1. Security Controls\nThe verifier SHALL employ appropriately tailored security controls from the moderate\nbaseline security controls defined in [SP800-53] or an equivalent federal (e.g.,\n[FEDRAMP]) or industry standard that the organization has chosen for the information\nsystems, applications, and online services that these guidelines are used to protect. 2.4.2. Records Retention Policy\nThe verifier SHALL comply with its respective records retention policies in accordance\nwith applicable laws, regulations, and policies, including any National Archives and\nRecords Administration (NARA) records retention schedules that may apply.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0322",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": "rets will be. This is an additional motivation for not requiring\nexcessively long or complex passwords. A.4. Central vs. Local Verification\nWhile passwords that are used as a separate authentication factor are often centrally\nverified by the CSP’s verifier, those that are used as an activation factor for a multi-\nfactor authenticator are either verified locally by the authenticator or used to derive the\nauthenticator output, which will be incorrect if the wrong activation factor is used. Both\nof these situations are referred to as “local verification.”\nThe attack surfaces and vulnerabilities for central and local verification are very different. Accordingly, the requirements for centrally verified passwords differ from those verified\nlocally. Centrally verified passwords require the verifier (i.e., an online resource)\nto store salted and iteratively hashed verification secrets for all of the subscribers’\npasswords.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0397",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers. • Changes the name of memorized secrets to passwords\n• Section 2: Describes the use of fraud indicators rather than pre-authentication\nchecks\n• Section 2.3.2: Reduces required FIPS 140 validation level for authenticators at\nAAL3\n• Section 2.3.2: Requires a non-exportable cryptographic authenticator rather than a\nhardware-based authenticator at AAL3\n• Section 3.1.1.2: Increases the minimum length of passwords used as a single\nauthentication factor\n• Section 3.1.3: Disallows the comparison of secrets from primary and secondary\nchannel for out-of-band authentication\n• Section 3.1.3.1: Removes the prohibition on the use of VoIP phone numbers for\nout-of-band authentication\n• Section 3.1.3.4: Recognizes multi-factor out-of-band authenticators that require an\nactivation factor\n• Section 3.1.4 and Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0708",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A710:E710",
+   "text": "Control Identifier: PT-7(1) | Control (or Control Enhancement) Name: Specific Categories of Personally Identifiable Information | Social Security Numbers | Control Text: When a system processes Social Security numbers:\n(a) Eliminate unnecessary collection, maintenance, and use of Social Security numbers, and explore alternatives to their use as a personal identifier;\n(b) Do not deny any individual any right, benefit, or privilege provided by law because of such individual’s refusal to disclose his or her Social Security number; and\n(c) Inform any individual who is asked to disclose his or her Social Security number whether that disclosure is mandatory or voluntary, by what statutory or other authority such number is solicited, and what uses will be made of it. | Discussion: Federal law and policy establish specific requirements for organizations’ processing of Social Security numbers. Organizations take steps to eliminate unnecessary uses of Social Security numbers and other sensitive information and observe any particular requirements that apply. | Related Controls: IA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1125",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1127:E1127",
+   "text": "Control Identifier: SI-11 | Control (or Control Enhancement) Name: Error Handling | Control Text: a. Generate error messages that provide information necessary for corrective actions without revealing information that could be exploited; and\nb. Reveal error messages only to [Assignment: organization-defined personnel or roles]. | Discussion: Organizations consider the structure and content of error messages. The extent to which systems can handle error conditions is guided and informed by organizational policy and operational requirements. Exploitable information includes stack traces and implementation details; erroneous logon attempts with passwords mistakenly entered as the username; mission or business information that can be derived from, if not stated explicitly by, the information recorded; and personally identifiable information, such as account numbers, social security numbers, and credit card numbers. Error messages may also provide a covert channel for transmitting information. | Related Controls: AU-2, AU-3, SC-31, SI-2, SI-15.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0105",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.5. Multi-Factor OTPs\nA multi-factor OTP generates one-time passwords for authentication following the\ninput of an activation factor. This includes hardware devices and software-based\nOTP generators that are installed on mobile phones and similar devices. The second\nauthentication factor may be provided through an integral entry pad, an integral\nbiometric (e.g., fingerprint) reader, or a direct computer interface (e.g., universal serial\nbus [USB] port). The OTP is displayed on the authenticator and manually input for\ntransmission to the verifier. The multi-factor OTP authenticator is “something you have”\nactivated by either “something you know” or “something you are.”\nOTP authentication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0357",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "ain that leads to a trusted\nroot rather than individually with each server. authenticated session\nSee protected session. authentication\nThe process by which a claimant proves possession and control of one or more\nauthenticators bound to a subscriber account to demonstrate that they are the\nsubscriber associated with that account. authentication assurance level (AAL)\nA category that describes the strength of the authentication process. authentication factor\nThe three types of authentication factors are something you know, something you have,\nand something you are. Every authenticator has one or more authentication factors. 103",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0165",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": " | Encrypting only the activation secret and not the entire authentication transaction may expose sensitive information (e.g., the identity of the RP), although this would require the attacker to be very close to the subscriber. Special care should be taken with authenticators that contain personal information but do not require authenticated pairing. Encryption SHOULD be used to protect that information against eavesdropping attacks.\n",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1156",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1158:E1158",
+   "text": "Control Identifier: SI-19(7) | Control (or Control Enhancement) Name: De-identification | Validated Algorithms and Software | Control Text: Perform de-identification using validated algorithms and software that is validated to implement the algorithms. | Discussion: Algorithms that appear to remove personally identifiable information from a dataset may in fact leave information that is personally identifiable or data that is re-identifiable. Software that is claimed to implement a validated algorithm may contain bugs or implement a different algorithm. Software may de-identify one type of data, such as integers, but not de-identify another type of data, such as floating point numbers. For these reasons, de-identification is performed using algorithms and software that are validated. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0009",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 12",
+   "text": "The scope into which you may store database credentials must be physically separated from the other areas of your code, e.g., the credentials must be in a separate source file. The file that contains the credentials must contain no other code but the credentials (i.e., the user name and password) and any functions, routines, or methods that will be used to access the credentials.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0255",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 79",
+   "text": "process makes it easy to do the right\nthing, hard to do the wrong thing, and easy to recover if the wrong thing happens. Organizations need to be cognizant of the overall implications of their stakeholders’\nentire digital authentication ecosystem. Users often employ multiple authenticators,\neach for a different RP. They then struggle to remember passwords, recall which\nauthenticator goes with which RP, and carry multiple physical authentication devices. Evaluating the usability of authentication is critical, as poor usability often results in\ncoping mechanisms and unintended workarounds that can ultimately degrade the\neffectiveness of security controls. Integrating usability into the development process can lead to authentication solutions\nthat are secure and usable while still addressing users’ authentication needs and\norganizations’ business goals.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0391",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 125",
+   "text": "e similarly compromised. shared secret\nA secret used in authentication that is known to the subscriber and the verifier. side-channel attack\nAn attack enabled by the leakage of information from a physical cryptosystem. Characteristics that could be exploited in a side-channel attack include timing, power\nconsumption, electromagnetic emissions, and acoustic emissions. single-factor\nA characteristic of an authentication system or an authenticator that requires only one\nauthentication factor (i.e., something you know, something you have, or something you\nare) for successful authentication. 114",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0100",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "icator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator. A single-factor OTP\nauthenticator is “something you have.”\nSingle-factor OTPs are similar to look-up secret authenticators except that the secrets are\ncryptographically and independently generated by the authenticator and the verifier and\ncompared by the verifier. The secret is computed based on a nonce that may be time-\nbased or from a counter on the authenticator and verifier. OTP authentication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.4.1. Single-Factor OTP Authenticators\nSingle-factor OTP authenticators and verifiers contain two persistent values: 1) a\nsymmetric key that persists for the authenticator’s lifetime and 2) a nonce that is either\nchanged each time the authenticator is used or is based on a real-time clock. 23",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

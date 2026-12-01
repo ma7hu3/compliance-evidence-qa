@@ -1,0 +1,478 @@
+{
+ "id": "auth-28",
+ "key_terms": [
+  "number porting"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0092",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A94:E94",
+   "text": "Control Identifier: AC-12(2) | Control (or Control Enhancement) Name: Session Termination | Termination Message | Control Text: Display an explicit logout message to users indicating the termination of authenticated communications sessions. | Discussion: Logout messages for web access can be displayed after authenticated sessions have been terminated. However, for certain types of sessions, including file transfer protocol (FTP) sessions, systems typically send logout messages as final messages prior to terminating sessions. | Related Controls: None.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0152",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A154:E154",
+   "text": "Control Identifier: AT-2(4) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Suspicious Communications and Anomalous System Behavior | Control Text: Provide literacy training on recognizing suspicious communications and anomalous behavior in organizational systems using [Assignment: organization-defined indicators of malicious code]. | Discussion: A well-trained workforce provides another organizational control that can be employed as part of a defense-in-depth strategy to protect against malicious code coming into organizations via email or the web applications. Personnel are trained to look for indications of potentially suspicious email (e.g., receiving an unexpected email, receiving an email containing strange or poor grammar, or receiving an email from an unfamiliar sender that appears to be from a known sponsor or contractor). Personnel are also trained on how to respond to suspicious email or web communications. For this process to work effectively, personnel are trained and made aware of what constitutes suspicious communications. Training personnel on how to recognize anomalous behaviors in systems can provide organizations with early warning for the presence of malicious code. Recognition of anomalous behavior by organizational personnel can supplement malicious code detection and protection tools and systems employed by organizations. | Related Controls: None.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1118",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1120:E1120",
+   "text": "Control Identifier: SI-10 | Control (or Control Enhancement) Name: Information Input Validation | Control Text: Check the validity of the following information inputs: [Assignment: organization-defined information inputs to the system]. | Discussion: Checking the valid syntax and semantics of system inputs—including character set, length, numerical range, and acceptable values—verifies that inputs match specified definitions for format and content. For example, if the organization specifies that numerical values between 1-100 are the only acceptable inputs for a field in a given application, inputs of 387, abc, or %K% are invalid inputs and are not accepted as input to the system. Valid inputs are likely to vary from field to field within a software application. Applications typically follow well-defined protocols that use structured messages (i.e., commands or queries) to communicate between software modules or system components. Structured messages can contain raw or unstructured data interspersed with metadata or control information. If software applications use attacker-supplied inputs to construct structured messages without properly encoding such messages, then the attacker could insert malicious commands or special characters that can cause the data to be interpreted as control information or metadata. Consequently, the module or component that receives the corrupted output will perform the wrong operations or otherwise interpret the data incorrectly. Prescreening inputs prior to passing them to interpreters prevents the content from being unintentionally interpreted as commands. Input validation ensures accurate and correct inputs and prevents attacks such as cross-site scripting and a variety of injection attacks. | Related Controls: None.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1134",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1136:E1136",
+   "text": "Control Identifier: SI-13(4) | Control (or Control Enhancement) Name: Predictable Failure Prevention | Standby Component Installation and Notification | Control Text: If system component failures are detected:\n(a) Ensure that the standby components are successfully and transparently installed within [Assignment: organization-defined time period]; and\n(b) [Selection (one or more): Activate [Assignment: organization-defined alarm]; Automatically shut down the system; [Assignment: organization-defined action]]. | Discussion: Automatic or manual transfer of components from standby to active mode can occur upon the detection of component failures. | Related Controls: None.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0093",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A95:E95",
+   "text": "Control Identifier: AC-12(3) | Control (or Control Enhancement) Name: Session Termination | Timeout Warning Message | Control Text: Display an explicit message to users indicating that the session will end in [Assignment: organization-defined time until end of session]. | Discussion: To increase usability, notify users of pending session termination and prompt users to continue the session. The pending session termination time period is based on the parameters defined in the AC-12 base control. | Related Controls: None.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0964",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A966:E966",
+   "text": "Control Identifier: SC-18(1) | Control (or Control Enhancement) Name: Mobile Code | Identify Unacceptable Code and Take Corrective Actions | Control Text: Identify [Assignment: organization-defined unacceptable mobile code] and take [Assignment: organization-defined corrective actions]. | Discussion: Corrective actions when unacceptable mobile code is detected include blocking, quarantine, or alerting administrators. Blocking includes preventing the transmission of word processing files with embedded macros when such macros have been determined to be unacceptable mobile code. | Related Controls: None.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0262",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator. • Consider the characteristics of user-facing text:\n– Write user-facing text (e.g., instructions, prompts, notifications, error\nmessages) in plain language for the intended audience. Avoid technical\njargon, and write for the audience’s expected literacy level. – Consider the legibility of user-facing and user-entered text, including font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0284",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nTypical Usage |  |  |  |  |  |  |  |  | \nAuthenticator availability - authenticators readily in user’s possession | • | • | • | • | • | • |  |  | •\nPlain language for user-facing text (e.g., instructions, prompts, notifications, error messages) | • | • | • | • | • | • |  |  | •\nLegibility of user-facing text or text entered by users | • | • | • | • | • | • |  |  | •\nUnmasked text entry |  | • | • | • | • |  |  |  | \nSupport text entry - length of 64 characters, copy and paste | • |  |  |  |  |  |  |  | \nDelayed masking during text entry | • |  |  |  |  |  |  |  | \nAdequate time allowed for text entry | • | • | • | • | • |  |  |  | \nEntry errors - Need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nMinimum of 10 attempts allowed | • | • | • | • | • |  |  |  | ",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0085",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A87:E87",
+   "text": "Control Identifier: AC-9(3) | Control (or Control Enhancement) Name: Previous Logon Notification | Notification of Account Changes | Control Text: Notify the user, upon successful logon, of changes to [Assignment: organization-defined security-related characteristics or parameters of the user’s account] during [Assignment: organization-defined time period]. | Discussion: Information about changes to security-related account characteristics within a specified time period allows users to recognize if changes were made without their knowledge. | Related Controls: None.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0178",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A180:E180",
+   "text": "Control Identifier: AU-5(2) | Control (or Control Enhancement) Name: Response to Audit Logging Process Failures | Real-time Alerts | Control Text: Provide an alert within [Assignment: organization-defined real-time period] to [Assignment: organization-defined personnel, roles, and/or locations] when the following audit failure events occur: [Assignment: organization-defined audit logging failure events requiring real-time alerts]. | Discussion: Alerts provide organizations with urgent messages. Real-time alerts provide these messages at information technology speed (i.e., the time from event detection to alert occurs in seconds or less). | Related Controls: None.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0976",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A978:E978",
+   "text": "Control Identifier: SC-23 | Control (or Control Enhancement) Name: Session Authenticity | Control Text: Protect the authenticity of communications sessions. | Discussion: Protecting session authenticity addresses communications protection at the session level, not at the packet level. Such protection establishes grounds for confidence at both ends of communications sessions in the ongoing identities of other parties and the validity of transmitted information. Authenticity protection includes protecting against man-in-the-middle attacks, session hijacking, and the insertion of false information into sessions. | Related Controls: AU-10, SC-8, SC-10, SC-11.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0082",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A84:E84",
+   "text": "Control Identifier: AC-9 | Control (or Control Enhancement) Name: Previous Logon Notification | Control Text: Notify the user, upon successful logon to the system, of the date and time of the last logon. | Discussion: Previous logon notification is applicable to system access via human user interfaces and access to systems that occurs in other types of architectures. Information about the last successful logon allows the user to recognize if the date and time provided is not consistent with the user’s last access. | Related Controls: AC-7, PL-4.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0263",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors. To enhance legibility, consider the use of:\n* High contrast (i.e., black on white)\n* Sans serif fonts for electronic displays and serif fonts for printed\nmaterials\n* Fonts that clearly distinguish between characters that are easily\nconfused (e.g., the capital letter “O” and the number zero “0”)\n* A minimum font size of 12 points as long as the text fits for display on\nthe device\n– Avoid using icons (e.g., padlocks or shields) that might be confused with\nsecurity indicators in browsers. • Consider user experience during authenticator entry:\n– Offer the option to display text during entry, as masked text entry is error-\nprone. Once a given character is displayed long enough for the user to see, it\ncan be hidden.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0150",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A152:E152",
+   "text": "Control Identifier: AT-2(2) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Insider Threat | Control Text: Provide literacy training on recognizing and reporting potential indicators of insider threat. | Discussion: Potential indicators and possible precursors of insider threat can include behaviors such as inordinate, long-term job dissatisfaction; attempts to gain access to information not required for job performance; unexplained access to financial resources; bullying or harassment of fellow employees; workplace violence; and other serious violations of policies, procedures, directives, regulations, rules, or practices. Literacy training includes how to communicate the concerns of employees and management regarding potential indicators of insider threat through channels established by the organization and in accordance with established policies and procedures. Organizations may consider tailoring insider threat awareness topics to the role. For example, training for managers may be focused on changes in the behavior of team members, while training for employees may be focused on more general observations. | Related Controls: PM-12.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0436",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A438:E438",
+   "text": "Control Identifier: IA-6 | Control (or Control Enhancement) Name: Authentication Feedback | Control Text: Obscure feedback of authentication information during the authentication process to protect the information from possible exploitation and use by unauthorized individuals. | Discussion: Authentication feedback from systems does not provide information that would allow unauthorized individuals to compromise authentication mechanisms. For some types of systems, such as desktops or notebooks with relatively large monitors, the threat (referred to as shoulder surfing) may be significant. For other types of systems, such as mobile devices with small displays, the threat may be less significant and is balanced against the increased likelihood of typographic input errors due to small keyboards. Thus, the means for obscuring authentication feedback is selected accordingly. Obscuring authentication feedback includes displaying asterisks when users type passwords into input devices or displaying feedback for a very limited time before obscuring it. | Related Controls: AC-3.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0952",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A954:E954",
+   "text": "Control Identifier: SC-23(2) | Control (or Control Enhancement) Name: Session Authenticity | User-initiated Logouts and Message Displays | Control Text: [Withdrawn: Incorporated into AC-12(1).]",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0963",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A965:E965",
+   "text": "Control Identifier: SC-18 | Control (or Control Enhancement) Name: Mobile Code | Control Text: a. Define acceptable and unacceptable mobile code and mobile code technologies; and\nb. Authorize, monitor, and control the use of mobile code within the system. | Discussion: Mobile code includes any program, application, or content that can be transmitted across a network (e.g., embedded in an email, document, or website) and executed on a remote system. Decisions regarding the use of mobile code within organizational systems are based on the potential for the code to cause damage to the systems if used maliciously. Mobile code technologies include Java applets, JavaScript, HTML5, WebGL, and VBScript. Usage restrictions and implementation guidelines apply to both the selection and use of mobile code installed on servers and mobile code downloaded and executed on individual workstations and devices, including notebook computers and smart phones. Mobile code policy and procedures address specific actions taken to prevent the development, acquisition, and introduction of unacceptable mobile code within organizational systems, including requiring mobile code to be digitally signed by a trusted source. | Related Controls: AU-2, AU-12, CM-2, CM-6, SI-3.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0083",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A85:E85",
+   "text": "Control Identifier: AC-9(1) | Control (or Control Enhancement) Name: Previous Logon Notification | Unsuccessful Logons | Control Text: Notify the user, upon successful logon, of the number of unsuccessful logon attempts since the last successful logon. | Discussion: Information about the number of unsuccessful logon attempts since the last successful logon allows the user to recognize if the number of unsuccessful logon attempts is consistent with the user’s actual logon attempts. | Related Controls: None.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1121",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1123:E1123",
+   "text": "Control Identifier: SI-10(3) | Control (or Control Enhancement) Name: Information Input Validation | Predictable Behavior | Control Text: Verify that the system behaves in a predictable and documented manner when invalid inputs are received. | Discussion: A common vulnerability in organizational systems is unpredictable behavior when invalid inputs are received. Verification of system predictability helps ensure that the system behaves as expected when invalid inputs are received. This occurs by specifying system responses that allow the system to transition to known states without adverse, unintended side effects. The invalid inputs are those related to the information inputs defined by the organization in the base control (SI-10). | Related Controls: None.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0264",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "asked text entry is error-\nprone. Once a given character is displayed long enough for the user to see, it\ncan be hidden. Consider the device when determining masking delay time,\nas it takes longer to enter passwords on mobile devices (e.g., tablets and\nsmartphones) than on traditional desktop computers. Ensure that masking\ndelay durations are consistent with user needs. – Ensure that the time allowed for text entry is adequate (i.e., the entry screen\ndoes not time out prematurely). Ensure that the allowed text entry times are\nconsistent with user needs. 70",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0193",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "stal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address. The issued recovery code\nSHALL include at least six decimal digits (or equivalent) from an approved random bit\ngenerator, as described in Sec. 3.2.12. The issued recovery code may be presented as\na numeric or a printable ASCII representation (e.g., Base64) for manual entry, a secure\n(e.g., https) link with a representation of the recovery code, or a machine-readable\noptical label (e.g., QR code) that contains the recovery code. Issued recovery codes SHALL be valid for at most:\n• 21 days when sent to a postal address within the contiguous United States\n• 30 days when sent to a postal address outside of the contiguous United States\n• 10 minutes when sent via text message or voice\n• 24 hours when sent to an email address\nThe verification of issued recovery codes SHALL be subject to the throttling\nrequirements in Sec. 3.2.2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0205",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nEvents that require notification SHALL cause a notification to be sent to the notification\naddresses stored in the subscriber account. Notification addresses may be any means by\nwhich the subscriber can be reliably contacted, such as:\n• Postal address\n• Email address\n• Address (e.g., telephone number) to which a text message or voice message may\nbe sent\n• Reference to the subscriber in a push notification service\nCSPs SHALL support at least two notification addresses per subscriber account. For\nsubscriber accounts that have undergone identity proofing, at least one address SHALL\nhave been validated during the identity proofing process. The CSP SHOULD allow\nsubscribers with authentication at AAL2 or higher (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0192",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0081",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A83:E83",
+   "text": "Control Identifier: AC-8 | Control (or Control Enhancement) Name: System Use Notification | Control Text: a. Display [Assignment: organization-defined system use notification message or banner] to users before granting access to the system that provides privacy and security notices consistent with applicable laws, executive orders, directives, regulations, policies, standards, and guidelines and state that:\n1. Users are accessing a U.S. Government system;\n2. System usage may be monitored, recorded, and subject to audit;\n3. Unauthorized use of the system is prohibited and subject to criminal and civil penalties; and\n4. Use of the system indicates consent to monitoring and recording;\nb. Retain the notification message or banner on the screen until users acknowledge the usage conditions and take explicit actions to log on to or further access the system; and\nc. For publicly accessible systems:\n1. Display system use information [Assignment: organization-defined conditions], before granting further access to the publicly accessible system;\n2. Display references, if any, to monitoring, recording, or auditing that are consistent with privacy accommodations for such systems that generally prohibit those activities; and\n3. Include a description of the authorized uses of the system. | Discussion: System use notifications can be implemented using messages or warning banners displayed before individuals log in to systems. System use notifications are used only for access via logon interfaces with human users. Notifications are not required when human interfaces do not exist. Based on an assessment of risk, organizations consider whether or not a secondary system use notification is needed to access applications or other system resources after the initial network logon. Organizations consider system use notification messages or banners displayed in multiple languages based on organizational needs and the demographics of system users. Organizations consult with the privacy office for input regarding privacy messaging and the Office of the General Counsel or organizational equivalent for legal review and approval of warning banner content. | Related Controls: AC-14, PL-4, SI-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0206",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "her (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses. The\nCSP SHOULD encourage the subscriber to maintain multiple notification addresses to\nimprove the likelihood of contacting them if a contact address changes. Notifications SHALL be sent to all notification addresses except postal addresses. However, notifications SHALL be sent to postal addresses if no other form of notification\naddress is stored in the subscriber account or if the notification is for account recovery at\nAAL3. Account recovery notifications SHALL also be sent to a postal address if the only\nother notification address in the subscriber account is the address to which an issued\nrecovery code was sent. The notification SHALL provide clear instructions, including contact information, in case\nthe recipient repudiates the event associated with the notification. 52",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0182",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "f at least 112 bits in length SHALL be\nrequired. • The subscriber SHALL transfer the binding code to the other endpoint. This\ntransfer SHALL either be manual or via a local out-of-band method (e.g., QR code). The binding code SHALL NOT be communicated over any insecure channel (e.g.,\nemail). • The binding code SHALL be usable only once and SHALL be valid for a maximum of\n10 minutes. • Following the binding of the new authenticator (or issuance of a certificate, in the\ncase of PKI-based authenticators), the CSP SHOULD encourage the subscriber to\nauthenticate with the new authenticator to confirm that the process has been\ncompleted successfully. • The CSP SHALL provide clear instructions on what the subscriber should do in the\nevent of an authenticator binding mishap (e.g., making a button available to be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0398",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A400:E400",
+   "text": "Control Identifier: IA-2(10) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Single Sign-on | Control Text: Provide a single sign-on capability for [Assignment: organization-defined system accounts and services]. | Discussion: Single sign-on enables users to log in once and gain access to multiple system resources. Organizations consider the operational efficiencies provided by single sign-on capabilities with the risk introduced by allowing access to multiple systems via a single authentication event. Single sign-on can present opportunities to improve system security, for example by providing the ability to add multi-factor authentication for applications and systems (existing and new) that may not be able to natively support multi-factor authentication. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0195",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The validity time for recovery codes sent to recovery contacts MAY be extended\nby 24 hours (e.g., valid for no more than 24 hours and 10 minutes if sent via text\nmessaging) to provide additional time for the recovery contact to communicate\nthe recovery code to the subscriber. • Confirmation of the recovery code address MAY also be extended by 24 hours\nto allow the recovery contact to send the confirmation code to the subscriber for\nentry. If the CSP supports the use of recovery contacts, the CSP SHALL provide methods for\nsubscribers to view and manage recovery contacts. CSPs SHOULD send a reminder\nannually to subscribers to review their list of recovery contacts. 4.2.1.4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0180",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "ing a device that is different from the authenticated endpoint (i.e., the endpoint\nfor the session being authenticated). This process is typically used when adding\nauthenticators that are embedded in a new endpoint or when connectivity limitations\nprevent the newly bound authenticator from being connected to an authenticated\nendpoint. The binding process SHALL proceed in one of the following ways:\n• An endpoint that has authenticated to the CSP requests a binding code from\nthe CSP. The binding code is input into the endpoint associated with the new\nauthenticator and sent to the CSP. • The endpoint associated with the new authenticator obtains a binding code from\nthe CSP. The binding code is input to an authenticated endpoint and sent to the\nCSP. 44",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1112",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1114:E1114",
+   "text": "Control Identifier: SI-7(17) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Runtime Application Self-protection | Control Text: Implement [Assignment: organization-defined controls] for application self-protection at runtime. | Discussion: Runtime application self-protection employs runtime instrumentation to detect and block the exploitation of software vulnerabilities by taking advantage of information from the software in execution. Runtime exploit prevention differs from traditional perimeter-based protections such as guards and firewalls which can only detect and block attacks by using network information without contextual awareness. Runtime application self-protection technology can reduce the susceptibility of software to attacks by monitoring its inputs and blocking those inputs that could allow attacks. It can also help protect the runtime environment from unwanted changes and tampering. When a threat is detected, runtime application self-protection technology can prevent exploitation and take other actions (e.g., sending a warning message to the user, terminating the user's session, terminating the application, or sending an alert to organizational personnel). Runtime application self-protection solutions can be deployed in either a monitor or protection mode. | Related Controls: SI-16.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0191",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "d Recovery Codes\nAt enrollment, a CSP that supports this recovery option SHOULD issue a recovery code\nto the subscriber. The recovery code SHALL include at least 64 bits from an approved\nrandom bit generator. The saved recovery code may be presented as numeric or a\nprintable ASCII representation (e.g., Base64) for manual entry or as a machine-readable\noptical label (e.g., QR code) that contains the recovery code. At any point following\nenrollment, the subscriber MAY request a replacement recovery code. The issuance\nof a replacement recovery code SHALL result in an account recovery notification, as\ndescribed in Sec. 4.6. 47",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0187",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 57",
+   "text": "owever, such attestation features are not\nwidely available in authenticators that are likely to be used by public users. The lack of\nsupport for attestations SHOULD NOT block the use of authenticators for broad public-\nfacing applications. 4.1.4. Renewal\nThe subscriber SHOULD bind a new or updated authenticator before an existing\nauthenticator’s expiration. The process for this SHOULD conform closely to the\nbinding process for an additional authenticator, as described in Sec. 4.1.2. The CSP\nMAY periodically take other actions (e.g., confirming contact addresses) as a part of\nthe renewal process or separately. Following the successful use of the replacement\nauthenticator, the CSP SHOULD invalidate the expiring authenticator. 46",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0186",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 57",
+   "text": "unlock the wallet. CSPs SHOULD consider\nthis metadata when choosing how to support a subscriber-provided authenticator. In many cases, such information will not be available, and CSPs SHOULD evaluate the\ncharacteristics of commercially available authenticators that are likely to be used by their\nsubscribers and make determinations about what authenticators they will accept. The\ntypes of authenticators accepted by the CSP SHALL be documented in the CSP practice\nstatement. In some high assurance use cases, CSPs may desire additional confidence in the\nattributes of the authenticators registered by their subscribers. Some authenticators\nsupport attestation features that can be used to determine the capabilities and\nmanufacturers of specific authenticators. However, such attestation features are not\nwidely available in authenticators that are likely to be used by public users.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0933",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A935:E935",
+   "text": "Control Identifier: SC-8(3) | Control (or Control Enhancement) Name: Transmission Confidentiality and Integrity | Cryptographic Protection for Message Externals | Control Text: Implement cryptographic mechanisms to protect message externals unless otherwise protected by [Assignment: organization-defined alternative physical controls]. | Discussion: Cryptographic protection for message externals addresses protection from the unauthorized disclosure of information. Message externals include message headers and routing information. Cryptographic protection prevents the exploitation of message externals and applies to internal and external networks or links that may be visible to individuals who are not authorized users. Header and routing information is sometimes transmitted in clear text (i.e., unencrypted) because the information is not identified by organizations as having significant value or because encrypting the information can result in lower network performance or higher costs. Alternative physical controls include protected distribution systems. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0526",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A528:E528",
+   "text": "Control Identifier: MA-6(2) | Control (or Control Enhancement) Name: Timely Maintenance | Predictive Maintenance | Control Text: Perform predictive maintenance on [Assignment: organization-defined system components] at [Assignment: organization-defined time intervals]. | Discussion: Predictive maintenance evaluates the condition of equipment by performing periodic or continuous (online) equipment condition monitoring. The goal of predictive maintenance is to perform maintenance at a scheduled time when the maintenance activity is most cost-effective and before the equipment loses performance within a threshold. The predictive component of predictive maintenance stems from the objective of predicting the future trend of the equipment's condition. The predictive maintenance approach employs principles of statistical process control to determine at what point in the future maintenance activities will be appropriate. Most predictive maintenance inspections are performed while equipment is in service, thus minimizing disruption of normal system operations. Predictive maintenance can result in substantial cost savings and higher system reliability. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0525",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A527:E527",
+   "text": "Control Identifier: MA-6(1) | Control (or Control Enhancement) Name: Timely Maintenance | Preventive Maintenance | Control Text: Perform preventive maintenance on [Assignment: organization-defined system components] at [Assignment: organization-defined time intervals]. | Discussion: Preventive maintenance includes proactive care and the servicing of system components to maintain organizational equipment and facilities in satisfactory operating condition. Such maintenance provides for the systematic inspection, tests, measurements, adjustments, parts replacement, detection, and correction of incipient failures either before they occur or before they develop into major defects. The primary goal of preventive maintenance is to avoid or mitigate the consequences of equipment failures. Preventive maintenance is designed to preserve and restore equipment reliability by replacing worn components before they fail. Methods of determining what preventive (or other) failure management policies to apply include original equipment manufacturer recommendations; statistical failure records; expert opinion; maintenance that has already been conducted on similar equipment; requirements of codes, laws, or regulations within a jurisdiction; or measured values and performance indications. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1155",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1157:E1157",
+   "text": "Control Identifier: SI-19(6) | Control (or Control Enhancement) Name: De-identification | Differential Privacy | Control Text: Prevent disclosure of personally identifiable information by adding non-deterministic noise to the results of mathematical operations before the results are reported. | Discussion: The mathematical definition for differential privacy holds that the result of a dataset analysis should be approximately the same before and after the addition or removal of a single data record (which is assumed to be the data from a single individual). In its most basic form, differential privacy applies only to online query systems. However, it can also be used to produce machine-learning statistical classifiers and synthetic data. Differential privacy comes at the cost of decreased accuracy of results, forcing organizations to quantify the trade-off between privacy protection and the overall accuracy, usefulness, and utility of the de-identified dataset. Non-deterministic noise can include adding small, random values to the results of mathematical operations in dataset analysis. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0867",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A869:E869",
+   "text": "Control Identifier: SA-17(9) | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Design Diversity | Control Text: Use different designs for [Assignment: organization-defined critical systems or system components] to satisfy a common set of requirements or to provide equivalent functionality. | Discussion: Design diversity is achieved by supplying the same requirements specification to multiple developers, each of whom is responsible for developing a variant of the system or system component that meets the requirements. Variants can be in software design, in hardware design, or in both hardware and a software design. Differences in the designs of the variants can result from developer experience (e.g., prior use of a design pattern), design style (e.g., when decomposing a required function into smaller tasks, determining what constitutes a separate task and how far to decompose tasks into sub-tasks), selection of libraries to incorporate into the variant, and the development environment (e.g., different design tools make some design patterns easier to visualize). Hardware design diversity includes making different decisions about what information to keep in analog form and what information to convert to digital form, transmitting the same information at different times, and introducing delays in sampling (temporal diversity). Design diversity is commonly used to support fault tolerance. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0096",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice. Accordingly, verifiers SHALL ensure that alternative authenticator types are\navailable to all subscribers and SHOULD remind subscribers of this limitation of PSTN out-\nof-band authenticators before binding one or more devices controlled by the subscriber. Verifiers SHOULD consider risk indicators (e.g., device swap, SIM change, number\nporting, other abnormal behavior) before using the PSTN to deliver an out-of-band\nauthentication secret. 22",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "number porting"
+   },
+   "relevant": true,
+   "piece": "risk indicators",
+   "quote": "(e.g., device swap, SIM change, number porting, other abnormal behavior) before using"
+  }
+ ]
+}

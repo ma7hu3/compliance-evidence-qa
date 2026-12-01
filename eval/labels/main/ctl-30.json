@@ -1,0 +1,421 @@
+{
+ "id": "ctl-30",
+ "key_terms": [
+  "Control Identifier: IA-2(1)",
+  "Control Identifier: IA-2(2)"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0390",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A392:E392",
+   "text": "Control Identifier: IA-2(2) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Multi-factor Authentication to Non-privileged Accounts | Control Text: Implement multi-factor authentication for access to non-privileged accounts. | Discussion: Multi-factor authentication requires the use of two or more different factors to achieve authentication. The authentication factors are defined as follows: something you know (e.g., a personal identification number [PIN]), something you have (e.g., a physical authenticator such as a cryptographic private key), or something you are (e.g., a biometric). Multi-factor authentication solutions that feature physical authenticators include hardware authenticators that provide time-based or challenge-response outputs and smart cards such as the U.S. Government Personal Identity Verification card or the DoD Common Access Card. In addition to authenticating users at the system level, organizations may also employ authentication mechanisms at the application level, at their discretion, to provide increased information security. Regardless of the type of access (i.e., local, network, remote), non-privileged accounts are authenticated using multi-factor options appropriate for the level of risk. Organizations can provide additional security measures, such as additional or more rigorous authentication mechanisms, for specific types of access. | Related Controls: AC-5.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 5,
+    "key_term": "Control Identifier: IA-2(2)"
+   },
+   "relevant": true,
+   "piece": "IA-2(2)",
+   "quote": "Accounts | Control Text: Implement multi-factor authentication for access to non-privileged accounts. | Discussion: Multi-factor"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0389",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A391:E391",
+   "text": "Control Identifier: IA-2(1) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Multi-factor Authentication to Privileged Accounts | Control Text: Implement multi-factor authentication for access to privileged accounts. | Discussion: Multi-factor authentication requires the use of two or more different factors to achieve authentication. The authentication factors are defined as follows: something you know (e.g., a personal identification number [PIN]), something you have (e.g., a physical authenticator such as a cryptographic private key), or something you are (e.g., a biometric). Multi-factor authentication solutions that feature physical authenticators include hardware authenticators that provide time-based or challenge-response outputs and smart cards such as the U.S. Government Personal Identity Verification (PIV) card or the Department of Defense (DoD) Common Access Card (CAC). In addition to authenticating users at the system level (i.e., at logon), organizations may employ authentication mechanisms at the application level, at their discretion, to provide increased security. Regardless of the type of access (i.e., local, network, remote), privileged accounts are authenticated using multi-factor options appropriate for the level of risk. Organizations can add additional security measures, such as additional or more rigorous authentication mechanisms, for specific types of access. | Related Controls: AC-5, AC-6.",
+   "found_by": {
+    "bge": 2,
+    "bm25": 8,
+    "key_term": "Control Identifier: IA-2(1)"
+   },
+   "relevant": true,
+   "piece": "IA-2(1)",
+   "quote": "to Privileged Accounts | Control Text: Implement multi-factor authentication for access to privileged accounts. | Discussion: Multi-factor"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0098",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.3.4. Multi-Factor Out-of-Band Authenticators\nMulti-factor out-of-band authenticators operate similarly to single-factor out-of-band\nauthenticators (see Sec. 3.1.3.1). However, they require the presentation and verification\nof an activation factor (i.e., a password or a biometric characteristic) before allowing the\nclaimant to complete the authentication transaction (i.e., before accessing or entering\nthe authentication secret as appropriate for the authentication flow being used). Each\nuse of the authenticator SHALL require the presentation of the activation factor. Authenticator activation secrets SHALL meet the requirements of Sec. 3.2.10. A\nbiometric activation factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0158",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "ailability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4. Develop a migration plan for the possibility that the restricted authenticator\nwill not be acceptable in the future and include this migration plan in its Digital\nIdentity Acceptance Statement (see Sec. 3.4.4 of [SP800-63])\n3.2.10. Activation Secrets\nA password used locally as an activation factor for a multi-factor authenticator is\nreferred to as an activation secret. An activation secret is used to obtain access to a\nstored authentication key. In all cases, the activation secret SHALL remain within the\nauthenticator and its associated user endpoint. Authenticators that use activation secrets SHALL require the secrets to be at least four\ncharacters in length and SHOULD require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN).",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0398",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A400:E400",
+   "text": "Control Identifier: IA-2(10) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Single Sign-on | Control Text: Provide a single sign-on capability for [Assignment: organization-defined system accounts and services]. | Discussion: Single sign-on enables users to log in once and gain access to multiple system resources. Organizations consider the operational efficiencies provided by single sign-on capabilities with the risk introduced by allowing access to multiple systems via a single authentication event. Single sign-on can present opportunities to improve system security, for example by providing the ability to add multi-factor authentication for applications and systems (existing and new) that may not be able to natively support multi-factor authentication. | Related Controls: None.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0425",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A427:E427",
+   "text": "Control Identifier: IA-5(8) | Control (or Control Enhancement) Name: Authenticator Management | Multiple System Accounts | Control Text: Implement [Assignment: organization-defined security controls] to manage the risk of compromise due to individuals having accounts on multiple systems. | Discussion: When individuals have accounts on multiple systems and use the same authenticators such as passwords, there is the risk that a compromise of one account may lead to the compromise of other accounts. Alternative approaches include having different authenticators (passwords) on all systems, employing a single sign-on or federation mechanism, or using some form of one-time passwords on all systems. Organizations can also use rules of behavior (see PL-4) and access agreements (see PS-6) to mitigate the risk of multiple system accounts. | Related Controls: PS-6.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0394",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A396:E396",
+   "text": "Control Identifier: IA-2(6) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Access to Accounts —separate Device | Control Text: Implement multi-factor authentication for [Selection (one or more): local; network; remote] access to [Selection (one or more): privileged accounts; non-privileged accounts] such that:\n(a) One of the factors is provided by a device separate from the system gaining access; and\n(b) The device meets [Assignment: organization-defined strength of mechanism requirements]. | Discussion: The purpose of requiring a device that is separate from the system to which the user is attempting to gain access for one of the factors during multi-factor authentication is to reduce the likelihood of compromising authenticators or credentials stored on the system. Adversaries may be able to compromise such authenticators or credentials and subsequently impersonate authorized users. Implementing one of the factors on a separate device (e.g., a hardware token), provides a greater strength of mechanism and an increased level of assurance in the authentication process. | Related Controls: AC-6.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0451",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A453:E453",
+   "text": "Control Identifier: IA-12(1) | Control (or Control Enhancement) Name: Identity Proofing | Supervisor Authorization | Control Text: Require that the registration process to receive an account for logical access includes supervisor or sponsor authorization. | Discussion: Including supervisor or sponsor authorization as part of the registration process provides an additional level of scrutiny to ensure that the user’s management chain is aware of the account, the account is essential to carry out organizational missions and functions, and the user’s privileges are appropriate for the anticipated responsibilities and authorities within the organization. | Related Controls: None.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0375",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 120",
+   "text": "tional modifications of the data. MACs provide authenticity and integrity\nprotection but not non-repudiation protection. mobile code\nExecutable code that is normally transferred from its source to another computer system\nfor execution. This transfer is often through the network (e.g., JavaScript embedded in a\nweb page) but may transfer through physical media as well. multi-factor authentication (MFA)\nAn authentication system that requires more than one distinct type of authentication\nfactor for successful authentication. MFA can be performed using a multi-factor\nauthenticator or by combining single-factor authenticators that provide different types\nof factors. multi-factor authenticator\nAn authenticator that provides more than one distinct authentication factor, such as a\ncryptographic authentication device with an integrated biometric sensor that is required\nto activate the device.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0353",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 113",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix D. Glossary\nThis section is informative. A wide variety of terms are used in the realm of digital identity. While many definitions\nare consistent with earlier versions of SP 800-63, some have changed in this revision. Many of these terms lack a single, consistent definition, warranting careful attention to\nhow the terms are defined here. account recovery\nThe ability to regain ownership of a subscriber account and its associated information\nand privileges. activation\nThe process of inputting an activation factor into a multi-factor authenticator to enable\nits use for authentication. activation factor\nAn additional authentication factor that is used to enable successful authentication with\na multi-factor authenticator. activation secret\nA password that is used locally as an activation factor for a multi-factor authenticator.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0042",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors. A multi-factor authenticator requires two factors\nto execute a single authentication event, such as a cryptographically secure device with\nan integrated biometric sensor that is required to activate the device. Authenticator\nrequirements are specified in Sec. 3. When a multi-factor authenticator is used, any of the following MAY be used:\n• Multi-factor out-of-band authenticator (Sec. 3.1.3.4)\n• Multi-factor OTP (Sec. 3.1.5)\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\nWhen a combination of two single-factor authenticators is used, the combination SHALL\ninclude one physical authenticator (i.e., “something you have”) from the following list in\nconjunction with either a password (Sec. 3.1.1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0448",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A450:E450",
+   "text": "Control Identifier: IA-10 | Control (or Control Enhancement) Name: Adaptive Authentication | Control Text: Require individuals accessing the system to employ [Assignment: organization-defined supplemental authentication techniques or mechanisms] under specific [Assignment: organization-defined circumstances or situations]. | Discussion: Adversaries may compromise individual authentication mechanisms employed by organizations and subsequently attempt to impersonate legitimate users. To address this threat, organizations may employ specific techniques or mechanisms and establish protocols to assess suspicious behavior. Suspicious behavior may include accessing information that individuals do not typically access as part of their duties, roles, or responsibilities; accessing greater quantities of information than individuals would routinely access; or attempting to access information from suspicious network addresses. When pre-established conditions or triggers occur, organizations can require individuals to provide additional authentication information. Another potential use for adaptive authentication is to increase the strength of mechanism based on the number or types of records being accessed. Adaptive authentication does not replace and is not used to avoid the use of multi-factor authentication mechanisms but can augment implementations of multi-factor authentication. | Related Controls: IA-2, IA-8.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0001",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A3:E3",
+   "text": "Control Identifier: AC-2 | Control (or Control Enhancement) Name: Account Management | Control Text: a. Define and document the types of accounts allowed and specifically prohibited for use within the system;\nb. Assign account managers;\nc. Require [Assignment: organization-defined prerequisites and criteria] for group and role membership;\nd. Specify:\n1. Authorized users of the system;\n2. Group and role membership; and\n3. Access authorizations (i.e., privileges) and [Assignment: organization-defined attributes (as required)] for each account;\ne. Require approvals by [Assignment: organization-defined personnel or roles] for requests to create accounts;\nf. Create, enable, modify, disable, and remove accounts in accordance with [Assignment: organization-defined policy, procedures, prerequisites, and criteria];\ng. Monitor the use of accounts;\nh. Notify account managers and [Assignment: organization-defined personnel or roles] within:\n1. [Assignment: organization-defined time period] when accounts are no longer required;\n2. [Assignment: organization-defined time period] when users are terminated or transferred; and\n3. [Assignment: organization-defined time period] when system usage or need-to-know changes for an individual;\ni. Authorize access to the system based on:\n1. A valid access authorization;\n2. Intended system usage; and\n3. [Assignment: organization-defined attributes (as required)];\nj. Review accounts for compliance with account management requirements [Assignment: organization-defined frequency];\nk. Establish and implement a process for changing shared or group account authenticators (if deployed) when individuals are removed from the group; and\nl. Align account management processes with personnel termination and transfer processes. | Discussion: Examples of system account types include individual, shared, group, system, guest, anonymous, emergency, developer, temporary, and service. Identification of authorized system users and the specification of access privileges reflect the requirements in other controls in the security plan. Users requiring administrative privileges on system accounts receive additional scrutiny by organizational personnel responsible for approving such accounts and privileged access, including system owner, mission or business owner, senior agency information security officer, or senior agency official for privacy. Types of accounts that organizations may wish to prohibit due to increased risk include shared, group, emergency, anonymous, temporary, and guest accounts.\nWhere access involves personally identifiable information, security programs collaborate with the senior agency official for privacy to establish the specific conditions for group and role membership; specify authorized users, group and role membership, and access authorizations for each account; and create, adjust, or remove system accounts in accordance with organizational policies. Policies can include such information as account expiration dates or other factors that trigger the disabling of accounts. Organizations may choose to define access privileges or other attributes by account, type of account, or a combination of the two. Examples of other attributes required for authorizing access include restrictions on time of day, day of week, and point of origin. In defining other system account attributes, organizations consider system-related requirements and mission/business requirements. Failure to consider these factors could affect system availability.\nTemporary and emergency accounts are intended for short-term use. Organizations establish temporary accounts as part of normal account activation procedures when there is a need for short-term accounts without the demand for immediacy in account activation. Organizations establish emergency accounts in response to crisis situations and with the need for rapid account activation. Therefore, emergency account activation may bypass normal account authorization processes. Emergency and temporary accounts are not to be confused with infrequently used accounts, including local logon accounts used for special tasks or when network resources are unavailable (may also be known as accounts of last resort). Such accounts remain available and are not subject to automatic disabling or removal dates. Conditions for disabling or deactivating accounts include when shared/group, emergency, or temporary accounts are no longer required and when individuals are transferred or terminated. Changing shared/group authenticators when members leave the group is intended to ensure that former group members do not retain access to the shared or group account. Some types of system accounts may require specialized training. | Related Controls: AC-3, AC-5, AC-6, AC-17, AC-18, AC-20, AC-24, AU-2, AU-12, CM-5, IA-2, IA-4, IA-5, IA-8, MA-3, MA-5, PE-2, PL-4, PS-2, PS-4, PS-5, PS-7, PT-2, PT-3, SC-7, SC-12, SC-13, SC-37.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0292",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 91",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The small form factor of some authenticators may pose challenges for certain\nusers, such as senior citizens and individuals with dexterity challenges.\nWhile CSPs are required to mitigate common and expected problems in this area, it is\nnot feasible to anticipate all potential customer experience problems, which will vary\nfor different applications. Accordingly, CSPs need to provide mechanisms for subscribers\nto report challenges with authentication requirements and advise them on potential\nalternative authentication strategies.\n80",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0388",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A390:E390",
+   "text": "Control Identifier: IA-2 | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Control Text: Uniquely identify and authenticate organizational users and associate that unique identification with processes acting on behalf of those users. | Discussion: Organizations can satisfy the identification and authentication requirements by complying with the requirements in HSPD 12. Organizational users include employees or individuals who organizations consider to have an equivalent status to employees (e.g., contractors and guest researchers). Unique identification and authentication of users applies to all accesses other than those that are explicitly identified in AC-14 and that occur through the authorized use of group authenticators without individual authentication. Since processes execute on behalf of groups and roles, organizations may require unique identification of individuals in group accounts or for detailed accountability of individual activity.\nOrganizations employ passwords, physical authenticators, or biometrics to authenticate user identities or, in the case of multi-factor authentication, some combination thereof. Access to organizational systems is defined as either local access or network access. Local access is any access to organizational systems by users or processes acting on behalf of users, where access is obtained through direct connections without the use of networks. Network access is access to organizational systems by users (or processes acting on behalf of users) where access is obtained through network connections (i.e., nonlocal accesses). Remote access is a type of network access that involves communication through external networks. Internal networks include local area networks and wide area networks.\nThe use of encrypted virtual private networks for network connections between organization-controlled endpoints and non-organization-controlled endpoints may be treated as internal networks with respect to protecting the confidentiality and integrity of information traversing the network. Identification and authentication requirements for non-organizational users are described in IA-8. | Related Controls: AC-2, AC-3, AC-4, AC-14, AC-17, AC-18, AU-1, AU-6, IA-4, IA-5, IA-8, MA-4, MA-5, PE-2, PL-4, SA-4, SA-8.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0080",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A82:E82",
+   "text": "Control Identifier: AC-7(4) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Use of Alternate Authentication Factor | Control Text: (a) Allow the use of [Assignment: organization-defined authentication factors] that are different from the primary authentication factors after the number of organization-defined consecutive invalid logon attempts have been exceeded; and\n(b) Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts through use of the alternative factors by a user during a [Assignment: organization-defined time period]. | Discussion: The use of alternate authentication factors supports the objective of availability and allows a user who has inadvertently been locked out to use additional authentication factors to bypass the lockout. | Related Controls: IA-3.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0325",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 101",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0276",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "al factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators). Usability considerations for typical usage include:\n• User experience during manual entry of the authenticator output\n– For time-based OTPs, provide a grace period in addition to the time\nduring which the OTP is displayed. Users need adequate time to enter the\nauthenticator output, including looking back and forth between the multi-\nfactor OTP authenticator and the entry screen. – Consider form-factor constraints if users must unlock the multi-factor OTP\nauthenticator via an integral entry pad or enter the authenticator output on\nmobile devices. Typing on small devices is significantly more error-prone and\ntime-consuming than typing on a traditional keyboard. Providing larger touch\nareas improves usability for unlocking the multi-factor OTP authenticator or\nentering the authenticator output on mobile devices. 74",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0281",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "ticator types. Each column allows readers to easily identify the usability attributes to address for each\nauthenticator. Depending on the users’ goals and context of use, certain attributes may\nbe valued over others. Whenever possible, provide alternative authenticator types, and\nallow users to choose between them. Multi-factor authenticators (e.g., multi-factor OTPs) also inherit their activation factor’s\nusability considerations. As biometrics are only allowed as an activation factor in multi-\nfactor authentication solutions, usability considerations for biometrics are not included\nin Fig. 3 and are discussed in Sec. 8.1.4. 8.1.4. Usability Considerations for Biometrics\nThis section provides a high-level overview of general usability considerations for\nbiometrics. A more detailed discussion of biometric usability can be found in Usability\n& Biometrics, Ensuring Successful Biometric Systems [UsabilityBiometrics].",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0343",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "ntion of\nreuse in future transactions) through a random nonce that is incorporated into each\nauthentication transaction. Authentication intent (required)\nAchieved: Syncable authenticators require users to present an activation factor\n(i.e., activation secret, biometric characteristic) to initiate the cryptographic\nauthentication protocol. This serves as authentication intent, as the event cannot\nproceed without the user’s active participation. Multi-factor (required)\nAchieved: The User Verified flag value indicates whether a local authentication\nmechanism (i.e., an activation factor) was used to complete the transaction. Without\nuser verification, the verifier prompts for an additional authentication factor as part\nof the transaction. If the subscriber provides their own authenticator, the verifier may have limited visibility\ninto the features and capabilities of the sync fabric and the devices to which the user\n95",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0106",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "entication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1. Multi-Factor OTP Authenticators\nMulti-factor OTP authenticators operate similarly to single-factor OTP authenticators (see\nSec. 3.1.4.1), except they require the presentation and verification of an activation factor\n(i.e., a password or a biometric characteristic) to obtain the OTP from the authenticator. Each use of the authenticator SHALL require the input of the activation factor. In addition to activation information, multi-factor OTP authenticators and verifiers\ncontain two persistent values: 1) a symmetric key that persists for the authenticator’s\nlifetime and 2) a nonce that is either changed each time the authenticator is used or\nbased on a real-time clock. The secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication).",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0087",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A89:E89",
+   "text": "Control Identifier: AC-10 | Control (or Control Enhancement) Name: Concurrent Session Control | Control Text: Limit the number of concurrent sessions for each [Assignment: organization-defined account and/or account type] to [Assignment: organization-defined number]. | Discussion: Organizations may define the maximum number of concurrent sessions for system accounts globally, by account type, by account, or any combination thereof. For example, organizations may limit the number of concurrent sessions for system administrators or other individuals working in particularly sensitive domains or mission-critical applications. Concurrent session control addresses concurrent sessions for system accounts. It does not, however, address concurrent sessions by single users via multiple system accounts. | Related Controls: SC-23.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0118",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "fier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1. Multi-Factor Cryptographic Authenticators\nMulti-factor cryptographic authenticators encapsulate one or more authentication keys\nthat SHALL only be accessible through the presentation and verification of an activation\nfactor (i.e., a password or a biometric characteristic). Non-exportable authentication\nkeys, suitable for use at AAL3, SHALL be stored in an isolated execution environment\nthat is protected by hardware or in a separate processor with a controlled interface to\nthe central processing unit of the user endpoint. Exportable authentication keys (usable\nat AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage).",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0134",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "etric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber. • The use of biometric characteristics, especially when stored for central verification,\nintroduces new privacy concerns, which are discussed further in Sec. 7. Therefore, the limited use of biometrics for authentication is supported with specific\nrequirements and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical\nauthenticator (i.e., “something you have”). The biometric characteristic SHALL be\npresented and compared for each authentication operation. An alternative non-\nbiometric authentication option SHALL always be provided to the subscriber. Biometric\ndata SHALL be treated and secured as sensitive personal information. 3.2.3.1. Biometric Accuracy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0153",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.8. Authentication Intent\nAn authentication process demonstrates intent if it requires the claimant to respond\nexplicitly to each authentication or reauthentication request. The goal of authentication\nintent is to make it more difficult for authenticators (e.g., multi-factor cryptographic\nauthenticators) to be used without the claimant’s knowledge, such as by malware on\nthe endpoint. The authenticator itself SHALL establish authentication intent. Multi-\nfactor authenticators MAY establish intent by reentry of the activation factor for the\nauthenticator. Authentication intent MAY be established in several ways. Authentication processes that\nrequire the claimant’s intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator).",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0275",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "tput allows at least one minute between changes but ideally\nallows users two full minutes, as specified in Sec. 3.1.4.1. Users need adequate\ntime to enter the authenticator output, including looking back and forth between\nthe single-factor OTP authenticator and the entry screen. 8.1.2.5. Multi-Factor OTP\nTypical Usage\nUsers access the OTP generated by the multi-factor OTP authenticator through a second\nauthentication factor. The OTP is typically displayed on the device, and the user manually\nenters it during the session being authenticated. The second authentication factor may\nbe achieved through some kind of integral entry pad to enter a password or an integral\nbiometric (e.g., fingerprint) reader. Usability considerations for the additional factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators).",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0004",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A6:E6",
+   "text": "Control Identifier: AC-2(3) | Control (or Control Enhancement) Name: Account Management | Disable Accounts | Control Text: Disable accounts within [Assignment: organization-defined time period] when the accounts: \n(a) Have expired;\n(b) Are no longer associated with a user or individual;\n(c) Are in violation of organizational policy; or\n(d) Have been inactive for [Assignment: organization-defined time period]. | Discussion: Disabling expired, inactive, or otherwise anomalous accounts supports the concepts of least privilege and least functionality which reduce the attack surface of the system. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0067",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A69:E69",
+   "text": "Control Identifier: AC-6(2) | Control (or Control Enhancement) Name: Least Privilege | Non-privileged Access for Nonsecurity Functions | Control Text: Require that users of system accounts (or roles) with access to [Assignment: organization-defined security functions or security-relevant information] use non-privileged accounts or roles, when accessing nonsecurity functions. | Discussion: Requiring the use of non-privileged accounts when accessing nonsecurity functions limits exposure when operating from within privileged accounts or roles. The inclusion of roles addresses situations where organizations implement access control policies, such as role-based access control, and where a change of role provides the same degree of assurance in the change of access authorizations for the user and the processes acting on behalf of the user as would be provided by a change between a privileged and non-privileged account. | Related Controls: AC-17, AC-18, AC-19, PL-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0070",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A72:E72",
+   "text": "Control Identifier: AC-6(5) | Control (or Control Enhancement) Name: Least Privilege | Privileged Accounts | Control Text: Restrict privileged accounts on the system to [Assignment: organization-defined personnel or roles]. | Discussion: Privileged accounts, including super user accounts, are typically described as system administrator for various types of commercial off-the-shelf operating systems. Restricting privileged accounts to specific personnel or roles prevents day-to-day users from accessing privileged information or privileged functions. Organizations may differentiate in the application of restricting privileged accounts between allowed privileges for local accounts and for domain accounts provided that they retain the ability to control system configurations for key parameters and as otherwise necessary to sufficiently mitigate risk. | Related Controls: IA-2, MA-3, MA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0322",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": "rets will be. This is an additional motivation for not requiring\nexcessively long or complex passwords. A.4. Central vs. Local Verification\nWhile passwords that are used as a separate authentication factor are often centrally\nverified by the CSP’s verifier, those that are used as an activation factor for a multi-\nfactor authenticator are either verified locally by the authenticator or used to derive the\nauthenticator output, which will be incorrect if the wrong activation factor is used. Both\nof these situations are referred to as “local verification.”\nThe attack surfaces and vulnerabilities for central and local verification are very different. Accordingly, the requirements for centrally verified passwords differ from those verified\nlocally. Centrally verified passwords require the verifier (i.e., an online resource)\nto store salted and iteratively hashed verification secrets for all of the subscribers’\npasswords.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0119",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

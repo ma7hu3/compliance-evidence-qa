@@ -4,7 +4,17 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from src.evaluation import GoldenItem, aggregate, mcnemar, score_generation, wilson
+import pytest
+
+from src.evaluation import (
+    GoldenItem,
+    aggregate,
+    load_golden_set,
+    mcnemar,
+    score_generation,
+    score_retrieval,
+    wilson,
+)
 
 ITEM = GoldenItem(
     id="auth-04",
@@ -105,3 +115,73 @@ def test_aggregate_without_generation_scores_reports_no_headline():
     out = aggregate([row])
     assert out["headline"]["correct_and_cited"] is None
     assert out["retrieval"]["hit_at_k_ci95"] == wilson(1, 1)
+
+
+EV_ITEM = GoldenItem(id="x-01", question="q", answerable=True, must_include=["CFG-08", "AC-11"],
+                     evidence=[{"piece": "CFG-08", "quotes": ["machine locks"]},
+                               {"piece": "AC-11", "quotes": ["device lock", "lock the device"]}])
+
+
+def test_evidence_quotes_become_gold_snippets():
+    assert EV_ITEM.gold_snippets == ["machine locks", "device lock", "lock the device"]
+
+
+def test_evidence_and_gold_snippets_together_are_rejected():
+    with pytest.raises(ValueError):
+        GoldenItem(id="a", question="q", answerable=True, gold_snippets=["x"],
+                   evidence=[{"piece": "p", "quotes": ["y"]}])
+
+
+def test_context_recall_counts_each_piece_once():
+    out = score_retrieval(EV_ITEM, ["has device lock", "also lock the device", "other"])
+    assert out["context_recall"] == 0.5
+
+
+def test_optional_piece_is_not_required_for_recall():
+    item = GoldenItem(id="c", question="q", answerable=True, must_include=["15"],
+                      evidence=[{"piece": "rev4", "quotes": ["at least 15"]},
+                                {"piece": "rev3", "quotes": ["at least 8"], "required": False}])
+    assert score_retrieval(item, ["at least 15 characters"])["context_recall"] == 1.0
+
+
+def test_ndcg_at_known_value():
+    item = GoldenItem(id="n", question="q", answerable=True, evidence=[{"piece": "p", "quotes": ["gold"]}])
+    assert round(score_retrieval(item, ["x", "gold here", "y"])["ndcg"], 3) == 0.631
+    assert score_retrieval(item, ["gold here", "x"])["ndcg"] == 1.0
+
+
+def test_legacy_item_has_no_new_retrieval_metrics():
+    item = GoldenItem(id="l", question="q", answerable=True, gold_snippets=["gold"])
+    out = score_retrieval(item, ["gold"])
+    assert out["context_recall"] is None and out["ndcg"] is None
+
+
+CONFLICT = GoldenItem(id="cf-01", question="q", answerable=True, must_include=[["15 char"]],
+                      superseded_terms=[["8 char"]], evidence=[{"piece": "rev4", "quotes": ["at least 15"]}])
+
+
+def test_old_rule_alone_is_stale():
+    out = score_generation(CONFLICT, _ans("At least 8 characters."), [])
+    assert out["stale"] is True and out["flagged"] is False
+
+
+def test_both_rules_is_flagged_not_stale():
+    out = score_generation(CONFLICT, _ans("15 characters now; the old version said 8 characters."), [])
+    assert out["stale"] is False and out["flagged"] is True
+
+
+def test_golden_set_file_loads_with_evidence(tmp_path):
+    p = tmp_path / "g.json"
+    p.write_text('[{"id": "a", "question": "q", "answerable": true, '
+                 '"evidence": [{"piece": "p", "quotes": ["z"]}]}]', encoding="utf-8")
+    assert load_golden_set(p)[0].gold_snippets == ["z"]
+
+
+def test_passage_supporting_two_pieces_counts_once():
+    item = GoldenItem(id="t", question="q", answerable=True,
+                      evidence=[{"piece": "15", "quotes": ["both rules", "only fifteen"]},
+                                {"piece": "8", "quotes": ["both rules"]}])
+    assert item.gold_snippets == ["both rules", "only fifteen"]
+    out = score_retrieval(item, ["has both rules", "x"])
+    assert out["context_recall"] == 1.0 and round(out["ndcg"], 3) == 0.613
+

@@ -1,0 +1,444 @@
+{
+ "id": "auth-24",
+ "key_terms": [
+  "240 meters"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0164",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "oustic technologies. The potential for such attacks on wireless connections depends on the technology’s\neffective range. To minimize the attack surface for threats to the authenticator-endpoint\nconnection, the authentication process SHALL require physical proximity between the\nauthenticator and endpoint by establishing a wireless connection with a range of no\nmore than 240 meters.3\nWireless connections SHALL establish a key for encrypted communication between the\nauthenticator and endpoint in one of the following ways:\n3The limit of 240 meters was chosen based on the maximum expected range of a Bluetooth connection. 39",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": "240 meters"
+   },
+   "relevant": true,
+   "piece": "240 meters",
+   "quote": "with a range of no more than 240 meters.3 Wireless connections SHALL establish"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0163",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "ULD be advised\nto use trusted hardware (e.g., cables, adapters) to ensure that they have not been\ncompromised. 3.2.11.2. Wireless Connections\nWireless authenticator connections are potentially vulnerable to threats, including\neavesdropping, injection, and relay attacks. Wireless connections include technologies\nthat function in the absence of a physical connection, such as radio frequency (e.g.,\nBluetooth and NFC), optical, and acoustic technologies. The potential for such attacks on wireless connections depends on the technology’s\neffective range.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0162",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "henticator and the endpoint being authenticated that provides resistance to\neavesdropping, injection, and relay attacks. This connection SHALL be made using\na wired connection (e.g., USB or direct connection with a smartcard), a wireless\ntechnology, or a hybrid of those technologies, including network connections. Approved cryptography SHALL be used for all cases in which cryptographic operations\nare required. All communication of authentication data between authenticators and\nendpoints SHALL occur directly between those devices or through an authenticated\nprotected channel between the authenticator and endpoint. 3.2.11.1. Wired Connections\nWired connections, including those with embedded authenticators, MAY be assumed to\nbe trustworthy because their attack surface is minimal. Claimants SHOULD be advised\nto use trusted hardware (e.g., cables, adapters) to ensure that they have not been\ncompromised. 3.2.11.2.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0169",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator and endpoint, which is supplemented by a wireless technology (e.g.,\nBluetooth LE) to require physical proximity between the parties when the association is\nmade. The requirement for physical proximity of the authenticator reduces the potential\nfor phishing attacks that might otherwise associate the authenticator with an attacker\nendpoint. Hybrid connections (e.g., hybrid transports specified by the CTAP2.2 protocol [FIDO2])\nSHALL be established between authenticators and endpoints in one of the following\nways:\n1. By communicating initial keying information and the identity of the tunnel service\nto be used via a displayed QR code or similar visual representation coupled with\nthe receipt by the endpoint of wireless data containing the additional information\nrequired to establish the tunnel connection.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0167",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "onveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated. When using a wireless technology with an effective range of less than 1 meter (e.g.,\nNFC), any activation secret transmitted from the endpoint to the authenticator SHALL\nbe encrypted using a key that is established between the devices. An authenticated\nconnection SHOULD be used. A pairing code SHALL be used if the authenticator is\nconfigured to require authenticated pairing. Network connections and wireless technologies with an effective range of 1 meter or\nmore (e.g., Bluetooth Low Energy [BLE]) SHALL use an authenticated protected channel\nbetween the authenticator and endpoint. The entire authentication transaction SHALL\nbe encrypted. The key established by the association process may be either temporary (i.e., valid\nfor a limited number of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0173",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 53",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTo be considered non-exportable, an authenticator SHALL either be a separate piece of\nhardware or an embedded processor or execution environment (e.g., secure element,\nTEE, TPM). These hardware authenticators and embedded processors are separate\nfrom a host processor, such as the CPU on a laptop or mobile device. A non-exportable\nauthenticator SHALL be designed to prohibit the export of the authentication secret\nto the host processor and SHALL NOT be capable of being reprogrammed by the host\nprocessor to allow the secret to be extracted. The authenticator is subject to applicable\n[FIPS140] requirements. Organizations SHOULD employ authenticators that have\nundergone independent security testing, such as authenticators validated to [FIPS140]\nsecurity level 2 overall with level 3 physical security6 or evaluated against relevant\nCommon Criteria Protection Profiles.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0278",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "nput (e.g., pressing a button) to operate a single-factor\ncryptographic authenticator could pose usability difficulties. For example, some\nUSB ports are located on the back of computers, making it difficult for users to\nreach the port. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.2.7. Multi-Factor Cryptographic Authenticator\nTypical Usage\nTo authenticate, users prove possession and control of the cryptographic key and control\nof the activation factor. Usability considerations for the additional factor also apply (see\nSec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used as activation factors).",
+   "found_by": {
+    "bge": 7,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0166",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n1. Through a temporary wired connection between the devices. 2. Through an association process that is similar to a pairing process but does not\nrequire a persistent relationship between devices to establish a key for encrypted\ncommunication between the authenticator and endpoint. The association process\nSHALL employ a pairing code4 or other shared secret between the devices. Either\nthe authenticator or endpoint SHALL have a pairing code that MAY be printed on\nthe device. The pairing code SHALL be at least six decimal digits (or equivalent) in\nlength. It SHALL be conveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0093",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator to indicate a readiness to authenticate. It SHALL then transmit\na random secret to the out-of-band authenticator and wait for the secret to be\nreturned via the primary communication channel. • Transfer of the secret from the primary to the secondary channel. As shown in\nFig. 2, the verifier SHALL transmit a random authentication secret to the claimant\nvia the primary channel. It SHALL then wait for the secret to be returned via the\nsecondary channel from the claimant’s out-of-band authenticator. The verifier\nMAY additionally display an address, such as a phone number or VoIP address,\nfor the claimant to use in addressing its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0280",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Users need to be informed about whether the authenticator is required to\nstay connected or not. • For connected authenticators, the limited availability of a direct computer\ninterface (e.g., USB port) could pose usability difficulties. For example, laptop\ncomputers often have a limited number of USB ports, which may force users to\nunplug other USB peripherals to use the authenticator. 8.1.3. Summary of Usability Considerations\nFigure 3 summarizes the usability considerations for typical usage and intermittent\nevents for each authenticator type. Many of the usability considerations for typical\nusage apply to most of the authenticator types, as demonstrated in the rows. The table\nhighlights common and divergent usability characteristics across the authenticator types. Each column allows readers to easily identify the usability attributes to address for each\nauthenticator.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0119",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0242",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Physical security mechanisms may be employed to protect a stolen authenticator\nfrom duplication. Physical security mechanisms can provide tamper evidence,\ndetection, and response. • Requiring long passwords that do not appear in common dictionaries may force\nattackers to try every possible value. • System and network security controls may be employed to prevent an attacker\nfrom gaining access to a system or installing malicious software. • Periodic training may be performed to ensure that subscribers understand when\nand how to report a compromise or a suspicion of compromise and to recognize\npatterns of behavior that may signify that an attacker is attempting to compromise\nthe authentication process. • Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0161",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSubmitting the activation factor SHALL be a separate operation from unlocking the\nhost device (e.g., smartphone). However, the same activation factor used to unlock\nthe host device MAY be used in the authentication operation. Agencies MAY relax this\nrequirement for authenticators that are managed by or on behalf of the CSP (e.g., via\nmobile device management), are constrained to have short agency-determined inactivity\ntimeouts, and use device activation factors that meet the corresponding requirements in\nthis section. 3.2.11. Connected Authenticators\nCryptographic authenticators require a trustworthy connection between the\nauthenticator and the endpoint being authenticated that provides resistance to\neavesdropping, injection, and relay attacks.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0107",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and retrieve the key with their new device. The authenticator output is obtained using an approved cryptography block cipher or\nhash function to securely combine the key and nonce. In coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0081",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSHALL be stored in a salted and hashed form using a suitable password hashing\nscheme, as described in Sec. 3.1.1.2. The salt value SHALL be at least 32 bits\nin length and arbitrarily chosen to minimize salt value collisions among stored\nhashes. Both the salt value and the resulting hash SHALL be stored for each look-\nup secret. • The verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber\naccount, as described in Sec. 3.2.2. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen requesting look-up secrets. 3.1.3. Out-of-Band Devices\nAn out-of-band authenticator is a physical device that is uniquely addressable and\ncan communicate securely with the verifier over an independent communications\nchannel, which is referred to as the secondary channel.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0092",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "n authenticated protected channel to be established with the\nout-of-band authenticator and verifies its identifying key. The verifier SHALL NOT\nstore the identifying key itself but SHALL use a verification method (e.g., an approved\nhash function or proof of possession of the identifying key) to uniquely identify the\nauthenticator. Once authenticated, the verifier transmits the authentication secret to\nthe authenticator. The connection with the out-of-band authenticator MAY be either\nmanually initiated or prompted by a mechanism, such as a push notification. Depending on the type of out-of-band authenticator, one of the following SHALL take\nplace:\n• Transfer of the secret from the secondary to the primary channel. As shown\nin Fig. 1, the verifier MAY signal the device that contains the subscriber’s\n21",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0089",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Using approved cryptography, establish a mutually authenticated protected\nchannel (e.g., client-authenticated transport layer security (TLS) [RFC8446]) with\nthe verifier. Communication between the out-of-band authenticator and the\nverifier MAY use a trusted intermediary service to which each authenticates. The key used to establish the channel SHALL be provisioned in a mutually\nauthenticated session during authenticator binding, as described in Sec. 4.1. • Authenticate to a public mobile telephone network using a SIM card or equivalent\nsecret that uniquely identifies the subscriber. This method SHALL only be used if a\nsecret is sent from the verifier to the out-of-band device via the PSTN (i.e., SMS or\nvoice) or an encrypted instant messaging service. • Use a wired connection to the PSTN that the verifier can call and dictate the out-\nof-band secret.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0013",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": ". . . . . . . . . . . . . . . . 10\n2.5. Summary of Requirements . . . . . . . . . . . . . . . . . . . . . . . . . 11\n3. Authenticator and Verifier Requirements . . . . . . . . . . . . . . . . . . . . 12\n3.1. Requirements by Authenticator Type . . . . . . . . . . . . . . . . . . . 13\n3.1.1. Passwords . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13\n3.1.2. Look-Up Secrets . . . . . . . . . . . . . . . . . . . . . . . . . . 17\n3.1.3. Out-of-Band Devices . . . . . . . . . . . . . . . . . . . . . . . . 18\n3.1.4. Single-Factor OTP . . . . . . . . . . . . . . . . . . . . . . . . . 23\n3.1.5. Multi-Factor OTPs . . . . . . . . . . . . . . . . . . . . . . . . . 25\niii",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0106",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "entication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1. Multi-Factor OTP Authenticators\nMulti-factor OTP authenticators operate similarly to single-factor OTP authenticators (see\nSec. 3.1.4.1), except they require the presentation and verification of an activation factor\n(i.e., a password or a biometric characteristic) to obtain the OTP from the authenticator. Each use of the authenticator SHALL require the input of the activation factor. In addition to activation information, multi-factor OTP authenticators and verifiers\ncontain two persistent values: 1) a symmetric key that persists for the authenticator’s\nlifetime and 2) a nonce that is either changed each time the authenticator is used or\nbased on a real-time clock. The secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication).",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0231",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 72",
+   "text": "Authenticator Threat/Attack | Description | Examples\nOnline Guessing | The attacker connects to the verifier online and attempts to guess a valid authenticator output in the context of that verifier. | Online dictionary attacks are used to guess passwords.\n |  | Online guessing is used to guess authenticator outputs for an OTP authenticator that is registered to a legitimate subscriber.\nEndpoint Compromise | Malicious code on the endpoint proxies allows remote access to a connected authenticator without the subscriber’s consent. | A cryptographic authenticator connected to the endpoint is used to authenticate remote attackers.\n | Malicious code on the endpoint causes authentication to other than the intended verifier. | Authentication is performed on behalf of an attacker rather than the subscriber.\n |  | A malicious app on the endpoint reads an out-of-band secret sent via SMS, and the attacker uses the secret to authenticate.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0232",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 72",
+   "text": "Authenticator Threat/Attack | Description | Examples\n | Malicious code on the endpoint compromises a multi-factor software cryptographic authenticator. | Malicious code proxies authenticate or export authenticator keys from the endpoint.\nUnauthorized Binding | An attacker causes an authenticator under their control to be bound to a subscriber account. | An attacker intercepts an authenticator or provisioning key en route to the subscriber.\nLatent Keys | A decommissioned device retains authentication keys. | A device (e.g., laptop computer) is sold without recognition that device-based authentication keys are present and could be used by a new owner.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0259",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "r goals, and their contexts of use. A single authenticator type does not usually suffice for the entire user population. Therefore, whenever possible and based on AAL requirements, CSPs should support\nalternative authenticator types and allow users to choose the type that best meets\ntheir needs. Task immediacy, perceived cost-benefit trade-offs, and unfamiliarity with\ncertain authenticators often impact choices. Users tend to choose options that incur the\nleast burden or cost at that moment. For example, if a task requires immediate access\nto an information system, a user may prefer to create a new subscriber account and\npassword rather than select an authenticator that requires more steps. Alternatively,\nusers may choose a federated identity option that is approved at the appropriate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0154",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator). Cryptographic authenticators that\nrequire claimant action for each authentication or reauthentication operation can also\nbe used to establish intent (e.g., by pushing a button or reinsertion). The presentation of biometric characteristics does not always establish authentication\nintent. For example, using a front-facing camera on a mobile phone to capture a face\nbiometric does not necessarily constitute intent, as it can be reasonably expected to\ncapture a face image while the device is used for other non-authentication purposes. In these scenarios, an explicit mechanism (e.g., tapping a software or physical button)\nSHALL be provided to establish authentication intent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0244",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "nticator of a different\nfactor. For example, a password must not be usable to obtain a new list of look-up\nsecrets. 6.4. Session Attacks\nHijacking attacks on the session following an authentication event can have similar\nsecurity impacts. The session management guidelines in Sec. 5 are essential to\nmaintaining session integrity against attacks (e.g., XSS). It is also important to sanitize\nall information to be displayed [OWASP-XSS-prevention] to ensure that it does not\ncontain executable content. These guidelines recommend that session secrets be made\ninaccessible to mobile code to provide extra protection against the exfiltration of session\nsecrets. Another post-authentication threat is CSRF, which takes advantage of users’ tendency to\nhave multiple sessions active simultaneously. It is essential to embed and verify a session\nidentifier for web requests to prevent a valid URL or request from being unintentionally\nor maliciously activated. 65",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0160",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "rifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator. Once\nthe limit of attempts is reached, the authenticator SHALL be disabled, and a different\nauthenticator SHALL be required for authentication. For authenticators that are usable at AAL3, verification of activation secrets SHALL be\nperformed in a hardware-protected environment (e.g., a secure element, TPM, or TEE). At AAL2, if a hardware-protected environment is not used, the authenticator SHALL use\nthe activation secret to derive a key used to decrypt the authentication key. 38",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0774",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A776:E776",
+   "text": "Control Identifier: SA-8(10) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Hierarchical Trust | Control Text: Implement the security design principle of hierarchical trust in [Assignment: organization-defined systems or system components]. | Discussion: The principle of hierarchical trust for components builds on the principle of trusted components and states that the security dependencies in a system will form a partial ordering if they preserve the principle of trusted components. The partial ordering provides the basis for trustworthiness reasoning or an assurance case (assurance argument) when composing a secure system from heterogeneously trustworthy components. To analyze a system composed of heterogeneously trustworthy components for its trustworthiness, it is essential to eliminate circular dependencies with regard to the trustworthiness. If a more trustworthy component located in a lower layer of the system were to depend on a less trustworthy component in a higher layer, this would, in effect, put the components in the same less trustworthy equivalence class per the principle of trusted components. Trust relationships, or chains of trust, can have various manifestations. For example, the root certificate of a certificate hierarchy is the most trusted node in the hierarchy, whereas the leaves in the hierarchy may be the least trustworthy nodes. Another example occurs in a layered high-assurance system where the security kernel (including the hardware base), which is located at the lowest layer of the system, is the most trustworthy component. The principle of hierarchical trust, however, does not prohibit the use of overly trustworthy components. There may be cases in a system of low trustworthiness where it is reasonable to employ a highly trustworthy component rather than one that is less trustworthy (e.g., due to availability or other cost-benefit driver). For such a case, any dependency of the highly trustworthy component upon a less trustworthy component does not degrade the trustworthiness of the resulting low-trust system. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0384",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 123",
+   "text": "s that were encrypted by the corresponding public key, or\n4. Compute a shared secret during a key-agreement transaction. protected session\nA session in which messages between two participants are encrypted and integrity is\nprotected using a set of shared secrets called “session keys.” A protected session is said\nto be authenticated if one participant proves possession of one or more authenticators\nin addition to the session keys and if the other party can verify the identity associated\nwith the authenticators during the session. If both participants are authenticated, the\nprotected session is said to be mutually authenticated. pseudonym\nA name other than a legal name. pseudonymous identifier\nA meaningless but unique identifier that does not allow the RP to infer anything\nregarding the subscriber but that does permit the RP to associate multiple interactions\nwith a single subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0026",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 12",
+   "text": "tion processes,\nincluding choices of authenticators, that may be used at various authentication\nassurance levels (AALs). It also provides recommendations on events that may occur\nduring the lifetime of authenticators, including initial issuance, maintenance, and\ninvalidation in the event of loss or theft of the authenticator. This guideline applies to the digital authentication of subjects to systems over a network. It also requires that verifiers and RPs participating in authentication protocols be\nauthenticated to claimants to assure the identity of the services with which they are\nauthenticating. It does not address the authentication of a person for physical access\n(e.g., to a building). This guideline recognizes that subscribers are responsible for protecting their\nauthentication secrets and not disclosing them to others (e.g., credential sharing).",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0353",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 113",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix D. Glossary\nThis section is informative. A wide variety of terms are used in the realm of digital identity. While many definitions\nare consistent with earlier versions of SP 800-63, some have changed in this revision. Many of these terms lack a single, consistent definition, warranting careful attention to\nhow the terms are defined here. account recovery\nThe ability to regain ownership of a subscriber account and its associated information\nand privileges. activation\nThe process of inputting an activation factor into a multi-factor authenticator to enable\nits use for authentication. activation factor\nAn additional authentication factor that is used to enable successful authentication with\na multi-factor authenticator. activation secret\nA password that is used locally as an activation factor for a multi-factor authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0112",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "s accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device. The authenticator output is highly dependent on\nthe specific cryptographic protocol used but is generally some type of signed message. A single-factor cryptographic authenticator is “something you have.” Single-factor\ncryptographic authenticators used at AAL3 SHALL use public-key cryptography to protect\nthe authentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 26",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0170",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "eipt by the endpoint of wireless data containing the additional information\nrequired to establish the tunnel connection. The wireless data SHALL be conveyed\nover a technology with a maximum effective range of no more than 240 meters. 2. Through cached keying and tunnel information retained by the authenticator and\nendpoint from a previous authentication transaction. A mechanism for endpoints to remove cached associations with authenticators SHALL be\nprovided. 3.2.12. Random Values\nRandom values are extensively used in authentication processes in a variety of roles\n(e.g., nonces, authentication secrets). Unless otherwise specified, random values that\nreference this section SHALL be generated by an approved random bit generator [RBG]5\nthat provides at least the minimum security strength specified in the latest revision of\n[SP800-131A] (i.e., 112 bits as of the date of this publication). 3.2.13.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "240 meters"
+   },
+   "relevant": true,
+   "piece": "240 meters",
+   "quote": "effective range of no more than 240 meters. 2. Through cached keying and tunnel"
+  }
+ ]
+}

@@ -3,7 +3,8 @@
     python -m scripts.run_eval data/samples
     python -m scripts.run_eval data/samples --provider anthropic
     python -m scripts.run_eval data/samples --provider anthropic --cite-mode prompt
-    python -m scripts.run_eval data/samples --no-cache      
+    python -m scripts.run_eval data/samples --no-cache
+    python -m scripts.run_eval data/samples data/conflict --golden eval/conflict_set.json
 
 The index is built once and reused for every question, hence only comparison is of
 generators.
@@ -39,7 +40,7 @@ def main() -> None:
     load_dotenv()
 
     p = argparse.ArgumentParser()
-    p.add_argument("path", help="corpus: a document or a folder of documents")
+    p.add_argument("paths", nargs="+", help="corpus: documents or folders of documents")
     p.add_argument("--golden", default="eval/golden_set.json")
     p.add_argument("--provider", default=None, choices=["ollama", "anthropic"])
     p.add_argument("--model", default=None)
@@ -55,7 +56,11 @@ def main() -> None:
     if args.limit:
         golden = golden[: args.limit]
 
-    chunks, skipped = load_path(args.path)
+    chunks, skipped = [], []
+    for path in args.paths:
+        c, s = load_path(path)
+        chunks += c
+        skipped += s
     index = DocumentIndex(chunks, use_cache=not args.no_cache)
     provider = get_provider(
         args.provider, model=args.model, cite_mode=args.cite_mode,
@@ -129,7 +134,7 @@ def main() -> None:
             "embedder": model_name(),
             "k": args.k, "fetch_k": args.fetch_k, "lambda": args.lam,
             "cache_bypassed": args.no_cache,
-            "corpus": args.path,
+            "corpus": args.paths,
             "golden_set": args.golden,
         },
         "summary": summary,

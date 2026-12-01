@@ -1,0 +1,647 @@
+{
+ "id": "auth-15",
+ "key_terms": [
+  "restricted authenticator",
+  "PSTN"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0276",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "al factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators). Usability considerations for typical usage include:\n• User experience during manual entry of the authenticator output\n– For time-based OTPs, provide a grace period in addition to the time\nduring which the OTP is displayed. Users need adequate time to enter the\nauthenticator output, including looking back and forth between the multi-\nfactor OTP authenticator and the entry screen. – Consider form-factor constraints if users must unlock the multi-factor OTP\nauthenticator via an integral entry pad or enter the authenticator output on\nmobile devices. Typing on small devices is significantly more error-prone and\ntime-consuming than typing on a traditional keyboard. Providing larger touch\nareas improves usability for unlocking the multi-factor OTP authenticator or\nentering the authenticator output on mobile devices. 74",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0279",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 86",
+   "text": "additional factor also apply (see\nSec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used as activation factors). Usability considerations for typical usage include the following:\n• Give cryptographic keys appropriately descriptive names that are meaningful to\nusers so that they can recognize and recall which cryptographic key to use for\nwhich authentication task. This prevents users from having to deal with multiple\nsimilarly and ambiguously named cryptographic keys. Selecting from multiple\ncryptographic keys on smaller mobile devices may be particularly problematic if\nthe names of the cryptographic keys are shortened due to reduced screen sizes. • Do not require users to keep external multi-factor cryptographic authenticators\nconnected following authentication. Users may forget to disconnect the\nauthenticator when they are done with it (e.g., forgetting a smartcard in the\nsmartcard reader and walking away from the computer). 75",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0290",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2. Customer Success Considerations\nA primary aspect of customer experience is anticipating the needs of the user population\nand offering authenticator options that are suitable for that population. Some examples\nof authenticator suitability problems are:\n• SMS-based out-of-band authentication may not be usable for subscribers in rural\nareas without mobile phone service. • OTP authenticators may be difficult to read for subscribers with vision issues. • Out-of-band authentication secrets sent via a voice telephone call may be difficult\nto understand for subscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations.",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0273",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "nter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices. • Consider offering features that do not require text entry on mobile devices (e.g.,\na copy and paste feature), which are particularly helpful when the primary and\nsecondary channels are on the same device. For example, it is difficult for users\nto transfer the authentication secret manually using a smartphone because they\nmust switch back and forth — potentially multiple times — between the out-of-\nband application and the primary channel. 73",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0284",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nTypical Usage |  |  |  |  |  |  |  |  | \nAuthenticator availability - authenticators readily in user’s possession | • | • | • | • | • | • |  |  | •\nPlain language for user-facing text (e.g., instructions, prompts, notifications, error messages) | • | • | • | • | • | • |  |  | •\nLegibility of user-facing text or text entered by users | • | • | • | • | • | • |  |  | •\nUnmasked text entry |  | • | • | • | • |  |  |  | \nSupport text entry - length of 64 characters, copy and paste | • |  |  |  |  |  |  |  | \nDelayed masking during text entry | • |  |  |  |  |  |  |  | \nAdequate time allowed for text entry | • | • | • | • | • |  |  |  | \nEntry errors - Need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nMinimum of 10 attempts allowed | • | • | • | • | • |  |  |  | ",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0039",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 16",
+   "text": "subscriber that requires activation by a second\nauthentication factor\n• Single-factor cryptographic authentication (Sec. 3.1.6): Proof of possession\nand control via an authentication protocol of a cryptographic key held by the\nsubscriber\n• Multi-factor cryptographic authentication (Sec. 3.1.7): Proof of possession\nand control via an authentication protocol of a cryptographic key held by the\nsubscriber that requires activation by a second authentication factor\n2.1.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL1 SHALL use approved cryptography. In other words, they\nmust use approved algorithms, but the implementation need not be validated under\n[FIPS140]. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL1\nSHALL be validated to meet the requirements of [FIPS140] Level 1. 2.1.3.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0120",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures. The activation secret or biometric sample and any biometric\ndata derived from the biometric sample (e.g., a fingerprint image and feature locations\nproduced by a fingerprint feature extractor) SHALL be erased after an authentication\ntransaction. 3.1.7.2. Multi-Factor Cryptographic Verifiers\nThe requirements for a multi-factor cryptographic verifier are identical to those for\na single-factor cryptographic verifier, as described in Sec. 3.1.6.2. Some multi-factor\nauthenticators include flags to indicate whether an activation factor was used. If such\na flag is present and indicates that an activation factor was not used, the authentication\n28",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0042",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors. A multi-factor authenticator requires two factors\nto execute a single authentication event, such as a cryptographically secure device with\nan integrated biometric sensor that is required to activate the device. Authenticator\nrequirements are specified in Sec. 3. When a multi-factor authenticator is used, any of the following MAY be used:\n• Multi-factor out-of-band authenticator (Sec. 3.1.3.4)\n• Multi-factor OTP (Sec. 3.1.5)\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\nWhen a combination of two single-factor authenticators is used, the combination SHALL\ninclude one physical authenticator (i.e., “something you have”) from the following list in\nconjunction with either a password (Sec. 3.1.1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0274",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Messages and notifications to out-of-band devices should contain contextual\ninformation for the user, such as the name of the service being accessed. • Out-of-band messages should be delivered in a consistent manner and style to\nhelp the subscriber identify potentially suspicious authentication requests. 8.1.2.4. Single-Factor OTP\nTypical Usage\nUsers access the OTP generated by the single-factor OTP authenticator. The\nauthenticator output is typically displayed on the authenticator, and the user enters it\nduring the session being authenticated. Usability considerations for typical usage include the following:\n• Authenticator output allows at least one minute between changes but ideally\nallows users two full minutes, as specified in Sec. 3.1.4.1.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0375",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 120",
+   "text": "tional modifications of the data. MACs provide authenticity and integrity\nprotection but not non-repudiation protection. mobile code\nExecutable code that is normally transferred from its source to another computer system\nfor execution. This transfer is often through the network (e.g., JavaScript embedded in a\nweb page) but may transfer through physical media as well. multi-factor authentication (MFA)\nAn authentication system that requires more than one distinct type of authentication\nfactor for successful authentication. MFA can be performed using a multi-factor\nauthenticator or by combining single-factor authenticators that provide different types\nof factors. multi-factor authenticator\nAn authenticator that provides more than one distinct authentication factor, such as a\ncryptographic authentication device with an integrated biometric sensor that is required\nto activate the device.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0275",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "tput allows at least one minute between changes but ideally\nallows users two full minutes, as specified in Sec. 3.1.4.1. Users need adequate\ntime to enter the authenticator output, including looking back and forth between\nthe single-factor OTP authenticator and the entry screen. 8.1.2.5. Multi-Factor OTP\nTypical Usage\nUsers access the OTP generated by the multi-factor OTP authenticator through a second\nauthentication factor. The OTP is typically displayed on the device, and the user manually\nenters it during the session being authenticated. The second authentication factor may\nbe achieved through some kind of integral entry pad to enter a password or an integral\nbiometric (e.g., fingerprint) reader. Usability considerations for the additional factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators).",
+   "found_by": {
+    "bge": 12,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0099",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures. The password or biometric sample\nused for activation and any biometric data derived from the biometric sample (e.g., a\nfingerprint image and feature locations produced by a fingerprint feature extractor)\nSHALL be erased immediately after an authentication operation. 3.1.4. Single-Factor OTP\nA single-factor OTP generates one-time passwords (OTPs). This category includes\nhardware devices and software-based OTP generators that are installed on devices\nsuch as mobile phones. These authenticators have an embedded secret that is used\nas the seed for generating OTPs and do not require activation through a second factor. The OTP is displayed on the authenticator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator.",
+   "found_by": {
+    "bge": 13,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0106",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "entication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1. Multi-Factor OTP Authenticators\nMulti-factor OTP authenticators operate similarly to single-factor OTP authenticators (see\nSec. 3.1.4.1), except they require the presentation and verification of an activation factor\n(i.e., a password or a biometric characteristic) to obtain the OTP from the authenticator. Each use of the authenticator SHALL require the input of the activation factor. In addition to activation information, multi-factor OTP authenticators and verifiers\ncontain two persistent values: 1) a symmetric key that persists for the authenticator’s\nlifetime and 2) a nonce that is either changed each time the authenticator is used or\nbased on a real-time clock. The secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication).",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0272",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "lude the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts. There are greater usability\nimplications with larger subsets of secrets that a user is prompted to look\nup. Both the cognitive workload and physical difficulty for entry should be\nconsidered. 8.1.2.3. Out-of-Band\nTypical Usage\nOut-of-band authentication requires that users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage include the following:\n• Notify users of the receipt of a secret on a lockable device. If the out-of-band\ndevice is locked, authentication to the device should be required to access the\nsecret. • Depending on the implementation, consider form-factor constraints, which are\nparticularly problematic when users must enter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0085",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": " | Note: A third method of out-of-band authentication compares the secrets received from the primary and secondary channels and requests approval on the secondary channel. This method is no longer considered acceptable because it increases the likelihood that the subscriber would approve an authentication request without actually comparing the secrets as required. This has been observed with “authentication fatigue” attacks in which an attacker generates many out-of-band authentication requests to the subscriber, who might approve one to eliminate the annoyance. For this reason, these guidelines require the transfer of the secret between the out-of-band device and the primary channel to increase assurance that the subject is actively participating in the session with the verifier. Presenting the claimant with a list of secrets to compare is not sufficient to meet this requirement, as the claimant may reasonably guess the secret due to the limited size of the list that can be presented.\n",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0007",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A9:E9",
+   "text": "Control Identifier: AC-2(6) | Control (or Control Enhancement) Name: Account Management | Dynamic Privilege Management | Control Text: Implement [Assignment: organization-defined dynamic privilege management capabilities]. | Discussion: In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control. While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges. Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications. | Related Controls: AC-16.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0262",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator. • Consider the characteristics of user-facing text:\n– Write user-facing text (e.g., instructions, prompts, notifications, error\nmessages) in plain language for the intended audience. Avoid technical\njargon, and write for the audience’s expected literacy level. – Consider the legibility of user-facing and user-entered text, including font\nstyle, size, color, and contrast with the surrounding background. Illegible text\ncontributes to user entry errors.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0289",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An alternative authentication method must be readily available and clearly\ncommunicated. Users should never be required to attempt biometric\nauthentication and should be permitted to use a password as an alternative\nsecond factor. • There should be provisions for technical assistance:\n– Clearly communicate information on how and where to acquire technical\nassistance. For example, provide users with a link to an online self-service\nfeature or a phone number for help desk support. Ideally, provide sufficient\ninformation to enable users to recover from intermittent events on their own\nwithout outside intervention. – Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2.",
+   "found_by": {
+    "bge": 19,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0285",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nRemaining allowed attempts - need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nForm factor constraints | • | • | • | • | • | • |  |  | •\nLocation and availability of a direct computer interface, such as a USB port |  |  |  |  |  | • |  |  | •\nPhysical input required (such as pressing a button) |  |  |  |  |  | • |  |  | \nCryptographic keys need for descriptive and meaningful names |  |  |  |  |  | • |  |  | •\nComplexity and size of the prompts |  | • |  |  |  |  |  |  | \nAuthentication to secondary device to access the authentication secret |  |  | • |  |  |  |  |  | \nContinuous hardware connection not required |  |  |  |  |  |  |  |  | •\nIntermittent Events |  |  |  |  |  |  |  |  | \nReauthentication due to user inactivity | • | • | • | • | • | • |  |  | •",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0288",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 89",
+   "text": "s a\nneutral expression). – Facial poses affect facial recognition accuracy (e.g., looking down or away\nfrom the camera). • Iris comparison usability considerations:\n– Wearing colored contacts may affect iris recognition accuracy. – Users who have had eye surgery may need to re-enroll after surgery. – Differences in environmental lighting conditions may affect iris recognition\naccuracy, especially for certain iris colors. Intermittent Events\nSince biometrics are only permitted as a second factor for multi-factor authentication,\nusability considerations for intermittent events with the primary factor still apply. Intermittent events that may affect recognition accuracy using biometrics include:\n• Degraded fingerprints or finger injuries\n• Dirty, dry, or wet hands\n• Wearing gloves or a mask\n• Natural facial or weight changes over time\n• Eye surgery\nAcross all biometric modalities, usability considerations for intermittent events include\nthe following:\n78",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0707",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A709:E709",
+   "text": "Control Identifier: PT-7 | Control (or Control Enhancement) Name: Specific Categories of Personally Identifiable Information | Control Text: Apply [Assignment: organization-defined processing conditions] for specific categories of personally identifiable information. | Discussion: Organizations apply any conditions or protections that may be necessary for specific categories of personally identifiable information. These conditions may be required by laws, executive orders, directives, regulations, policies, standards, or guidelines. The requirements may also come from the results of privacy risk assessments that factor in contextual changes that may result in an organizational determination that a particular category of personally identifiable information is particularly sensitive or raises particular privacy risks. Organizations consult with the senior agency official for privacy and legal counsel regarding any protections that may be necessary. | Related Controls: IR-9, PT-2, PT-3, RA-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0775",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A777:E777",
+   "text": "Control Identifier: SA-8(11) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Inverse Modification Threshold | Control Text: Implement the security design principle of inverse modification threshold in [Assignment: organization-defined systems or system components]. | Discussion: The principle of inverse modification threshold builds on the principle of trusted components and the principle of hierarchical trust and states that the degree of protection provided to a component is commensurate with its trustworthiness. As the trust placed in a component increases, the protection against unauthorized modification of the component also increases to the same degree. Protection from unauthorized modification can come in the form of the component’s own self-protection and innate trustworthiness, or it can come from the protections afforded to the component from other elements or attributes of the security architecture (to include protections in the environment of operation). | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0801",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A803:E803",
+   "text": "Control Identifier: SA-9(3) | Control (or Control Enhancement) Name: External System Services | Establish and Maintain Trust Relationship with Providers | Control Text: Establish, document, and maintain trust relationships with external service providers based on the following requirements, properties, factors, or conditions: [Assignment: organization-defined security and privacy requirements, properties, factors, or conditions defining acceptable trust relationships]. | Discussion: Trust relationships between organizations and external service providers reflect the degree of confidence that the risk from using external services is at an acceptable level. Trust relationships can help organizations gain increased levels of confidence that service providers are providing adequate protection for the services rendered and can also be useful when conducting incident response or when planning for upgrades or obsolescence. Trust relationships can be complicated due to the potentially large number of entities participating in the consumer-provider interactions, subordinate relationships and levels of trust, and types of interactions between the parties. In some cases, the degree of trust is based on the level of control that organizations can exert on external service providers regarding the controls necessary for the protection of the service, information, or individual privacy and the evidence brought forth as to the effectiveness of the implemented controls. The level of control is established by the terms and conditions of the contracts or service-level agreements. | Related Controls: SR-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0452",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A454:E454",
+   "text": "Control Identifier: IA-12(2) | Control (or Control Enhancement) Name: Identity Proofing | Identity Evidence | Control Text: Require evidence of individual identification be presented to the registration authority. | Discussion: Identity evidence, such as documentary evidence or a combination of documents and biometrics, reduces the likelihood of individuals using fraudulent identification to establish an identity or at least increases the work factor of potential adversaries. The forms of acceptable evidence are consistent with the risks to the systems, roles, and privileges associated with the user’s account. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0109",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nactivation secret or biometric sample and any biometric data derived from the biometric\nsample (e.g., a fingerprint image and feature locations produced by a fingerprint feature\nextractor) SHALL be erased immediately after an OTP has been generated. 3.1.5.2. Multi-Factor OTP Verifiers\nMulti-factor OTP verifiers effectively duplicate the process of generating the OTP\nused by the authenticator without requiring a second authentication factor. As such,\nthe symmetric keys used by authenticators SHALL be strongly protected against\nunauthorized disclosure by access controls that limit access to the keys to only those\nsoftware components that require access.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0089",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Using approved cryptography, establish a mutually authenticated protected\nchannel (e.g., client-authenticated transport layer security (TLS) [RFC8446]) with\nthe verifier. Communication between the out-of-band authenticator and the\nverifier MAY use a trusted intermediary service to which each authenticates. The key used to establish the channel SHALL be provisioned in a mutually\nauthenticated session during authenticator binding, as described in Sec. 4.1. • Authenticate to a public mobile telephone network using a SIM card or equivalent\nsecret that uniquely identifies the subscriber. This method SHALL only be used if a\nsecret is sent from the verifier to the out-of-band device via the PSTN (i.e., SMS or\nvoice) or an encrypted instant messaging service. • Use a wired connection to the PSTN that the verifier can call and dictate the out-\nof-band secret.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0105",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.5. Multi-Factor OTPs\nA multi-factor OTP generates one-time passwords for authentication following the\ninput of an activation factor. This includes hardware devices and software-based\nOTP generators that are installed on mobile phones and similar devices. The second\nauthentication factor may be provided through an integral entry pad, an integral\nbiometric (e.g., fingerprint) reader, or a direct computer interface (e.g., universal serial\nbus [USB] port). The OTP is displayed on the authenticator and manually input for\ntransmission to the verifier. The multi-factor OTP authenticator is “something you have”\nactivated by either “something you know” or “something you are.”\nOTP authentication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0158",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "ailability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4. Develop a migration plan for the possibility that the restricted authenticator\nwill not be acceptable in the future and include this migration plan in its Digital\nIdentity Acceptance Statement (see Sec. 3.4.4 of [SP800-63])\n3.2.10. Activation Secrets\nA password used locally as an activation factor for a multi-factor authenticator is\nreferred to as an activation secret. An activation secret is used to obtain access to a\nstored authentication key. In all cases, the activation secret SHALL remain within the\nauthenticator and its associated user endpoint. Authenticators that use activation secrets SHALL require the secrets to be at least four\ncharacters in length and SHOULD require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN).",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": true,
+   "piece": "alternatives and risk",
+   "quote": "ailability of unrestricted alternatives 3. Address any additional risks to subscribers and RPs in its risk assessment 4. Develop a migration plan"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0038",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 16",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.1.1. Permitted Authenticator Types\nAAL1 authentication SHALL use any of the following authentication types, which are\nfurther defined in Sec. 3:\n• Password (Sec. 3.1.1): A memorizable secret typically chosen by the subscriber\n• Look-up secret (Sec. 3.1.2): A secret determined by the claimant by looking up a\nprompted value in a list held by the subscriber\n• Out-of-band device (Sec. 3.1.3): A secret sent or received through a separate\ncommunication channel with the subscriber\n• Single-factor one-time password (OTP) (Sec. 3.1.4): A one-time secret obtained\nfrom a device or application held by the subscriber\n• Multi-factor OTP (Sec. 3.1.5): A one-time secret obtained from a device\nor application held by the subscriber that requires activation by a second\nauthentication factor\n• Single-factor cryptographic authentication (Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0134",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A136:E136",
+   "text": "Control Identifier: AC-20(2) | Control (or Control Enhancement) Name: Use of External Systems | Portable Storage Devices — Restricted Use | Control Text: Restrict the use of organization-controlled portable storage devices by authorized individuals on external systems using [Assignment: organization-defined restrictions]. | Discussion: Limits on the use of organization-controlled portable storage devices in external systems include restrictions on how the devices may be used and under what conditions the devices may be used. | Related Controls: MP-7, SC-41.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0585",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A587:E587",
+   "text": "Control Identifier: PE-8(1) | Control (or Control Enhancement) Name: Visitor Access Records | Automated Records Maintenance and Review | Control Text: Maintain and review visitor access records using [Assignment: organization-defined automated mechanisms]. | Discussion: Visitor access records may be stored and maintained in a database management system that is accessible by organizational personnel. Automated access to such records facilitates record reviews on a regular basis to determine if access authorizations are current and still required to support organizational mission and business functions. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0122",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 40",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSHALL be treated as single-factor. Otherwise, verification of the output from a multi-\nfactor cryptographic authenticator indicates that the activation factor was used. 3.1.7.3. Usage With Subscriber-Controlled Wallets\nA specific form of multi-factor cryptographic authentication is a subscriber-controlled\nwallet on the subscriber’s device, as described in Sec. 5 of [SP800-63C]. After the\nclaimant first unlocks the wallet using an activation factor, the authentication process\nuses a federation protocol, as detailed in [SP800-63C]. The assertion contents and\npresentation requirements of the federation protocol provide the security characteristics\nrequired of cryptographic authenticators.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0708",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A710:E710",
+   "text": "Control Identifier: PT-7(1) | Control (or Control Enhancement) Name: Specific Categories of Personally Identifiable Information | Social Security Numbers | Control Text: When a system processes Social Security numbers:\n(a) Eliminate unnecessary collection, maintenance, and use of Social Security numbers, and explore alternatives to their use as a personal identifier;\n(b) Do not deny any individual any right, benefit, or privilege provided by law because of such individual’s refusal to disclose his or her Social Security number; and\n(c) Inform any individual who is asked to disclose his or her Social Security number whether that disclosure is mandatory or voluntary, by what statutory or other authority such number is solicited, and what uses will be made of it. | Discussion: Federal law and policy establish specific requirements for organizations’ processing of Social Security numbers. Organizations take steps to eliminate unnecessary uses of Social Security numbers and other sensitive information and observe any particular requirements that apply. | Related Controls: IA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0787",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A789:E789",
+   "text": "Control Identifier: SA-8(23) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Secure Defaults | Control Text: Implement the security design principle of secure defaults in [Assignment: organization-defined systems or system components]. | Discussion: The principle of secure defaults states that the default configuration of a system (including its constituent subsystems, components, and mechanisms) reflects a restrictive and conservative enforcement of security policy. The principle of secure defaults applies to the initial (i.e., default) configuration of a system as well as to the security engineering and design of access control and other security functions that follow a deny unless explicitly authorized strategy. The initial configuration aspect of this principle requires that any as shipped configuration of a system, subsystem, or system component does not aid in the violation of the security policy and can prevent the system from operating in the default configuration for those cases where the security policy itself requires configuration by the operational user.\nRestrictive defaults mean that the system will operate as-shipped with adequate self-protection and be able to prevent security breaches before the intended security policy and system configuration is established. In cases where the protection provided by the as-shipped product is inadequate, stakeholders assess the risk of using it prior to establishing a secure initial state. Adherence to the principle of secure defaults guarantees that a system is established in a secure state upon successfully completing initialization. In situations where the system fails to complete initialization, either it will perform a requested operation using secure defaults or it will not perform the operation. Refer to the principles of continuous protection and secure failure and recovery that parallel this principle to provide the ability to detect and recover from failure.\nThe security engineering approach to this principle states that security mechanisms deny requests unless the request is found to be well-formed and consistent with the security policy. The insecure alternative is to allow a request unless it is shown to be inconsistent with the policy. In a large system, the conditions that are satisfied to grant a request that is denied by default are often far more compact and complete than those that would need to be checked in order to deny a request that is granted by default. | Related Controls: CM-2, CM-6, SA-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0015",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "6\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . . . . . . . . . . . . . . . . . . . 37\n3.2.10. Activation Secrets . . . . . . . . . . . . . . . . . . . . . . . . . 38\n3.2.11. Connected Authenticators . . . . . . . . . . . . . . . . . . . . . 39\n3.2.12. Random Values . . . . . . . . . . . . . . . . . . . . . . . . . . . 41\n3.2.13. Exportability . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41\n4. Authenticator Event Management . . . . . . . . . . . . . . . . . . . . . . . . 43\n4.1. Authenticator Binding . . . . . . . . . . . . . . . . . . . . . . . . . . . 43\n4.1.1. Binding at Enrollment . . . . . . . . . . . . . . . . . . . . . . . 44\n4.1.2. Post-Enrollment Binding . . . . . . . . . . . . . . . . . . . . . . 44\n4.1.3. Binding to a Subscriber-Provided Authenticator . . . . . . . . . . 46\n4.1.4. Renewal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46\n4.2. Account Recovery . . . . . . . . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0097",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": " | Consistent with the discussion of restricted authenticators in Sec. 3.2.9, NIST may adjust the restricted status of out-of-band authentication using the PSTN based on the evolution of the threat landscape and the technical operation of the PSTN.\n",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": true,
+   "piece": "PSTN restricted",
+   "quote": "in Sec. 3.2.9, NIST may adjust the restricted status of out-of-band authentication using"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0154",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator). Cryptographic authenticators that\nrequire claimant action for each authentication or reauthentication operation can also\nbe used to establish intent (e.g., by pushing a button or reinsertion). The presentation of biometric characteristics does not always establish authentication\nintent. For example, using a front-facing camera on a mobile phone to capture a face\nbiometric does not necessarily constitute intent, as it can be reasonably expected to\ncapture a face image while the device is used for other non-authentication purposes. In these scenarios, an explicit mechanism (e.g., tapping a software or physical button)\nSHALL be provided to establish authentication intent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0155",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "ntent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades. Conversely,\nthe performance of some authenticators may improve, such as when changes to their\nunderlying standards increase their ability to resist particular attacks. To account for these changes in authenticator performance, NIST places additional\nrestrictions on authenticator types or specific classes or instantiations of an\nauthenticator type. Although they represent a less secure approach to multi-factor\nauthentication, restricted authenticators remain necessary for some government-to-\npublic applications. At the time of publication of these guidelines, there is one restricted\nauthenticator: the use of the PSTN for out-of-band authentication, as described in\nSec. 3.1.3.3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": true,
+   "piece": "PSTN restricted",
+   "quote": "of these guidelines, there is one restricted authenticator: the use of the PSTN for out-of-band"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0156",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "there is one restricted\nauthenticator: the use of the PSTN for out-of-band authentication, as described in\nSec. 3.1.3.3. The acceptance of a restricted authenticator requires the implementing organization\nto assess, understand, and accept the risks associated with that authenticator and\nacknowledge that risks will likely increase over time. It is the RP’s responsibility to\ndetermine the level of acceptable risk for their systems and associated data, define any\nmethods for mitigating excessive risks, and communicate those determinations to the\nverifier. If the RP determines that the risk to any party is unacceptable, the restricted\nauthenticator SHALL NOT be used, and an alternative authenticator type SHALL be used. 37",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": true,
+   "piece": "PSTN restricted",
+   "quote": "as described in Sec. 3.1.3.3. The acceptance of a restricted authenticator requires the implementing organization"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0157",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nFurthermore, the risk of an authentication error is typically borne by multiple parties,\nincluding the implementing organization, organizations that rely on the authentication\ndecision, and the subscriber. Because the subscriber may be exposed to additional risks\nwhen an organization accepts a restricted authenticator and the subscriber may have a\nlimited understanding of and ability to control those risks, the CSP SHALL do all of the\nfollowing:\n1. Offer subscribers at least one alternative authenticator that is not restricted and\ncan be used to authenticate at the required AAL\n2. Provide subscribers with meaningful notice regarding the restricted\nauthenticator’s security risks and the availability of unrestricted alternatives\n3. Address any additional risks to subscribers and RPs in its risk assessment\n4.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": true,
+   "piece": "alternatives and risk",
+   "quote": "to control those risks, the CSP SHALL do all of the following: 1. Offer subscribers at least one"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0387",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 124",
+   "text": "r’s assertion of a subscriber’s identity, typically to process\na transaction or grant access to information or a system. remote\nA process or transaction that is conducted through connected devices over a network\nrather than in person. replay attack\nAn attack in which the attacker is able to replay previously captured messages between\na legitimate claimant and a verifier to masquerade as that claimant to the verifier or vice\nversa. replay resistance\nThe property of an authentication process to resist replay attacks, typically by the use of\nan authenticator output that is only valid for a specific authentication. restricted authenticator\nAn authenticator type, class, or instantiation that has additional risk of false acceptance\nassociated with its use and is therefore subject to additional requirements.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "restricted authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0087",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.3.1. Out-of-Band Authenticators\nThe out-of-band authenticator SHALL establish a separate channel with the verifier to\nretrieve the out-of-band secret or authentication request. This channel is considered to\nbe out-of-band with respect to the primary communication channel (even if it terminates\non the same device), provided that the device does not leak information from one\nchannel to the other without the claimant’s participation. The out-of-band device SHOULD be uniquely addressable by the verifier. Communication\nover the secondary channel SHALL use approved encryption unless sent via the public\nswitched telephone network (PSTN). For additional authenticator requirements that are\nspecific to using the PSTN for out-of-band authentication, see Sec. 3.1.3.3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0088",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 31",
+   "text": "itional authenticator requirements that are\nspecific to using the PSTN for out-of-band authentication, see Sec. 3.1.3.3. Email SHALL NOT be used for out-of-band authentication because it may be vulnerable\nto:\n• Access using only a password\n• Interception in transit or at intermediate mail servers\n• Rerouting attacks, such as those caused by Domain Name System (DNS) spoofing\nThe out-of-band authenticator SHALL uniquely authenticate itself in one of the following\nways when communicating with the verifier:\n20",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0090",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 32",
+   "text": "messaging service. • Use a wired connection to the PSTN that the verifier can call and dictate the out-\nof-band secret. For the purposes of this definition, “wired connection” includes\nservices such as cable providers that offer PSTN services through other wired\nmedia and fiber via analog telephone adapters. For single-factor out-of-band authenticators, if a secret is sent by the verifier to the\nout-of-band device, the device SHOULD NOT display the authentication secret while\nit is locked by the owner. Rather, the device SHOULD require the presentation and\nverification of a PIN, passcode, or biometric characteristic to view the secret. However,\nauthenticators SHOULD indicate the receipt of an authentication secret on a locked\ndevice.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0095",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "ount\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count. Out-of-band verifiers that send a push notification to a subscriber device SHOULD\nimplement a reasonable limit on the rate or total number of push notifications that will\nbe sent since the last successful authentication. For additional verification requirements that are specific to the PSTN, see Sec. 3.1.3.3. 3.1.3.3. Authentication Using the Public Switched Telephone Network\nUse of the PSTN for out-of-band verification is restricted as described in this section and\nSHALL satisfy the requirements of Sec. 3.2.9. Setting or changing the pre-registered\ntelephone number is considered to be the binding of a new authenticator and SHALL\nonly occur as described in Sec. 4.1.2. Some subscribers may be unable to use PSTN to deliver out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": true,
+   "piece": "PSTN restricted",
+   "quote": "the PSTN for out-of-band verification is restricted as described in this section and SHALL satisfy the"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0096",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "out-of-band authentication\nsecrets in areas with limited telephone coverage, particularly without mobile phone\nservice. Accordingly, verifiers SHALL ensure that alternative authenticator types are\navailable to all subscribers and SHOULD remind subscribers of this limitation of PSTN out-\nof-band authenticators before binding one or more devices controlled by the subscriber. Verifiers SHOULD consider risk indicators (e.g., device swap, SIM change, number\nporting, other abnormal behavior) before using the PSTN to deliver an out-of-band\nauthentication secret. 22",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": true,
+   "piece": "alternatives and risk",
+   "quote": "by the subscriber. Verifiers SHOULD consider risk indicators (e.g., device swap, SIM"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0337",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nspecific authenticators. For federal enterprise use cases, agencies SHOULD implement\nattestation capabilities based on the functionality offered by their platform providers. This would take the form of a manufacturer attestation in which the RP requests\nidentifying information about the authenticator. The unavailability of attestations SHOULD NOT block the use of syncable authenticators\nfor broad public-facing applications. Due to the limited availability of attestations\nin consumer products, requiring their use is likely to divert users to less secure\nauthentication options that are vulnerable to phishing (e.g., PSTN-based out-of-band\nauthentication).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0338",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "ers to less secure\nauthentication options that are vulnerable to phishing (e.g., PSTN-based out-of-band\nauthentication). While authentication transaction metadata (e.g., the User Verified\nflag indicating the use of a local activation factor) is available in WebAuthn responses,\nattestation can provide stronger assurance of the characteristics of the authenticator\nused in a transaction. RPs SHOULD use attestation to determine the level of confidence\nthey have in a syncable authenticator when attestations are available. When the RP receives flag and attestation data, the authenticator may provide\ninformation that is incomplete or inconsistent with access to a resource. Agencies SHALL\nevaluate the use cases for syncable authenticators and determine the appropriate access\npolicy decisions that they intend to make based on the returned information. B.4. Sharing\nCybersecurity guidelines have historically cautioned against sharing authenticators\nbetween users.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0351",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 111",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nMAC\nMessage Authentication Code\nMF\nMulti-Factor\nMFA\nMulti-Factor Authentication\nNARA\nNational Archives and Records Administration\nNFC (communications protocol)\nNear-Field Communication\nOTP\nOne-Time Password\nOWASP\nOpen Worldwide Application Security Project\nPAD\nPresentation Attack Detection\nPIA\nPrivacy Impact Assessment\nPIN\nPersonal Identification Number\nPIV\nPersonal Identity Verification\nPKI\nPublic-Key Infrastructure\nPSTN\nPublic Switched Telephone Network\nQR\nQuick Response\n100",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "PSTN"
+   },
+   "relevant": false
+  }
+ ]
+}

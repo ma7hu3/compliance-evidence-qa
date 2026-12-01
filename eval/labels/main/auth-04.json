@@ -1,0 +1,459 @@
+{
+ "id": "auth-04",
+ "key_terms": [
+  "change passwords periodically",
+  "changed arbitrarily"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0007",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 5",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAbstract\nThis guideline focuses on the authentication of subjects who interact with government\ninformation systems over networks to establish that a given claimant is a subscriber\nwho has been previously authenticated. The result of the authentication process may\nbe used locally by the system performing the authentication or asserted elsewhere in a\nfederated identity system. This document defines technical requirements for each of the\nthree authentication assurance levels. The guidelines are not intended to constrain the\ndevelopment or use of standards outside of this purpose. This publication supersedes\nNIST Special Publication (SP) 800-63B. Keywords\nauthentication; authentication assurance; credential service provider; digital\nauthentication; passwords.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0325",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 101",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nA.5. Summary\nLength and complexity requirements beyond those recommended here significantly\nincrease user frustration and the difficulty of using passwords. As a result, users often\nwork around these restrictions counterproductively. Other mitigations (e.g., blocklists,\nsecure hashed storage, machine-generated random passwords, rate limiting) are\nmore effective at preventing modern brute-force attacks, so no additional password\nrequirements are imposed.\n90",
+   "found_by": {
+    "bge": 2,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 10,
+    "key_term": "changed arbitrarily"
+   },
+   "relevant": true,
+   "piece": "no periodic password change",
+   "quote": "unless there is a user request or evidence of authenticator compromise"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0001",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 2",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nNaomi Lefkovitz *\nRyan Galluzzo\nApplied Cybersecurity Division\nInformation Technology Laboratory\nYee-Yin Choong\nInformation Access Division\nInformation Technology Laboratory\nAndrew Regenscheid\nComputer Security Division\nInformation Technology Laboratory\nJames L. Fenton\nAltmode Networks\nJustin P. Richer\nBespoke Engineering\n* Former NIST employee; all work for this publication was done while at NIST.\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4\nJuly 2025\nU.S. Department of Commerce\nHoward Lutnick, Secretary\nNational Institute of Standards and Technology\nCraig Burkhardt, Acting Under Secretary for Standards and Technology and Acting NIST Director",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0311",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 97",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstrength by simulating password-cracking algorithms. 2012 IEEE Symposium On Security\nand Privacy (SP), pp 523–537. Available at http://ieeexplore.ieee.org/iel5/6233637/\n6234400/06234434.pdf\n[TOTP] M’Raihi D, Machani S, Pei M, Rydell J (2011) TOTP: Time-Based One-Time\nPassword Algorithm. (Internet Engineering Task Force, Reston, VA), RFC 6238. https:\n//doi.org/10.17487/RFC6238\n[UsabilityBiometrics] National Institute of Standards and Technology (2008) Usability\n& Biometrics: Ensuring Successful Biometric Systems. (National Institute of Standards\nand Technology, Gaithersburg, MD). Available at https://www.nist.gov/system/files/\nusability_and_biometrics_final2.pdf\n[UAX15] Whistler K (2022) Unicode Normalization Forms. (The Unicode Consortium,\nSouth San Francisco, CA), Unicode Standard Annex 15, Version 15.0.0, Rev. 53.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0309",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 96",
+   "text": ".800-90C.4pd\n[SP800-131A] Barker E, Roginsky A (2019) Transitioning the Use of Cryptographic\nAlgorithms and Key Lengths. (National Institute of Standards and Technology,\nGaithersburg, MD), NIST Special Publication (SP) NIST SP 800-131Ar2. https://doi.org/\n10.6028/NIST.SP.800-131Ar2\n[SP800-132] Turan M, Barker E, Burr W, Chen L (2010) Recommendation for Password-\nBased Key Derivation. (National Institute of Standards and Technology, Gaithersburg,\nMD), NIST Special Publication (SP) NIST SP 800-132. https://doi.org/10.6028/NIST.SP. 800-132\n[SP800-157] Ferraiolo H, Regenscheid AR, Fenton J (2023) Guidelines for Derived\nPersonal Identity Verification (PIV) Credentials. (National Institute of Standards and\nTechnology, Gaithersburg, MD), NIST Special Publication (SP) NIST SP 800-157r1 ipd\n(initial public draft).",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0000",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 1",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nJames L. Fenton\nYee-Yin Choong\nNaomi Lefkovitz\nAndrew Regenscheid\nRyan Galluzzo\nJustin P. Richer\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0108",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent. If the nonce used to generate the authenticator output is based on a real-time clock, the\nnonce SHALL be changed at least once every two minutes. Authenticator activation secrets SHALL meet the requirements of Sec. 3.2.10. A\nbiometric activation factor SHALL meet the requirements of Sec. 3.2.3, including\nlimits on the number of consecutive authentication failures. The unencrypted key and\n25",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0396",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix E. Change Log\nThis appendix is informative. This appendix provides an overview of the changes made to SP 800-63B since its initial\nrelease. • Removes Purpose, Definitions, and Abbreviations numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0101",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and then retrieve the key with their new device.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0067",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "nt character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically. However, verifiers SHALL force a change if there is evidence that the authenticator\nhas been compromised. 7. Verifiers and CSPs SHALL NOT permit the subscriber to store a hint (e.g., a reminder\nof how the password was created) that is accessible to an unauthenticated\nclaimant. 8. Verifiers and CSPs SHALL NOT prompt subscribers to use knowledge-based\nauthentication (KBA) (e.g., “What was the name of your first pet?”) or security\nquestions when choosing passwords. 14",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": "change passwords periodically"
+   },
+   "relevant": true,
+   "piece": "no periodic password change",
+   "quote": "However, verifiers SHALL force a change if there is evidence"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0011",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 7",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTable of Contents\n1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1\n1.1. Notations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2\n1.2. Document Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3\n2. Authentication Assurance Levels . . . . . . . . . . . . . . . . . . . . . . . . . 4\n2.1. Authentication Assurance Level 1 . . . . . . . . . . . . . . . . . . . . . 4\n2.1.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 5\n2.1.2. Authenticator and Verifier Requirements . . . . . . . . . . . . . 5\n2.1.3. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n2.2. Authentication Assurance Level 2 . . . . . . . . . . . . . . . . . . . . . 6\n2.2.1. Permitted Authenticator Types . . . . . . . . . . . . . . . . . . 6\n2.2.2. Authenticator and Verifier Requirements . . . . . . . . . . . .",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0053",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "policies, including any National Archives and\nRecords Administration (NARA) records retention schedules that may apply. If the\nverifier opts to retain records in the absence of mandatory requirements, the verifier\nor the CSP or IdP of which it is a part SHALL conduct a risk management process\n[NISTRMF], including assessments of privacy and security risks, to determine how long\nrecords should be retained and SHALL inform the subscriber of that retention policy. 2.4.3. Privacy Requirements\nThe verifier SHALL employ appropriately tailored privacy controls defined in [SP800-53]\nor an equivalent industry standard. If CSPs or IdPs process attributes for purposes other than identity services (i.e., identity\nproofing, authentication, or attribute assertions), related fraud mitigation, or compliance\nwith laws or legal processes, they SHALL implement measures to maintain predictability\nand manageability commensurate with the privacy risks that arise from the additional\nprocessing.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0017",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 9",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53\n5.1. Session Bindings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53\n5.1.1. Browser Cookies . . . . . . . . . . . . . . . . . . . . . . . . . . 55\n5.1.2. Access Tokens . . . . . . . . . . . . . . . . . . . . . . . . . . . 55\n5.2. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56\n5.3. Session Monitoring . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57\n6. Threats and Security Considerations . . . . . . . . . . . . . . . . . . . . . . . 58\n6.1. Authenticator Threats . . . . . . . . . . . . . . . . . . . . . . . . . . . 58\n6.2. Threat Mitigation Strategies . . . . . . . . . . . . . . . . . . . . . . . . 62\n6.3. Authenticator Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . 65\n6.4. Session Attacks . . . . . . . . . . . . . . . . . . . . .",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0063",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 24",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nContinued from previous page\n3.1. Requirements by Authenticator Type\nThe following requirements apply to specific authenticator types. 3.1.1. Passwords\nA password (sometimes referred to as a passphrase or, if numeric, a personal\nidentification number [PIN]) is a secret value intended to be chosen and either\nmemorized or recorded by the subscriber. Passwords must be of sufficient effective\nstrength and secrecy that it would be impractical for an attacker to guess or otherwise\ndiscover the correct secret value. A password is “something you know.”\nThe requirements in this section apply to centrally verified passwords that are used\nas independent authentication factors and sent over an authenticated protected\nchannel to the verifier.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0020",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 10",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix B. Syncable Authenticators . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.2. Cloning Authentication Keys . . . . . . . . . . . . . . . . . . . . . . . . 91\nB.3. Implementation Requirements . . . . . . . . . . . . . . . . . . . . . . 92\nB.4. Sharing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 94\nB.5. Example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95\nB.6. Security Considerations . . . . . . . . . . . . . . . . . . . . . . . . . . 96\nAppendix C. List of Symbols, Abbreviations, and Acronyms . . . . . . . . . . . . 99\nAppendix D. Glossary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102\nAppendix E. Change Log . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117\nList of Tables\nTable 1.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0022",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 11",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPreface\nThis publication and its companion volumes — [SP800-63], [SP800-63A], and\n[SP800-63C] — provide technical guidelines for organizations to implement digital\nidentity services. This document, SP 800-63B, provides requirements to credential service providers (CSPs)\nfor remote user authentication at each of three authentication assurance levels (AALs). Acknowledgments\nThe authors would like to thank their fellow collaborators — Christine Abruzzi, Sarbari\nGupta, Connie LaSalle, Diana Proud-Madruga, and Maria Vachino — on the current\nrevision of this special publication, as well as Kerrianne Buchanan, Greg Fiumara,\nand Evelyn Petrella for their contributions and review. The authors would like to also\nacknowledge the past contributions of Donna F. Dodson, W. Timothy Polk, Emad A. Nabbus, Paul A. Grassi, Elaine M. Newton, Ray Perlner, William E. Burr, Kristen K. Greene,\nMary F.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0289",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An alternative authentication method must be readily available and clearly\ncommunicated. Users should never be required to attempt biometric\nauthentication and should be permitted to use a password as an alternative\nsecond factor. • There should be provisions for technical assistance:\n– Clearly communicate information on how and where to acquire technical\nassistance. For example, provide users with a link to an online self-service\nfeature or a phone number for help desk support. Ideally, provide sufficient\ninformation to enable users to recover from intermittent events on their own\nwithout outside intervention. – Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0268",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 83",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n8.1.2.1. Passwords\nTypical Usage\nUsers often manually input the password (sometimes referred to as a passphrase or\nPIN). Alternatively, they may use a password manager to select a secure password\nand maintain distinct passwords for each authenticated service. The use of distinct\npasswords is important to avoid “password stuffing” attacks in which an attacker uses\na compromised password from one site to access the user’s account on other sites. Agencies should carefully evaluate password managers before making recommendations\nor mandates to confirm that they meet expectations for secure implementation. Usability considerations for typical usage without a password manager include:\n• Memorability of the password\n– The likelihood of a recall failure increases if there are more items for users to\nremember.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0313",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix A. Strength of Passwords\nThis appendix is informative. This appendix uses the word “password” for ease of discussion. Where used, it should be\ninterpreted to include passphrases and PINs. A.1. Introduction\nPasswords are a widely used form of authentication despite concerns about their use\nfrom both a usability and security standpoint [Persistence]. Humans have a limited\nability to memorize complex, arbitrary secrets, so they often choose passwords that\ncan be easily guessed. To address the resultant security concerns, online services have\nintroduced rules that increase the effective strength of these passwords. The most\nnotable form is composition rules, which require users to choose passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol).",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1133",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1135:E1135",
+   "text": "Control Identifier: SI-13(3) | Control (or Control Enhancement) Name: Predictable Failure Prevention | Manual Transfer Between Components | Control Text: Manually initiate transfers between active and standby system components when the use of the active component reaches [Assignment: organization-defined percentage] of the mean time to failure. | Discussion: For example, if the MTTF for a system component is 100 days and the MTTF percentage defined by the organization is 90 percent, the manual transfer would occur after 90 days. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0317",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nOffline attacks are possible when the attacker obtains one or more hashed passwords\nthrough a database breach. The ability of the attacker to determine one or more\nusers’ passwords depends on how the password is stored. Commonly, passwords are\nsalted with a random value and hashed, preferably using a computationally expensive\nalgorithm. Even with such measures, the current ability of attackers to compute many\nbillions of hashes per second in an offline environment that is not subject to rate limiting\nrequires passwords to be orders of magnitude more complex than those expected to\nresist only online attacks. Users should be encouraged to make their passwords as long as they want within reason. Since the size of a hashed password is independent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0337",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nspecific authenticators. For federal enterprise use cases, agencies SHOULD implement\nattestation capabilities based on the functionality offered by their platform providers. This would take the form of a manufacturer attestation in which the RP requests\nidentifying information about the authenticator. The unavailability of attestations SHOULD NOT block the use of syncable authenticators\nfor broad public-facing applications. Due to the limited availability of attestations\nin consumer products, requiring their use is likely to divert users to less secure\nauthentication options that are vulnerable to phishing (e.g., PSTN-based out-of-band\nauthentication).",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0341",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe risk of sharing posed by this new class of authenticators is not unique. It applies to\nall authenticator types, some of which are weaker than syncable authenticators. Any\nauthenticator can be shared by a user who is determined to share it. Users can actively\nshare passwords, OTPs, out-of-band authenticators, and even push-based authentication\nevents that allow a designee (whether formal or not) to authenticate on behalf of an end\nuser. Agencies determine which authenticators they will accept for their applications based on\nthe specific risks, threats, and usability considerations they face. Syncable authenticators\nmay be offered as a new option for applications that seek to implement up to AAL2. The\ntrade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0320",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "successful. These include dictionary words\nand passwords from previous breaches, such as the “Password1!” example above. For this reason, passwords chosen by users should be compared against a blocklist\nof unacceptable passwords. This list should include passwords from previous breach\ncorpuses, dictionary words used as passwords, and specific words (e.g., the name of\nthe service itself) that users are likely to choose. Since a minimum length requirement\nwill also govern the user’s choice of passwords, this dictionary only needs to include\nentries that meet that requirement. As noted in Sec. 3.1.1.2, it is not beneficial for the\n88",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0069",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n9. Verifiers SHALL request the password to be provided in full (not a subset of it) and\nSHALL verify the entire submitted password (e.g., not truncate it). If Unicode characters are accepted in passwords, the verifier SHOULD apply the\nnormalization process for stabilized strings using the Normalization Form Canonical\nComposition (NFC) normalization defined in Sec. 12.1 of Unicode Normalization Forms\n[UAX15]. This process is applied before hashing the byte string that represents the\npassword. Subscribers choosing passwords that contain Unicode characters SHOULD\nbe advised that some endpoints may represent some characters differently, which would\naffect their ability to authenticate successfully.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0214",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 66",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nexample technology. Additional informative guidance is available in the Open\nWorldwide Application Security Project (OWASP) Session Management Cheat Sheet\n[OWASP-session]. Sessions SHOULD provide a readily accessible mechanism for subscribers to terminate\n(i.e., log off) their session when their interaction is complete. Session logoff gives\nthe subscriber additional confidence and control over the security of their session,\nparticularly if the endpoint might be accessible to others. 5.1.1. Browser Cookies\nBrowser cookies are the predominant mechanism by which a session is created and\ntracked when a subscriber accesses a service. Cookies are not authenticators but are\nsuitable as short-term secrets for the duration of a session. Cookies used for session maintenance:\n1. SHALL be tagged to be accessible only on secure (i.e., HTTPS) sessions. 2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0178",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.1.1. Binding at Enrollment\nBinding at the time of enrollment is considered to be part of the enrollment process and\nis discussed in [SP800-63A]. 4.1.2. Post-Enrollment Binding\n4.1.2.1. Binding an Additional Authenticator\nTo minimize the need for account recovery, CSPs and verifiers SHOULD encourage\nsubscribers to maintain at least two separate means of authentication. For example,\na subscriber who usually uses an OTP authenticator as a physical authenticator MAY\nalso be issued look-up secret authenticators or register a device for out-of-band\nauthentication to be used if the physical authenticator is lost, stolen, or damaged. See\nSec. 4.2 for more information on replacing passwords. Accordingly, CSPs SHALL permit the binding of multiple authenticators to a subscriber\naccount.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0257",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nneeds. Furthermore, usability considerations and their implementations are sensitive\nto many factors that prevent a one-size-fits-all solution. For example, a font size that\nworks in a desktop computing environment may force text to scroll off of a small OTP\nauthenticator screen. Performing a usability evaluation on the selected authenticator\nis a critical component of implementation. It is important to conduct evaluations with\nrepresentative users, set realistic goals and tasks, and identify appropriate contexts of\nuse. Guidelines and considerations are described from the users’ perspective. Section 508 of the Rehabilitation Act of 1973 [Section508] was enacted to eliminate\nbarriers in information technology and require federal agencies to make electronic and\ninformation technology accessible to people with disabilities.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0184",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 57",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.1.3. Binding to a Subscriber-Provided Authenticator\nA subscriber may already possess authenticators that are suitable for authentication\nat a particular AAL. For example, the subscriber may have their own multi-factor\nauthenticator and would like to use that authenticator at a verifier that requires AAL2. CSPs SHOULD, where practical, accommodate subscriber-provided authenticators to\nrelieve the burden on the subscriber of managing many authenticators. The binding of\nthese authenticators SHALL be done as described in Sec. 4.1.2. As part of this process, CSPs will need to establish the capabilities and characteristics\nof the subscriber-provided authenticator that they wish to accept to determine its\nsuitability for the use case and the intended AAL.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0321",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nblocklist to be excessively large or comprehensive, since its primary purpose is to prevent\nthe use of very common passwords that might be guessed in an online attack before\nthrottling restrictions take effect. An excessively large blocklist will likely frustrate users\nwho attempt to choose a memorable password. Highly complex passwords introduce a new potential vulnerability: they are less likely\nto be memorable and more likely to be written down or stored electronically in an\nunsafe manner. While these practices are not necessarily vulnerable, some methods\nof recording such secrets will be. This is an additional motivation for not requiring\nexcessively long or complex passwords. A.4. Central vs.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0065",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nunlock passwords or PINs on many devices) are not sent to the verifier and instead used\nlocally to gain access to the authentication secret. Passwords are not phishing-resistant. 3.1.1.1. Password Authenticators\nPasswords SHALL either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a chosen password because it is on a blocklist of commonly used,\nexpected, or compromised values (see Sec. 3.1.1.2), the subscriber SHALL be required to\nchoose a different password. Other composition requirements for passwords SHALL NOT\nbe imposed. A rationale for this is presented in Appendix A, Strength of Passwords. 3.1.1.2. Password Verifiers\nThe following requirements apply to passwords. 1. Verifiers and CSPs SHALL require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0066",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 25",
+   "text": "require passwords that are used as a single-factor\nauthentication mechanism to be a minimum of 15 characters in length. Verifiers\nand CSPs MAY allow passwords that are only used as part of multi-factor\nauthentication processes to be shorter but SHALL require them to be a minimum\nof eight characters in length. 2. Verifiers and CSPs SHOULD permit a maximum password length of at least 64\ncharacters. 3. Verifiers and CSPs SHOULD accept all printing ASCII [RFC20] characters and the\nspace character in passwords. 4. Verifiers and CSPs SHOULD accept Unicode [ISO/ISC 10646] characters in\npasswords. Each Unicode code point SHALL be counted as a single character when\nevaluating password length. 5. Verifiers and CSPs SHALL NOT impose other composition rules (e.g., requiring\nmixtures of different character types) for passwords. 6. Verifiers and CSPs SHALL NOT require subscribers to change passwords periodically.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "change passwords periodically"
+   },
+   "relevant": true,
+   "piece": "no periodic password change",
+   "quote": "SHALL require them to be a minimum of eight characters in length"
+  }
+ ]
+}

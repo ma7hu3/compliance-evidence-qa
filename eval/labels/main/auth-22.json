@@ -1,0 +1,418 @@
+{
+ "id": "auth-22",
+ "key_terms": [
+  "CSP SHALL notify the subscriber"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0224",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n6. Threats and Security Considerations\nThis section is informative. 6.1. Authenticator Threats\nAn attacker who can gain control of an authenticator will often be able to masquerade as\nthe authenticator’s owner. Threats to authenticators can be categorized based on attacks\non the types of authentication factors that comprise the authenticator:\n• “Something you know” may be disclosed to an attacker. For example, the attacker\nmay guess a password. If the authenticator is a shared secret, the attacker could\naccess the CSP or verifier and obtain the secret value or perform a dictionary\nattack on a hash of that value. An attacker may observe the entry of a PIN or\npasscode, find a written record or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0230",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 71",
+   "text": "Authenticator Threat/Attack | Description | Examples\nSocial Engineering | The attacker establishes a level of trust with a subscriber to convince them to reveal their authenticator secret or authenticator output. | A password is revealed by the subscriber to an officemate asking for the password on behalf of the subscriber’s boss.\n |  | A password is revealed by a subscriber in a telephone inquiry from an attacker masquerading as a system administrator.\n |  | An attacker who has convinced the mobile operator to redirect the victim’s mobile phone to them receives an out-of-band secret sent via SMS.\nAuthentication Fatigue | An attacker causes repeated authentication requests to be sent to the subscriber in an effort to get them to approve. | A subscriber approves a fraudulent push-based authentication request to stop repeated requests.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0225",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "rd or journal entry of a PIN or passcode, or install\nmalicious software (e.g., a keyboard logger) to capture the secret. Additionally, an\nattacker may determine the secret through offline attacks on a password database\nmaintained by the verifier. • “Something you have” may be lost, damaged, stolen from the owner, or cloned by\nan attacker. For example, an attacker who gains access to the owner’s computer\nmay copy a software authenticator. A hardware authenticator may be stolen,\ntampered with, or duplicated. Out-of-band secrets may be intercepted by an\nattacker and used to authenticate their own session. A subscriber may be socially\nengineered to provide access to secrets without intentional collusion. • “Something you are” may be replicated, or a false match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0188",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": " | Replacement of a forgotten password where the subscriber can authenticate with one or more other authenticators is considered to be the binding of a new authenticator (see Sec. 4.1.2.1) rather than account recovery.\n",
+   "found_by": {
+    "bge": 4,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0417",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A419:E419",
+   "text": "Control Identifier: IA-5 | Control (or Control Enhancement) Name: Authenticator Management | Control Text: Manage system authenticators by:\na. Verifying, as part of the initial authenticator distribution, the identity of the individual, group, role, service, or device receiving the authenticator;\nb. Establishing initial authenticator content for any authenticators issued by the organization;\nc. Ensuring that authenticators have sufficient strength of mechanism for their intended use;\nd. Establishing and implementing administrative procedures for initial authenticator distribution, for lost or compromised or damaged authenticators, and for revoking authenticators;\ne. Changing default authenticators prior to first use;\nf. Changing or refreshing authenticators [Assignment: organization-defined time period by authenticator type] or when [Assignment: organization-defined events] occur;\ng. Protecting authenticator content from unauthorized disclosure and modification;\nh. Requiring individuals to take, and having devices implement, specific controls to protect authenticators; and\ni. Changing authenticators for group or role accounts when membership to those accounts changes. | Discussion: Authenticators include passwords, cryptographic devices, biometrics, certificates, one-time password devices, and ID badges. Device authenticators include certificates and passwords. Initial authenticator content is the actual content of the authenticator (e.g., the initial password). In contrast, the requirements for authenticator content contain specific criteria or characteristics (e.g., minimum password length). Developers may deliver system components with factory default authentication credentials (i.e., passwords) to allow for initial installation and configuration. Default authentication credentials are often well known, easily discoverable, and present a significant risk. The requirement to protect individual authenticators may be implemented via control PL-4 or PS-6 for authenticators in the possession of individuals and by controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including passwords stored in hashed or encrypted formats or files containing encrypted or hashed passwords accessible with administrator privileges.\nSystems support authenticator management by organization-defined settings and restrictions for various authenticator characteristics (e.g., minimum password length, validation time window for time synchronous one-time tokens, and number of allowed rejections during the verification stage of biometric authentication). Actions can be taken to safeguard individual authenticators, including maintaining possession of authenticators, not sharing authenticators with others, and immediately reporting lost, stolen, or compromised authenticators. Authenticator management includes issuing and revoking authenticators for temporary access when no longer needed. | Related Controls: AC-3, AC-6, CM-6, IA-2, IA-4, IA-7, IA-8, IA-9, MA-4, PE-2, PL-4, SC-12, SC-13.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0199",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "00-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3. Account Recovery Notification\nIn all cases, account recovery SHALL cause a notification to be sent to the subscriber or\ntheir designee, as described in Sec. 4.6. 4.3. Loss, Theft, Damage, and Compromise\nCompromised authenticators include those that have been lost, stolen, or subject\nto unauthorized duplication or that have activation factors that are no longer in\nthe subscriber’s control. Generally, one must assume that a lost authenticator\nhas been stolen or compromised by someone other than the legitimate holder of\nthe authenticator. Damaged or malfunctioning authenticators are also considered\ncompromised to guard against any possibility of the extraction of the authenticator’s\nsecret. The CSP SHALL suspend, invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection.",
+   "found_by": {
+    "bge": 6,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0101",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and then retrieve the key with their new device.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0242",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 76",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Physical security mechanisms may be employed to protect a stolen authenticator\nfrom duplication. Physical security mechanisms can provide tamper evidence,\ndetection, and response. • Requiring long passwords that do not appear in common dictionaries may force\nattackers to try every possible value. • System and network security controls may be employed to prevent an attacker\nfrom gaining access to a system or installing malicious software. • Periodic training may be performed to ensure that subscribers understand when\nand how to report a compromise or a suspicion of compromise and to recognize\npatterns of behavior that may signify that an attacker is attempting to compromise\nthe authentication process. • Out-of-band techniques may be employed to verify the proof of possession of\nregistered devices (e.g., cell phones). 6.3.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0232",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 72",
+   "text": "Authenticator Threat/Attack | Description | Examples\n | Malicious code on the endpoint compromises a multi-factor software cryptographic authenticator. | Malicious code proxies authenticate or export authenticator keys from the endpoint.\nUnauthorized Binding | An attacker causes an authenticator under their control to be bound to a subscriber account. | An attacker intercepts an authenticator or provisioning key en route to the subscriber.\nLatent Keys | A decommissioned device retains authentication keys. | A device (e.g., laptop computer) is sold without recognition that device-based authentication keys are present and could be used by a new owner.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0227",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 70",
+   "text": "Authenticator Threat/Attack | Description | Examples\n |  | A cell phone is stolen.\nDuplication | The subscriber’s authenticator has been copied with or without their knowledge. | Passwords written on paper are disclosed.\n |  | Passwords stored in an electronic file are copied.\n |  | A vulnerability in an insufficiently secure password manager is exploited.\n |  | A software PKI authenticator (i.e., private key) is copied.\n |  | A look-up secret authenticator is copied.\n |  | A counterfeit biometric authenticator is manufactured.\n |  | Exportable cryptographic keys are obtained from a device or cloud- based sync fabric.\nEavesdropping | The attacker observes the authenticator secret or authenticator output as the subscriber is authenticating. | Passwords are obtained by watching keyboard entries.\n |  | Passwords or authenticator outputs are intercepted by keystroke logging software.\n |  | A PIN is captured from a PIN pad device.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0117",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsecond authentication factor. Depending on the strength of authentication needed,\nthe authentication key may be stored in a manner that is accessible to the endpoint\nbeing authenticated or in a separate, directly connected processor or device. The\nauthenticator output is highly dependent on the specific cryptographic protocol used\nbut is generally some type of signed message. A multi-factor cryptographic authenticator\nis “something you have” and is activated by an activation factor that represents\neither “something you know” or “something you are.” Multi-factor cryptographic\nauthenticators used at AAL3 SHALL use public-key cryptography to protect the\nauthentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0229",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 71",
+   "text": "Authenticator Threat/Attack | Description | Examples\nSide-Channel Attack | The authenticator’s secret is exposed using the physical characteristics of the authenticator. | A key is extracted by differential power analysis on a hardware cryptographic authenticator.\n |  | A cryptographic authenticator secret is extracted by analyzing the authenticator’s response time over several attempts.\nPhishing or Pharming | The authenticator output is captured by fooling the claimant into thinking that the attacker is a verifier or RP. | A claimant reveals a password to a website impersonating the verifier.\n |  | A password is revealed by a bank subscriber in response to an email inquiry from a phisher pretending to represent the bank.\n |  | A password is revealed by the claimant at a bogus verifier website reached through DNS spoofing.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0077",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nmodule or trusted execution environment (TEE), such as a trusted platform module\n(TPM). With this additional iteration, brute-force attacks on the hashed passwords are\nimpractical as long as the secret key value remains secret. 3.1.2. Look-Up Secrets\nA look-up secret authenticator is a physical or electronic record that stores a set of\nsecrets shared between the claimant and the CSP. The claimant uses the authenticator\nto look up the appropriate secrets needed to respond to a prompt from the verifier. For\nexample, the verifier could ask a claimant to provide a specific subset of the numeric\nor character strings printed on a card in table format. A typical application of look-up\nsecrets is for one-time saved recovery codes (see Sec. 4.2.1.1) that the subscriber stores\nfor use if another authenticator is lost or malfunctions.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0107",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and retrieve the key with their new device. The authenticator output is obtained using an approved cryptography block cipher or\nhash function to securely combine the key and nonce. In coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0339",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "rmation. B.4. Sharing\nCybersecurity guidelines have historically cautioned against sharing authenticators\nbetween users. Rather, different users are expected to maintain their own unique\nauthenticators. Despite this, authenticator and password sharing occurs within some\nuser groups and applications to allow individuals to share access to a digital account. As indicated in Table 5, some syncable authenticator implementations have embraced\nthis user behavior and established methods for sharing authentication keys between\ndifferent users. Further, some implementations actively encourage sharing syncable\nauthenticators as a convenient and more secure alternative to sharing passwords for\ncommon services. For enterprise use cases, concerns over sharing keys can be effectively mitigated\nusing device management techniques that limit the ability for keys to be moved off of\napproved devices or sync fabrics.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0175",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 54",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4. Authenticator Event Management\nThis section is normative. Events can occur over the lifetime of a subscriber’s authenticator and affect its use. These events include binding, maintenance, loss, theft, compromise, unauthorized\nduplication, expiration, and revocation. This section describes the actions to be taken\nin response to those events. 4.1. Authenticator Binding\nAuthenticator binding refers to establishing an association between a specific\nauthenticator and a subscriber account to enable the authenticator to authenticate for\nthat subscriber account, possibly in conjunction with other authenticators. Authenticators SHALL be bound to subscriber accounts by either:\n• Being issued by the CSP as part of enrollment or\n• Using a subscriber-provided authenticator that is acceptable to the CSP.",
+   "found_by": {
+    "bge": 17,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0341",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe risk of sharing posed by this new class of authenticators is not unique. It applies to\nall authenticator types, some of which are weaker than syncable authenticators. Any\nauthenticator can be shared by a user who is determined to share it. Users can actively\nshare passwords, OTPs, out-of-band authenticators, and even push-based authentication\nevents that allow a designee (whether formal or not) to authenticate on behalf of an end\nuser. Agencies determine which authenticators they will accept for their applications based on\nthe specific risks, threats, and usability considerations they face. Syncable authenticators\nmay be offered as a new option for applications that seek to implement up to AAL2. The\ntrade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0093",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator to indicate a readiness to authenticate. It SHALL then transmit\na random secret to the out-of-band authenticator and wait for the secret to be\nreturned via the primary communication channel. • Transfer of the secret from the primary to the secondary channel. As shown in\nFig. 2, the verifier SHALL transmit a random authentication secret to the claimant\nvia the primary channel. It SHALL then wait for the secret to be returned via the\nsecondary channel from the claimant’s out-of-band authenticator. The verifier\nMAY additionally display an address, such as a phone number or VoIP address,\nfor the claimant to use in addressing its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0179",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 55",
+   "text": "n on replacing passwords. Accordingly, CSPs SHALL permit the binding of multiple authenticators to a subscriber\naccount. When any new authenticator is bound to a subscriber account, the CSP SHALL\nensure that the process requires authentication at either the maximum AAL currently\navailable in the subscriber account or the maximum AAL at which the new authenticator\nwill be used, whichever is lower. For example, binding an authenticator that is suitable\nfor use at AAL2 requires authentication at AAL2 unless the subscriber account currently\nhas only AAL1 authentication capabilities. When an authenticator is added, the CSP\nSHALL notify the subscriber via a mechanism independent of the transaction binding\nthe new authenticator, as described in Sec. 4.6. 4.1.2.2. Binding Across Endpoints\nIt may be necessary for a subscriber to bind an authenticator to a subscriber account\nusing a device that is different from the authenticated endpoint (i.e., the endpoint\nfor the session being authenticated).",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": "CSP SHALL notify the subscriber"
+   },
+   "relevant": true,
+   "piece": "notify via independent mechanism",
+   "quote": "When an authenticator is added, the CSP SHALL notify the subscriber via a mechanism independent of the"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0203",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "thenticator is compromised, or when the CSP determines\nthat the subscriber no longer meets its eligibility requirements. The CSP SHALL make a\nrisk-based determination of the authenticity of invalidation requests from the subscriber. The consequences of not invalidating a compromised authenticator are usually more\nsignificant than the denial-of-service potential of invalidating one in error. The CSP SHOULD retrieve any authenticator that contains personal information or\nprovide for its erasure or destruction promptly following invalidation. The CSP SHOULD\nnotify the subscriber when an authenticator is invalidated, as described in Sec. 4.6. Further requirements on the invalidation of PIV authenticators are found in [FIPS201]. 4.6. Account Notifications\nCertain subscriber account events (e.g., the binding of an authenticator, account\nrecovery) require the subscriber or someone designated by them to be independently\nnotified.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0189",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 58",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n4.2. Account Recovery\nAccount recovery is when a subscriber recovers from losing control of the authenticators\nthat are needed to authenticate at a desired AAL. This may be accomplished by\nrepeating portions of the identity proofing process, using a prearranged recovery\ncontact, or presenting one or more recovery codes, perhaps in conjunction with using an\nauthenticator that is still available to the subscriber bound to their subscriber account. Once this is completed, the subscriber can bind one or more new authenticators to their\nsubscriber account. An account recovery event always causes one or more notifications\nto be sent to the subscriber to help detect the fraudulent use of account recovery. Account recovery differs from authentication in several ways.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0103",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "rized disclosure\nby access controls that limit access to the keys to only those software components that\nrequire access. When binding a single-factor OTP authenticator to a subscriber account, the verifier or\nassociated CSP SHALL use approved cryptography for key establishment to generate and\nexchange keys or to obtain the secrets required to duplicate the authenticator output. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen collecting the OTP. Verifiers SHALL accept a given OTP only once while it is valid\nto provide replay resistance, as described in Sec. 3.2.7. If a claimant’s authentication is\ndenied due to the duplicate use of an OTP, verifiers MAY warn the claimant if an attacker\nhas been able to authenticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0110",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "rized disclosure by access controls that limit access to the keys to only those\nsoftware components that require access. When binding a multi-factor OTP authenticator to a subscriber account, the verifier or\nassociated CSP SHALL use approved cryptography for key establishment to generate and\nexchange keys or to obtain the secrets required to duplicate the authenticator output. The verifier SHALL use approved encryption and an authenticated protected channel\nwhen collecting the OTP. Verifiers SHALL accept a given OTP only once while it is valid\nto provide replay resistance, as described in Sec. 3.2.7. If a claimant’s authentication is\ndenied due to the duplicate use of an OTP, verifiers MAY warn the claimant if an attacker\nhas been able to authenticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0202",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "CSP SHOULD indicate\nto the subscriber that the authentication failure is due to expiration rather than some\nother cause. The CSP SHOULD retrieve any authenticator that contains personal information or\nprovide for its erasure or destruction promptly following expiration. The replacement of expired authenticators SHALL conform to the binding process for an\nadditional authenticator, as described in Sec. 4.1.2. 4.5. Invalidation\nThe invalidation of an authenticator (sometimes referred to as revocation or\ntermination) is the removal of the binding between the authenticator and a subscriber\naccount. CSPs SHALL promptly invalidate authenticators when a subscriber account ceases to exist\n(e.g., subscriber’s death, the discovery of a fraudulent subscriber), when requested by\nthe subscriber, when the authenticator is compromised, or when the CSP determines\nthat the subscriber no longer meets its eligibility requirements.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0360",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 115",
+   "text": "d long-term\nauthentication secrets, which allow an attacker to impersonate the subscriber until\nthey are manually reset. The authenticator secret is the canonical example of a long-\nterm authentication secret, while the authenticator output — if it is different from the\nauthenticator secret — is usually a short-term authentication secret. authenticator\nSomething that the subscriber possesses and controls (e.g., a cryptographic module or\npassword) and that is used to authenticate a claimant’s identity. See authenticator type\nand multi-factor authenticator. authenticator binding\nThe establishment of an association between a specific authenticator and a subscriber\naccount that allows the authenticator to authenticate the subscriber associated with the\naccount, possibly in conjunction with other authenticators. authenticator output\nThe output value generated by an authenticator.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0085",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A87:E87",
+   "text": "Control Identifier: AC-9(3) | Control (or Control Enhancement) Name: Previous Logon Notification | Notification of Account Changes | Control Text: Notify the user, upon successful logon, of changes to [Assignment: organization-defined security-related characteristics or parameters of the user’s account] during [Assignment: organization-defined time period]. | Discussion: Information about changes to security-related account characteristics within a specified time period allows users to recognize if changes were made without their knowledge. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0722",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A724:E724",
+   "text": "Control Identifier: RA-5(2) | Control (or Control Enhancement) Name: Vulnerability Monitoring and Scanning | Update Vulnerabilities to Be Scanned | Control Text: Update the system vulnerabilities to be scanned [Selection (one or more): [Assignment: organization-defined frequency]; prior to a new scan; when new vulnerabilities are identified and reported]. | Discussion: Due to the complexity of modern software, systems, and other factors, new vulnerabilities are discovered on a regular basis. It is important that newly discovered vulnerabilities are added to the list of vulnerabilities to be scanned to ensure that the organization can take steps to mitigate those vulnerabilities in a timely manner. | Related Controls: SI-5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0204",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "f an authenticator, account\nrecovery) require the subscriber or someone designated by them to be independently\nnotified. These notifications help the subscriber detect possible fraud associated with\ntheir subscriber account. 51",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0344",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 107",
+   "text": "Threat or Challenge | Description | Mitigations\nUnauthorized key use or loss of control | Some syncable authenticator deployments support sharing authentication keys to devices that belong to other users who can then misuse the key. | Enforce enterprise device management features or managed profiles that prevent synced keys from being shared.\n |  | Provide mechanisms for users to view keys, key statuses, and whether/where keys have been shared.\n |  | Educate users about the risks of unauthorized key use through existing awareness and training mechanisms.\nSync fabric compromise | To support key syncing, most implementations clone keys to a sync fabric (i.e., a cloud- based service connected to multiple devices associated with an account). | Store only encrypted key material.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0197",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 60",
+   "text": "L/AAL\nDifferent recovery methods apply, depending on the IAL and the maximum AAL\nassociated with the subscriber account. 4.2.2.1. Recovery Without Identity Proofing\nWhen subscribers have not been identity-proofed, a reproofing option is not available to\nsupport account recovery. The recovery of such subscriber accounts SHALL require the\nsuccessful use of a saved recovery code, issued recovery code, or recovery contact. Since identity proofing requires issuing authenticators that are sufficient for multi-factor\nauthentication to allow the subscriber to access personal information about themselves,\nsubscriber accounts that can authenticate at a maximum of AAL1 are without identity\nproofing. 4.2.2.2. Recovery at AAL2\nTo recover an account that can authenticate at a maximum of AAL2, the CSP SHALL\nrequire the subscriber to complete one of the following:\n• Two recovery codes obtained using different methods from the set (i.e., saved,\nissued, and recovery contacts)\n49",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0392",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 126",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsingle sign-on (SSO)\nAn authentication process by which one account and its authenticators are used to\naccess multiple applications in a seamless manner, generally implemented with a\nfederation protocol. social engineering\nThe act of deceiving an individual into revealing sensitive information, obtaining\nunauthorized access, or committing fraud by associating with the individual to gain\nconfidence and trust. subject\nA person, organization, device, hardware, network, software, or service. In these\nguidelines, a subject is a natural person. subscriber\nAn individual enrolled in the CSP identity service. subscriber account\nAn account established by the CSP for each subscriber enrolled in its identity service that\ncontains information about the subscriber and a record of any authenticators registered\nto the subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

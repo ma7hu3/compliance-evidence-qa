@@ -1,0 +1,447 @@
+{
+ "id": "x-15",
+ "key_terms": [
+  "Control Identifier: IA-11 |",
+  "12 hours"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0022",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 11",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPreface\nThis publication and its companion volumes — [SP800-63], [SP800-63A], and\n[SP800-63C] — provide technical guidelines for organizations to implement digital\nidentity services. This document, SP 800-63B, provides requirements to credential service providers (CSPs)\nfor remote user authentication at each of three authentication assurance levels (AALs). Acknowledgments\nThe authors would like to thank their fellow collaborators — Christine Abruzzi, Sarbari\nGupta, Connie LaSalle, Diana Proud-Madruga, and Maria Vachino — on the current\nrevision of this special publication, as well as Kerrianne Buchanan, Greg Fiumara,\nand Evelyn Petrella for their contributions and review. The authors would like to also\nacknowledge the past contributions of Donna F. Dodson, W. Timothy Polk, Emad A. Nabbus, Paul A. Grassi, Elaine M. Newton, Ray Perlner, William E. Burr, Kristen K. Greene,\nMary F.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0007",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 5",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAbstract\nThis guideline focuses on the authentication of subjects who interact with government\ninformation systems over networks to establish that a given claimant is a subscriber\nwho has been previously authenticated. The result of the authentication process may\nbe used locally by the system performing the authentication or asserted elsewhere in a\nfederated identity system. This document defines technical requirements for each of the\nthree authentication assurance levels. The guidelines are not intended to constrain the\ndevelopment or use of standards outside of this purpose. This publication supersedes\nNIST Special Publication (SP) 800-63B. Keywords\nauthentication; authentication assurance; credential service provider; digital\nauthentication; passwords.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0041",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 30 days at AAL1. An inactivity timeout MAY be applied but\nis not required at AAL1. 2.2. Authentication Assurance Level 2\nAAL2 provides high confidence that the claimant controls one or more authenticators\nthat are bound to the subscriber account. Proof of possession and control of two distinct\nauthentication factors through the use of secure authentication protocols is required. Approved cryptographic techniques are required. 2.2.1. Permitted Authenticator Types\nAt AAL2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors.",
+   "found_by": {
+    "bge": 3,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 1,
+    "key_term": "12 hours"
+   },
+   "relevant": true,
+   "piece": "AAL3 12 hours",
+   "quote": "timeout for reauthentication SHALL be no more than 12 hours. The inactivity timeout SHOULD be no"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0129",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Requiring the claimant to wait after a failed attempt for a period of time that\nincreases as the subscriber account approaches its maximum allowance for\nconsecutive failed attempts (e.g., 30 seconds up to an hour)\n• Leveraging other risk-based or adaptive authentication techniques to identify\nclaimant behaviors that fall within or outside of typical norms (e.g., the use of\nthe claimant’s IP address, geolocation, timing of request patterns, or browser\nmetadata)\nWhen the subscriber successfully authenticates, the verifier SHOULD disregard any\nprevious failed attempts for the authenticators used in the successful authentication. Following successful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used.",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0000",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 1",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nJames L. Fenton\nYee-Yin Choong\nNaomi Lefkovitz\nAndrew Regenscheid\nRyan Galluzzo\nJustin P. Richer\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0396",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix E. Change Log\nThis appendix is informative. This appendix provides an overview of the changes made to SP 800-63B since its initial\nrelease. • Removes Purpose, Definitions, and Abbreviations numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers.",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0198",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• One recovery code from the set (i.e., saved, issued, and recovery contacts) plus\nauthentication with a single-factor authenticator that is bound to the subscriber\naccount\n• Repeated identity proofing (provided that the subscriber account has been\nidentity-proofed)\n4.2.2.3. Recovery at AAL3\nIf an account that can authenticate at AAL3 has been identity-proofed at IAL1 or IAL2,\nthe requirements are the same as those for recovery at AAL2. If an account that can authenticate at AAL3 has been identity-proofed at IAL3, the CSP\nSHALL successfully perform a successful biometric comparison against the biometric\ncharacteristic collected during an initial on-site attended identity proofing session, as\ndescribed in [SP800-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3.",
+   "found_by": {
+    "bge": 9,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0001",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 2",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nNaomi Lefkovitz *\nRyan Galluzzo\nApplied Cybersecurity Division\nInformation Technology Laboratory\nYee-Yin Choong\nInformation Access Division\nInformation Technology Laboratory\nAndrew Regenscheid\nComputer Security Division\nInformation Technology Laboratory\nJames L. Fenton\nAltmode Networks\nJustin P. Richer\nBespoke Engineering\n* Former NIST employee; all work for this publication was done while at NIST.\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4\nJuly 2025\nU.S. Department of Commerce\nHoward Lutnick, Secretary\nNational Institute of Standards and Technology\nCraig Burkhardt, Acting Under Secretary for Standards and Technology and Acting NIST Director",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0060",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 23",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3. Authenticator and Verifier Requirements\nThis section is normative. This section provides detailed requirements that are specific to each type of\nauthenticator. With the exception of the reauthentication requirements specified in\nSec. 2 and the requirement for phishing resistance at AAL3 described in Sec. 3.2.5, the\ntechnical requirements for each authenticator type are the same, regardless of the AAL\nat which the authenticator is used. In federated applications described in [SP800-63C], the authentication functions of\nan IdP correspond closely with that of a CSP or verifier. In the discussion below, the\nrequirements associated with a CSP also apply to an IdP. In many circumstances, subscribers need to share devices that are used in authentication\nprocesses, such as a family phone that receives OTPs.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0058",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.5. Summary of Requirements\nTable 1 provides a non-normative summary of the requirements for each of the AALs.\nTable 1. Summary of requirements by AAL\n11",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0014",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6. Single-Factor Cryptographic Authentication . . . . . . . . . . . . 26\n3.1.7. Multi-Factor Cryptographic Authentication . . . . . . . . . . . . 27\n3.2. General Authenticator Requirements . . . . . . . . . . . . . . . . . . . 30\n3.2.1. Physical Authenticators . . . . . . . . . . . . . . . . . . . . . . 30\n3.2.2. Rate Limiting (Throttling) . . . . . . . . . . . . . . . . . . . . . 30\n3.2.3. Use of Biometrics . . . . . . . . . . . . . . . . . . . . . . . . . 31\n3.2.4. Attestation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34\n3.2.5. Phishing Resistance . . . . . . . . . . . . . . . . . . . . . . . . 35\n3.2.6. Verifier-CSP or IdP Communications . . . . . . . . . . . . . . . . 36\n3.2.7. Replay Resistance . . . . . . . . . . . . . . . . . . . . . . . . . 36\n3.2.8. Authentication Intent . . . . . . . . . . . . . . . . . . . . . . . 37\n3.2.9. Restricted Authenticators . . . .",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0440",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A442:E442",
+   "text": "Control Identifier: IA-8(2) | Control (or Control Enhancement) Name: Identification and Authentication (non-organizational Users) | Acceptance of External Authenticators | Control Text: (a) Accept only external authenticators that are NIST-compliant; and\n(b) Document and maintain a list of accepted external authenticators. | Discussion: Acceptance of only NIST-compliant external authenticators applies to organizational systems that are accessible to the public (e.g., public-facing websites). External authenticators are issued by nonfederal government entities and are compliant with SP 800-63B. Approved external authenticators meet or exceed the minimum Federal Government-wide technical, security, privacy, and organizational maturity requirements. Meeting or exceeding Federal requirements allows Federal Government relying parties to trust external authenticators in connection with an authentication transaction at a specified authenticator assurance level. | Related Controls: None.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0218",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated. Session activity SHALL reset\nthe inactivity timeout, and successful reauthentication during a session SHALL reset both\ntimeouts. The overall and inactivity timeout expiration limits depend on several factors, including\nthe AAL of the session, the environment in which the session is conducted (e.g., whether\nthe subscriber is in a restricted area), the type of endpoint being used (e.g., mobile\napplication, web-based), whether the endpoint is a managed device,7 and the nature\nof the application itself. The limits MAY also be extended when higher security session\nmaintenance technologies (e.g., device-bound mechanisms) are used. Agencies SHALL\nestablish and document the inactivity and overall time limits being enforced in a system\nsecurity plan, such as that described in [SP800-39]. Detailed requirements for each AAL\nare given in Sec. 2.1.3, Sec. 2.2.3, and Sec. 2.3.3.",
+   "found_by": {
+    "bge": 15,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0048",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.3. Authentication Assurance Level 3\nAAL3 provides very high confidence that the claimant controls authenticators that\nare bound to the subscriber account. Authentication at AAL3 is based on the proof of\npossession of a key through the use of a cryptographic protocol along with either an\nactivation factor or a password. AAL3 authentication requires the use of a cryptographic\nauthenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required. 2.3.1. Permitted Authenticator Types\nAAL3 authentication SHALL require one of the following authenticator combinations:\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\n• Single-factor cryptographic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2.",
+   "found_by": {
+    "bge": 18,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": "12 hours"
+   },
+   "relevant": true,
+   "piece": "AAL3 12 hours",
+   "quote": "inactivity Single factor required | 12 hours overall 15 minutes inactivity Phishing Resistance | Not"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0307",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 96",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nMD), NIST Special Publication (SP) NIST SP 800-63A-4. https://doi.org/10.6028/NIST.SP. 800-63A-4\n[SP800-63C] Temoshok D, Richer JP, Choong YY, Fenton JL, Lefkovitz N, Regenscheid\nA, Galluzzo R (2025) Digital Identity Guidelines: Federation and Assertions. (National\nInstitute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP)\nNIST SP 800-63C-4. https://doi.org/10.6028/NIST.SP.800-63C-4\n[SP800-73pt2] Ferraiolo H, Mehta K, Francomacaro S, Chandramouli R, Gupta S (2024)\nInterfaces for Personal Identity Verification: Part 2 – PIV Card Application Card Command\nInterface. (National Institute of Standards and Technology, Gaithersburg, MD), NIST\nSpecial Publication (SP) NIST SP 800-73pt2-5. https://doi.org/10.6028/NIST.SP.800-\n73pt2-5\n[SP800-90A] Barker E, Kelsey J (2015) Recommendation for Random Number Generation\nUsing Deterministic Random Bit Generators.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0368",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 118",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\ndigital authentication\nThe process of establishing confidence in user identities that are digitally presented\nto a system. In previous editions of SP 800-63, this was referred to as “electronic\nauthentication.”\ndigital identity\nAn attribute or set of attributes that uniquely describes a subject within a given context. digital signature\nAn asymmetric key operation in which the private key is used to digitally sign data, and\nthe public key is used to verify the signature. Digital signatures provide authenticity\nprotection, integrity protection, and non-repudiation support but not confidentiality or\nreplay attack protection. digital transaction\nA discrete digital event between a user and a system that supports a business or\nprogrammatic purpose.",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0310",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 96",
+   "text": "Standards and\nTechnology, Gaithersburg, MD), NIST Special Publication (SP) NIST SP 800-157r1 ipd\n(initial public draft). https://doi.org/10.6028/NIST.SP.800-157r1.ipd\n[Strength] Kelley PG, Komanduri S, Mazurek ML, Shay R, Vidas T, Bauer L, Christin N,\nCranor LF, Lopez J (2012) Guess again (and again and again): Measuring password\n85",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0017",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 9",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53\n5.1. Session Bindings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53\n5.1.1. Browser Cookies . . . . . . . . . . . . . . . . . . . . . . . . . . 55\n5.1.2. Access Tokens . . . . . . . . . . . . . . . . . . . . . . . . . . . 55\n5.2. Reauthentication . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 56\n5.3. Session Monitoring . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57\n6. Threats and Security Considerations . . . . . . . . . . . . . . . . . . . . . . . 58\n6.1. Authenticator Threats . . . . . . . . . . . . . . . . . . . . . . . . . . . 58\n6.2. Threat Mitigation Strategies . . . . . . . . . . . . . . . . . . . . . . . . 62\n6.3. Authenticator Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . 65\n6.4. Session Attacks . . . . . . . . . . . . . . . . . . . . .",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0292",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 91",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• The small form factor of some authenticators may pose challenges for certain\nusers, such as senior citizens and individuals with dexterity challenges.\nWhile CSPs are required to mitigate common and expected problems in this area, it is\nnot feasible to anticipate all potential customer experience problems, which will vary\nfor different applications. Accordingly, CSPs need to provide mechanisms for subscribers\nto report challenges with authentication requirements and advise them on potential\nalternative authentication strategies.\n80",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0217",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 67",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5.2. Reauthentication\nThe periodic reauthentication of sessions SHALL be performed to confirm the\nsubscriber’s continued presence at an authenticated session (e.g., that the subscriber\nhas not walked away without logging out). Session management uses two types of timeouts. An overall timeout limits the duration\nof an authenticated session to a specific period following authentication or a previous\nreauthentication. An inactivity timeout terminates a session without activity from\nthe subscriber for a specific period. For both types of timeouts, the RP MAY alert the\nsubscriber that the session is about to be terminated and allow the subscriber to make\nthe session active or reauthenticate as appropriate before the session expires. When\neither timeout expires, the session SHALL be terminated.",
+   "found_by": {
+    "bge": null,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0355",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 114",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nattestation\nInformation conveyed to the CSP, generally at the time that an authenticator is bound, to\ndescribe the characteristics of a connected authenticator or the endpoint involved in an\nauthentication operation. attribute\nA quality or characteristic ascribed to someone or something. An identity attribute is an\nattribute about the identity of a subscriber (e.g., name, date of birth, address). attribute validation\nThe process or act of confirming that a set of attributes are accurate and associated with\na real-life identity. See validation. authenticate\nSee authentication. authenticated protected channel\nAn encrypted communication channel that uses approved cryptography in which the\nconnection initiator (client) has authenticated the recipient (server).",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0345",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 107",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nmay sync their authentication keys. In this scenario, the verifier SHOULD leverage\nadditional risk indicators or trust signals that may be available from the transaction,\ndevice, or sync fabric to increase confidence in the authentication event. Syncable authenticators are not unique in this respect. Any subscriber-provided\nauthenticator is subject to the same risks as syncable authenticators, including OTP\nauthenticators and nearly all out-of-band authenticators. It is important for CSPs and\nIdPs to assess each type of authenticator that they offer at each assurance level and\ndetermine which are acceptable based on their users and transaction types. B.6. Security Considerations\nSyncable authenticators present distinct threats and challenges that agencies should\nevaluate before implementation or deployment, as shown in Table 5. Table 5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0137",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.3.3. Injection Attack Detection\nThe biometric system SHALL allow no more than five consecutive failed authentication\nattempts or 10 consecutive failed attempts if PAD is implemented and meets the above\nrequirements. Once that limit has been reached, the biometric authenticator SHALL\nimpose a delay of at least 30 seconds before each subsequent attempt with an overall\nlimit of no more than 50 consecutive failed authentication attempts or 100 if PAD is\nimplemented due to the mitigation of presentation attacks. Once the overall limit is\nreached, the biometric system SHALL disable biometric authentication and offer another\nfactor (e.g., a different biometric modality or an activation secret if it is not a required\nfactor) if such an alternative method is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0300",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 94",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nMD), pp 203–220. Available at https://www.usenix.org/conference/usenixsecurity18/\npresentation/lyastani\n[NISTIR8062] Brooks S, Garcia M, Lefkovitz N, Lightman S, Nadeau E (2017) An\nIntroduction to Privacy Engineering and Risk Management in Federal Systems. (National\nInstitute of Standards and Technology, Gaithersburg, MD), NIST Interagency or Internal\nReport (IR) NIST IR 8062, January 2017. https://doi.org/10.6028/NIST.IR.8062\n[NISTRMF] Joint Task Force (2018) Risk Management Framework for Information Systems\nand Organizations: A System Life Cycle Approach for Security and Privacy. (National\nInstitute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP)\nNIST SP 800-37r2. https://doi.org/10.6028/NIST.SP.800-37r2\n[OWASP-session] Open Web Application Security Project (2021) Session Management\nCheat Sheet.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0392",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 126",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsingle sign-on (SSO)\nAn authentication process by which one account and its authenticators are used to\naccess multiple applications in a seamless manner, generally implemented with a\nfederation protocol. social engineering\nThe act of deceiving an individual into revealing sensitive information, obtaining\nunauthorized access, or committing fraud by associating with the individual to gain\nconfidence and trust. subject\nA person, organization, device, hardware, network, software, or service. In these\nguidelines, a subject is a natural person. subscriber\nAn individual enrolled in the CSP identity service. subscriber account\nAn account established by the CSP for each subscriber enrolled in its identity service that\ncontains information about the subscriber and a record of any authenticators registered\nto the subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0257",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nneeds. Furthermore, usability considerations and their implementations are sensitive\nto many factors that prevent a one-size-fits-all solution. For example, a font size that\nworks in a desktop computing environment may force text to scroll off of a small OTP\nauthenticator screen. Performing a usability evaluation on the selected authenticator\nis a critical component of implementation. It is important to conduct evaluations with\nrepresentative users, set realistic goals and tasks, and identify appropriate contexts of\nuse. Guidelines and considerations are described from the users’ perspective. Section 508 of the Rehabilitation Act of 1973 [Section508] was enacted to eliminate\nbarriers in information technology and require federal agencies to make electronic and\ninformation technology accessible to people with disabilities.",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0005",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 4",
+   "text": "Publication History\nApproved by the NIST Editorial Review Board on 2025-05-30. Supersedes NIST SP 800-63B (June 2017; updated March 2, 2020) https://doi.org/10. 6028/NIST.SP.800-63b\nHow to Cite this NIST Technical Series Publication\nTemoshok D, Fenton JL, Choong YY, Lefkovitz N, Regenscheid A, Galluzzo R, Richer JP\n(2025) Digital Identity Guidelines: Authentication and Authenticator Management. (National Institute of Standards and Technology, Gaithersburg, MD), NIST Special\nPublication (SP) NIST SP 800-63B-4. https://doi.org/10.6028/NIST.SP.800-63B-4\nAuthor ORCID iDs\nDavid Temoshok: 0000-0001-6195-0331\nJames L. Fenton: 0000-0002-2344-4291\nYee-Yin Choong: 0000-0002-3889-6047\nNaomi Lefkovitz: 0000-0003-3777-3106\nAndrew Regenscheid: 0000-0002-3930-527X\nRyan Galluzzo: 0000-0003-0304-4239\nJustin P.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0386",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 124",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\npublic-key certificate\nA digital document issued and digitally signed by the private key of a certificate authority\nthat binds an identifier to a subscriber’s public key. The certificate indicates that the\nsubscriber identified in the certificate has sole control of and access to the private key. See also [RFC5280]. public-key infrastructure (PKI)\nA set of policies, processes, server platforms, software, and workstations used to\nadminister certificates and public-private key pairs, including the ability to issue,\nmaintain, and revoke public-key certificates. reauthentication\nThe process of confirming the subscriber’s continued presence and intent to be\nauthenticated during an extended usage session. relying party (RP)\nAn entity that relies on a verifier’s assertion of a subscriber’s identity, typically to process\na transaction or grant access to information or a system.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0305",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 95",
+   "text": "https://www.section508.gov/manage/laws-and-policies/\n[Shannon] Shannon CE (1948) A Mathematical Theory of Communication. Bell System\nTechnical Journal 27(3):379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x\n[SP800-39] Joint Task Force (2011) Managing Information Security Risk. (National\nInstitute of Standards and Technology, Gaithersburg, MD), NIST Special Publication (SP)\nNIST SP 800-39. https://doi.org/10.6028/NIST.SP.800-39\n[SP800-52] McKay K, Cooper D (2019) Guidelines for the Selection, Configuration, and\nUse of Transport Layer Security (TLS) Implementations. (National Institute of Standards\nand Technology), NIST Special Publication (SP) NIST SP 800-52r2. https://doi.org/10. 6028/NIST.SP.800-52r2\n[SP800-53] Joint Task Force (2020) Security and Privacy Controls for Information Systems\nand Organizations. (National Institute of Standards and Technology, Gaithersburg, MD),\nNIST Special Publication (SP) NIST SP 800-53r5, Includes updates as of December 10,\n2020.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0201",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nCSPs MAY support the temporary suspension of authenticators that are suspected\nof possible compromise. If suspension is supported, it SHOULD be reversed after the\nsubscriber successfully authenticates to the CSP using a valid (i.e., not suspended)\nauthenticator and requests reactivation of the suspended authenticator. The CSP MAY\nset a time limit after which a suspended authenticator can no longer be reactivated. 4.4. Expiration\nCSPs MAY bind authenticators that expire to subscriber accounts. When an\nauthenticator expires, it SHALL NOT be usable for authentication. When an\nauthentication is attempted using an expired authenticator, the CSP SHOULD indicate\nto the subscriber that the authentication failure is due to expiration rather than some\nother cause.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0449",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A451:E451",
+   "text": "Control Identifier: IA-11 | Control (or Control Enhancement) Name: Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication]. | Discussion: In addition to the re-authentication requirements associated with device locks, organizations may require re-authentication of individuals in certain situations, including when roles, authenticators or credentials change, when security categories of systems change, when the execution of privileged functions occurs, after a fixed time period, or periodically. | Related Controls: AC-3, AC-11, IA-2, IA-3, IA-4, IA-8.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "Control Identifier: IA-11 |"
+   },
+   "relevant": true,
+   "piece": "IA-11",
+   "quote": "Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined"
+  }
+ ]
+}

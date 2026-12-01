@@ -1,0 +1,459 @@
+{
+ "id": "auth-20",
+ "key_terms": [
+  "Biometrics SHALL only be used",
+  "not recognized as an authenticator by itself"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0289",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An alternative authentication method must be readily available and clearly\ncommunicated. Users should never be required to attempt biometric\nauthentication and should be permitted to use a password as an alternative\nsecond factor. • There should be provisions for technical assistance:\n– Clearly communicate information on how and where to acquire technical\nassistance. For example, provide users with a link to an online self-service\nfeature or a phone number for help desk support. Ideally, provide sufficient\ninformation to enable users to recover from intermittent events on their own\nwithout outside intervention. – Inform users of factors that may affect the sensitivity of the biometric sensor\n(e.g., cleanliness of the sensor). 8.2.",
+   "found_by": {
+    "bge": 1,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0417",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A419:E419",
+   "text": "Control Identifier: IA-5 | Control (or Control Enhancement) Name: Authenticator Management | Control Text: Manage system authenticators by:\na. Verifying, as part of the initial authenticator distribution, the identity of the individual, group, role, service, or device receiving the authenticator;\nb. Establishing initial authenticator content for any authenticators issued by the organization;\nc. Ensuring that authenticators have sufficient strength of mechanism for their intended use;\nd. Establishing and implementing administrative procedures for initial authenticator distribution, for lost or compromised or damaged authenticators, and for revoking authenticators;\ne. Changing default authenticators prior to first use;\nf. Changing or refreshing authenticators [Assignment: organization-defined time period by authenticator type] or when [Assignment: organization-defined events] occur;\ng. Protecting authenticator content from unauthorized disclosure and modification;\nh. Requiring individuals to take, and having devices implement, specific controls to protect authenticators; and\ni. Changing authenticators for group or role accounts when membership to those accounts changes. | Discussion: Authenticators include passwords, cryptographic devices, biometrics, certificates, one-time password devices, and ID badges. Device authenticators include certificates and passwords. Initial authenticator content is the actual content of the authenticator (e.g., the initial password). In contrast, the requirements for authenticator content contain specific criteria or characteristics (e.g., minimum password length). Developers may deliver system components with factory default authentication credentials (i.e., passwords) to allow for initial installation and configuration. Default authentication credentials are often well known, easily discoverable, and present a significant risk. The requirement to protect individual authenticators may be implemented via control PL-4 or PS-6 for authenticators in the possession of individuals and by controls AC-3, AC-6, and SC-28 for authenticators stored in organizational systems, including passwords stored in hashed or encrypted formats or files containing encrypted or hashed passwords accessible with administrator privileges.\nSystems support authenticator management by organization-defined settings and restrictions for various authenticator characteristics (e.g., minimum password length, validation time window for time synchronous one-time tokens, and number of allowed rejections during the verification stage of biometric authentication). Actions can be taken to safeguard individual authenticators, including maintaining possession of authenticators, not sharing authenticators with others, and immediately reporting lost, stolen, or compromised authenticators. Authenticator management includes issuing and revoking authenticators for temporary access when no longer needed. | Related Controls: AC-3, AC-6, CM-6, IA-2, IA-4, IA-7, IA-8, IA-9, MA-4, PE-2, PL-4, SC-12, SC-13.",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0099",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures. The password or biometric sample\nused for activation and any biometric data derived from the biometric sample (e.g., a\nfingerprint image and feature locations produced by a fingerprint feature extractor)\nSHALL be erased immediately after an authentication operation. 3.1.4. Single-Factor OTP\nA single-factor OTP generates one-time passwords (OTPs). This category includes\nhardware devices and software-based OTP generators that are installed on devices\nsuch as mobile phones. These authenticators have an embedded secret that is used\nas the seed for generating OTPs and do not require activation through a second factor. The OTP is displayed on the authenticator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0154",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator). Cryptographic authenticators that\nrequire claimant action for each authentication or reauthentication operation can also\nbe used to establish intent (e.g., by pushing a button or reinsertion). The presentation of biometric characteristics does not always establish authentication\nintent. For example, using a front-facing camera on a mobile phone to capture a face\nbiometric does not necessarily constitute intent, as it can be reasonably expected to\ncapture a face image while the device is used for other non-authentication purposes. In these scenarios, an explicit mechanism (e.g., tapping a software or physical button)\nSHALL be provided to establish authentication intent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0139",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "nce the potential for attacks on a larger scale is greater at\ncentral verifiers, comparison SHOULD be performed locally. The presentation of a biometric factor for authenticator activation SHALL be a separate\noperation from unlocking the host device (e.g., smartphone). However, the same\nactivation factor used to unlock the host device MAY be used in the authentication\noperation. Agencies MAY lower this requirement for authenticators that are managed\nby or on behalf of the CSP (e.g., via mobile device management) and constrained to have\nshort agency-determined inactivity timeouts and biometric systems that meet the above\nrequirements. If the comparison is performed centrally:\n• The sensor or endpoint SHALL be authenticated before capturing the biometric\nsample from the claimant. The verifier MAY limit the use of the centrally\nstored biometric template to particular sensors or sensor classes (e.g., sensor\nmanufacturers or models).",
+   "found_by": {
+    "bge": 5,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0134",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "etric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber. • The use of biometric characteristics, especially when stored for central verification,\nintroduces new privacy concerns, which are discussed further in Sec. 7. Therefore, the limited use of biometrics for authentication is supported with specific\nrequirements and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical\nauthenticator (i.e., “something you have”). The biometric characteristic SHALL be\npresented and compared for each authentication operation. An alternative non-\nbiometric authentication option SHALL always be provided to the subscriber. Biometric\ndata SHALL be treated and secured as sensitive personal information. 3.2.3.1. Biometric Accuracy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": "Biometrics SHALL only be used"
+   },
+   "relevant": true,
+   "piece": "biometric needs physical authenticator",
+   "quote": "and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0287",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 89",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Fingerprint usability considerations:\n– Users have to remember which fingers they used for initial enrollment. – The amount of moisture on the finger affects the sensor’s ability for\nsuccessful capture. – Additional factors that influence fingerprint capture quality include age, sex,\nand occupation (e.g., users who handle chemicals or work extensively with\ntheir hands may have degraded friction ridges). • Facial comparison usability considerations:\n– Users have to remember whether they wore any artifacts (e.g., glasses)\nduring enrollment, which affects facial recognition accuracy. – Differences in environmental lighting conditions may affect facial recognition\naccuracy. – Facial expressions affect facial recognition accuracy (e.g., smiling versus a\nneutral expression). – Facial poses affect facial recognition accuracy (e.g., looking down or away\nfrom the camera).",
+   "found_by": {
+    "bge": 7,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0271",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Do not require that passwords be changed arbitrarily (e.g., periodically)\nunless there is a user request or evidence of authenticator compromise (see\nSec. 3.1.1). • Provide clear, meaningful, and actionable feedback when chosen passwords are\nrejected (e.g., when it appears on a “blocklist” of unacceptable passwords or has\nbeen used previously). 8.1.2.2. Look-Up Secrets\nTypical Usage\nSubscribers use a printed or electronic authenticator to look up the appropriate secrets\nneeded to respond to a verifier’s prompt. For example, a user may be asked to provide a\nspecific subset of the numeric or character strings printed on a card in table format. Usability considerations for typical usage include the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts.",
+   "found_by": {
+    "bge": 8,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0044",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": " | A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The physical authenticator then serves as “something you have,” while the biometric match serves as “something you are.” When a biometric comparison is used as an activation factor for a multi-factor authenticator, the authenticator itself serves as the physical authenticator. As noted in that section, local verification of biometric factors (i.e., the use of a multi-factor authenticator with a biometric comparison as an activation factor) is preferred over central biometric factor comparison.\n",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": "not recognized as an authenticator by itself"
+   },
+   "relevant": true,
+   "piece": "biometric needs physical authenticator",
+   "quote": "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0047",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": " | A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison. The physical authenticator then serves as “something you have,” while the biometric match serves as “something you are.” When a biometric comparison is used as an activation factor for a multi-factor authenticator, the authenticator itself serves as the physical authenticator. As noted in that section, local verification of biometric factors (i.e., the use of a multi-factor authenticator with a biometric comparison as an activation factor) is preferred over central biometric factor comparison.\n",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": "not recognized as an authenticator by itself"
+   },
+   "relevant": true,
+   "piece": "biometric needs physical authenticator",
+   "quote": "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison."
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0133",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Biometric template protection schemes provide a method for revoking biometric\ncharacteristics that are comparable to other authentication factors (e.g., PKI\ncertificates, passwords). However, the availability of such solutions is limited. • Biometric characteristics do not constitute secrets. They can often be obtained\nonline or otherwise without consent. A facial image can be obtained by taking a\npicture; latent fingerprints can be obtained from objects someone touches; and\niris patterns can be captured with high-resolution cameras. While presentation\nattack detection (PAD) technologies can mitigate the risks of these types of attacks,\nadditional trust in the sensor or biometric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0249",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 78",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nprocessing of attributes may carry different privacy risks that call for obtaining consent\nor allowing subscribers more control over the use or disclosure of specific attributes\n(i.e., manageability). Subscriber consent must be meaningful. Therefore, as stated in\nSec. 2.4.3, when CSPs use consent measures, the subscriber’s acceptance of additional\nuses shall not be a condition of providing authentication services. Consult the SAOP if there are questions about whether the proposed processing falls\noutside of the scope of the permitted processing or appropriate privacy risk mitigation\nmeasures. 7.4. Agency-Specific Privacy Compliance\nSection 2.4.3 describes specific compliance obligations for federal CSPs.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0257",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nneeds. Furthermore, usability considerations and their implementations are sensitive\nto many factors that prevent a one-size-fits-all solution. For example, a font size that\nworks in a desktop computing environment may force text to scroll off of a small OTP\nauthenticator screen. Performing a usability evaluation on the selected authenticator\nis a critical component of implementation. It is important to conduct evaluations with\nrepresentative users, set realistic goals and tasks, and identify appropriate contexts of\nuse. Guidelines and considerations are described from the users’ perspective. Section 508 of the Rehabilitation Act of 1973 [Section508] was enacted to eliminate\nbarriers in information technology and require federal agencies to make electronic and\ninformation technology accessible to people with disabilities.",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0390",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A392:E392",
+   "text": "Control Identifier: IA-2(2) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Multi-factor Authentication to Non-privileged Accounts | Control Text: Implement multi-factor authentication for access to non-privileged accounts. | Discussion: Multi-factor authentication requires the use of two or more different factors to achieve authentication. The authentication factors are defined as follows: something you know (e.g., a personal identification number [PIN]), something you have (e.g., a physical authenticator such as a cryptographic private key), or something you are (e.g., a biometric). Multi-factor authentication solutions that feature physical authenticators include hardware authenticators that provide time-based or challenge-response outputs and smart cards such as the U.S. Government Personal Identity Verification card or the DoD Common Access Card. In addition to authenticating users at the system level, organizations may also employ authentication mechanisms at the application level, at their discretion, to provide increased information security. Regardless of the type of access (i.e., local, network, remote), non-privileged accounts are authenticated using multi-factor options appropriate for the level of risk. Organizations can provide additional security measures, such as additional or more rigorous authentication mechanisms, for specific types of access. | Related Controls: AC-5.",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0283",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 87",
+   "text": "ample, for\nrate limiting (i.e., throttling), inform users of the time period they have to wait until their\nnext attempt. Typical Usage\nThe three biometric modalities that are most commonly used for authentication are\nfingerprint, facial comparison, and iris comparison. 76",
+   "found_by": {
+    "bge": 15,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0261",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Provide information on the use and maintenance of the authenticator (e.g., what\nto do if the authenticator is lost or stolen) and instructions for use, especially if\nthere are different requirements for first-time use or initialization. • Users will need to remember to have their authenticator readily available. Consider the need for alternative authentication options to protect against loss,\ndamage, or other negative impacts on the original authenticator and the potential\nloss of battery power, if applicable. • Alternative authentication options based on AAL requirements allow users\nto choose an authenticator based on their context, goals, and tasks (e.g., the\nfrequency and immediacy of the task). Alternative authentication options also\nhelp address availability issues that may occur with a particular authenticator.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0291",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "ubscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations. • Some subscribers may have conditions that interfere with fingerprint collection,\nsuch as missing fingers, degraded fingerprints (e.g., from working with chemicals\nor extensively using their hands), or dexterity problems. • The cost of hardware-based authenticators may be beyond the means of some\nsubscribers. • Accurate manual entry of passwords may be difficult for subscribers with mobility\nand dexterity-related physical disabilities. • Certain authenticator types may be challenging for subscribers with intellectual,\ndevelopmental, learning, or neurocognitive difficulties. • Lower-income subscribers are less likely to have up-to-date devices that are\nrequired by some authentication modes. • Subscribers with less technological skill may need help to enter OTP codes from\none device to another. 79",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0272",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 84",
+   "text": "lude the following:\n• User experience during entry of look-up secrets\n– Consider the complexity and size of the prompts. There are greater usability\nimplications with larger subsets of secrets that a user is prompted to look\nup. Both the cognitive workload and physical difficulty for entry should be\nconsidered. 8.1.2.3. Out-of-Band\nTypical Usage\nOut-of-band authentication requires that users have access to a primary and secondary\ncommunication channel. Usability considerations for typical usage include the following:\n• Notify users of the receipt of a secret on a lockable device. If the out-of-band\ndevice is locked, authentication to the device should be required to access the\nsecret. • Depending on the implementation, consider form-factor constraints, which are\nparticularly problematic when users must enter text on mobile devices. Providing\nlarger touch areas will improve usability for entering secrets on mobile devices.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0119",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0339",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 105",
+   "text": "rmation. B.4. Sharing\nCybersecurity guidelines have historically cautioned against sharing authenticators\nbetween users. Rather, different users are expected to maintain their own unique\nauthenticators. Despite this, authenticator and password sharing occurs within some\nuser groups and applications to allow individuals to share access to a digital account. As indicated in Table 5, some syncable authenticator implementations have embraced\nthis user behavior and established methods for sharing authentication keys between\ndifferent users. Further, some implementations actively encourage sharing syncable\nauthenticators as a convenient and more secure alternative to sharing passwords for\ncommon services. For enterprise use cases, concerns over sharing keys can be effectively mitigated\nusing device management techniques that limit the ability for keys to be moved off of\napproved devices or sync fabrics.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0702",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A704:E704",
+   "text": "Control Identifier: PT-5(1) | Control (or Control Enhancement) Name: Privacy Notice | Just-in-time Notice | Control Text: Present notice of personally identifiable information processing to individuals at a time and location where the individual provides personally identifiable information or in conjunction with a data action, or [Assignment: organization-defined frequency]. | Discussion: Just-in-time notices inform individuals of how organizations process their personally identifiable information at a time when such notices may be most useful to the individuals. Individual assumptions about how personally identifiable information will be processed might not be accurate or reliable if time has passed since the organization last presented notice or the circumstances under which the individual was last provided notice have changed. A just-in-time notice can explain data actions that organizations have identified as potentially giving rise to greater privacy risk for individuals. Organizations can use a just-in-time notice to update or remind individuals about specific data actions as they occur or highlight specific changes that occurred since last presenting notice. A just-in-time notice can be used in conjunction with just-in-time consent to explain what will occur if consent is declined. Organizations use discretion to determine when to use a just-in-time notice and may use supporting information on user demographics, focus groups, or surveys to learn about users’ privacy interests and concerns. | Related Controls: PM-21.",
+   "found_by": {
+    "bge": null,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0226",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "lse match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica. Subscribers sometimes intentionally collude with attackers, and virtually nothing can be\ndone from an authentication perspective to prevent these attacks. With this caveat in\nmind, threats to the authenticators used for digital authentication are listed in Table 3\nalong with some examples. Table 3. Authenticator threats\nContinued on next page\n58",
+   "found_by": {
+    "bge": null,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0398",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A400:E400",
+   "text": "Control Identifier: IA-2(10) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Single Sign-on | Control Text: Provide a single sign-on capability for [Assignment: organization-defined system accounts and services]. | Discussion: Single sign-on enables users to log in once and gain access to multiple system resources. Organizations consider the operational efficiencies provided by single sign-on capabilities with the risk introduced by allowing access to multiple systems via a single authentication event. Single sign-on can present opportunities to improve system security, for example by providing the ability to add multi-factor authentication for applications and systems (existing and new) that may not be able to natively support multi-factor authentication. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0699",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A701:E701",
+   "text": "Control Identifier: PT-4(2) | Control (or Control Enhancement) Name: Consent | Just-in-time Consent | Control Text: Present [Assignment: organization-defined consent mechanisms] to individuals at [Assignment: organization-defined frequency] and in conjunction with [Assignment: organization-defined personally identifiable information processing]. | Discussion: Just-in-time consent enables individuals to participate in how their personally identifiable information is being processed at the time or in conjunction with specific types of data processing when such participation may be most useful to the individual. Individual assumptions about how personally identifiable information is being processed might not be accurate or reliable if time has passed since the individual last gave consent or the type of processing creates significant privacy risk. Organizations use discretion to determine when to use just-in-time consent and may use supporting information on demographics, focus groups, or surveys to learn more about individuals’ privacy interests and concerns. | Related Controls: PT-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0267",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "rompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur. • Prompt users to save their work before a fixed reauthentication timeout occurs,\nregardless of user activity. • Clearly communicate how and where to acquire technical assistance (e.g., provide\nusers with a link to an online self-service feature, chat sessions, or a phone\nnumber for help desk support). Ideally, sufficient information can be provided to\nenable users to recover from intermittent events on their own without outside\nintervention. • Provide an accessible means for the subscriber to end their session (i.e., logoff). Subsequent sections describe usability considerations specific to a particular\nauthenticator. 8.1.2. Usability Considerations by Authenticator Type\nThe following sections describe other usability considerations that are specific to\nparticular authenticator types. 71",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0454",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A456:E456",
+   "text": "Control Identifier: IA-12(4) | Control (or Control Enhancement) Name: Identity Proofing | In-person Validation and Verification | Control Text: Require that the validation and verification of identity evidence be conducted in person before a designated registration authority. | Discussion: In-person proofing reduces the likelihood of fraudulent credentials being issued because it requires the physical presence of individuals, the presentation of physical identity documents, and actual face-to-face interactions with designated registration authorities. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0341",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe risk of sharing posed by this new class of authenticators is not unique. It applies to\nall authenticator types, some of which are weaker than syncable authenticators. Any\nauthenticator can be shared by a user who is determined to share it. Users can actively\nshare passwords, OTPs, out-of-band authenticators, and even push-based authentication\nevents that allow a designee (whether formal or not) to authenticate on behalf of an end\nuser. Agencies determine which authenticators they will accept for their applications based on\nthe specific risks, threats, and usability considerations they face. Syncable authenticators\nmay be offered as a new option for applications that seek to implement up to AAL2. The\ntrade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5.",
+   "found_by": {
+    "bge": null,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0792",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A794:E794",
+   "text": "Control Identifier: SA-8(28) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Acceptable Security | Control Text: Implement the security design principle of acceptable security in [Assignment: organization-defined systems or system components]. | Discussion: The principle of acceptable security requires that the level of privacy and performance that the system provides is consistent with the users’ expectations. The perception of personal privacy may affect user behavior, morale, and effectiveness. Based on the organizational privacy policy and the system design, users should be able to restrict their actions to protect their privacy. When systems fail to provide intuitive interfaces or meet privacy and performance expectations, users may either choose to completely avoid the system or use it in ways that may be inefficient or even insecure. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0349",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A351:E351",
+   "text": "Control Identifier: CP-4(5) | Control (or Control Enhancement) Name: Contingency Plan Testing | Self-challenge | Control Text: Employ [Assignment: organization-defined mechanisms] to [Assignment: organization-defined system or system component] to disrupt and adversely affect the system or system component. | Discussion: Often, the best method of assessing system resilience is to disrupt the system in some manner. The mechanisms used by the organization could disrupt system functions or system services in many ways, including terminating or disabling critical system components, changing the configuration of system components, degrading critical functionality (e.g., restricting network bandwidth), or altering privileges. Automated, on-going, and simulated cyber-attacks and service disruptions can reveal unexpected functional dependencies and help the organization determine its ability to ensure resilience in the face of an actual cyber-attack. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0434",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A436:E436",
+   "text": "Control Identifier: IA-5(17) | Control (or Control Enhancement) Name: Authenticator Management | Presentation Attack Detection for Biometric Authenticators | Control Text: Employ presentation attack detection mechanisms for biometric-based authentication. | Discussion: Biometric characteristics do not constitute secrets. Such characteristics can be obtained by online web accesses, taking a picture of someone with a camera phone to obtain facial images with or without their knowledge, lifting from objects that someone has touched (e.g., a latent fingerprint), or capturing a high-resolution image (e.g., an iris pattern). Presentation attack detection technologies including liveness detection, can mitigate the risk of these types of attacks by making it difficult to produce artifacts intended to defeat the biometric sensor. | Related Controls: AC-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0260",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 80",
+   "text": "iate IAL,\nAAL, and federation assurance level (FAL) if they already have a subscriber account with\nan identity provider. Users may understand some authenticators better than others and\nhave different levels of trust based on their understanding and experience. Positive user authentication experiences are integral to achieving desired business\noutcomes. Therefore, organizations should strive to consider authenticators from the\nusers’ perspective. The overarching authentication usability goal is to minimize user\nburden and authentication friction (e.g., the number of times a user has to authenticate,\nthe steps involved, the amount of information they have to track). Single sign-on (SSO)\nexemplifies one such minimization strategy. Usability considerations that are applicable to most authenticators include the following:\n69",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0007",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A9:E9",
+   "text": "Control Identifier: AC-2(6) | Control (or Control Enhancement) Name: Account Management | Dynamic Privilege Management | Control Text: Implement [Assignment: organization-defined dynamic privilege management capabilities]. | Discussion: In contrast to access control approaches that employ static accounts and predefined user privileges, dynamic access control approaches rely on runtime access control decisions facilitated by dynamic privilege management, such as attribute-based access control. While user identities remain relatively constant over time, user privileges typically change more frequently based on ongoing mission or business requirements and the operational needs of organizations. An example of dynamic privilege management is the immediate revocation of privileges from users as opposed to requiring that users terminate and restart their sessions to reflect changes in privileges. Dynamic privilege management can also include mechanisms that change user privileges based on dynamic rules as opposed to editing specific user profiles. Examples include automatic adjustments of user privileges if they are operating out of their normal work times, if their job function or assignment changes, or if systems are under duress or in emergency situations. Dynamic privilege management includes the effects of privilege changes, for example, when there are changes to encryption keys used for communications. | Related Controls: AC-16.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0275",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 85",
+   "text": "tput allows at least one minute between changes but ideally\nallows users two full minutes, as specified in Sec. 3.1.4.1. Users need adequate\ntime to enter the authenticator output, including looking back and forth between\nthe single-factor OTP authenticator and the entry screen. 8.1.2.5. Multi-Factor OTP\nTypical Usage\nUsers access the OTP generated by the multi-factor OTP authenticator through a second\nauthentication factor. The OTP is typically displayed on the device, and the user manually\nenters it during the session being authenticated. The second authentication factor may\nbe achieved through some kind of integral entry pad to enter a password or an integral\nbiometric (e.g., fingerprint) reader. Usability considerations for the additional factor also\napply (see Sec. 8.1.2.1 for passwords and Sec. 8.1.4 for biometrics used in multi-factor\nauthenticators).",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0004",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 3",
+   "text": "ity systems without the express approval of appropriate\nfederal officials exercising policy authority over such systems. This guideline is consistent\nwith the requirements of the Office of Management and Budget (OMB) Circular A-130. Nothing in this publication should be taken to contradict the standards and guidelines\nmade mandatory and binding on federal agencies by the Secretary of Commerce\nunder statutory authority. Nor should these guidelines be interpreted as altering or\nsuperseding the existing authorities of the Secretary of Commerce, Director of the\nOMB, or any other federal official. This publication may be used by nongovernmental\norganizations on a voluntary basis and is not subject to copyright in the United States. Attribution would, however, be appreciated by NIST. NIST Technical Series Policies\nCopyright, Fair Use, and Licensing Statements\nNIST Technical Series Publication Identifier Syntax",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0392",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 126",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nsingle sign-on (SSO)\nAn authentication process by which one account and its authenticators are used to\naccess multiple applications in a seamless manner, generally implemented with a\nfederation protocol. social engineering\nThe act of deceiving an individual into revealing sensitive information, obtaining\nunauthorized access, or committing fraud by associating with the individual to gain\nconfidence and trust. subject\nA person, organization, device, hardware, network, software, or service. In these\nguidelines, a subject is a natural person. subscriber\nAn individual enrolled in the CSP identity service. subscriber account\nAn account established by the CSP for each subscriber enrolled in its identity service that\ncontains information about the subscriber and a record of any authenticators registered\nto the subscriber.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0318",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 99",
+   "text": "ependent of its length, there is no reason to\nprohibit the use of lengthy passwords (or passphrases) if the user wishes. However,\nextremely long passwords (perhaps megabytes long) could require excessive processing\ntime to hash, so it is reasonable to have some limit. A.3. Complexity\nComposition rules are commonly used in an attempt to increase the difficulty of\nguessing user-chosen passwords. However, research has shown that users respond in\nvery predictable ways to the requirements imposed by composition rules [Policies]. For example, a user who might have chosen “password” as their password would be\nrelatively likely to choose “Password1” if required to include an uppercase letter and a\nnumber or “Password1!” if a symbol is also required. Users also express frustration when online services reject their attempts to create\ncomplex passwords. Many services reject passwords with spaces and various special\ncharacters.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0000",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Purpose, para 1",
+   "text": "Our Data Inventory Policy aims to establish a comprehensive framework for identifying, classifying, and managing the data assets within our organization. This policy aims to provide clear guidelines and procedures for documenting the types, locations, and sensitivity levels of our data and defining ownership and accountability. This policy seeks to enhance data governance, protect sensitive information, and ensure compliance with privacy regulations and data protection requirements by implementing effective data inventory practices. Through regular data audits, mapping exercises, and classification standards, we strive to improve data visibility, enable effective data protection measures, and minimize the risk of unauthorized access or data breaches. By prioritizing data inventory management, we enhance our overall cybersecurity posture, reduce data-related risks, and maintain the trust and confidence of our stakeholders.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

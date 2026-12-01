@@ -62,3 +62,7 @@ def test_runs_with_no_shared_questions_have_p_one():
     rows, _ = rescore(_run(_row()), GOLD)
     other = [dict(rows[0], id="z-99")]
     assert "1.0" in paired_table([("a", {}, rows), ("b", {}, other)])
+
+
+def test_comparison_table_has_recall_and_ndcg_columns():
+    assert "| context recall | nDCG |" in comparison_table([("e", {}, [])])

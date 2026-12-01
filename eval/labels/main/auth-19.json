@@ -1,0 +1,397 @@
+{
+ "id": "auth-19",
+ "key_terms": [
+  "five consecutive failed"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0137",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2.3.3. Injection Attack Detection\nThe biometric system SHALL allow no more than five consecutive failed authentication\nattempts or 10 consecutive failed attempts if PAD is implemented and meets the above\nrequirements. Once that limit has been reached, the biometric authenticator SHALL\nimpose a delay of at least 30 seconds before each subsequent attempt with an overall\nlimit of no more than 50 consecutive failed authentication attempts or 100 if PAD is\nimplemented due to the mitigation of presentation attacks. Once the overall limit is\nreached, the biometric system SHALL disable biometric authentication and offer another\nfactor (e.g., a different biometric modality or an activation secret if it is not a required\nfactor) if such an alternative method is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 5,
+    "key_term": "five consecutive failed"
+   },
+   "relevant": true,
+   "piece": [
+    "five failed",
+    "ten with PAD"
+   ],
+   "quote": "system SHALL allow no more than five consecutive failed authentication attempts or 10"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0120",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures. The activation secret or biometric sample and any biometric\ndata derived from the biometric sample (e.g., a fingerprint image and feature locations\nproduced by a fingerprint feature extractor) SHALL be erased after an authentication\ntransaction. 3.1.7.2. Multi-Factor Cryptographic Verifiers\nThe requirements for a multi-factor cryptographic verifier are identical to those for\na single-factor cryptographic verifier, as described in Sec. 3.1.6.2. Some multi-factor\nauthenticators include flags to indicate whether an activation factor was used. If such\na flag is present and indicates that an activation factor was not used, the authentication\n28",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0136",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "rprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used. Testing the biometric system for deployment SHOULD demonstrate\nan impostor attack presentation accept rate (IAPAR) of less than 0.07. Presentation\nattack resistance SHOULD be tested in accordance with Clause 13 of [ISO/IEC30107-3]\nfollowing security evaluation methodologies in [ISO/IEC19792] or [ISO/IEC19989-1] and\n[ISO/IEC19989-3]. The PAD decision MAY be made either locally on the claimant’s device\nor by a central verifier. 32",
+   "found_by": {
+    "bge": 3,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0291",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "ubscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations. • Some subscribers may have conditions that interfere with fingerprint collection,\nsuch as missing fingers, degraded fingerprints (e.g., from working with chemicals\nor extensively using their hands), or dexterity problems. • The cost of hardware-based authenticators may be beyond the means of some\nsubscribers. • Accurate manual entry of passwords may be difficult for subscribers with mobility\nand dexterity-related physical disabilities. • Certain authenticator types may be challenging for subscribers with intellectual,\ndevelopmental, learning, or neurocognitive difficulties. • Lower-income subscribers are less likely to have up-to-date devices that are\nrequired by some authentication modes. • Subscribers with less technological skill may need help to enter OTP codes from\none device to another. 79",
+   "found_by": {
+    "bge": 4,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0382",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 122",
+   "text": "operation of the biometric system. presentation attack detection (PAD)\nAutomated determination of a presentation attack. A subset of presentation attack\ndetermination methods (i.e., liveness detection) involves the measurement and analysis\nof anatomical characteristics or voluntary or involuntary reactions to determine whether\na biometric sample is being captured from a living subject that is present at the point of\ncapture. Privacy Impact Assessment (PIA)\nA method of analyzing how personal information is collected, used, shared, and\nmaintained. PIAs are used to identify and mitigate privacy risks throughout the\n111",
+   "found_by": {
+    "bge": 5,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0287",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 89",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Fingerprint usability considerations:\n– Users have to remember which fingers they used for initial enrollment. – The amount of moisture on the finger affects the sensor’s ability for\nsuccessful capture. – Additional factors that influence fingerprint capture quality include age, sex,\nand occupation (e.g., users who handle chemicals or work extensively with\ntheir hands may have degraded friction ridges). • Facial comparison usability considerations:\n– Users have to remember whether they wore any artifacts (e.g., glasses)\nduring enrollment, which affects facial recognition accuracy. – Differences in environmental lighting conditions may affect facial recognition\naccuracy. – Facial expressions affect facial recognition accuracy (e.g., smiling versus a\nneutral expression). – Facial poses affect facial recognition accuracy (e.g., looking down or away\nfrom the camera).",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0288",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 89",
+   "text": "s a\nneutral expression). – Facial poses affect facial recognition accuracy (e.g., looking down or away\nfrom the camera). • Iris comparison usability considerations:\n– Wearing colored contacts may affect iris recognition accuracy. – Users who have had eye surgery may need to re-enroll after surgery. – Differences in environmental lighting conditions may affect iris recognition\naccuracy, especially for certain iris colors. Intermittent Events\nSince biometrics are only permitted as a second factor for multi-factor authentication,\nusability considerations for intermittent events with the primary factor still apply. Intermittent events that may affect recognition accuracy using biometrics include:\n• Degraded fingerprints or finger injuries\n• Dirty, dry, or wet hands\n• Wearing gloves or a mask\n• Natural facial or weight changes over time\n• Eye surgery\nAcross all biometric modalities, usability considerations for intermittent events include\nthe following:\n78",
+   "found_by": {
+    "bge": 7,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0135",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "cy\nThe biometric system SHALL operate with an FMR [ISO/IEC2382-37] of one in 10000\nor better for all demographic groups. Demographic categories to be considered SHALL\ninclude sex and skin tone when these factors affect biometric performance. This\nFMR SHALL be achieved under the conditions of a conformant attack (i.e., zero-effort\nimpostor attempt), as defined in [ISO/IEC30107-1]. The biometric system SHOULD\ndemonstrate a false non-match rate (FNMR) of less than 5 %. Biometric performance\nSHALL be tested in accordance with [ISO/IEC19795-1]. The biometric system SHALL\nbe configured with a fixed threshold; it is not feasible to change the threshold for each\ndemographic. 3.2.3.2. Presentation Attack Detection\nThe biometric system SHOULD implement PAD for iris and fingerprint modalities and\nSHALL implement PAD for facial recognition. Biometric comparison based on voice\nSHALL NOT be used.",
+   "found_by": {
+    "bge": 8,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0133",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 43",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• Biometric template protection schemes provide a method for revoking biometric\ncharacteristics that are comparable to other authentication factors (e.g., PKI\ncertificates, passwords). However, the availability of such solutions is limited. • Biometric characteristics do not constitute secrets. They can often be obtained\nonline or otherwise without consent. A facial image can be obtained by taking a\npicture; latent fingerprints can be obtained from objects someone touches; and\niris patterns can be captured with high-resolution cameras. While presentation\nattack detection (PAD) technologies can mitigate the risks of these types of attacks,\nadditional trust in the sensor or biometric processing is required to ensure that\nPAD is operating in accordance with the needs of the CSP and the subscriber.",
+   "found_by": {
+    "bge": 9,
+    "bm25": 11,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0788",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A790:E790",
+   "text": "Control Identifier: SA-8(24) | Control (or Control Enhancement) Name: Security and Privacy Engineering Principles | Secure Failure and Recovery | Control Text: Implement the security design principle of secure failure and recovery in [Assignment: organization-defined systems or system components]. | Discussion: The principle of secure failure and recovery states that neither a failure in a system function or mechanism nor any recovery action in response to failure leads to a violation of security policy. The principle of secure failure and recovery parallels the principle of continuous protection to ensure that a system is capable of detecting (within limits) actual and impending failure at any stage of its operation (i.e., initialization, normal operation, shutdown, and maintenance) and to take appropriate steps to ensure that security policies are not violated. In addition, when specified, the system is capable of recovering from impending or actual failure to resume normal, degraded, or alternative secure operations while ensuring that a secure state is maintained such that security policies are not violated.\nFailure is a condition in which the behavior of a component deviates from its specified or expected behavior for an explicitly documented input. Once a failed security function is detected, the system may reconfigure itself to circumvent the failed component while maintaining security and provide all or part of the functionality of the original system, or it may completely shut itself down to prevent any further violation of security policies. For this to occur, the reconfiguration functions of the system are designed to ensure continuous enforcement of security policy during the various phases of reconfiguration.\nAnother technique that can be used to recover from failures is to perform a rollback to a secure state (which may be the initial state) and then either shutdown or replace the service or component that failed such that secure operations may resume. Failure of a component may or may not be detectable to the components using it. The principle of secure failure indicates that components fail in a state that denies rather than grants access. For example, a nominally atomic operation interrupted before completion does not violate security policy and is designed to handle interruption events by employing higher-level atomicity and rollback mechanisms (e.g., transactions). If a service is being used, its atomicity properties are well-documented and characterized so that the component availing itself of that service can detect and handle interruption events appropriately. For example, a system is designed to gracefully respond to disconnection and support resynchronization and data consistency after disconnection.\nFailure protection strategies that employ replication of policy enforcement mechanisms, sometimes called defense in depth, can allow the system to continue in a secure state even when one mechanism has failed to protect the system. If the mechanisms are similar, however, the additional protection may be illusory, as the adversary can simply attack in series. Similarly, in a networked system, breaking the security on one system or service may enable an attacker to do the same on other similar replicated systems and services. By employing multiple protection mechanisms whose features are significantly different, the possibility of attack replication or repetition can be reduced. Analyses are conducted to weigh the costs and benefits of such redundancy techniques against increased resource usage and adverse effects on the overall system performance. Additional analyses are conducted as the complexity of these mechanisms increases, as could be the case for dynamic behaviors. Increased complexity generally reduces trustworthiness. When a resource cannot be continuously protected, it is critical to detect and repair any security breaches before the resource is once again used in a secure context. | Related Controls: CP-10, CP-12, SC-7, SC-8, SC-24, SI-13.",
+   "found_by": {
+    "bge": 10,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0099",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 34",
+   "text": "factor SHALL meet the requirements of Sec. 3.2.3, including limits\non the number of consecutive authentication failures. The password or biometric sample\nused for activation and any biometric data derived from the biometric sample (e.g., a\nfingerprint image and feature locations produced by a fingerprint feature extractor)\nSHALL be erased immediately after an authentication operation. 3.1.4. Single-Factor OTP\nA single-factor OTP generates one-time passwords (OTPs). This category includes\nhardware devices and software-based OTP generators that are installed on devices\nsuch as mobile phones. These authenticators have an embedded secret that is used\nas the seed for generating OTPs and do not require activation through a second factor. The OTP is displayed on the authenticator and manually input for transmission to the\nverifier, thereby proving possession and control of the authenticator.",
+   "found_by": {
+    "bge": 11,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0079",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A81:E81",
+   "text": "Control Identifier: AC-7(3) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Biometric Attempt Limiting | Control Text: Limit the number of unsuccessful biometric logon attempts to [Assignment: organization-defined number]. | Discussion: Biometrics are probabilistic in nature. The ability to successfully authenticate can be impacted by many factors, including matching performance and presentation attack detection mechanisms. Organizations select the appropriate number of attempts for users based on organizationally-defined factors. | Related Controls: IA-3.",
+   "found_by": {
+    "bge": 12,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0226",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 69",
+   "text": "lse match may occur. For example,\nan attacker may obtain a copy of the subscriber’s fingerprint and construct a\nreplica. Subscribers sometimes intentionally collude with attackers, and virtually nothing can be\ndone from an authentication perspective to prevent these attacks. With this caveat in\nmind, threats to the authenticators used for digital authentication are listed in Table 3\nalong with some examples. Table 3. Authenticator threats\nContinued on next page\n58",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0299",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 93",
+   "text": "(2023) Information technology\n— Biometric presentation attack detection — Part 1: Framework (ISO, Geneva,\nSwitzerland). Available at https://www.iso.org/standard/83828.html\n[ISO/IEC30107-3] International Standards Organization (2023) Information technology\n— Biometric presentation attack detection — Part 3: Testing and reporting (ISO, Geneva,\nSwitzerland). Available at https://www.iso.org/standard/79520.html\n[Managers] Lyastani SG, Schilling M, Fahl S, Backes M, Bugiel S (2018) Better managed\nthan memorized? Studying the Impact of Managers on Password Strength and Reuse. 27th USENIX Security Symposium (USENIX Security 18) (USENIX Association, Baltimore,\n82",
+   "found_by": {
+    "bge": 14,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0434",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A436:E436",
+   "text": "Control Identifier: IA-5(17) | Control (or Control Enhancement) Name: Authenticator Management | Presentation Attack Detection for Biometric Authenticators | Control Text: Employ presentation attack detection mechanisms for biometric-based authentication. | Discussion: Biometric characteristics do not constitute secrets. Such characteristics can be obtained by online web accesses, taking a picture of someone with a camera phone to obtain facial images with or without their knowledge, lifting from objects that someone has touched (e.g., a latent fingerprint), or capturing a high-resolution image (e.g., an iris pattern). Presentation attack detection technologies including liveness detection, can mitigate the risk of these types of attacks by making it difficult to produce artifacts intended to defeat the biometric sensor. | Related Controls: AC-7.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 2,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0293",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 92",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nReferences\nThis section is informative. [Blocklists] Habib H, Colnago J, Melicher W, Ur B, Segreti S, Bauer L, Christin N, Cranor L\n(2017) Password Creation in the Presence of Blacklists. Proceedings 2017 Workshop on\nUsable Security (Internet Society, San Diego, CA). https://doi.org/10.14722/usec.2017. 23043\n[CMVP] National Institute of Standards and Technology (2025), Cryptographic Module\nValidation Program. Available at https://csrc.nist.gov/Projects/Cryptographic-Module-\nValidation-Program\n[Composition] Komanduri S, Shay R, Kelley PG, Mazurek ML, Bauer L, Christin N, Cranor\nLF, Egelman S (2011) Of Passwords and People: Measuring the Effect of Password-\nComposition Policies. Proceedings of the SIGCHI Conference on Human Factors in\nComputing Systems (ACM, New York, NY), pp 2595–2604. Available at https://www.ece.",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0398",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "n 3.1.3.4: Recognizes multi-factor out-of-band authenticators that require an\nactivation factor\n• Section 3.1.4 and Sec. 3.1.5: Removes “devices” from the authenticator name to\nrecognize OTP applications\n• Section 3.1.6 and Sec. 3.1.7: Removes “software” and “device” distinction from\nthe authenticator name and refers to them as “authenticator characteristics”\n• Section 3.1.7.3: Adds requirements for authentication using subscriber-controlled\nwallets\n• Section 3.1.7.4 and Appendix B: Adds requirements for syncable authenticators\n• Section 3.2.3: Updates biometric performance requirements and metrics\n• Section 3.2.3.2: Requires PAD for facial recognition and prohibits biometric\ncomparison based on voice\n• Section 3.2.5: Adds a definition and updates requirements for phishing-resistant\nauthenticators\n117",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0079",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "(or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length. 3.1.2.2. Look-Up Secret Verifiers\nVerifiers of look-up secrets SHALL prompt the claimant for a secret from their\nauthenticator. A secret from a look-up secret authenticator SHALL be used successfully\nonly once. If the look-up secret is derived from a grid card, each grid cell SHOULD be\nused only once, which limits the number of authentications that can be accomplished\nusing look-up secrets. A very long list of secrets is potentially required. Verifiers SHALL store look-up secrets in a form that is resistant to offline attacks. All look-\nup secrets SHALL be stored in a hashed form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0076",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A78:E78",
+   "text": "Control Identifier: AC-7 | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Control Text: a. Enforce a limit of [Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]; and\nb. Automatically [Selection (one or more): lock the account or node for an [Assignment: organization-defined time period]; lock the account or node until released by an administrator; delay next logon prompt per [Assignment: organization-defined delay algorithm]; notify system administrator; take other [Assignment: organization-defined action]] when the maximum number of unsuccessful attempts is exceeded. | Discussion: The need to limit unsuccessful logon attempts and take subsequent action when the maximum number of attempts is exceeded applies regardless of whether the logon occurs via a local or network connection. Due to the potential for denial of service, automatic lockouts initiated by systems are usually temporary and automatically release after a predetermined, organization-defined time period. If a delay algorithm is selected, organizations may employ different algorithms for different components of the system based on the capabilities of those components. Responses to unsuccessful logon attempts may be implemented at the operating system and the application levels. Organization-defined actions that may be taken when the number of allowed consecutive invalid logon attempts is exceeded include prompting the user to answer a secret question in addition to the username and password, invoking a lockdown mode with limited user capabilities (instead of full lockout), allowing users to only logon from specified Internet Protocol (IP) addresses, requiring a CAPTCHA to prevent automated attacks, or applying user profiles such as location, time of day, IP address, device, or Media Access Control (MAC) address. If automatic system lockout or execution of a delay algorithm is not implemented in support of the availability objective, organizations consider a combination of other actions to help prevent brute force attacks. In addition to the above, organizations can prompt users to respond to a secret question before the number of allowed unsuccessful logon attempts is exceeded. Automatically unlocking an account after a specified period of time is generally not permitted. However, exceptions may be required based on operational mission or need. | Related Controls: AC-2, AC-9, AU-2, AU-6, IA-5.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0454",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A456:E456",
+   "text": "Control Identifier: IA-12(4) | Control (or Control Enhancement) Name: Identity Proofing | In-person Validation and Verification | Control Text: Require that the validation and verification of identity evidence be conducted in person before a designated registration authority. | Discussion: In-person proofing reduces the likelihood of fraudulent credentials being issued because it requires the physical presence of individuals, the presentation of physical identity documents, and actual face-to-face interactions with designated registration authorities. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0131",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "c. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader). This measurement is subject to noise and presentation\nvariations that require setting an acceptance threshold based on the differences\nbetween the measured biometric and the reference against which it is being compared. Due to these factors, there is some probability that a comparison will not result in\na match, which is referred to as a false non-match rate (FNMR). Similarly, there is a\nprobability that an impostor comparison will result in a match, referred to as a false\nmatch rate (FMR). A high-quality biometric system has both a very low FMR and\nFNMR. The chosen threshold usually emphasizes a low FMR to maximize security since\nfalse non-matches can often be mitigated by repeating the measurement or using an\nalternative authentication method. For a variety of reasons, this document supports only a limited use of biometrics for\nauthentication.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0154",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 48",
+   "text": "intervention can be used to prove intent (e.g., a claimant entering\nan authenticator output from an OTP authenticator). Cryptographic authenticators that\nrequire claimant action for each authentication or reauthentication operation can also\nbe used to establish intent (e.g., by pushing a button or reinsertion). The presentation of biometric characteristics does not always establish authentication\nintent. For example, using a front-facing camera on a mobile phone to capture a face\nbiometric does not necessarily constitute intent, as it can be reasonably expected to\ncapture a face image while the device is used for other non-authentication purposes. In these scenarios, an explicit mechanism (e.g., tapping a software or physical button)\nSHALL be provided to establish authentication intent. 3.2.9. Restricted Authenticators\nAs threats evolve, authenticators’ ability to resist attacks typically degrades.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0381",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 122",
+   "text": "ier/RP and tricked into revealing information that can be used to\nmasquerade as that subscriber to the real verifier/RP. phishing resistance\nThe ability of the authentication protocol to prevent the disclosure of authentication\nsecrets and valid authenticator outputs to an impostor verifier without reliance on the\nvigilance of the claimant. physical authenticator\nAn authenticator that the claimant proves possession of as part of an authentication\nprocess. possession and control of an authenticator\nThe ability to activate and use the authenticator in an authentication protocol. predictability\nEnabling reliable assumptions by individuals, owners, and operators about personal\ninformation and its processing by an information system. [NISTIR8062]\npresentation attack\nPresentation to the biometric data capture subsystem with the goal of interfering with\nthe operation of the biometric system. presentation attack detection (PAD)\nAutomated determination of a presentation attack.",
+   "found_by": {
+    "bge": null,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0429",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A431:E431",
+   "text": "Control Identifier: IA-5(12) | Control (or Control Enhancement) Name: Authenticator Management | Biometric Authentication Performance | Control Text: For biometric-based authentication, employ mechanisms that satisfy the following biometric quality requirements [Assignment: organization-defined biometric quality requirements]. | Discussion: Unlike password-based authentication, which provides exact matches of user-input passwords to stored passwords, biometric authentication does not provide exact matches. Depending on the type of biometric and the type of collection mechanism, there is likely to be some divergence from the presented biometric and the stored biometric that serves as the basis for comparison. Matching performance is the rate at which a biometric algorithm correctly results in a match for a genuine user and rejects other users. Biometric performance requirements include the match rate, which reflects the accuracy of the biometric matching algorithm used by a system. | Related Controls: AC-7.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0349",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A351:E351",
+   "text": "Control Identifier: CP-4(5) | Control (or Control Enhancement) Name: Contingency Plan Testing | Self-challenge | Control Text: Employ [Assignment: organization-defined mechanisms] to [Assignment: organization-defined system or system component] to disrupt and adversely affect the system or system component. | Discussion: Often, the best method of assessing system resilience is to disrupt the system in some manner. The mechanisms used by the organization could disrupt system functions or system services in many ways, including terminating or disabling critical system components, changing the configuration of system components, degrading critical functionality (e.g., restricting network bandwidth), or altering privileges. Automated, on-going, and simulated cyber-attacks and service disruptions can reveal unexpected functional dependencies and help the organization determine its ability to ensure resilience in the face of an actual cyber-attack. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0280",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A282:E282",
+   "text": "Control Identifier: CM-3(6) | Control (or Control Enhancement) Name: Configuration Change Control | Cryptography Management | Control Text: Ensure that cryptographic mechanisms used to provide the following controls are under configuration management: [Assignment: organization-defined controls]. | Discussion: The controls referenced in the control enhancement refer to security and privacy controls from the control catalog. Regardless of the cryptographic mechanisms employed, processes and procedures are in place to manage those mechanisms. For example, if system components use certificates for identification and authentication, a process is implemented to address the expiration of those certificates. | Related Controls: SC-12.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0630",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A632:E632",
+   "text": "Control Identifier: PL-8(1) | Control (or Control Enhancement) Name: Security and Privacy Architectures | Defense in Depth | Control Text: Design the security and privacy architectures for the system using a defense-in-depth approach that:\n(a) Allocates [Assignment: organization-defined controls] to [Assignment: organization-defined locations and architectural layers]; and\n(b) Ensures that the allocated controls operate in a coordinated and mutually reinforcing manner. | Discussion: Organizations strategically allocate security and privacy controls in the security and privacy architectures so that adversaries must overcome multiple controls to achieve their objective. Requiring adversaries to defeat multiple controls makes it more difficult to attack information resources by increasing the work factor of the adversary; it also increases the likelihood of detection. The coordination of allocated controls is essential to ensure that an attack that involves one control does not create adverse, unintended consequences by interfering with other controls. Unintended consequences can include system lockout and cascading alarms. The placement of controls in systems and organizations is an important activity that requires thoughtful analysis. The value of organizational assets is an important consideration in providing additional layering. Defense-in-depth architectural approaches include modularity and layering (see SA-8(3)), separation of system and user functionality (see SC-2), and security function isolation (see SC-3). | Related Controls: SC-2, SC-3, SC-29, SC-36.",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0363",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A365:E365",
+   "text": "Control Identifier: CP-8(1) | Control (or Control Enhancement) Name: Telecommunications Services | Priority of Service Provisions | Control Text: (a) Develop primary and alternate telecommunications service agreements that contain priority-of-service provisions in accordance with availability requirements (including recovery time objectives); and\n(b) Request Telecommunications Service Priority for all telecommunications services used for national security emergency preparedness if the primary and/or alternate telecommunications services are provided by a common carrier. | Discussion: Organizations consider the potential mission or business impact in situations where telecommunications service providers are servicing other organizations with similar priority of service provisions. Telecommunications Service Priority (TSP) is a Federal Communications Commission (FCC) program that directs telecommunications service providers (e.g., wireline and wireless phone companies) to give preferential treatment to users enrolled in the program when they need to add new lines or have their lines restored following a disruption of service, regardless of the cause. The FCC sets the rules and policies for the TSP program, and the Department of Homeland Security manages the TSP program. The TSP program is always in effect and not contingent on a major disaster or attack taking place. Federal sponsorship is required to enroll in the TSP program. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1154",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1156:E1156",
+   "text": "Control Identifier: SI-19(5) | Control (or Control Enhancement) Name: De-identification | Statistical Disclosure Control | Control Text: Manipulate numerical data, contingency tables, and statistical findings so that no individual or organization is identifiable in the results of the analysis. | Discussion: Many types of statistical analyses can result in the disclosure of information about individuals even if only summary information is provided. For example, if a school that publishes a monthly table with the number of minority students enrolled, reports that it has 10-19 such students in January, and subsequently reports that it has 20-29 such students in March, then it can be inferred that the student who enrolled in February was a minority. | Related Controls: None.",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0199",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "00-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3. Account Recovery Notification\nIn all cases, account recovery SHALL cause a notification to be sent to the subscriber or\ntheir designee, as described in Sec. 4.6. 4.3. Loss, Theft, Damage, and Compromise\nCompromised authenticators include those that have been lost, stolen, or subject\nto unauthorized duplication or that have activation factors that are no longer in\nthe subscriber’s control. Generally, one must assume that a lost authenticator\nhas been stolen or compromised by someone other than the legitimate holder of\nthe authenticator. Damaged or malfunctioning authenticators are also considered\ncompromised to guard against any possibility of the extraction of the authenticator’s\nsecret. The CSP SHALL suspend, invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0291",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A293:E293",
+   "text": "Control Identifier: CM-5(5) | Control (or Control Enhancement) Name: Access Restrictions for Change | Privilege Limitation for Production and Operation | Control Text: (a) Limit privileges to change system components and system-related information within a production or operational environment; and\n(b) Review and reevaluate privileges [Assignment: organization-defined frequency]. | Discussion: In many organizations, systems support multiple mission and business functions. Limiting privileges to change system components with respect to operational systems is necessary because changes to a system component may have far-reaching effects on mission and business processes supported by the system. The relationships between systems and mission/business processes are, in some cases, unknown to developers. System-related information includes operational procedures. | Related Controls: AC-2.",
+   "found_by": {
+    "bge": null,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  }
+ ]
+}

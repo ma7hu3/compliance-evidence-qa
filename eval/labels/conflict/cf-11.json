@@ -1,0 +1,542 @@
+{
+ "id": "cf-11",
+ "key_terms": [
+  "non-exportable",
+  "hardware-based authenticator"
+ ],
+ "candidates": [
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0051",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 14",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n3\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nauthentication requires that the claimant prove possession and control of the authenticator\nthrough a secure authentication protocol. Authenticator Assurance Level 2: AAL2 provides high confidence that the claimant controls\nauthenticator(s) bound to the subscriber’s account. Proof of possession and control of two\ndifferent authentication factors is required through secure authentication protocol(s). Approved\ncryptographic techniques are required at AAL2 and above. Authenticator Assurance Level 3: AAL3 provides very high confidence that the claimant\ncontrols authenticator(s) bound to the subscriber’s account. Authentication at AAL3 is based on\nproof of possession of a key through a cryptographic protocol.",
+   "found_by": {
+    "bge": 1,
+    "bm25": 1,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0037",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "are often different for authenticators and verifiers, with\nmore stringent requirements generally applying to verifiers. This is in recognition of the\npractical limitations on the certification of authenticators as well as the broader scope\nthat is often associated with a security breach at a verifier. 2.1. Authentication Assurance Level 1\nAAL1 provides basic confidence that the claimant controls an authenticator that is\nbound to the subscriber account. AAL1 requires either single-factor or multi-factor\nauthentication using a wide range of available authentication technologies. Verifiers\nSHOULD make multi-factor authentication options available at AAL1 and encourage their\nuse. Successful authentication requires that the claimant prove possession and control\nof the authenticator through a secure authentication protocol. 4",
+   "found_by": {
+    "bge": 2,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0119",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage). If accessible to the endpoint being authenticated,\nauthentication keys SHALL be strongly protected against unauthorized disclosure by\nusing access controls that limit access to the authentication keys to only those software\ncomponents that require access. External (non-embedded) cryptographic authenticators SHALL meet the requirements\nfor connected authenticators in Sec. 3.2.11. Each authentication event SHALL require\ninput and verification of the local activation factor. Authenticator activation secrets\nSHALL meet the requirements of Sec. 3.2.10. A biometric activation factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures.",
+   "found_by": {
+    "bge": 3,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0028",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nat higher AALs can effectively reduce the risk of attacks. A high-level summary of the\ntechnical requirements for each of the AALs is provided below; see Sec. 2 and Sec. 3 of\nthis document for specific normative requirements. Authentication Assurance Level 1: AAL1 provides basic confidence that the claimant\ncontrols an authenticator bound to the subscriber account being authenticated. AAL1\nrequires only single-factor authentication using a wide range of available authentication\ntechnologies. However, it is recommended that applications assessed at AAL1 offer\nmulti-factor authentication options. Successful authentication requires the claimant to\nprove possession and control of the authenticator. Authentication Assurance Level 2: AAL2 provides high confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated.",
+   "found_by": {
+    "bge": 4,
+    "bm25": 8,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "bge": 5,
+    "bm25": 2,
+    "key_term": "non-exportable"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "authenticator (see Sec. 3.2.5) with a non-exportable authentication key (see Sec. 3.2.13). To authenticate at"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0510",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A512:E512",
+   "text": "Control Identifier: MA-4 | Control (or Control Enhancement) Name: Nonlocal Maintenance | Control Text: a. Approve and monitor nonlocal maintenance and diagnostic activities;\nb. Allow the use of nonlocal maintenance and diagnostic tools only as consistent with organizational policy and documented in the security plan for the system;\nc. Employ strong authentication in the establishment of nonlocal maintenance and diagnostic sessions;\nd. Maintain records for nonlocal maintenance and diagnostic activities; and\ne. Terminate session and network connections when nonlocal maintenance is completed. | Discussion: Nonlocal maintenance and diagnostic activities are conducted by individuals who communicate through either an external or internal network. Local maintenance and diagnostic activities are carried out by individuals who are physically present at the system location and not communicating across a network connection. Authentication techniques used to establish nonlocal maintenance and diagnostic sessions reflect the network access requirements in IA-2. Strong authentication requires authenticators that are resistant to replay attacks and employ multi-factor authentication. Strong authenticators include PKI where certificates are stored on a token protected by a password, passphrase, or biometric. Enforcing requirements in MA-4 is accomplished, in part, by other controls. SP 800-63B provides additional guidance on strong authentication and authenticators. | Related Controls: AC-2, AC-3, AC-6, AC-17, AU-2, AU-3, IA-2, IA-4, IA-5, IA-8, MA-2, MA-5, PL-2, SC-7, SC-10.",
+   "found_by": {
+    "bge": 6,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0048",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.3. Authentication Assurance Level 3\nAAL3 provides very high confidence that the claimant controls authenticators that\nare bound to the subscriber account. Authentication at AAL3 is based on the proof of\npossession of a key through the use of a cryptographic protocol along with either an\nactivation factor or a password. AAL3 authentication requires the use of a cryptographic\nauthenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required. 2.3.1. Permitted Authenticator Types\nAAL3 authentication SHALL require one of the following authenticator combinations:\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\n• Single-factor cryptographic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2.",
+   "found_by": {
+    "bge": 7,
+    "bm25": 11,
+    "key_term": "non-exportable"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "a cryptographic authenticator with a non-exportable private key that provides phishing resistance. Approved"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0049",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 13",
+   "text": "ccessfully subvert the authentication\nprocess. Authentication at higher AALs can effectively reduce the risk of attacks. A high-level\nsummary of the technical requirements for each of the AALs is provided below; see Sections\n4 and 5 of this document for specific normative requirements. Authenticator Assurance Level 1: AAL1 provides some assurance that the claimant controls an\nauthenticator bound to the subscriber’s account. AAL1 requires either single-factor or multi-\nfactor authentication using a wide range of available authentication technologies. Successful",
+   "found_by": {
+    "bge": 8,
+    "bm25": 4,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0125",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 34",
+   "text": "the authenticator could be a suitably secure processor\nintegrated with the user endpoint itself (e.g., a hardware TPM). Although cryptographic devices\ncontain software, they differ from cryptographic software authenticators in that all embedded\nsoftware is under control of the CSP or issuer and that the entire authenticator is subject to all\napplicable FIPS 140 requirements at the AAL being authenticated. The secret key and its algorithm SHALL provide at least the minimum security length specified\nin the latest revision of SP 800-131A (112 bits as of the date of this publication). The challenge\nnonce SHALL be at least 64 bits in length. Approved cryptography SHALL be used. Single-factor cryptographic device authenticators SHOULD require a physical input (e.g., the\npressing of a button) in order to operate. This provides defense against unintended operation of\nthe device, which might occur if the endpoint to which it is connected is compromised.",
+   "found_by": {
+    "bge": 9,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0162",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 43",
+   "text": "oning SHALL use authenticated protected channels or be performed in\nperson to protect against man-in-the-middle attacks. Binding of multi-factor authenticators\nSHALL require multi-factor authentication or equivalent (e.g., association with the session in\nwhich identity proofing has been just completed) be used in order to bind the authenticator. The\nsame conditions apply when a key pair is generated by the authenticator and the public key is\nsent to the CSP.",
+   "found_by": {
+    "bge": 10,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0055",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 16",
+   "text": "lso be provided. Detailed normative requirements for authenticators and verifiers at each AAL are provided in\nSection 5. See SP 800-63 Section 6.2 for details on how to choose the most appropriate AAL. FIPS 140 requirements are satisfied by FIPS 140-2 or newer revisions. At IAL1, it is possible that attributes are collected and made available by the digital identity\nservice. Any PII or other personal information — whether self-asserted or validated — requires\nmulti-factor authentication. Therefore, agencies SHALL select a minimum of AAL2 when self-\nasserted PII or other personal information is made available online. Authenticator Assurance Level 1\nThis section is normative. AAL1 provides some assurance that the claimant controls an authenticator bound to the\nsubscriber’s account. AAL1 requires either single-factor or multi-factor authentication using a\nwide range of available authentication technologies.",
+   "found_by": {
+    "bge": 11,
+    "bm25": 20,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0126",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.2. General Authenticator Requirements\nThe following requirements apply to all types of authentication. 3.2.1. Physical Authenticators\nCSPs SHALL provide subscriber instructions for appropriately protecting the\nauthenticator against theft or loss. The CSP SHALL provide a mechanism to invalidate1\nthe authenticator immediately upon notification from a subscriber that the\nauthenticator’s loss, theft, or compromise is suspected. Possession and control of a physical authenticator are based on proof of possession\nof a secret associated with the authenticator. When an embedded secret (typically a\ncertificate and associated private key) is in the endpoint, its “device identity” can be\nconsidered a physical authenticator. However, this requires a secure authentication\nprotocol that is appropriate for the AAL being authenticated.",
+   "found_by": {
+    "bge": 12,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0077",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 22",
+   "text": " | Requirement |  |  | AAL1 |  |  | AAL2 |  |  | AAL3 | \nPermitted Authenticator Types |  |  | Memorized Secret; Look-Up Secret; Out-of-Band; SF OTP Device; MF OTP Device; SF Crypto Software; SF Crypto Device; MF Crypto Software; MF Crypto Device |  |  | MF OTP Device; MF Crypto Software; MF Crypto Device; or Memorized Secret plus: • Look-Up Secret • Out-of-Band • SF OTP Device • SF Crypto Software • SF Crypto Device |  |  | MF Crypto Device; SF Crypto Device plus Memorized Secret; SF OTP Device plus MF Crypto Device or Software; SF OTP Device plus SF Crypto Software plus Memorized Secret |  | \nFIPS 140 Verification |  |  | Level 1 (Government agency verifiers) |  |  | Level 1 (Government agency authenticators and verifiers) |  |  | Level 2 overall (MF authenticators) Level 1 overall (verifiers and SF Crypto Devices) Level 3 physical security (all authenticators) |  | ",
+   "found_by": {
+    "bge": 13,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0039",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 16",
+   "text": "subscriber that requires activation by a second\nauthentication factor\n• Single-factor cryptographic authentication (Sec. 3.1.6): Proof of possession\nand control via an authentication protocol of a cryptographic key held by the\nsubscriber\n• Multi-factor cryptographic authentication (Sec. 3.1.7): Proof of possession\nand control via an authentication protocol of a cryptographic key held by the\nsubscriber that requires activation by a second authentication factor\n2.1.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL1 SHALL use approved cryptography. In other words, they\nmust use approved algorithms, but the implementation need not be validated under\n[FIPS140]. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL1\nSHALL be validated to meet the requirements of [FIPS140] Level 1. 2.1.3.",
+   "found_by": {
+    "bge": 14,
+    "bm25": 9,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0115",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "phic authenticators that are being used\nat AAL3 must meet the authentication intent requirements of Sec. 3.2.8. 3.1.6.2. Single-Factor Cryptographic Verifiers\nSingle-factor cryptographic verifiers generate a challenge nonce, send it to the\ncorresponding authenticator, and use the authenticator output to verify possession\nof the authenticator. The authenticator output is highly dependent on the specific\ncryptographic authenticator and protocol used but is generally some type of signed\nmessage. The verifier has a public cryptographic key that corresponds to each authenticator. While\nboth types of keys SHALL be protected against modification, symmetric keys SHALL\nadditionally be protected against unauthorized disclosure by access controls that limit\naccess to the key to only those software components that require access.",
+   "found_by": {
+    "bge": 15,
+    "bm25": 10,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0106",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "entication is not phishing-resistant. [FIPS140] validation of OTP authenticators\nand verifiers is not required. 3.1.5.1. Multi-Factor OTP Authenticators\nMulti-factor OTP authenticators operate similarly to single-factor OTP authenticators (see\nSec. 3.1.4.1), except they require the presentation and verification of an activation factor\n(i.e., a password or a biometric characteristic) to obtain the OTP from the authenticator. Each use of the authenticator SHALL require the input of the activation factor. In addition to activation information, multi-factor OTP authenticators and verifiers\ncontain two persistent values: 1) a symmetric key that persists for the authenticator’s\nlifetime and 2) a nonce that is either changed each time the authenticator is used or\nbased on a real-time clock. The secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication).",
+   "found_by": {
+    "bge": 16,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0050",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "rs used at AAL3 SHALL use public-key\ncryptography to protect the authentication secrets from compromise of the verifier. Single-factor and multi-factor authenticators used at AAL3 SHALL be validated to meet\nthe requirements of [FIPS140] Level 1 or higher overall. As described in Sec. 3.2.12,\ncryptographic authenticators used at AAL3 are required to provide a hardware-\nprotected, isolated environment to prevent authentication keys from being leaked or\n8",
+   "found_by": {
+    "bge": 17,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0334",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 104",
+   "text": "icates that the authenticator has locally authenticated\nthe user using one of the available “user verification” methods. Verifiers SHALL\nindicate that UV is preferred and SHALL inspect responses to confirm the value of\nthe UV flag. This indicates whether the authenticator can be treated as a multi-factor\ncryptographic authenticator. If the user is not verified, agencies SHALL treat the\nauthenticator as a single-factor cryptographic authenticator. A further extension\nto the WebAuthn Level 3 specification (see Sec. 10.3 of [WebAuthn]) provides\nadditional data on verification methods if agencies seek to gain context on the local\nauthentication event. Backup Eligible\nThe Backup Eligible flag indicates whether the authenticator can be synced to a\ndifferent device (i.e., whether the key can be stored elsewhere). It is important to\nnote that just because an authenticator can be synced does not mean that it has\nbeen synced.",
+   "found_by": {
+    "bge": 18,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0127",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 34",
+   "text": "uthenticator’s lifetime or statistically unique (i.e., generated using an approved random bit\ngenerator [SP 800-90Ar1]). The verification operation SHALL use approved cryptography. 5.1.8 Multi-Factor Cryptographic Software\nA multi-factor software cryptographic authenticator is a cryptographic key\nstored on disk or some other \"soft\" media that requires activation through a\nsecond factor of authentication. Authentication is accomplished by proving\npossession and control of the key. The authenticator output is highly dependent\non the specific cryptographic protocol, but it is generally some type of signed\nmessage. The multi-factor software cryptographic authenticator is something\nyou have, and it SHALL be activated by either something you know or something you are.",
+   "found_by": {
+    "bge": 19,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0143",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 45",
+   "text": "authenticator is bound, regarding that\nconnected authenticator or the endpoint involved in an authentication operation. Information conveyed by attestation MAY include but is not limited to:\n• The provenance (e.g., manufacturer or supplier certification), health, and integrity\nof the authenticator and endpoint\n• Security features of the authenticator\n• Security and performance characteristics of biometric sensors\n• Sensor modality\n• Properties of the authentication key\nAttestations SHALL be signed using a digital signature that provides at least the minimum\nsecurity strength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the\ndate of this publication). Verifiers in federal enterprise systems2 SHOULD use attestation features to verify the\ncapabilities and sources of authenticators. In other applications, attestation information\nMAY be used as part of a verifier’s risk-based authentication decisions.",
+   "found_by": {
+    "bge": 20,
+    "bm25": null,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0822",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A824:E824",
+   "text": "Control Identifier: SA-11(7) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Verify Scope of Testing and Evaluation | Control Text: Require the developer of the system, system component, or system service to verify that the scope of testing and evaluation provides complete coverage of the required controls at the following level of rigor: [Assignment: organization-defined breadth and depth of testing and evaluation]. | Discussion: Verifying that testing and evaluation provides complete coverage of required controls can be accomplished by a variety of analytic techniques ranging from informal to formal. Each of these techniques provides an increasing level of assurance that corresponds to the degree of formality of the analysis. Rigorously demonstrating control coverage at the highest levels of assurance can be achieved using formal modeling and analysis techniques, including correlation between control implementation and corresponding test cases. | Related Controls: SA-15.",
+   "found_by": {
+    "bge": null,
+    "bm25": 3,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0372",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 119",
+   "text": "., individual, device, or\nsession) within a given context and is never assigned to any other entity within that\ncontext. identity\nSee digital identity. identity assurance level (IAL)\nA category that conveys the degree of confidence that the subject’s claimed identity is\ntheir real identity. identity evidence\nInformation or documentation that supports the real-world existence of the claimed\nidentity. Identity evidence may be physical (e.g., a driver’s license) or digital (e.g., a\nmobile driver’s license or digital assertion). Evidence must support both validation (i.e.,\nconfirming authenticity and accuracy) and verification (i.e., confirming that the applicant\nis the true owner of the evidence). identity proofing\nThe processes used to collect, validate, and verify information about a subject to\nestablish assurance in the subject’s claimed identity.",
+   "found_by": {
+    "bge": null,
+    "bm25": 5,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0749",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A751:E751",
+   "text": "Control Identifier: SA-4(6) | Control (or Control Enhancement) Name: Acquisition Process | Use of Information Assurance Products | Control Text: (a) Employ only government off-the-shelf or commercial off-the-shelf information assurance and information assurance-enabled information technology products that compose an NSA-approved solution to protect classified information when the networks used to transmit the information are at a lower classification level than the information being transmitted; and\n(b) Ensure that these products have been evaluated and/or validated by NSA or in accordance with NSA-approved procedures. | Discussion: Commercial off-the-shelf IA or IA-enabled information technology products used to protect classified information by cryptographic means may be required to use NSA-approved key management. See NSA CSFC. | Related Controls: SC-8, SC-12, SC-13.",
+   "found_by": {
+    "bge": null,
+    "bm25": 6,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0161",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 43",
+   "text": "aphic device vs. multi-factor cryptographic device) so verifiers can determine\ncompliance with requirements at each AAL. The record created by the CSP SHALL contain the date and time the authenticator was bound to\nthe account. The record SHOULD include information about the source of the binding (e.g., IP\naddress, device identifier) of any device associated with the enrollment. If available, the record\nSHOULD also contain information about the source of unsuccessful authentications attempted\nwith the authenticator. When any new authenticator is bound to a subscriber account, the CSP SHALL ensure that the\nbinding protocol and the protocol for provisioning the associated key(s) are done at a level of\nsecurity commensurate with the AAL at which the authenticator will be used. For example,\nprotocols for key provisioning SHALL use authenticated protected channels or be performed in\nperson to protect against man-in-the-middle attacks.",
+   "found_by": {
+    "bge": null,
+    "bm25": 7,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0199",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "00-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3. Account Recovery Notification\nIn all cases, account recovery SHALL cause a notification to be sent to the subscriber or\ntheir designee, as described in Sec. 4.6. 4.3. Loss, Theft, Damage, and Compromise\nCompromised authenticators include those that have been lost, stolen, or subject\nto unauthorized duplication or that have activation factors that are no longer in\nthe subscriber’s control. Generally, one must assume that a lost authenticator\nhas been stolen or compromised by someone other than the legitimate holder of\nthe authenticator. Damaged or malfunctioning authenticators are also considered\ncompromised to guard against any possibility of the extraction of the authenticator’s\nsecret. The CSP SHALL suspend, invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection.",
+   "found_by": {
+    "bge": null,
+    "bm25": 12,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0205",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 63",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nEvents that require notification SHALL cause a notification to be sent to the notification\naddresses stored in the subscriber account. Notification addresses may be any means by\nwhich the subscriber can be reliably contacted, such as:\n• Postal address\n• Email address\n• Address (e.g., telephone number) to which a text message or voice message may\nbe sent\n• Reference to the subscriber in a push notification service\nCSPs SHALL support at least two notification addresses per subscriber account. For\nsubscriber accounts that have undergone identity proofing, at least one address SHALL\nhave been validated during the identity proofing process. The CSP SHOULD allow\nsubscribers with authentication at AAL2 or higher (or at AAL1 if that is the highest\nAAL available for the subscriber account) to update their notification addresses.",
+   "found_by": {
+    "bge": null,
+    "bm25": 13,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0675",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A677:E677",
+   "text": "Control Identifier: PS-3(1) | Control (or Control Enhancement) Name: Personnel Screening | Classified Information | Control Text: Verify that individuals accessing a system processing, storing, or transmitting classified information are cleared and indoctrinated to the highest classification level of the information to which they have access on the system. | Discussion: Classified information is the most sensitive information that the Federal Government processes, stores, or transmits. It is imperative that individuals have the requisite security clearances and system access authorizations prior to gaining access to such information. Access authorizations are enforced by system access controls (see AC-3) and flow controls (see AC-4). | Related Controls: AC-3, AC-4.",
+   "found_by": {
+    "bge": null,
+    "bm25": 14,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0112",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "s accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device. The authenticator output is highly dependent on\nthe specific cryptographic protocol used but is generally some type of signed message. A single-factor cryptographic authenticator is “something you have.” Single-factor\ncryptographic authenticators used at AAL3 SHALL use public-key cryptography to protect\nthe authentication secrets from compromise of the verifier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 26",
+   "found_by": {
+    "bge": null,
+    "bm25": 15,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0059",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 17",
+   "text": "The CSP SHALL ensure that the minimum assurance-related controls for low-\nimpact systems, or equivalent, are satisfied. 4.1.5 Records Retention Policy\nThe CSP shall comply with its respective records retention policies in accordance with\napplicable laws, regulations, and policies, including any National Archives and Records\nAdministration (NARA) records retention schedules that may apply. If the CSP opts to retain\nrecords in the absence of any mandatory requirements, the CSP SHALL conduct a risk\nmanagement process, including assessments of privacy and security risks, to determine how long\nrecords should be retained and SHALL inform the subscriber of that retention policy. Authenticator Assurance Level 2\nThis section is normative. AAL2 provides high confidence that the claimant controls authenticator(s) bound to the\nsubscriber’s account. Proof of possession and control of two distinct authentication factors is\nrequired through secure authentication protocol(s).",
+   "found_by": {
+    "bge": null,
+    "bm25": 16,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0520",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A522:E522",
+   "text": "Control Identifier: MA-5(2) | Control (or Control Enhancement) Name: Maintenance Personnel | Security Clearances for Classified Systems | Control Text: Verify that personnel performing maintenance and diagnostic activities on a system processing, storing, or transmitting classified information possess security clearances and formal access approvals for at least the highest classification level and for compartments of information on the system. | Discussion: Personnel who conduct maintenance on organizational systems may be exposed to classified information during the course of their maintenance activities. To mitigate the inherent risk of such exposure, organizations use maintenance personnel that are cleared (i.e., possess security clearances) to the classification level of the information stored on the system. | Related Controls: PS-3.",
+   "found_by": {
+    "bge": null,
+    "bm25": 17,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0323",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 100",
+   "text": ", an online resource)\nto store salted and iteratively hashed verification secrets for all of the subscribers’\npasswords. Although the salting and hashing process increases the computational effort\nto determine the passwords from the hashes, the verifier is an attractive target for\nattackers, particularly those interested in compromising an arbitrary subscriber rather\nthan a specific one. Local verifiers do not have the same concerns with large-scale attacks on a central online\nverifier but depend on the physical security of the authenticator and the integrity of its\nassociated endpoint. To the extent that the authenticator stores the activation factor,\nthat factor must be protected against physical and side-channel (e.g., power and timing\nanalysis) attacks on the authenticator. When the activation factor is entered through\nthe associated endpoint, the endpoint needs to be free of malware (e.g., key-logging\nsoftware).",
+   "found_by": {
+    "bge": null,
+    "bm25": 18,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0067",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 19",
+   "text": "moderate baseline of\nsecurity controls defined in SP 800-53 or equivalent federal (e.g., FEDRAMP) or industry\nstandard. The CSP SHALL ensure that the minimum assurance-related controls for moderate-\nimpact systems or equivalent are satisfied. 4.2.5 Records Retention Policy\nThe CSP shall comply with its respective records retention policies in accordance with\napplicable laws, regulations, and policies, including any NARA records retention schedules that\nmay apply. If the CSP opts to retain records in the absence of any mandatory requirements, the\nCSP SHALL conduct a risk management process, including assessments of privacy and security\nrisks to determine how long records should be retained and SHALL inform the subscriber of that\nretention policy. Authenticator Assurance Level 3\nThis section is normative. AAL3 provides very high confidence that the claimant controls authenticator(s) bound to the\nsubscriber’s account.",
+   "found_by": {
+    "bge": null,
+    "bm25": 19,
+    "key_term": null
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0049",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "hic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL3 SHALL use approved cryptography. Communication\nbetween the claimant and verifier SHALL occur via one or more authenticated\nprotected channels. The cryptographic authenticator used at AAL3 SHALL have a\nnon-exportable private key and SHALL provide phishing resistance, as described in\nSec. 3.2.5. The cryptographic authentication protocol SHALL be replay-resistant,\nas described in Sec. 3.2.7. All authentication and reauthentication processes at\nAAL3 SHALL demonstrate authentication intent from at least one authenticator, as\ndescribed in Sec. 3.2.8. Cryptographic authenticators used at AAL3 SHALL use public-key\ncryptography to protect the authentication secrets from compromise of the verifier.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "authenticator used at AAL3 SHALL have a non-exportable private key and SHALL provide phishing resistance,"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0118",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "fier. Cryptographic authentication is phishing-resistant if it meets the additional requirements\nin Sec. 3.2.5. 3.1.7.1. Multi-Factor Cryptographic Authenticators\nMulti-factor cryptographic authenticators encapsulate one or more authentication keys\nthat SHALL only be accessible through the presentation and verification of an activation\nfactor (i.e., a password or a biometric characteristic). Non-exportable authentication\nkeys, suitable for use at AAL3, SHALL be stored in an isolated execution environment\nthat is protected by hardware or in a separate processor with a controlled interface to\nthe central processing unit of the user endpoint. Exportable authentication keys (usable\nat AAL2 or below) SHOULD be stored in appropriate storage that is available to the\nauthenticator (e.g., keychain storage).",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0171",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "y strength specified in the latest revision of\n[SP800-131A] (i.e., 112 bits as of the date of this publication). 3.2.13. Exportability\nExportability is the ability of an authenticator to replicate, share, or store its\nauthentication keys outside of the protected boundary of the authenticator (e.g.,\ncopying it to another authenticator, backing up a key to a separate storage location). Generally, authentication keys are considered exportable unless the authenticator\ngenerates, stores, and uses the keys in a protected hardware environment that\nprevents software from accessing the keys, such as in a security coprocessor (e.g.,\nTPM) or a dedicated device (e.g., a security key). This is intended to prevent software\non the endpoint from copying or leaking the authentication secret. Non-exportable\nauthentication keys are considered more secure, and accordingly, non-exportable\ncryptographic keys are required at AAL3.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0172",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "authentication keys are considered more secure, and accordingly, non-exportable\ncryptographic keys are required at AAL3. The authentication keys on syncable\nauthenticators are inherently exportable (see Appendix B). 5Detailed information on generating random values may be found in [SP800-90A], [SP800-90B], and\n[SP800-90C]. 41",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "more secure, and accordingly, non-exportable cryptographic keys are required at AAL3. The authentication keys on syncable"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0173",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 53",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nTo be considered non-exportable, an authenticator SHALL either be a separate piece of\nhardware or an embedded processor or execution environment (e.g., secure element,\nTEE, TPM). These hardware authenticators and embedded processors are separate\nfrom a host processor, such as the CPU on a laptop or mobile device. A non-exportable\nauthenticator SHALL be designed to prohibit the export of the authentication secret\nto the host processor and SHALL NOT be capable of being reprogrammed by the host\nprocessor to allow the secret to be extracted. The authenticator is subject to applicable\n[FIPS140] requirements. Organizations SHOULD employ authenticators that have\nundergone independent security testing, such as authenticators validated to [FIPS140]\nsecurity level 2 overall with level 3 physical security6 or evaluated against relevant\nCommon Criteria Protection Profiles.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0397",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 128",
+   "text": "numbered sections and\nrenumbers sections accordingly. The section numbers referenced below are the\nnew section numbers. • Changes the name of memorized secrets to passwords\n• Section 2: Describes the use of fraud indicators rather than pre-authentication\nchecks\n• Section 2.3.2: Reduces required FIPS 140 validation level for authenticators at\nAAL3\n• Section 2.3.2: Requires a non-exportable cryptographic authenticator rather than a\nhardware-based authenticator at AAL3\n• Section 3.1.1.2: Increases the minimum length of passwords used as a single\nauthentication factor\n• Section 3.1.3: Disallows the comparison of secrets from primary and secondary\nchannel for out-of-band authentication\n• Section 3.1.3.1: Removes the prohibition on the use of VoIP phone numbers for\nout-of-band authentication\n• Section 3.1.3.4: Recognizes multi-factor out-of-band authenticators that require an\nactivation factor\n• Section 3.1.4 and Sec.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "non-exportable"
+   },
+   "relevant": true,
+   "piece": "current rule (800-63B-4)",
+   "quote": "cryptographic authenticator rather than a hardware-based authenticator at AAL3 • Section 3.1.1.2: Increases"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0051",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 20",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nextracted. Since syncable authenticators (described in Appendix B) require the private\nkey to be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at AAL3 SHALL be validated at [FIPS140] Level 1 or higher. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-\nchannel (e.g., timing and power-consumption analysis) attacks. 2.3.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described in\nSec. 5.2. At AAL3, the overall timeout for reauthentication SHALL be no more than 12\nhours. The inactivity timeout SHOULD be no more than 15 minutes. Unlike AAL2, AAL3\nreauthentication requirements are the same as for initial authentication at AAL3. 2.4. General Requirements\nThe following requirements apply to authentication at all AALs. 2.4.1.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "hardware-based authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0291",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 90",
+   "text": "ubscribers with hearing issues. • Some facial matching algorithms may not perform equally well for all user\npopulations. • Some subscribers may have conditions that interfere with fingerprint collection,\nsuch as missing fingers, degraded fingerprints (e.g., from working with chemicals\nor extensively using their hands), or dexterity problems. • The cost of hardware-based authenticators may be beyond the means of some\nsubscribers. • Accurate manual entry of passwords may be difficult for subscribers with mobility\nand dexterity-related physical disabilities. • Certain authenticator types may be challenging for subscribers with intellectual,\ndevelopmental, learning, or neurocognitive difficulties. • Lower-income subscribers are less likely to have up-to-date devices that are\nrequired by some authentication modes. • Subscribers with less technological skill may need help to enter OTP codes from\none device to another. 79",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "hardware-based authenticator"
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0052",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 14",
+   "text": "subscriber’s account. Authentication at AAL3 is based on\nproof of possession of a key through a cryptographic protocol. AAL3 authentication requires a\nhardware-based authenticator and an authenticator that provides verifier impersonation\nresistance; the same device may fulfill both these requirements. In order to authenticate at AAL3,\nclaimants are required to prove possession and control of two distinct authentication\nfactors through secure authentication protocol(s). Approved cryptographic techniques are\nrequired. The following table states which sections of the document are normative and which are\ninformative:\nTable 2-1 Normative and Informative Sections of SP 800-63B",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "hardware-based authenticator"
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "protocol. AAL3 authentication requires a hardware-based authenticator and an authenticator that provides"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0068",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 19",
+   "text": "ative. AAL3 provides very high confidence that the claimant controls authenticator(s) bound to the\nsubscriber’s account. Authentication at AAL3 is based on proof of possession of a key through a\ncryptographic protocol. AAL3 authentication SHALL use a hardware-based authenticator and an\nauthenticator that provides verifier impersonation resistance — the same device MAY fulfill\nboth these requirements. In order to authenticate at AAL3, claimants SHALL prove possession\nand control of two distinct authentication factors through secure authentication\nprotocol(s). Approved cryptographic techniques are required.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "hardware-based authenticator"
+   },
+   "relevant": true,
+   "piece": "superseded rule (800-63B-3)",
+   "quote": "protocol. AAL3 authentication SHALL use a hardware-based authenticator and an authenticator that provides"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0072",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 20",
+   "text": "used at AAL3 SHALL be validated at FIPS 140 Level 1 or higher\noverall with at least FIPS 140 Level 3 physical security. Verifiers at AAL3 SHALL be validated at FIPS 140 Level 1 or higher. Verifiers at AAL3 SHALL be verifier compromise resistant as described in Section 5.2.7 with\nrespect to at least one authentication factor. Hardware-based authenticators and verifiers at AAL3 SHOULD resist relevant side-channel\n(e.g., timing and power-consumption analysis) attacks. Relevant side-channel attacks SHALL be\ndetermined by a risk assessment performed by the CSP. When a device such a smartphone is used in the authentication process — presuming that the\ndevice is able to meet the requirements above — the unlocking of that device SHALL NOT be\nconsidered to satisfy one of the authentication factors. This is because it is generally not possible\nfor verifier to know that the device had been locked nor whether the unlock process met the\nrequirements for the relevant authenticator type.",
+   "found_by": {
+    "bge": null,
+    "bm25": null,
+    "key_term": "hardware-based authenticator"
+   },
+   "relevant": false
+  }
+ ],
+ "optional_pieces": [
+  "superseded rule (800-63B-3)"
+ ]
+}

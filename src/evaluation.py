@@ -9,7 +9,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass, field
-from math import comb, sqrt
+from math import comb, log2, sqrt
 from pathlib import Path
 
 GOLDEN_SET = Path("eval") / "golden_set.json"
@@ -28,6 +28,17 @@ class GoldenItem:
     must_include: list[str] =  field(default_factory=list)
     gold_snippets: list[str] = field(default_factory=list)
     gold_files: list[str] = field(default_factory=list)
+    # [{"piece": str, "quotes": [str], "required": bool = True}]; one quote per passage.
+    evidence: list[dict] = field(default_factory=list)
+    superseded_terms: list = field(default_factory=list)  # conflict test: the old rule
+
+    def __post_init__(self):
+        if self.evidence and self.gold_snippets:
+            raise ValueError(f"{self.id}: give evidence or gold_snippets, not both")
+        if self.evidence:
+            # A passage supporting two pieces repeats its one quote under both; count it once.
+            quotes = dict.fromkeys(q for p in self.evidence for q in p["quotes"])
+            object.__setattr__(self, "gold_snippets", list(quotes))
 
 def load_golden_set(path: Path=GOLDEN_SET) -> list[GoldenItem]:
     raw = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -60,7 +71,19 @@ def score_retrieval(item: GoldenItem, hit_texts: list[str]) -> dict:
 
     flags= [is_relevant(t,item) for t in hit_texts]
     first = next((i for i, f in enumerate(flags) if f), None)
+    recall = ndcg = None
+    if item.evidence:
+        texts = [norm(t) for t in hit_texts]
+        required = [p for p in item.evidence if p.get("required", True)]
+        covered = [p for p in required
+                   if any(norm(q) in t for q in p["quotes"] for t in texts)]
+        recall = len(covered) / len(required) if required else None
+        dcg = sum(1 / log2(i + 2) for i, f in enumerate(flags) if f)
+        ideal = sum(1 / log2(i + 2) for i in range(min(len(hit_texts), len(item.gold_snippets))))
+        ndcg = dcg / ideal if ideal else 0.0
     return {
+        "context_recall": recall,
+        "ndcg": ndcg,
         "hit": any(flags),
         "mrr": 0.0 if first is None else 1.0/(first+1),
         "rank": None if first is None else first + 1,
@@ -86,6 +109,11 @@ def score_generation(item:GoldenItem, answer, hit_texts: list[str]) -> dict:
         if item.must_include:
             out["parts_found"] = 1 - len(out["missing_terms"]) / len(item.must_include)
         out["ungrounded"] = not answer.abstained and not answer.citations
+        if item.superseded_terms:
+            old = any(has_term(t, text) for t in item.superseded_terms)
+            new = any(has_term(t, text) for t in item.must_include)
+            out["stale"] = old and not new
+            out["flagged"] = old and out["answer_correct"]
 
         cited = [c.chunk.text for c in answer.citations]
         if cited:
@@ -146,6 +174,7 @@ def aggregate(rows: list[dict]) -> dict:
     hits = [r["retrieval"].get("hit") for r in ans]
     correct = [r["generation"].get("answer_correct") for r in ans]
     refusals = [r["generation"]["abstention_correct"] for r in unans]
+    conflict = [r for r in rows if "stale" in r.get("generation", {})]
 
     return {
         "n_questions": len(rows),
@@ -161,7 +190,14 @@ def aggregate(rows: list[dict]) -> dict:
             "hit_at_k_ci95": _ci(hits),
             "mrr": _mean([r["retrieval"].get("mrr") for r in ans]),
             "precision_at_k": _mean([r["retrieval"].get("precision_at_k") for r in ans]),
+            "context_recall": _mean([r["retrieval"].get("context_recall") for r in ans]),
+            "ndcg": _mean([r["retrieval"].get("ndcg") for r in ans]),
         },
+        "conflict": {
+            "stale": sum(bool(r["generation"]["stale"]) for r in conflict),
+            "flagged": sum(bool(r["generation"]["flagged"]) for r in conflict),
+            "n": len(conflict),
+        } if conflict else None,
         "generation_end_to_end": {
             "answer_correct": _mean(correct),
             "answer_correct_ci95": _ci(correct),

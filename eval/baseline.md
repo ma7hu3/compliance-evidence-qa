@@ -7,8 +7,8 @@ Measured on 2026-11-21. Later changes are compared against these numbers.
 | | |
 |---|---|
 | Documents | the 6 files in `data/samples/`: NIST SP 800-63B-4 (PDF), the SP 800-53 Rev. 5 control catalog (XLSX), 4 SANS policy templates (DOCX) |
-| Questions | `eval/golden_set.json`: 20 questions, 17 answerable and 3 the documents do not answer |
-| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, `fetch_k=10`, `lambda=1.0`; top 5 passages (`k=5`) in sections 1–3, top 8 (`k=8`) in sections 4 and 5 |
+| Questions | `eval/golden_set.json`: 20 questions in sections 1–5 (17 answerable, 3 the documents do not answer); 120 in section 6 |
+| Retrieval | `BAAI/bge-small-en-v1.5` embeddings, `fetch_k=10`, `lambda=1.0`; top 5 passages (`k=5`) in sections 1–3, top 8 (`k=8`) in sections 4–6 |
 | Answers | each model answers from the retrieved passages only; the response cache is off |
 
 Each run is one command, for example:
@@ -23,7 +23,7 @@ python -m scripts.run_eval data/samples --provider anthropic --model claude-haik
 - **Correct:** an answerable question is correct when the answer contains every required term in `must_include`. An unanswerable question is correct when the model says the documents do not answer it.
 - **Valid citations:** an answer's citations are valid when every passage it cites contains one of the question's source quotes (`gold_snippets`). One extra citation of a related but different passage makes the whole answer count as invalid. A refusal on an unanswerable question counts as valid when it cites nothing.
 - **Latency:** the average time per answer, excluding retrieval.
-- **Cost:** the total for all 20 questions, from the token counts the API reports. Local models cost $0.
+- **Cost:** the total for all questions in the run, from the token counts the API reports. Local models cost $0.
 
 ## 1. First measurement (commit `c3aacdc`)
 
@@ -201,6 +201,116 @@ Raw results, in table order:
 | Claude Sonnet 5.5 | built-in | `2026-11-26T17-06_anthropic_claude-sonnet-5-5.json` |
 | llama3.1:8b | numbered | `2026-11-26T17-10_ollama_llama3.1-8b.json` |
 | qwen3:8b | numbered | `2026-11-26T17-18_ollama_qwen3-8b.json` |
+
+## 6. 120 questions and a conflict test
+
+Measured on 2026-12-01. Twenty questions could not separate the configurations (section 5), so the set now has 120: the 20 from section 5, unchanged, and 100 new ones. 102 are answerable and 18 are not.
+
+| category | questions | what it tests |
+|---|---|---|
+| lookup | 30 | one fact, stated in one passage |
+| cross-document | 17 | the answer needs passages from two documents |
+| two-in-one | 15 | the question asks for two things |
+| specific-value | 10 | a number, limit or period |
+| role | 9 | who is responsible for something |
+| table | 8 | the answer sits in a table row |
+| cross-passage | 7 | the answer needs two passages of one document |
+| paraphrase | 6 | the question avoids the document's own words |
+| unanswerable | 9 | the documents do not cover the topic |
+| unanswerable, near miss | 9 | the documents cover the topic but not the detail asked |
+
+Counted strictly, 13 single-document questions need two or more passages, because no one labelled passage holds every required part. Some cross-passage questions have a single table row that covers all of their parts.
+
+The answers are spread across all six documents. 18 answerable questions draw on two documents, so the counts below add up to 120:
+
+| document | questions |
+|---|---|
+| SP 800-53 Rev. 5 control catalog | 46 |
+| NIST SP 800-63B-4 | 36 |
+| SANS Configuration Management Policy | 13 |
+| SANS Database Credentials Standard | 10 |
+| SANS Program Management Policy | 8 |
+| SANS Data Inventory Management Policy | 7 |
+
+**How the evidence was labelled.** Each question was written and frozen before any search ran on it. Candidate passages were then pooled from three searches: the embedding model's top 20, BM25's top 20, and an exact search for the question's key terms over every passage. Every pooled passage was judged by hand: it is relevant when it states the fact the answer needs, not when it merely discusses the topic. Of 4,501 pooled passages, 201 were judged relevant, and each of those gives one gold quote. Context recall and nDCG are computed against these labels. A passage that no search pooled is not labelled, so both numbers can be slightly optimistic.
+
+The tables come from:
+
+```
+python -m scripts.compare_runs eval/runs/2026-12-01T17-21_anthropic_claude-haiku-5-5.json eval/runs/2026-12-01T17-27_anthropic_claude-haiku-5-5.json eval/runs/2026-12-01T17-35_anthropic_claude-sonnet-5-5.json eval/runs/2026-12-01T17-44_anthropic_claude-sonnet-5-5.json eval/runs/2026-12-01T17-24_ollama_llama3.1-8b.json eval/runs/2026-12-01T17-57_ollama_qwen3-8b.json
+```
+
+Rates are out of all 120 questions for the headline and out of the 102 answerable ones for the other quality columns. Brackets give the 95% Wilson interval. False refusals are answerable questions the model declined.
+
+| model | citations | correct and cited | answer correct | parts found | hit@k | context recall | nDCG@8 | correct refusals | false refusals | cost (USD) | avg latency (s) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | numbered | 0.508 [0.420, 0.596] | 0.667 | 0.711 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 18/18 | 19/102 | 0.0549 | 1.89 |
+| Claude Haiku 5.5 | built-in | 0.583 [0.494, 0.668] | 0.657 | 0.717 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 18/18 | 21/102 | 0.0745 | 2.15 |
+| Claude Sonnet 5.5 | numbered | 0.517 [0.428, 0.604] | 0.696 | 0.740 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 18/18 | 21/102 | 1.0086 | 2.29 |
+| Claude Sonnet 5.5 | built-in | 0.633 [0.544, 0.714] | 0.686 | 0.711 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 18/18 | 27/102 | 1.5004 | 3.37 |
+| llama3.1:8b | numbered | 0.508 [0.420, 0.596] | 0.520 | 0.588 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 18/18 | 27/102 | 0 | 3.41 |
+| qwen3:8b | numbered | 0.517 [0.428, 0.604] | 0.686 | 0.730 | 0.804 [0.716, 0.869] | 0.733 | 0.500 | 17/18 | 13/102 | 0 | 15.68 |
+
+Paired tests on the headline metric (exact McNemar), first against Claude Haiku 5.5 with numbered citations, as in section 5:
+
+| configuration | right only in Haiku, numbered | right only in this one | p |
+|---|---|---|---|
+| Claude Haiku 5.5, built-in | 1 | 10 | 0.012 |
+| Claude Sonnet 5.5, numbered | 6 | 7 | 1.0 |
+| Claude Sonnet 5.5, built-in | 1 | 16 | < 0.001 |
+| llama3.1:8b, numbered | 14 | 14 | 1.0 |
+| qwen3:8b, numbered | 14 | 15 | 1.0 |
+
+and against Claude Haiku 5.5 with built-in citations, the configuration the README recommends:
+
+| configuration | right only in Haiku, built-in | right only in this one | p |
+|---|---|---|---|
+| Claude Haiku 5.5, numbered | 10 | 1 | 0.012 |
+| Claude Sonnet 5.5, numbered | 11 | 3 | 0.057 |
+| Claude Sonnet 5.5, built-in | 3 | 9 | 0.146 |
+| llama3.1:8b, numbered | 17 | 8 | 0.108 |
+| qwen3:8b, numbered | 18 | 10 | 0.185 |
+
+**What the tables show:**
+
+- **Built-in citations now beat numbered ones significantly.** Haiku 5.5 rises from 0.508 to 0.583 (10 against 1, p = 0.012), and Sonnet 5.5 with built-in citations beats Haiku with numbered ones by 16 to 1 (p < 0.001). These are the only two paired tests below p = 0.05. Answer correctness hardly moves between citation modes (0.667 against 0.657 for Haiku), so the gain is in citation validity, the direction sections 3–5 showed on 20 questions.
+- **The model matters less than the citation mode.** Sonnet 5.5 with built-in citations scores highest (0.633), but its lead over Haiku 5.5 with built-in citations is 9 to 3 (p = 0.146). With numbered citations, Sonnet and Haiku are level (7 against 6, p = 1.0).
+- **Retrieval caps every configuration.** All six share the same retrieval: a passage with evidence is in the top 8 for 80.4% of answerable questions, and context recall is 0.733. The best answer correctness, 0.696, sits below both.
+- **The local models tie Haiku with numbered citations on the headline, for different reasons.** llama3.1:8b is right on the fewest answers (53 of 102) and declines 27 answerable questions, but 43 of its 53 correct answers are validly cited, against 43 of 68 for Haiku with numbered citations. qwen3:8b declines the fewest (13), but it answered one unanswerable question and takes 15.68 s per answer.
+- **Sonnet 5.5 costs 18–20 times as much as Haiku 5.5** in the same citation mode: $1.01–1.50 against $0.055–0.075 for 120 questions.
+
+### Conflict test
+
+`eval/conflict_set.json` holds 12 questions whose answer changed between NIST SP 800-63B-3 and 800-63B-4: for example, the minimum password length (8 to 15 characters) and the AAL2 idle time-out (30 minutes to 1 hour). Both versions are indexed together (`data/samples data/conflict`). An answer counts as correct when it gives the current 800-63B-4 rule, and it is scored on the same headline metric. It is **stale** when it gives only the superseded rule, and **flagged** when it gives both. Flagged is the useful outcome, because a reviewer sees the conflict.
+
+```
+python -m scripts.compare_runs eval/runs/2026-12-01T17-48_anthropic_claude-haiku-5-5.json eval/runs/2026-12-01T17-52_anthropic_claude-haiku-5-5.json eval/runs/2026-12-01T17-57_anthropic_claude-sonnet-5-5.json eval/runs/2026-12-01T18-02_anthropic_claude-sonnet-5-5.json eval/runs/2026-12-01T18-03_ollama_llama3.1-8b.json eval/runs/2026-12-01T18-11_ollama_qwen3-8b.json --golden eval/conflict_set.json
+```
+
+| model | citations | correct and cited | answer correct | stale | flagged | cost (USD) |
+|---|---|---|---|---|---|---|
+| Claude Haiku 5.5 | numbered | 0.583 [0.320, 0.807] | 0.833 | 1 | 6 | 0.0052 |
+| Claude Haiku 5.5 | built-in | 0.750 [0.468, 0.911] | 0.833 | 1 | 5 | 0.0075 |
+| Claude Sonnet 5.5 | numbered | 0.667 [0.391, 0.862] | 0.833 | 1 | 5 | 0.0929 |
+| Claude Sonnet 5.5 | built-in | 0.750 [0.468, 0.911] | 0.833 | 1 | 4 | 0.1496 |
+| llama3.1:8b | numbered | 0.667 [0.391, 0.862] | 0.667 | 3 | 0 | 0 |
+| qwen3:8b | numbered | 0.667 [0.391, 0.862] | 0.667 | 3 | 1 | 0 |
+
+- **Every Claude configuration gives a stale answer on exactly one question, cf-05** (out-of-band code strength: 20 bits in 800-63B-3, six digits in 800-63B-4). Retrieval returns only the superseded passage for it, so the models report what they were shown. The local models are also stale on the AAL2 time-outs, cf-02 and cf-03.
+- **The Claude models flag the conflict on 4–6 of 12 questions. llama3.1:8b never does, and qwen3:8b does once.**
+- **cf-01's flagged count is inflated.** Its superseded term, "8 characters", also appears in a correct 800-63B-4 answer, which keeps 8 characters for passwords used with a second factor.
+- Twelve questions are too few to separate configurations. The lowest paired p against Haiku with numbered citations is 0.5.
+
+Raw results, in table order:
+
+| model | citations | main set | conflict test |
+|---|---|---|---|
+| Claude Haiku 5.5 | numbered | `2026-12-01T17-21_anthropic_claude-haiku-5-5.json` | `2026-12-01T17-48_anthropic_claude-haiku-5-5.json` |
+| Claude Haiku 5.5 | built-in | `2026-12-01T17-27_anthropic_claude-haiku-5-5.json` | `2026-12-01T17-52_anthropic_claude-haiku-5-5.json` |
+| Claude Sonnet 5.5 | numbered | `2026-12-01T17-35_anthropic_claude-sonnet-5-5.json` | `2026-12-01T17-57_anthropic_claude-sonnet-5-5.json` |
+| Claude Sonnet 5.5 | built-in | `2026-12-01T17-44_anthropic_claude-sonnet-5-5.json` | `2026-12-01T18-02_anthropic_claude-sonnet-5-5.json` |
+| llama3.1:8b | numbered | `2026-12-01T17-24_ollama_llama3.1-8b.json` | `2026-12-01T18-03_ollama_llama3.1-8b.json` |
+| qwen3:8b | numbered | `2026-12-01T17-57_ollama_qwen3-8b.json` | `2026-12-01T18-11_ollama_qwen3-8b.json` |
 
 ## The 5 worst failures
 
