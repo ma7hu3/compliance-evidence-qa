@@ -580,6 +580,78 @@
     "key_term": "hosting"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1011",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1013:E1013",
+   "text": "Control Identifier: SC-36 | Control (or Control Enhancement) Name: Distributed Processing and Storage | Control Text: Distribute the following processing and storage components across multiple [Selection: physical locations; logical domains]: [Assignment: organization-defined processing and storage components]. | Discussion: Distributing processing and storage across multiple physical locations or logical domains provides a degree of redundancy or overlap for organizations. The redundancy and overlap increase the work factor of adversaries to adversely impact organizational operations, assets, and individuals. The use of distributed processing and storage does not assume a single primary processing or storage location. Therefore, it allows for parallel processing and storage. | Related Controls: CP-6, CP-7, PL-8, SC-32.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "CFG-03\tEnsure that the organization's approved operating system configuration benchmark defines that the organization must define configuration benchmarks for each necessary service, including databases, SMB services, tiny services, VoIP, and similar services.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0351",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A353:E353",
+   "text": "Control Identifier: CP-6 | Control (or Control Enhancement) Name: Alternate Storage Site | Control Text: a. Establish an alternate storage site, including necessary agreements to permit the storage and retrieval of system backup information; and\nb. Ensure that the alternate storage site provides controls equivalent to that of the primary site. | Discussion: Alternate storage sites are geographically distinct from primary storage sites and maintain duplicate copies of information and data if the primary storage site is not available. Similarly, alternate processing sites provide processing capability if the primary processing site is not available. Geographically distributed architectures that support contingency requirements may be considered alternate storage sites. Items covered by alternate storage site agreements include environmental conditions at the alternate sites, access rules for systems and facilities, physical and environmental protection requirements, and coordination of delivery and retrieval of backup media. Alternate storage sites reflect the requirements in contingency plans so that organizations can maintain essential mission and business functions despite compromise, failure, or disruption in organizational systems. | Related Controls: CP-2, CP-7, CP-8, CP-9, CP-10, MP-4, MP-5, PE-3, SC-36, SI-13.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0272",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A274:E274",
+   "text": "Control Identifier: CM-2(6) | Control (or Control Enhancement) Name: Baseline Configuration | Development and Test Environments | Control Text: Maintain a baseline configuration for system development and test environments that is managed separately from the operational baseline configuration. | Discussion: Establishing separate baseline configurations for development, testing, and operational environments protects systems from unplanned or unexpected events related to development and testing activities. Separate baseline configurations allow organizations to apply the configuration management that is most appropriate for each type of configuration. For example, the management of operational configurations typically emphasizes the need for stability, while the management of development or test configurations requires greater flexibility. Configurations in the test environment mirror configurations in the operational environment to the extent practicable so that the results of the testing are representative of the proposed changes to the operational systems. Separate baseline configurations do not necessarily require separate physical environments. | Related Controls: CM-4, SC-3, SC-7.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0741",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A743:E743",
+   "text": "Control Identifier: SA-3(2) | Control (or Control Enhancement) Name: System Development Life Cycle | Use of Live or Operational Data | Control Text: (a) Approve, document, and control the use of live data in preproduction environments for the system, system component, or system service; and\n(b) Protect preproduction environments for the system, system component, or system service at the same impact or classification level as any live data in use within the preproduction environments. | Discussion: Live data is also referred to as operational data. The use of live or operational data in preproduction (i.e., development, test, and integration) environments can result in significant risks to organizations. In addition, the use of personally identifiable information in testing, research, and training increases the risk of unauthorized disclosure or misuse of such information. Therefore, it is important for the organization to manage any additional risks that may result from the use of live or operational data. Organizations can minimize such risks by using test or dummy data during the design, development, and testing of systems, system components, and system services. Risk assessment techniques may be used to determine if the risk of using live or operational data is acceptable. | Related Controls: PM-25, RA-3.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0002",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Scope, para 1",
+   "text": "The Configuration Management Policy applies to all our organization's employees, contractors, and stakeholders and encompasses the management and control of configuration settings and changes within our IT infrastructure. This policy covers all hardware, software, network devices, and systems that require consistent and secure configurations to maintain their integrity, availability, and compliance with organizational standards. It establishes guidelines for configuration baselines, change management processes, and version control to ensure that configurations are documented, approved, and monitored. The policy also defines procedures for configuration drift detection, configuration audits, and configuration backups. Compliance with this policy is mandatory for all individuals within the organization, and any deviations or exceptions require approval from the designated authority responsible for configuration management and cybersecurity governance.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

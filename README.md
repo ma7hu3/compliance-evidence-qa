@@ -20,6 +20,7 @@ model or a local open-weight model through Ollama, with no code change.
 | Evaluation harness | done |
 | Batch mode over a multi-sheet questionnaire | done |
 | Local vs hosted model comparison | done |
+| Retrieval comparison — BM25, hybrid, larger embedder, two rerankers, whole corpus | done |
 
 ---
 
@@ -162,6 +163,15 @@ python -m scripts.run_eval data/samples --provider anthropic --no-cache
 
 # re-score any run files against the current golden set and compare them
 python -m scripts.compare_runs eval/runs/A.json eval/runs/B.json
+
+# another retrieval setup: bm25 | hybrid, optionally reranked by bge | jev (jev needs TYPESAFE_API_KEY)
+python -m scripts.run_eval data/samples --provider anthropic --retriever hybrid --rerank jev
+
+# no retrieval: every passage in a cached prompt; --estimate prints the cost first
+python -m scripts.run_eval data/samples --provider anthropic --whole-corpus --estimate
+
+# compare retrieval setups with no model in the loop
+python -m scripts.compare_retrieval data/samples --golden eval/golden_set.json
 ```
 
 ---
@@ -179,7 +189,9 @@ src/
     pdf_loader.py              pdfplumber; tables extracted separately from prose
     docx_loader.py             true reading order via the document body XML
     xlsx_loader.py             row chunks with sheet + cell-range locators
-  retrieval.py                 embedding, windowing, MMR, DocumentIndex
+  retrieval.py                 embedding, windowing, MMR, BM25, hybrid fusion, DocumentIndex
+  rerankers.py                 second-stage rerankers: bge cross-encoder, Jev
+  jev.py                       Jev request wording, request building and response cache
   prompts.py                   the grounded prompt, refusal contract, citation parsing
   usage.py                     token/cost accounting and the usage log
   providers/
@@ -195,6 +207,8 @@ scripts/
   try_answer.py                end-to-end question → answer → citations → cost
   run_eval.py                  score one configuration against the golden set
   compare_runs.py              re-score run files and compare them with intervals and paired tests
+  compare_retrieval.py         compare retrieval setups with no model in the loop
+  add_candidates.py            add passages new setups surface to the label files, for judging
   pool_candidates.py           pool candidate evidence passages for a frozen question
   check_golden.py              check every gold quote, answer term and label against the corpus
   audit_sheet.py               draw the random hand-check sample and score the marked sheet
@@ -210,9 +224,10 @@ eval/
   audit/                       the 25-question hand-check sheet
   baseline.md                  results per model, and the worst failures explained
   runs/                        raw results of each run_eval.py run
+  retrieval/                   raw results of each compare_retrieval.py run
   sweeps/                      raw results of each sweep.py run
 tests/                         loader and provider tests (pytest)
-cache/                         embedding and response caches (gitignored)
+cache/                         embedding, response and Jev caches (gitignored)
 models/                        downloaded embedding weights (gitignored)
 ```
 
@@ -246,6 +261,13 @@ those 20, `k=8` retrieves a source passage for 88% of the answerable questions,
 against 76% at `k=5`, at the cost of three more passages in every prompt. On
 the full 120-question set, `k=8` retrieves one for 80%. Sweep results are in
 `eval/sweeps/`; model results at both settings are in `eval/baseline.md`.
+
+Optionally, the top 50 passages from embedding and BM25 search together can
+be reranked by TypeSafe's Jev, which asks, for each passage, whether it states
+a fact needed to answer the question. It raises that 80% to 96% (see
+"Retrieval comparison" below). It is a paid service, off by default, and
+offered only when `TYPESAFE_API_KEY` is set: a checkbox in the app's sidebar,
+or `--rerank jev` in `scripts/run_batch.py`.
 
 **Generation** sends the retrieved chunks and one shared prompt to whichever
 provider was selected, then maps the model's citations back onto real `Chunk`
@@ -367,8 +389,11 @@ invalid citation.
 **How the evidence was labelled.** For each question, candidate passages were
 pooled from three searches (the embedding model's top 20, BM25's top 20, and
 an exact search for the question's key terms) and every one was judged by
-hand: 4,501 passages, of which 201 state a fact the answer needs. Questions
-were frozen before any search ran on them. `scripts/check_golden.py` checks
+hand: 4,501 passages, of which 201 state a fact the answer needs. When other
+retrieval setups were compared, every passage they ranked in their top 8, or
+that an answer cited, was judged the same way, so a new method is not
+penalised for passages nobody looked at: 430 more passages, 7 of them
+relevant. Questions were frozen before any search ran on them. `scripts/check_golden.py` checks
 that every quote matches exactly one passage and that no required answer term
 appears in its own question.
 
@@ -384,29 +409,69 @@ read and phrase things. The local models are the only control for that.
 **How much 120 questions can tell apart.** Each rate is reported with a 95%
 Wilson interval, and two configurations are compared with an exact McNemar
 test on the questions where they disagree. On 120 questions an interval is
-about ±9 points wide. Two differences are significant: built-in citations
-beat numbered ones for Haiku 5.5 (p = 0.012), and Sonnet 5.5 with built-in
-citations beats Haiku 5.5 with numbered ones (p < 0.001). The model itself
-matters less: with the same citation mode, Sonnet and Haiku are not
-significantly different. Results and the worst failures are in
-`eval/baseline.md`.
+about ±9 points wide, and two runs of the same configuration differ by about
+3 points from the model's wording alone. Among models and citation modes, two
+differences are significant: built-in citations beat numbered ones for Haiku
+5.5 (p = 0.012), and Sonnet 5.5 with built-in citations beats Haiku 5.5 with
+numbered ones (p < 0.001). The model itself matters less: with the same
+citation mode, Sonnet and Haiku are not significantly different. Among
+retrieval setups, one difference is significant: Jev reranking (p = 0.004,
+below). Results and the worst failures are in `eval/baseline.md`.
 
 **Conflicting sources.** `eval/conflict_set.json` asks 12 questions whose
 answer changed between NIST SP 800-63B-3 and 800-63B-4, with both versions
 indexed. The Claude models give both the old and the current rule on 4–6 of
 the 12, which leaves the call to the reviewer. They give only the superseded
 rule once, where retrieval surfaced only the old passage. The local models do
-that on 3 questions, and point out the conflict at most once.
+that on 3 questions, and point out the conflict at most once. With Jev
+reranking, Haiku 5.5 gives the current rule there too, and no answer is stale.
+
+### Retrieval comparison
+
+Five alternatives to today's retrieval were measured on the same 120 questions,
+first without a model, then with Haiku 5.5 (built-in citations) answering from
+each. A sixth, the whole corpus in the prompt, tests whether retrieval is
+needed at all. Details are in `eval/baseline.md`, section 7.
+
+| retrieval | evidence in top 8 | context recall | correct and cited (Haiku 5.5) | paired p against today |
+|---|---|---|---|---|
+| today: bge-small embeddings | 0.804 | 0.733 | 0.583 [0.494, 0.668] | - |
+| BM25 | 0.578 | 0.527 | 0.500 [0.412, 0.588] | 0.099 |
+| hybrid (embeddings + BM25) | 0.716 | 0.669 | 0.558 [0.469, 0.644] | 0.711 |
+| bge-base embeddings | 0.804 | 0.750 | 0.658 [0.570, 0.737] | 0.108 |
+| hybrid + bge-reranker-base | 0.775 | 0.703 | 0.608 [0.519, 0.691] | 0.711 |
+| hybrid + Jev reranking | 0.961 | 0.931 | 0.733 [0.648, 0.804] | 0.004 |
+| whole corpus, no retrieval (numbered citations) | - | - | 0.492 [0.404, 0.580] | 0.868 against today with numbered citations |
+
+- **Only Jev reranking is a significant improvement.** It finds evidence for
+  96% of answerable questions, against 80%, and Haiku's correct and cited
+  answers rise from 0.583 to 0.733 (27 questions against 9). Haiku also
+  declines 4 answerable questions instead of 21. Jev adds $0.088 for 120
+  questions and about 0.3 s per question.
+- **No free setup is significantly better,** so the app's default retrieval
+  is unchanged. A larger embedding model comes closest (p = 0.108).
+- **The whole corpus finds answers but loses citations.** Haiku answers 91%
+  of answerable questions correctly from all 1,666 passages, the most of any
+  setup, but it often cites the wrong source number, so only 0.492 are
+  correct and cited. It costs 44 times as much. Retrieval is needed for
+  answers a reviewer can trace, not for finding them.
 
 ### Recommendation
 
-**Use Claude Haiku 5.5 with built-in citations.** Its headline, correct and
-cited, is 0.583 [0.494, 0.668] on 120 questions. That beats Haiku with
-numbered citations (10 questions against 1, p = 0.012). Sonnet 5.5 with
-built-in citations scores 0.633, but its lead is 9 questions against 3
-(p = 0.146), and it costs about $3.75 per 300-question questionnaire against
-$0.19 for Haiku. Haiku also answers faster, 2.15 s against 3.37 s per answer.
-It declines 21 of 102 answerable questions, and declines all 18 it should.
+**Use Claude Haiku 5.5 with built-in citations, and add Jev reranking if a
+TypeSafe key is available.** With Jev, Haiku's headline, correct and cited,
+is 0.733 [0.648, 0.804] on 120 questions, against 0.583 [0.494, 0.668]
+without it (27 questions against 9, p = 0.004). A 300-question questionnaire
+costs about $0.42 ($0.20 Haiku, $0.22 Jev), and each answer takes about 2.7 s.
+It declines 4 of 102 answerable questions, and declines all 18 it should.
+
+Without a TypeSafe key, the default retrieval with Haiku 5.5 and built-in
+citations scores 0.583. That beats Haiku with numbered citations (10
+questions against 1, p = 0.012) for about $0.19 per questionnaire.
+
+On Jev's retrieval, Sonnet 5.5 scores 0.808, but its lead over Haiku is 14
+questions against 5 (p = 0.064), and it costs about $4.29 per questionnaire.
+On the default retrieval, its lead was 9 against 3 (p = 0.146).
 
 Where documents may not leave the network, use qwen3:8b. Its headline of 0.517
 is not significantly below Haiku's: Haiku alone is right on 18 questions, and
@@ -416,12 +481,17 @@ declined, and it takes 15.68 s per answer.
 
 What would change this:
 
-- **Sonnet's lead becoming significant.** All configurations share one
-  retrieval, which finds evidence for only 80% of answerable questions
-  (hit@8 0.804; context recall 0.733). If a retrieval change lifts context recall by 10 points or
-  more, and Sonnet with built-in citations then beats Haiku with built-in
-  citations at p < 0.05, the extra $3.56 per questionnaire buys a measurable
-  gain.
+- **Sonnet's lead becoming significant on Jev's retrieval.** At p = 0.064 on
+  120 questions it is close. If a larger question set shows Sonnet with
+  built-in citations beating Haiku at p < 0.05, the extra $3.87 per
+  questionnaire buys a measurable gain.
+- **A free retrieval setup beating today's.** The bge-base embedding model
+  (0.658, p = 0.108) would become the default if a larger set showed it
+  significantly better, since it needs no key and runs on CPU.
+- **Citation errors with Jev.** 21 of its right answers still carry a
+  citation that does not hold the evidence, often an extra one for a side
+  remark. A citation mechanism that drops those would raise the headline
+  without any change to retrieval.
 - **A cheaper or local model inside Haiku's interval** with no significant
   paired loss and no wrong answers on unanswerable questions.
 - **A drop in correct refusals** for any configuration. An invented policy

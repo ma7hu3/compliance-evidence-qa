@@ -430,6 +430,42 @@
     "key_term": "at least 8 characters"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0078",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 22",
+   "text": " | Requirement |  |  | AAL1 |  |  | AAL2 |  |  | AAL3 | \nReauthentication |  |  | 30 days |  |  | 12 hours or 30 minutes inactivity; MAY use one authentication factor |  |  | 12 hours or 15 minutes inactivity; SHALL use both authentication factors |  | ",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0285",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 80",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n69\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nA.4 Randomly-Chosen Secrets\nAnother factor that determines the strength of memorized secrets is the process by which they\nare generated. Secrets that are randomly chosen (in most cases by the verifier or CSP) and are\nuniformly distributed will be more difficult to guess or brute-force attack than user-chosen\nsecrets meeting the same length and complexity requirements. Accordingly, at LOA2, SP 800-\n63-2 permitted the use of randomly generated PINs with 6 or more digits while requiring user-\nchosen memorized secrets to be a minimum of 8 characters long. As discussed above, the threat model being addressed with memorized secret length\nrequirements includes rate-limited online attacks, but not offline attacks. With this limitation, 6\ndigit randomly-generated PINs are still considered adequate for memorized secrets.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

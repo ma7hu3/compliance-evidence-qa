@@ -392,6 +392,42 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0298",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 93",
+   "text": "on technology\n- Biometric performance testing and reporting Part 1: Principles and framework (ISO,\nGeneva, Switzerland). Available at https://www.iso.org/standard/73515.html\n[ISO/IEC19989-1] International Standards Organization (2020) Information security\n— Criteria and methodology for security evaluation of biometric systems — Part 1:\nFramework (ISO, Geneva, Switzerland). Available at https://www.iso.org/standard/\n72402.html\n[ISO/IEC19989-3] International Standards Organization (2020) Information security\n— Criteria and methodology for security evaluation of biometric systems — Part 3:\nPresentation attack detection (ISO, Geneva, Switzerland). Available at https://www.iso. org/standard/73721.html\n[ISO/IEC30107-1] International Standards Organization (2023) Information technology\n— Biometric presentation attack detection — Part 1: Framework (ISO, Geneva,\nSwitzerland).",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0138",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 44",
+   "text": "is already available. These limits are upper bounds,\nand agencies MAY make risk-based decisions to impose lower limits. The verifier SHOULD determine the performance and integrity of the sensor and its\nassociated endpoint. This increases the likelihood of detecting injection attacks due to\ncompromised endpoints, sensor emulators, and similar threats. Acceptable methods for\nmaking this determination include:\n• Use of a known sensor, as determined by sensor authentication\n• First- or third-party testing against biometric performance standards\n• Runtime interrogation of signed metadata (e.g., attestation), as described in\nSec. 3.2.4\nBiometric comparison can be performed locally on a device being used by the claimant\nor at a central verifier. Since the potential for attacks on a larger scale is greater at\ncentral verifiers, comparison SHOULD be performed locally.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

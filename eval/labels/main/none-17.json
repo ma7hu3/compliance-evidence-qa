@@ -808,6 +808,66 @@
     "key_term": "availability"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0006",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 4",
+   "text": "CFG-03\tEnsure that the organization's approved operating system configuration benchmark defines that the organization must define configuration benchmarks for each necessary service, including databases, SMB services, tiny services, VoIP, and similar services.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0012",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 10",
+   "text": "CFG-09\tEnsure that the organization's approved operating system configuration benchmark defines the organization as requiring a secure boot process to verify the integrity of the operating system before loading (such as UEFI).",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0022",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 11",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nPreface\nThis publication and its companion volumes — [SP800-63], [SP800-63A], and\n[SP800-63C] — provide technical guidelines for organizations to implement digital\nidentity services. This document, SP 800-63B, provides requirements to credential service providers (CSPs)\nfor remote user authentication at each of three authentication assurance levels (AALs). Acknowledgments\nThe authors would like to thank their fellow collaborators — Christine Abruzzi, Sarbari\nGupta, Connie LaSalle, Diana Proud-Madruga, and Maria Vachino — on the current\nrevision of this special publication, as well as Kerrianne Buchanan, Greg Fiumara,\nand Evelyn Petrella for their contributions and review. The authors would like to also\nacknowledge the past contributions of Donna F. Dodson, W. Timothy Polk, Emad A. Nabbus, Paul A. Grassi, Elaine M. Newton, Ray Perlner, William E. Burr, Kristen K. Greene,\nMary F.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1045",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1047:E1047",
+   "text": "Control Identifier: SI-2 | Control (or Control Enhancement) Name: Flaw Remediation | Control Text: a. Identify, report, and correct system flaws;\nb. Test software and firmware updates related to flaw remediation for effectiveness and potential side effects before installation;\nc. Install security-relevant software and firmware updates within [Assignment: organization-defined time period] of the release of the updates; and\nd. Incorporate flaw remediation into the organizational configuration management process. | Discussion: The need to remediate system flaws applies to all types of software and firmware. Organizations identify systems affected by software flaws, including potential vulnerabilities resulting from those flaws, and report this information to designated organizational personnel with information security and privacy responsibilities. Security-relevant updates include patches, service packs, and malicious code signatures. Organizations also address flaws discovered during assessments, continuous monitoring, incident response activities, and system error handling. By incorporating flaw remediation into configuration management processes, required remediation actions can be tracked and verified.\nOrganization-defined time periods for updating security-relevant software and firmware may vary based on a variety of risk factors, including the security category of the system, the criticality of the update (i.e., severity of the vulnerability related to the discovered flaw), the organizational risk tolerance, the mission supported by the system, or the threat environment. Some types of flaw remediation may require more testing than other types. Organizations determine the type of testing needed for the specific type of flaw remediation activity under consideration and the types of changes that are to be configuration-managed. In some situations, organizations may determine that the testing of software or firmware updates is not necessary or practical, such as when implementing simple malicious code signature updates. In testing decisions, organizations consider whether security-relevant software or firmware updates are obtained from authorized sources with appropriate digital signatures. | Related Controls: CA-5, CM-3, CM-4, CM-5, CM-6, CM-8, MA-2, RA-5, SA-8, SA-10, SA-11, SI-3, SI-5, SI-7, SI-11.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0142",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 45",
+   "text": ". A limit on the allowable time for\nadaptation SHALL be established and enforced by the authenticator or the CSP. 3.2.4. Attestation\nThe CSP needs to have a reliable basis for evaluating the characteristics of the\nauthenticator, such as the inclusion of a signed attestation. An attestation is information\nconveyed to the CSP, generally when an authenticator is bound, regarding that\nconnected authenticator or the endpoint involved in an authentication operation.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

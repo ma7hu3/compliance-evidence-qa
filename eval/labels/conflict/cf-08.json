@@ -358,6 +358,30 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0143",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 38",
+   "text": "are not limited to:\n• Authentication of the sensor or endpoint. • Certification by an approved accreditation authority. • Runtime interrogation of signed metadata (e.g., attestation) as described in Section 5.2.4. Biometric comparison can be performed locally on claimant’s device or at a central verifier. Since the potential for attacks on a larger scale is greater at central verifiers, local comparison is\npreferred. If comparison is performed centrally:\n• Use of the biometric as an authentication factor SHALL be limited to one or more\nspecific devices that are identified using approved cryptography. Since the biometric has",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0065",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 19",
+   "text": "NIST SP 800-63B DIGITAL IDENTITY GUIDELINES:\nAUTHENTICATION & LIFECYCLE MANAGEMENT\n8\nThis\npublication\nis\navailable\nfree\nof\ncharge\nfrom:\nhttps://doi.org/10.6028/NIST.SP.800-63b\nWhen a device such as a smartphone is used in the authentication process, the unlocking of that\ndevice (typically done using a PIN or biometric) SHALL NOT be considered one of the\nauthentication factors. Generally, it is not possible for a verifier to know that the device had been\nlocked or if the unlock process met the requirements for the relevant authenticator type. When a biometric factor is used in authentication at AAL2, the performance requirements stated\nin Section 5.2.3 SHALL be met, and the verifier SHOULD make a determination that the\nbiometric sensor and subsequent processing meet these requirements. 4.2.3 Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed as described in Section\n7.2.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

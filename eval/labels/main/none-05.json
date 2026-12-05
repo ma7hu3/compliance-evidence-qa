@@ -448,6 +448,54 @@
     "key_term": "data center"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1011",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1013:E1013",
+   "text": "Control Identifier: SC-36 | Control (or Control Enhancement) Name: Distributed Processing and Storage | Control Text: Distribute the following processing and storage components across multiple [Selection: physical locations; logical domains]: [Assignment: organization-defined processing and storage components]. | Discussion: Distributing processing and storage across multiple physical locations or logical domains provides a degree of redundancy or overlap for organizations. The redundancy and overlap increase the work factor of adversaries to adversely impact organizational operations, assets, and individuals. The use of distributed processing and storage does not assume a single primary processing or storage location. Therefore, it allows for parallel processing and storage. | Related Controls: CP-6, CP-7, PL-8, SC-32.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sans_Database_Credentials_Standard_April2025_docx:0004",
+   "source": "sans_Database_Credentials_Standard_April2025.docx",
+   "locator": "Safeguards, para 6",
+   "text": "Database credentials may reside on the database server. In this case, a hash function number identifying the credentials may be stored in the executing body of the program's code.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0975",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A977:E977",
+   "text": "Control Identifier: SC-22 | Control (or Control Enhancement) Name: Architecture and Provisioning for Name/address Resolution Service | Control Text: Ensure the systems that collectively provide name/address resolution service for an organization are fault-tolerant and implement internal and external role separation. | Discussion: Systems that provide name and address resolution services include domain name system (DNS) servers. To eliminate single points of failure in systems and enhance redundancy, organizations employ at least two authoritative domain name system servers—one configured as the primary server and the other configured as the secondary server. Additionally, organizations typically deploy the servers in two geographically separated network subnetworks (i.e., not located in the same physical facility). For role separation, DNS servers with internal roles only process name and address resolution requests from within organizations (i.e., from internal clients). DNS servers with external roles only process name and address resolution information requests from clients external to organizations (i.e., on external networks, including the Internet). Organizations specify clients that can access authoritative DNS servers in certain roles (e.g., by address ranges and explicit lists). | Related Controls: SC-2, SC-20, SC-21, SC-24.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0142",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A144:E144",
+   "text": "Control Identifier: AC-23 | Control (or Control Enhancement) Name: Data Mining Protection | Control Text: Employ [Assignment: organization-defined data mining prevention and detection techniques] for [Assignment: organization-defined data storage objects] to detect and protect against unauthorized data mining. | Discussion: Data mining is an analytical process that attempts to find correlations or patterns in large data sets for the purpose of data or knowledge discovery. Data storage objects include database records and database fields. Sensitive information can be extracted from data mining operations. When information is personally identifiable information, it may lead to unanticipated revelations about individuals and give rise to privacy risks. Prior to performing data mining activities, organizations determine whether such activities are authorized. Organizations may be subject to applicable laws, executive orders, directives, regulations, or policies that address data mining requirements. Organizational personnel consult with the senior agency official for privacy and legal counsel regarding such requirements.\nData mining prevention and detection techniques include limiting the number and frequency of database queries to increase the work factor needed to determine the contents of databases, limiting types of responses provided to database queries, applying differential privacy techniques or homomorphic encryption, and notifying personnel when atypical database queries or accesses occur. Data mining protection focuses on protecting information from data mining while such information resides in organizational data stores. In contrast, AU-13 focuses on monitoring for organizational information that may have been mined or otherwise obtained from data stores and is available as open-source information residing on external sites, such as social networking or social media websites.\nEO 13587 requires the establishment of an insider threat program for deterring, detecting, and mitigating insider threats, including the safeguarding of sensitive information from exploitation, compromise, or other unauthorized disclosure. Data mining protection requires organizations to identify appropriate techniques to prevent and detect unnecessary or unauthorized data mining. Data mining can be used by an insider to collect organizational information for the purpose of exfiltration. | Related Controls: PM-12, PT-2.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

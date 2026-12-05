@@ -377,6 +377,30 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0350",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 110",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nAppendix C. List of Symbols, Abbreviations, and Acronyms\nAAL\nAuthentication Assurance Level\nASCII\nAmerican Standard Code for Information Interchange\nCAC\nCommon Access Card\nCSP\nCredential Service Provider\nCSRF\nCross-Site Request Forgery\nDNS\nDomain Name System\nFEDRAMP\nFederal Risk and Authorization Management Program\nFIPS\nFederal Information Processing Standards\nFMR\nFalse Match Rate\nFNMR\nFalse Non-Match Rate\nIAL\nIdentity Assurance Level\nIdP\nIdentity Provider\nKBA\nKnowledge-Based Authentication\n99",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0001",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 2",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nNaomi Lefkovitz *\nRyan Galluzzo\nApplied Cybersecurity Division\nInformation Technology Laboratory\nYee-Yin Choong\nInformation Access Division\nInformation Technology Laboratory\nAndrew Regenscheid\nComputer Security Division\nInformation Technology Laboratory\nJames L. Fenton\nAltmode Networks\nJustin P. Richer\nBespoke Engineering\n* Former NIST employee; all work for this publication was done while at NIST.\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4\nJuly 2025\nU.S. Department of Commerce\nHoward Lutnick, Secretary\nNational Institute of Standards and Technology\nCraig Burkhardt, Acting Under Secretary for Standards and Technology and Acting NIST Director",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

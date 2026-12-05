@@ -505,6 +505,54 @@
     "key_term": "replay-resistant"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0449",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A451:E451",
+   "text": "Control Identifier: IA-11 | Control (or Control Enhancement) Name: Re-authentication | Control Text: Require users to re-authenticate when [Assignment: organization-defined circumstances or situations requiring re-authentication]. | Discussion: In addition to the re-authentication requirements associated with device locks, organizations may require re-authentication of individuals in certain situations, including when roles, authenticators or credentials change, when security categories of systems change, when the execution of privileged functions occurs, after a fixed time period, or periodically. | Related Controls: AC-3, AC-11, IA-2, IA-3, IA-4, IA-8.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0514",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A516:E516",
+   "text": "Control Identifier: MA-4(4) | Control (or Control Enhancement) Name: Nonlocal Maintenance | Authentication and Separation of Maintenance Sessions | Control Text: Protect nonlocal maintenance sessions by:\n(a) Employing [Assignment: organization-defined authenticators that are replay resistant]; and\n(b) Separating the maintenance sessions from other network sessions with the system by either:\n(1) Physically separated communications paths; or\n(2) Logically separated communications paths. | Discussion: Communications paths can be logically separated using encryption. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0029",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 13",
+   "text": "gh confidence that the claimant\ncontrols one or more authenticators bound to the subscriber account being\nauthenticated. Proof of the possession and control of two distinct authentication factors\nis required. Applications assessed at AAL2 must offer a phishing-resistant authentication\n(see Sec. 3.2.5) option. Authentication Assurance Level 3: AAL3 provides very high confidence that the\nclaimant controls one or more authenticators bound to the subscriber account being\nauthenticated. Authentication at AAL3 is based on the proof of possession of a key\nthrough the use of a public-key cryptographic protocol. AAL3 authentication requires a\nphishing-resistant authenticator (see Sec. 3.2.5) with a non-exportable authentication\nkey (see Sec. 3.2.13). To authenticate at AAL3, claimants are required to prove\npossession and control of two distinct authentication factors.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0161",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 50",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSubmitting the activation factor SHALL be a separate operation from unlocking the\nhost device (e.g., smartphone). However, the same activation factor used to unlock\nthe host device MAY be used in the authentication operation. Agencies MAY relax this\nrequirement for authenticators that are managed by or on behalf of the CSP (e.g., via\nmobile device management), are constrained to have short agency-determined inactivity\ntimeouts, and use device activation factors that meet the corresponding requirements in\nthis section. 3.2.11. Connected Authenticators\nCryptographic authenticators require a trustworthy connection between the\nauthenticator and the endpoint being authenticated that provides resistance to\neavesdropping, injection, and relay attacks.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

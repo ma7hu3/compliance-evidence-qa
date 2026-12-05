@@ -642,6 +642,90 @@
     "key_term": "PSTN"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0264",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 81",
+   "text": "asked text entry is error-\nprone. Once a given character is displayed long enough for the user to see, it\ncan be hidden. Consider the device when determining masking delay time,\nas it takes longer to enter passwords on mobile devices (e.g., tablets and\nsmartphones) than on traditional desktop computers. Ensure that masking\ndelay durations are consistent with user needs. – Ensure that the time allowed for text entry is adequate (i.e., the entry screen\ndoes not time out prematurely). Ensure that the allowed text entry times are\nconsistent with user needs. 70",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0401",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A403:E403",
+   "text": "Control Identifier: IA-2(13) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Out-of-band Authentication | Control Text: Implement the following out-of-band authentication mechanisms under [Assignment: organization-defined conditions]: [Assignment: organization-defined out-of-band authentication]. | Discussion: Out-of-band authentication refers to the use of two separate communication paths to identify and authenticate users or devices to an information system. The first path (i.e., the in-band path) is used to identify and authenticate users or devices and is generally the path through which information flows. The second path (i.e., the out-of-band path) is used to independently verify the authentication and/or requested action. For example, a user authenticates via a notebook computer to a remote server to which the user desires access and requests some action of the server via that communication path. Subsequently, the server contacts the user via the user’s cell phone to verify that the requested action originated from the user. The user may confirm the intended action to an individual on the telephone or provide an authentication code via the telephone. Out-of-band authentication can be used to mitigate actual or suspected man-in the-middle attacks. The conditions or criteria for activation include suspicious activities, new threat indicators, elevated threat levels, or the impact or classification level of information in requested transactions. | Related Controls: IA-10, IA-11, SC-37.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0093",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nauthenticator to indicate a readiness to authenticate. It SHALL then transmit\na random secret to the out-of-band authenticator and wait for the secret to be\nreturned via the primary communication channel. • Transfer of the secret from the primary to the secondary channel. As shown in\nFig. 2, the verifier SHALL transmit a random authentication secret to the claimant\nvia the primary channel. It SHALL then wait for the secret to be returned via the\nsecondary channel from the claimant’s out-of-band authenticator. The verifier\nMAY additionally display an address, such as a phone number or VoIP address,\nfor the claimant to use in addressing its response to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0083",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 29",
+   "text": "and\nestablishes the claimant’s control of the out-of-band device. Out-of-band authentication is not phishing-resistant. The out-of-band authenticator can operate in one of the following ways:\n• The claimant transfers a secret received by the out-of-band device via the\nsecondary channel to the verifier using the primary channel. For example, the\nclaimant may receive the secret (typically a 6-digit code) on their mobile device\nand type it into their authentication session. This method is shown in Fig. 1. • The claimant transfers a secret received via the primary channel to the out-of-band\ndevice for transmission to the verifier via the secondary channel. For example, the\nclaimant may view the secret on their authentication session and either type it\ninto an application on their mobile device or use a technology such as a barcode or\nQR code to effect the transfer. This method is shown in Fig. 2. 18",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0146",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 46",
+   "text": "aimant was directed there via search\nengine optimization or prompted by email, it is considered to be a phishing attack. Approved cryptographic algorithms SHALL be used to establish phishing resistance\nwhere required. Keys used for this purpose SHALL provide at least the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of\nthis publication). Phishing resistance requires single- or multi-factor cryptographic authentication. Authenticators that involve the manual entry of an authenticator output (e.g., out-of-\nband and OTP authenticators) SHALL NOT be considered phishing-resistant because\nthe manual entry does not bind the authenticator output to the specific session being\nauthenticated. For example, an impostor verifier could relay an authenticator output to\nthe verifier and successfully authenticate. Two methods of phishing resistance are recognized: channel binding and verifier name\nbinding.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0045",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.2.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL2 SHALL use approved cryptography. Cryptographic\nauthenticators procured by federal agencies SHALL be validated to meet the\nrequirements of [FIPS140] Level 1. At least one authenticator used at AAL2 SHALL be\nreplay-resistant, as described in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate\nauthentication intent from at least one authenticator, as discussed in Sec. 3.2.8. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL2\nSHALL be validated to meet the requirements of [FIPS140] Level 1 unless otherwise\nspecified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0046",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "cified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5. Federal agencies SHALL require their staff, contractors, and\npartners to use phishing-resistant authentication to access federal information systems. In all cases, verifiers SHOULD encourage the use of phishing-resistant authentication at\nAAL2 whenever practical since phishing is a significant threat vector [IC3]. 2.2.3. Reauthentication\nPeriodic reauthentication of subscriber sessions SHALL be performed, as described\nin Sec. 5.2. A definite reauthentication overall timeout SHALL be established, which\nSHOULD be no more than 24 hours at AAL2. The inactivity timeout SHOULD be no more\nthan 1 hour. When the inactivity timeout has occurred but the overall timeout has\nnot yet occurred, the verifier MAY allow the subscriber to reauthenticate using only a\nsuccessful password or biometric comparison in conjunction with the session secret, as\ndescribed in Sec. 5.1. 7",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

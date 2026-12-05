@@ -640,6 +640,54 @@
     "key_term": "phishing"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0108",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 36",
+   "text": "coordination with the verifier,\nthe authenticator MAY truncate its output to as few as six decimal digits or equivalent. If the nonce used to generate the authenticator output is based on a real-time clock, the\nnonce SHALL be changed at least once every two minutes. Authenticator activation secrets SHALL meet the requirements of Sec. 3.2.10. A\nbiometric activation factor SHALL meet the requirements of Sec. 3.2.3, including\nlimits on the number of consecutive authentication failures. The unencrypted key and\n25",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0207",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 64",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n5. Session Management\nThis section is normative. Once an authentication event has occurred, it is often desirable to allow the subscriber\nto continue using the application across multiple subsequent interactions without\nrequiring them to repeat the authentication event. This is particularly the case with\nfederation scenarios (see [SP800-63C]) in which the authentication event necessarily\ninvolves the coordination of several components and parties across a network. To facilitate this behavior, a session MAY be started in response to an authentication\nevent and continue until it is terminated. The session MAY be terminated for any\nnumber of reasons, including an inactivity timeout or an explicit logout event. The\nsession MAY be extended through a reauthentication event (see Sec.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0344",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A346:E346",
+   "text": "Control Identifier: CP-4 | Control (or Control Enhancement) Name: Contingency Plan Testing | Control Text: a. Test the contingency plan for the system [Assignment: organization-defined frequency] using  the following tests to determine the effectiveness of the plan and the readiness to execute the plan: [Assignment: organization-defined tests].\nb. Review the contingency plan test results; and\nc. Initiate corrective actions, if needed. | Discussion: Methods for testing contingency plans to determine the effectiveness of the plans and identify potential weaknesses include checklists, walk-through and tabletop exercises, simulations (parallel or full interrupt), and comprehensive exercises. Organizations conduct testing based on the requirements in contingency plans and include a determination of the effects on organizational operations, assets, and individuals due to contingency operations. Organizations have flexibility and discretion in the breadth, depth, and timelines of corrective actions. | Related Controls: AT-3, CP-2, CP-3, CP-8, CP-9, IR-3, IR-4, PL-2, PM-14, SR-2.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0153",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A155:E155",
+   "text": "Control Identifier: AT-2(5) | Control (or Control Enhancement) Name: Literacy Training and Awareness | Advanced Persistent Threat | Control Text: Provide literacy training on the advanced persistent threat. | Discussion: An effective way to detect advanced persistent threats (APT) and to preclude successful attacks is to provide specific literacy training for individuals. Threat literacy training includes educating individuals on the various ways that APTs can infiltrate the organization (e.g., through websites, emails, advertisement pop-ups, articles, and social engineering). Effective training includes techniques for recognizing suspicious emails, use of removable systems in non-secure settings, and the potential targeting of individuals at home. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

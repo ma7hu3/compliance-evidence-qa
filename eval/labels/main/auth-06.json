@@ -393,6 +393,20 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0284",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 88",
+   "text": "Usability Considerations | sdrowssaP | sterceS pU-kooL | seciveD dnaB-fo-tuO | PTO rotcaF-elgniS | PTO rotcaF-itluM |  | cihpargotpyrC rotcaF-elgniS |  | cihpargotpyrC rotcaF-itluM\nTypical Usage |  |  |  |  |  |  |  |  | \nAuthenticator availability - authenticators readily in user’s possession | • | • | • | • | • | • |  |  | •\nPlain language for user-facing text (e.g., instructions, prompts, notifications, error messages) | • | • | • | • | • | • |  |  | •\nLegibility of user-facing text or text entered by users | • | • | • | • | • | • |  |  | •\nUnmasked text entry |  | • | • | • | • |  |  |  | \nSupport text entry - length of 64 characters, copy and paste | • |  |  |  |  |  |  |  | \nDelayed masking during text entry | • |  |  |  |  |  |  |  | \nAdequate time allowed for text entry | • | • | • | • | • |  |  |  | \nEntry errors - Need clear and meaningful feedback | • | • | • | • | • |  |  |  | \nMinimum of 10 attempts allowed | • | • | • | • | • |  |  |  | ",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": true,
+   "piece": "at least 64 characters",
+   "quote": "Support text entry - length of 64 characters, copy and paste"
   }
  ]
 }

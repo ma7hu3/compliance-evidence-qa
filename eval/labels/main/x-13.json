@@ -392,6 +392,106 @@
    "relevant": true,
    "piece": "100 attempts",
    "quote": "on a single subscriber account to no more than 100 by disabling that authenticator. If"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0079",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A81:E81",
+   "text": "Control Identifier: AC-7(3) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Biometric Attempt Limiting | Control Text: Limit the number of unsuccessful biometric logon attempts to [Assignment: organization-defined number]. | Discussion: Biometrics are probabilistic in nature. The ability to successfully authenticate can be impacted by many factors, including matching performance and presentation attack detection mechanisms. Organizations select the appropriate number of attempts for users based on organizationally-defined factors. | Related Controls: IA-3.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0129",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A131:E131",
+   "text": "Control Identifier: AC-7(1) | Control (or Control Enhancement) Name: Unsuccessful Logon Attempts | Automatic Account Lock | Control Text: [Withdrawn: Incorporated into AC-7.]",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0125",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": " | The limit of 100 attempts is an upper bound, and agencies MAY impose lower limits. The limit of 100 was chosen to balance the likelihood of a correct guess (e.g., 100 attempts against a six-digit decimal OTP authenticator output) versus the potential need for account recovery when the limit is exceeded.\n",
+   "found_by": {
+    "stage_c": [
+     "R3",
+     "R5"
+    ]
+   },
+   "relevant": true,
+   "piece": "100 attempts",
+   "quote": "The limit of 100 attempts is an upper bound"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0396",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A398:E398",
+   "text": "Control Identifier: IA-2(8) | Control (or Control Enhancement) Name: Identification and Authentication (organizational Users) | Access to Accounts — Replay Resistant | Control Text: Implement replay-resistant authentication mechanisms for access to [Selection (one or more): privileged accounts; non-privileged accounts]. | Discussion: Authentication processes resist replay attacks if it is impractical to achieve successful authentications by replaying previous authentication messages. Replay-resistant techniques include protocols that use nonces or challenges such as time synchronous or cryptographic authenticators. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0265",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n– Provide clear, meaningful, and actionable feedback on entry errors to reduce\nuser confusion and frustration. Significant usability implications arise when\nusers have no way of knowing that they have entered text incorrectly. – Allow at least 10 entry attempts for authenticators that require the entry of\nthe authenticator output by the user. The longer and more complex the entry\ntext, the greater the likelihood of user entry errors. – Provide clear, meaningful feedback on the number of remaining allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt.",
+   "found_by": {
+    "stage_c": [
+     "R4",
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0141",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 45",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• An authenticated protected channel between the sensor (or an endpoint\ncontaining a sensor that resists sensor replacement) and the verifier SHALL be\nestablished. All transmission of biometric information SHALL be conducted over\nthat authenticated protected channel. 3.2.3.4. Use of Biometric Samples\nBiometric samples collected in the authentication process MAY be used locally within\nthe authenticator or verifier performing the biometric comparison to update the\ntemplates for the purpose of compensating for changes in subscriber characteristics or\n— with explicit subscriber consent — other research purposes. The biometric samples\nand any other biometric data derived from them SHALL be erased immediately after\nany adaptation or research data has been derived. A limit on the allowable time for\nadaptation SHALL be established and enforced by the authenticator or the CSP. 3.2.4.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0159",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 49",
+   "text": "D require the secrets to be at least six characters in\nlength. Activation secrets MAY be entirely numeric (i.e., a PIN). Otherwise, all printing\nASCII [RFC20] characters, the space character, and Unicode [ISO/ISC 10646] characters\nSHOULD be permitted in activation secrets. The authenticator or its management tools\nSHOULD implement a blocklist to discourage subscribers from selecting commonly used\nactivation secrets (e.g., 123456). The authenticator or verifier SHALL implement a retry-limiting mechanism that limits\nthe number of consecutive failed activation attempts using the authenticator to no\nmore than 10. If an incorrect activation secret entry causes the authenticator to provide\nan invalid output to the central verifier, the verifier MAY implement this retry-limiting\nmechanism. Otherwise, retry limiting SHALL be implemented in the authenticator.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0094",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 33",
+   "text": "sponse to the verifier. In all cases, the authentication SHALL be considered invalid unless completed within 10\nminutes. Verifiers SHALL accept a given authentication secret as valid only once during\nthe validity period to provide replay resistance, as described in Sec. 3.2.7. The verifier SHALL generate random authentication secrets that are at least six decimal\ndigits (or equivalent) in length using an approved random bit generator as described\nin Sec. 3.2.12. If the authentication secret is less than 64 bits long, the verifier SHALL\nimplement a rate-limiting mechanism that effectively limits the total number of\nconsecutive failed authentication attempts that can be made on the subscriber account\nas described in Sec. 3.2.2. Generating a new authentication secret SHALL NOT reset the\nfailed authentication count.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

@@ -460,6 +460,79 @@
     "key_term": "audit report"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0005",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A7:E7",
+   "text": "Control Identifier: AC-2(4) | Control (or Control Enhancement) Name: Account Management | Automated Audit Actions | Control Text: Automatically audit account creation, modification, enabling, disabling, and removal actions. | Discussion: Account management audit records are defined in accordance with AU-2 and reviewed, analyzed, and reported in accordance with AU-6. | Related Controls: AU-2, AU-6.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0178",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A180:E180",
+   "text": "Control Identifier: AU-5(2) | Control (or Control Enhancement) Name: Response to Audit Logging Process Failures | Real-time Alerts | Control Text: Provide an alert within [Assignment: organization-defined real-time period] to [Assignment: organization-defined personnel, roles, and/or locations] when the following audit failure events occur: [Assignment: organization-defined audit logging failure events requiring real-time alerts]. | Discussion: Alerts provide organizations with urgent messages. Real-time alerts provide these messages at information technology speed (i.e., the time from event detection to alert occurs in seconds or less). | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1103",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1105:E1105",
+   "text": "Control Identifier: SI-7(8) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Auditing Capability for Significant Events | Control Text: Upon detection of a potential integrity violation, provide the capability to audit the event and initiate the following actions: [Selection (one or more): generate an audit record; alert current user; alert [Assignment: organization-defined personnel or roles]; [Assignment: organization-defined other actions]]. | Discussion: Organizations select response actions based on types of software, specific software, or information for which there are potential integrity violations. | Related Controls: AU-2, AU-6, AU-12.",
+   "found_by": {
+    "stage_c": [
+     "R3",
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0016",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 8",
+   "text": ".1.4. Renewal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46\n4.2. Account Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47\n4.2.1. Account Recovery Methods . . . . . . . . . . . . . . . . . . . . 47\n4.2.2. Recovery Requirements by IAL/AAL . . . . . . . . . . . . . . . . 49\n4.2.3. Account Recovery Notification . . . . . . . . . . . . . . . . . . . 50\n4.3. Loss, Theft, Damage, and Compromise . . . . . . . . . . . . . . . . . . 50\n4.4. Expiration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.5. Invalidation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\n4.6. Account Notifications . . . . . . . . . . . . . . . . . . . . . . . . . . . 51\niv",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1100",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1102:E1102",
+   "text": "Control Identifier: SI-7(5) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Automated Response to Integrity Violations | Control Text: Automatically [Selection (one or more): shut the system down; restart the system; implement [Assignment: organization-defined controls]] when integrity violations are discovered. | Discussion: Organizations may define different integrity-checking responses by type of information, specific information, or a combination of both. Types of information include firmware, software, and user data. Specific information includes boot firmware for certain types of machines. The automatic implementation of controls within organizational systems includes reversing the changes, halting the system, or triggering audit alerts when unauthorized modifications to critical security files occur. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0175",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A177:E177",
+   "text": "Control Identifier: AU-4(1) | Control (or Control Enhancement) Name: Audit Log Storage Capacity | Transfer to Alternate Storage | Control Text: Transfer audit logs [Assignment: organization-defined frequency] to a different system, system component, or media other than the system or system component conducting the logging. | Discussion: Audit log transfer, also known as off-loading, is a common process in systems with limited audit log storage capacity and thus supports availability of the audit logs. The initial audit log storage is only used in a transitory fashion until the system can communicate with the secondary or alternate system allocated to audit log storage, at which point the audit logs are transferred. Transferring audit logs to alternate storage is similar to AU-9(2) in that audit logs are transferred to a different entity. However, the purpose of selecting AU-9(2) is to protect the confidentiality and integrity of audit records. Organizations can select either control enhancement to obtain the benefit of increased audit log storage capacity and preserving the confidentiality, integrity, and availability of audit records and logs. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

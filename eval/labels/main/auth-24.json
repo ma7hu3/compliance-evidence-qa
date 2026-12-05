@@ -439,6 +439,18 @@
    "relevant": true,
    "piece": "240 meters",
    "quote": "effective range of no more than 240 meters. 2. Through cached keying and tunnel"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0168",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "r of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided. An example of a wireless connection with an authenticator is the virtual contact interface\nspecified in [SP800-73pt2]. 3.2.11.3. Hybrid Connections\nHybrid connections use a combination of technologies to establish a secure connection\nbetween the authenticator and endpoint via a network tunnel service. A visual\nrepresentation (e.g., QR code) is used to support key establishment between the\n4As used in this section, the term pairing code does not imply that a persistent pairing process (e.g.,\nBluetooth) is necessarily used. 40",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

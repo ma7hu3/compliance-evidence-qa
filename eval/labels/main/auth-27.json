@@ -418,6 +418,56 @@
     "key_term": "Permitted Authenticator Types"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0113",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6.1. Single-Factor Cryptographic Authenticators\nSingle-factor cryptographic authenticators encapsulate one or more authentication\nkeys. Authentication keys are described as either exportable (see Sec. 3.2.13) or non-\nexportable. Exportable authentication keys (usable at AAL2 or below) SHOULD be stored\nin appropriate storage that is available to the authenticator (e.g., keychain storage). If\nthey are accessible to the endpoint being authenticated, exportable authentication keys\nSHALL be strongly protected against unauthorized disclosure with access controls that\nlimit access to the key to only those software components that require access.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0341",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe risk of sharing posed by this new class of authenticators is not unique. It applies to\nall authenticator types, some of which are weaker than syncable authenticators. Any\nauthenticator can be shared by a user who is determined to share it. Users can actively\nshare passwords, OTPs, out-of-band authenticators, and even push-based authentication\nevents that allow a designee (whether formal or not) to authenticate on behalf of an end\nuser. Agencies determine which authenticators they will accept for their applications based on\nthe specific risks, threats, and usability considerations they face. Syncable authenticators\nmay be offered as a new option for applications that seek to implement up to AAL2. The\ntrade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0198",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n• One recovery code from the set (i.e., saved, issued, and recovery contacts) plus\nauthentication with a single-factor authenticator that is bound to the subscriber\naccount\n• Repeated identity proofing (provided that the subscriber account has been\nidentity-proofed)\n4.2.2.3. Recovery at AAL3\nIf an account that can authenticate at AAL3 has been identity-proofed at IAL1 or IAL2,\nthe requirements are the same as those for recovery at AAL2. If an account that can authenticate at AAL3 has been identity-proofed at IAL3, the CSP\nSHALL successfully perform a successful biometric comparison against the biometric\ncharacteristic collected during an initial on-site attended identity proofing session, as\ndescribed in [SP800-63A]. The CSP MAY also require the presentation of the evidence\nused in the initial identity proofing process. 4.2.3.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0043",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": ".1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec. 3.1.4)\n• Single-factor cryptographic authentication (Sec. 3.1.6)\n6",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": true,
+   "piece": "AAL2 permitted combinations",
+   "quote": "Single-factor cryptographic authentication (Sec. 3.1.6) 6"
   }
  ]
 }

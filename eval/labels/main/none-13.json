@@ -796,6 +796,67 @@
     "key_term": "Cryptographic Protection"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0314",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 98",
+   "text": "passwords that are\nconstructed using a mix of character types (e.g., at least one digit, uppercase letter, and\nsymbol). However, analyses of breached password databases reveal that the benefit of\nsuch rules is less significant than initially thought [Policies], and the impacts on usability\nand memorability are severe. The effective strength of user-chosen passwords has often been characterized using\nthe information theory concept of entropy [Shannon]. While entropy can be readily\ncalculated for data with deterministic distribution functions, estimating entropy for\nuser-chosen passwords is challenging. For this reason, a different and somewhat more\nstraightforward approach based primarily on password length is presented herein. The\nuse of passphrases (i.e., passwords with multiple words) is often an effective way to\ncreate a longer password. Many attacks associated with passwords are not affected by password complexity and\nlength.",
+   "found_by": {
+    "stage_c": [
+     "R2",
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0113",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n3.1.6.1. Single-Factor Cryptographic Authenticators\nSingle-factor cryptographic authenticators encapsulate one or more authentication\nkeys. Authentication keys are described as either exportable (see Sec. 3.2.13) or non-\nexportable. Exportable authentication keys (usable at AAL2 or below) SHOULD be stored\nin appropriate storage that is available to the authenticator (e.g., keychain storage). If\nthey are accessible to the endpoint being authenticated, exportable authentication keys\nSHALL be strongly protected against unauthorized disclosure with access controls that\nlimit access to the key to only those software components that require access.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0192",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 59",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nSaved recovery codes are intended to be maintained offline (e.g., printed or written\ndown) and stored securely by the subscriber for future use. The verification of saved\nrecovery codes SHALL be subject to the throttling requirements in Sec. 3.2.2. Saved\nrecovery codes SHALL be stored in the subscriber account in hashed form using an\napproved one-way function, as described in Sec. 3.1.1.2. Following the use of a saved\nrecovery code, the CSP SHALL invalidate that recovery code and SHALL issue a new\nsaved recovery code to the subscriber. 4.2.1.2. Issued Recovery Codes\nCSPs that support this option allow the subscriber to maintain one or more recovery\naddresses (e.g., postal, email, text message, voice). When recovery is required, a\nrecovery code will be sent to a claimant-chosen address.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0171",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "y strength specified in the latest revision of\n[SP800-131A] (i.e., 112 bits as of the date of this publication). 3.2.13. Exportability\nExportability is the ability of an authenticator to replicate, share, or store its\nauthentication keys outside of the protected boundary of the authenticator (e.g.,\ncopying it to another authenticator, backing up a key to a separate storage location). Generally, authentication keys are considered exportable unless the authenticator\ngenerates, stores, and uses the keys in a protected hardware environment that\nprevents software from accessing the keys, such as in a security coprocessor (e.g.,\nTPM) or a dedicated device (e.g., a security key). This is intended to prevent software\non the endpoint from copying or leaking the authentication secret. Non-exportable\nauthentication keys are considered more secure, and accordingly, non-exportable\ncryptographic keys are required at AAL3.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1153",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1155:E1155",
+   "text": "Control Identifier: SI-19(4) | Control (or Control Enhancement) Name: De-identification | Removal, Masking, Encryption, Hashing, or Replacement of Direct Identifiers | Control Text: Remove, mask, encrypt, hash, or replace direct identifiers in a dataset. | Discussion: There are many possible processes for removing direct identifiers from a dataset. Columns in a dataset that contain a direct identifier can be removed. In masking, the direct identifier is transformed into a repeating character, such as XXXXXX or 999999.  Identifiers can be encrypted or hashed so that the linked records remain linked. In the case of encryption or hashing, algorithms are employed that require the use of a key, including the Advanced Encryption Standard or a Hash-based Message Authentication Code. Implementations may use the same key for all identifiers or use a different key for each identifier. Using a different key for each identifier provides a higher degree of security and privacy. Identifiers can alternatively be replaced with a keyword, including transforming George Washington to PATIENT or replacing it with a surrogate value, such as transforming George Washington to Abraham Polk. | Related Controls: SC-12, SC-13.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

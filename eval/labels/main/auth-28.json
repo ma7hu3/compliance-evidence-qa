@@ -473,6 +473,67 @@
    "relevant": true,
    "piece": "risk indicators",
    "quote": "(e.g., device swap, SIM change, number porting, other abnormal behavior) before using"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0505",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A507:E507",
+   "text": "Control Identifier: MA-3(2) | Control (or Control Enhancement) Name: Maintenance Tools | Inspect Media | Control Text: Check media containing diagnostic and test programs for malicious code before the media are used in the system. | Discussion: If, upon inspection of media containing maintenance, diagnostic, and test programs, organizations determine that the media contains malicious code, the incident is handled consistent with organizational incident handling policies and procedures. | Related Controls: SI-3.",
+   "found_by": {
+    "stage_c": [
+     "R2",
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0967",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A969:E969",
+   "text": "Control Identifier: SC-18(4) | Control (or Control Enhancement) Name: Mobile Code | Prevent Automatic Execution | Control Text: Prevent the automatic execution of mobile code in [Assignment: organization-defined software applications] and enforce [Assignment: organization-defined actions] prior to executing the code. | Discussion: Actions enforced before executing mobile code include prompting users prior to opening email attachments or clicking on web links. Preventing the automatic execution of mobile code includes disabling auto-execute features on system components that employ portable storage devices, such as compact discs, digital versatile discs, and universal serial bus devices. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0073",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 27",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nstronger passwords, particularly if the password managers include password generators\n[Managers]. To help the claimant successfully enter a password, the verifier SHOULD offer an option\nto display the password — rather than a series of dots or asterisks — while it is entered\nand until it is submitted to the verifier. This allows the claimant to confirm their entry if\nthey are in a location where their screen is unlikely to be observed. The verifier MAY\nalso permit the claimant’s device to display individual entered characters for a short\ntime after each character is typed to verify the correct entry. This is common on mobile\ndevices.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0183",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 56",
+   "text": "be\npressed or a contact address to be used to allow a misbound authenticator to be\nquickly invalidated), as appropriate. This MAY be provided in the authenticated\nsession in addition to the binding notification described in Sec. 4.6. The binding of an external authenticator may introduce risks due to the potential for the\nsubscriber to be tricked into using a binding code by an attacker or supplying a binding\ncode to an attacker. In some cases, representations (e.g., QR codes) obtained from a\ntrusted source (e.g., an authenticated session, especially when that authentication is\nphishing-resistant) are considered to be more robust against such attacks because they\ntypically contain the URL of the CSP in addition to the binding code. As a result, there is\nless potential for the subscriber to be fooled into entering a binding code at a phishing\nsite. 45",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0035",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 15",
+   "text": "rifiers at each AAL are provided in Sec. 3. See\n[SP800-63] Sec. 3 for details on how to choose the most appropriate AAL. Personal information collected during and after identity proofing (see [SP800-63A])\nMAY be made available to the subscriber by the digital identity service through the\nsubscriber account. The release or online availability of any personal information by\nfederal agencies requires multi-factor authentication in accordance with [EO13681]. Therefore, federal agencies SHALL select a minimum of AAL2 when personal information\nis made available online. At all AALs, indicators of potential fraud, including applicable indicators described\nin Sec. 5.3, MAY be used to lower the risk of misauthentication. For example,\nauthentication from an unexpected geolocation or IP address block (e.g., a cloud\nservice) might prompt the use of additional risk-based controls.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

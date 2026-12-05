@@ -392,6 +392,18 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sans_Configuration_Management_Policy_feb2026_docx:0013",
+   "source": "sans_Configuration_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 11",
+   "text": "CFG-10\tEnsure that the organization's approved operating system configuration benchmark defines that the organization will disable unnecessary wireless protocols and networks on the organization's endpoints.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

@@ -388,6 +388,18 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0230",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A232:E232",
+   "text": "Control Identifier: AU-16(1) | Control (or Control Enhancement) Name: Cross-organizational Audit Logging | Identity Preservation | Control Text: Preserve the identity of individuals in cross-organizational audit trails. | Discussion: Identity preservation is applied when there is a need to be able to trace actions that are performed across organizational boundaries to a specific individual. | Related Controls: IA-2, IA-4, IA-5, IA-8.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

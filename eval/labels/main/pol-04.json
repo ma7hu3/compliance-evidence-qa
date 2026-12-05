@@ -431,6 +431,18 @@
     "key_term": "third part"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0755",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A757:E757",
+   "text": "Control Identifier: SA-4(12) | Control (or Control Enhancement) Name: Acquisition Process | Data Ownership | Control Text: (a) Include organizational data ownership requirements in the acquisition contract; and\n(b) Require all data to be removed from the contractor’s system and returned to the organization within [Assignment: organization-defined time frame]. | Discussion: Contractors who operate a system that contains data owned by an organization initiating the contract have policies and procedures in place to remove the data from their systems and/or return the data in a time frame defined by the contract. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

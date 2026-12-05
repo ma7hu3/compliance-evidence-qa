@@ -416,6 +416,42 @@
    "relevant": true,
    "piece": "data events",
    "quote": "data inventory system logs and alerts events related to the data it manages (such as access, changes, and"
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0282",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A284:E284",
+   "text": "Control Identifier: CM-3(8) | Control (or Control Enhancement) Name: Configuration Change Control | Prevent or Restrict Configuration Changes | Control Text: Prevent or restrict changes to the configuration of the system under the following circumstances: [Assignment: organization-defined circumstances]. | Discussion: System configuration changes can adversely affect critical system security and privacy functionality. Change restrictions can be enforced through automated mechanisms. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1083",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1085:E1085",
+   "text": "Control Identifier: SI-4(20) | Control (or Control Enhancement) Name: System Monitoring | Privileged Users | Control Text: Implement the following additional monitoring of privileged users: [Assignment: organization-defined additional monitoring]. | Discussion: Privileged users have access to more sensitive information, including security-related information, than the general user population. Access to such information means that privileged users can potentially do greater damage to systems and organizations than non-privileged users. Therefore, implementing additional monitoring on privileged users helps to ensure that organizations can identify malicious activity at the earliest possible time and take appropriate actions. | Related Controls: AC-18.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0286",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A288:E288",
+   "text": "Control Identifier: CM-5 | Control (or Control Enhancement) Name: Access Restrictions for Change | Control Text: Define, document, approve, and enforce physical and logical access restrictions associated with changes to the system. | Discussion: Changes to the hardware, software, or firmware components of systems or the operational procedures related to the system can potentially have significant effects on the security of the systems or individuals’ privacy. Therefore, organizations permit only qualified and authorized individuals to access systems for purposes of initiating changes. Access restrictions include physical and logical access controls (see AC-3 and PE-3), software libraries, workflow automation, media libraries, abstract layers (i.e., changes implemented into external interfaces rather than directly into systems), and change windows (i.e., changes occur only during specified times). | Related Controls: AC-3, AC-5, AC-6, CM-9, PE-3, SC-28, SC-34, SC-37, SI-2, SI-10.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

@@ -618,6 +618,117 @@
     "key_term": "vulnerability monitoring and scanning"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0821",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A823:E823",
+   "text": "Control Identifier: SA-11(6) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Attack Surface Reviews | Control Text: Require the developer of the system, system component, or system service to perform attack surface reviews. | Discussion: Attack surfaces of systems and system components are exposed areas that make those systems more vulnerable to attacks. Attack surfaces include any accessible areas where weaknesses or deficiencies in the hardware, software, and firmware components provide opportunities for adversaries to exploit vulnerabilities. Attack surface reviews ensure that developers analyze the design and implementation changes to systems and mitigate attack vectors generated as a result of the changes. The correction of identified flaws includes deprecation of unsafe functions. | Related Controls: SA-15.",
+   "found_by": {
+    "stage_c": [
+     "R2",
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0308",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A310:E310",
+   "text": "Control Identifier: CM-7(9) | Control (or Control Enhancement) Name: Least Functionality | Prohibiting The Use of Unauthorized Hardware | Control Text: (a) Identify [Assignment: organization-defined hardware components authorized for system use];\n(b) Prohibit the use or connection of unauthorized hardware components; \n(c) Review and update the list of authorized hardware components [Assignment: organization-defined frequency]. | Discussion: Hardware components provide the foundation for organizational systems and the platform for the execution of authorized software programs. Managing the inventory of hardware components and controlling which hardware components are permitted to be installed or connected to organizational systems is essential in order to provide adequate security. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0808",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A810:E810",
+   "text": "Control Identifier: SA-10(1) | Control (or Control Enhancement) Name: Developer Configuration Management | Software and Firmware Integrity Verification | Control Text: Require the developer of the system, system component, or system service to enable integrity verification of software and firmware components. | Discussion: Software and firmware integrity verification allows organizations to detect unauthorized changes to software and firmware components using developer-provided tools, techniques, and mechanisms. The integrity checking mechanisms can also address counterfeiting of software and firmware components. Organizations verify the integrity of software and firmware components, for example, through secure one-way hashes provided by developers. Delivered software and firmware components also include any updates to such components. | Related Controls: SI-7, SR-11.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1096",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1098:E1098",
+   "text": "Control Identifier: SI-7(1) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Integrity Checks | Control Text: Perform an integrity check of [Assignment: organization-defined software, firmware, and information] [Selection (one or more): at startup; at [Assignment: organization-defined transitional states or security-relevant events]; [Assignment: organization-defined frequency]]. | Discussion: Security-relevant events include the identification of new threats to which organizational systems are susceptible and the installation of new hardware, software, or firmware. Transitional states include system startup, restart, shutdown, and abort. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1098",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1100:E1100",
+   "text": "Control Identifier: SI-7(3) | Control (or Control Enhancement) Name: Software, Firmware, and Information Integrity | Centrally Managed Integrity Tools | Control Text: Employ centrally managed integrity verification tools. | Discussion: Centrally managed integrity verification tools provides greater consistency in the application of such tools and can facilitate more comprehensive coverage of integrity verification actions. | Related Controls: AU-3, SI-2, SI-8.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1183",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1185:E1185",
+   "text": "Control Identifier: SR-10 | Control (or Control Enhancement) Name: Inspection of Systems or Components | Control Text: Inspect the following systems or system components [Selection (one or more): at random; at [Assignment: organization-defined frequency], upon [Assignment: organization-defined indications of need for inspection]] to detect tampering: [Assignment: organization-defined systems or system components]. | Discussion: The inspection of systems or systems components for tamper resistance and detection addresses physical and logical tampering and is applied to systems and system components removed from organization-controlled areas. Indications of a need for inspection include changes in packaging, specifications, factory location, or entity in which the part is purchased, and when individuals return from travel to high-risk locations. | Related Controls: AT-3, PM-30, SI-4, SI-7, SR-3, SR-4, SR-5, SR-9, SR-11.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0824",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A826:E826",
+   "text": "Control Identifier: SA-11(9) | Control (or Control Enhancement) Name: Developer Testing and Evaluation | Interactive Application Security Testing | Control Text: Require the developer of the system, system component, or system service to employ interactive application security testing tools to identify flaws and document the results. | Discussion: Interactive (also known as instrumentation-based) application security testing is a method of detecting vulnerabilities by observing applications as they run during testing. The use of instrumentation relies on direct measurements of the actual running applications and uses access to the code, user interaction, libraries, frameworks, backend connections, and configurations to directly measure control effectiveness. When combined with analysis techniques, interactive application security testing can identify a broad range of potential vulnerabilities and confirm control effectiveness. Instrumentation-based testing works in real time and can be used continuously throughout the system development life cycle. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0259",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A261:E261",
+   "text": "Control Identifier: CA-8 | Control (or Control Enhancement) Name: Penetration Testing | Control Text: Conduct penetration testing [Assignment: organization-defined frequency] on [Assignment: organization-defined systems or system components]. | Discussion: Penetration testing is a specialized type of assessment conducted on systems or individual system components to identify vulnerabilities that could be exploited by adversaries. Penetration testing goes beyond automated vulnerability scanning and is conducted by agents and teams with demonstrable skills and experience that include technical expertise in network, operating system, and/or application level security. Penetration testing can be used to validate vulnerabilities or determine the degree of penetration resistance of systems to adversaries within specified constraints. Such constraints include time, resources, and skills. Penetration testing attempts to duplicate the actions of adversaries and provides a more in-depth analysis of security- and privacy-related weaknesses or deficiencies. Penetration testing is especially important when organizations are transitioning from older technologies to newer technologies (e.g., transitioning from IPv4 to IPv6 network protocols).\nOrganizations can use the results of vulnerability analyses to support penetration testing activities. Penetration testing can be conducted internally or externally on the hardware, software, or firmware components of a system and can exercise both physical and technical controls. A standard method for penetration testing includes a pretest analysis based on full knowledge of the system, pretest identification of potential vulnerabilities based on the pretest analysis, and testing designed to determine the exploitability of vulnerabilities. All parties agree to the rules of engagement before commencing penetration testing scenarios. Organizations correlate the rules of engagement for the penetration tests with the tools, techniques, and procedures that are anticipated to be employed by adversaries. Penetration testing may result in the exposure of information that is protected by laws or regulations, to individuals conducting the testing. Rules of engagement, contracts, or other appropriate mechanisms can be used to communicate expectations for how to protect this information. Risk assessments guide the decisions on the level of independence required for the personnel conducting penetration testing. | Related Controls: RA-5, RA-10, SA-11, SR-5, SR-6.",
+   "found_by": {
+    "stage_c": [
+     "R4",
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0851",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A853:E853",
+   "text": "Control Identifier: SA-15(7) | Control (or Control Enhancement) Name: Development Process, Standards, and Tools | Automated Vulnerability Analysis | Control Text: Require the developer of the system, system component, or system service [Assignment: organization-defined frequency] to:\n(a) Perform an automated vulnerability analysis using [Assignment: organization-defined tools];\n(b) Determine the exploitation potential for discovered vulnerabilities;\n(c) Determine potential risk mitigations for delivered vulnerabilities; and\n(d) Deliver the outputs of the tools and results of the analysis to [Assignment: organization-defined personnel or roles]. | Discussion: Automated tools can be more effective at analyzing exploitable weaknesses or deficiencies in large and complex systems, prioritizing vulnerabilities by severity, and providing recommendations for risk mitigations. | Related Controls: RA-5, SA-11.",
+   "found_by": {
+    "stage_c": [
+     "R4",
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

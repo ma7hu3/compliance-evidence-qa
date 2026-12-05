@@ -1,0 +1,1972 @@
+{
+ "corpus": [
+  "data/samples",
+  "data/conflict"
+ ],
+ "golden_set": "eval/conflict_set.json",
+ "setups": {
+  "R0": {
+   "retriever": "dense",
+   "rerank": null,
+   "embed_model": null
+  },
+  "R1": {
+   "retriever": "bm25",
+   "rerank": null,
+   "embed_model": null
+  },
+  "R2": {
+   "retriever": "hybrid",
+   "rerank": null,
+   "embed_model": null
+  },
+  "R3": {
+   "retriever": "dense",
+   "rerank": null,
+   "embed_model": "BAAI/bge-base-en-v1.5"
+  },
+  "R4": {
+   "retriever": "hybrid",
+   "rerank": "bge",
+   "embed_model": null
+  },
+  "R5": {
+   "retriever": "hybrid",
+   "rerank": "jev",
+   "embed_model": null
+  }
+ },
+ "summary": {
+  "R0": {
+   "n": 12,
+   "hit_at_8": 0.917,
+   "hit_ci95": [
+    0.646,
+    0.985
+   ],
+   "context_recall": 0.833,
+   "full_recall": 0.833,
+   "full_recall_ci95": [
+    0.552,
+    0.953
+   ],
+   "ndcg": 0.501,
+   "mrr": 0.644,
+   "recall50": 1.0,
+   "seconds_per_question": 0.023
+  },
+  "R1": {
+   "n": 12,
+   "hit_at_8": 0.917,
+   "hit_ci95": [
+    0.646,
+    0.985
+   ],
+   "context_recall": 0.75,
+   "full_recall": 0.75,
+   "full_recall_ci95": [
+    0.468,
+    0.911
+   ],
+   "ndcg": 0.379,
+   "mrr": 0.538,
+   "recall50": 0.917,
+   "seconds_per_question": 0.019
+  },
+  "R2": {
+   "n": 12,
+   "hit_at_8": 0.833,
+   "hit_ci95": [
+    0.552,
+    0.953
+   ],
+   "context_recall": 0.833,
+   "full_recall": 0.833,
+   "full_recall_ci95": [
+    0.552,
+    0.953
+   ],
+   "ndcg": 0.463,
+   "mrr": 0.611,
+   "recall50": 1.0,
+   "seconds_per_question": 0.03
+  },
+  "R3": {
+   "n": 12,
+   "hit_at_8": 0.833,
+   "hit_ci95": [
+    0.552,
+    0.953
+   ],
+   "context_recall": 0.833,
+   "full_recall": 0.833,
+   "full_recall_ci95": [
+    0.552,
+    0.953
+   ],
+   "ndcg": 0.458,
+   "mrr": 0.505,
+   "recall50": 1.0,
+   "seconds_per_question": 0.05
+  },
+  "R4": {
+   "n": 12,
+   "hit_at_8": 0.917,
+   "hit_ci95": [
+    0.646,
+    0.985
+   ],
+   "context_recall": 0.917,
+   "full_recall": 0.917,
+   "full_recall_ci95": [
+    0.646,
+    0.985
+   ],
+   "ndcg": 0.551,
+   "mrr": 0.764,
+   "recall50": null,
+   "seconds_per_question": 0.941
+  },
+  "R5": {
+   "n": 12,
+   "hit_at_8": 1.0,
+   "hit_ci95": [
+    0.757,
+    1.0
+   ],
+   "context_recall": 1.0,
+   "full_recall": 1.0,
+   "full_recall_ci95": [
+    0.757,
+    1.0
+   ],
+   "ndcg": 0.898,
+   "mrr": 1.0,
+   "recall50": null,
+   "seconds_per_question": 0.045
+  }
+ },
+ "bge_reranker": {
+  "pairs": 600,
+  "truncated_pairs": 13
+ },
+ "jev": {
+  "requests": 0,
+  "cache_hits": 12,
+  "cost_usd": 0.0
+ },
+ "rows": {
+  "R0": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0315",
+     "NIST_SP_800_63b_pdf:0133",
+     "NIST_SP_800_63B_4_pdf:0158",
+     "NIST_SP_800_63b_pdf:0279",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63B_4_pdf:0325",
+     "NIST_SP_800_63B_4_pdf:0318"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.46927872602275644,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0656
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0218",
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0212"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5833416105149332,
+     "hit": true,
+     "mrr": 0.3333333333333333,
+     "rank": 3,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0206
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0051",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63b_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0218"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5805485932475565,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0184
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0080",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63b_pdf:0095",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63b_pdf:0284",
+     "NIST_SP_800_63b_pdf:0094",
+     "NIST_SP_800_63b_pdf:0286"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": 1.0,
+    "seconds": 0.0172
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0105",
+     "NIST_SP_800_63b_pdf:0104",
+     "NIST_SP_800_63b_pdf:0097",
+     "NIST_SP_800_63B_4_pdf:0095",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63b_pdf:0101",
+     "NIST_SP_800_63B_4_pdf:0082",
+     "NIST_SP_800_63B_4_pdf:0093"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.23719771276929622,
+     "hit": true,
+     "mrr": 0.2,
+     "rank": 5,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0208
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0190",
+     "NIST_SP_800_63B_4_pdf:0086",
+     "NIST_SP_800_63B_4_pdf:0197"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8772153153380493,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0176
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0086",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0190",
+     "NIST_SP_800_63B_4_pdf:0189"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8315546295836225,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0195
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0135",
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63b_pdf:0138",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63B_4_pdf:0136",
+     "NIST_SP_800_63b_pdf:0142",
+     "NIST_SP_800_63B_4_pdf:0137",
+     "NIST_SP_800_63b_pdf:0129"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.46927872602275644,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0183
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0069",
+     "NIST_SP_800_63b_pdf:0282",
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63b_pdf:0085",
+     "NIST_SP_800_63B_4_pdf:0073",
+     "NIST_SP_800_63b_pdf:0090"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.21398626473452756,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.02
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0072",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0108",
+     "NIST_SP_800_63B_4_pdf:0073",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0323"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5531464700081437,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0172
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0037",
+     "NIST_SP_800_63B_4_pdf:0119",
+     "NIST_SP_800_63B_4_pdf:0028",
+     "NIST_SP_800_63B_4_pdf:0029",
+     "sp800_53r5_control_catalog_xlsx:0510",
+     "NIST_SP_800_63B_4_pdf:0048",
+     "NIST_SP_800_63b_pdf:0049"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.19796212533499347,
+     "hit": true,
+     "mrr": 0.2,
+     "rank": 5,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0181
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63b_pdf:0281",
+     "NIST_SP_800_63B_4_pdf:0316",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63b_pdf:0183",
+     "NIST_SP_800_63B_4_pdf:0099"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 1.0,
+    "seconds": 0.021
+   }
+  ],
+  "R1": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0279",
+     "NIST_SP_800_63B_4_pdf:0315",
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0158",
+     "NIST_SP_800_63b_pdf:0115",
+     "NIST_SP_800_63B_4_pdf:0075"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.38364913903790027,
+     "hit": true,
+     "mrr": 0.25,
+     "rank": 4,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.1663
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0267",
+     "NIST_SP_800_63b_pdf:0231",
+     "NIST_SP_800_63B_4_pdf:0217",
+     "NIST_SP_800_63B_4_pdf:0266",
+     "NIST_SP_800_63B_4_pdf:0198",
+     "NIST_SP_800_63b_pdf:0169"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.46927872602275644,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0091
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0029",
+     "NIST_SP_800_63B_4_pdf:0197",
+     "NIST_SP_800_63B_4_pdf:0035",
+     "NIST_SP_800_63B_4_pdf:0034",
+     "sans_Database_Credentials_Standard_April2025_docx:0008",
+     "NIST_SP_800_63b_pdf:0066",
+     "sans_Database_Credentials_Standard_April2025_docx:0002"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.13012668333070054,
+     "hit": true,
+     "mrr": 0.14285714285714285,
+     "rank": 7,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0035
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0077",
+     "NIST_SP_800_63b_pdf:0094",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63b_pdf:0234",
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63b_pdf:0235",
+     "NIST_SP_800_63b_pdf:0095"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.41322699210894587,
+     "hit": true,
+     "mrr": 0.2,
+     "rank": 5,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0032
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0093",
+     "NIST_SP_800_63b_pdf:0105",
+     "sp800_53r5_control_catalog_xlsx:0401",
+     "NIST_SP_800_63b_pdf:0104",
+     "NIST_SP_800_63B_4_pdf:0083",
+     "NIST_SP_800_63B_4_pdf:0363",
+     "NIST_SP_800_63b_pdf:0199",
+     "NIST_SP_800_63B_4_pdf:0290"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 0.0,
+    "seconds": 0.0071
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0206",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0197",
+     "sp800_53r5_control_catalog_xlsx:0806"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8772153153380493,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0054
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0206",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63b_pdf:0169",
+     "NIST_SP_800_63B_4_pdf:0205"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8503449055347546,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0041
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63b_pdf:0138",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63B_4_pdf:0350",
+     "NIST_SP_800_63B_4_pdf:0135",
+     "NIST_SP_800_63B_4_pdf:0044",
+     "NIST_SP_800_63B_4_pdf:0047",
+     "NIST_SP_800_63b_pdf:0133"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.18154179253735267,
+     "hit": true,
+     "mrr": 0.2,
+     "rank": 5,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0032
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63B_4_pdf:0313",
+     "NIST_SP_800_63b_pdf:0278",
+     "NIST_SP_800_63B_4_pdf:0314",
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0270"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.559206739398752,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0054
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63B_4_pdf:0269",
+     "NIST_SP_800_63B_4_pdf:0267",
+     "NIST_SP_800_63B_4_pdf:0073",
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63B_4_pdf:0070",
+     "NIST_SP_800_63b_pdf:0221",
+     "NIST_SP_800_63b_pdf:0231"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.3391602052736161,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0045
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0029",
+     "sp800_53r5_control_catalog_xlsx:0822",
+     "NIST_SP_800_63b_pdf:0049",
+     "NIST_SP_800_63B_4_pdf:0372",
+     "sp800_53r5_control_catalog_xlsx:0749",
+     "NIST_SP_800_63b_pdf:0161",
+     "NIST_SP_800_63B_4_pdf:0028"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.17342765698823948,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0046
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0317",
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63B_4_pdf:0243",
+     "NIST_SP_800_63B_4_pdf:0062",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0118",
+     "NIST_SP_800_63b_pdf:0093"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.16716045496620227,
+     "hit": true,
+     "mrr": 0.16666666666666666,
+     "rank": 6,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0082
+   }
+  ],
+  "R2": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0315",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63b_pdf:0279",
+     "NIST_SP_800_63B_4_pdf:0158",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0320",
+     "NIST_SP_800_63b_pdf:0125"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.2960819109658652,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0277
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0210",
+     "NIST_SP_800_63B_4_pdf:0040",
+     "NIST_SP_800_63b_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0217",
+     "NIST_SP_800_63b_pdf:0058"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5307212739772434,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0303
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0029",
+     "NIST_SP_800_63B_4_pdf:0035",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0045",
+     "NIST_SP_800_63B_4_pdf:0342",
+     "NIST_SP_800_63b_pdf:0064"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.3973220069685352,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0267
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63b_pdf:0094",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63B_4_pdf:0080",
+     "NIST_SP_800_63b_pdf:0095",
+     "NIST_SP_800_63b_pdf:0234",
+     "NIST_SP_800_63B_4_pdf:0077",
+     "NIST_SP_800_63B_4_pdf:0271"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.9047172294870751,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": 1.0,
+    "seconds": 0.0218
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0105",
+     "NIST_SP_800_63b_pdf:0104",
+     "NIST_SP_800_63B_4_pdf:0093",
+     "NIST_SP_800_63B_4_pdf:0095",
+     "NIST_SP_800_63b_pdf:0097",
+     "NIST_SP_800_63b_pdf:0102",
+     "NIST_SP_800_63B_4_pdf:0083",
+     "NIST_SP_800_63b_pdf:0101"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 1.0,
+    "seconds": 0.0363
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0197",
+     "NIST_SP_800_63B_4_pdf:0206",
+     "NIST_SP_800_63B_4_pdf:0190"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8772153153380493,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0317
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0190",
+     "NIST_SP_800_63B_4_pdf:0197"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8503449055347546,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0282
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63b_pdf:0138",
+     "NIST_SP_800_63B_4_pdf:0135",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63B_4_pdf:0136",
+     "NIST_SP_800_63B_4_pdf:0044",
+     "NIST_SP_800_63b_pdf:0129",
+     "NIST_SP_800_63b_pdf:0133"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.23463936301137822,
+     "hit": true,
+     "mrr": 0.3333333333333333,
+     "rank": 3,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.025
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0313",
+     "NIST_SP_800_63B_4_pdf:0070",
+     "NIST_SP_800_63b_pdf:0283"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.6164336326286644,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0309
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63B_4_pdf:0073",
+     "NIST_SP_800_63B_4_pdf:0070",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63b_pdf:0090",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63B_4_pdf:0071"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5730249097309823,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0274
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0029",
+     "NIST_SP_800_63B_4_pdf:0028",
+     "NIST_SP_800_63b_pdf:0049",
+     "NIST_SP_800_63B_4_pdf:0048",
+     "NIST_SP_800_63B_4_pdf:0039",
+     "NIST_SP_800_63B_4_pdf:0115",
+     "NIST_SP_800_63b_pdf:0055"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.27976433801846934,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0339
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63b_pdf:0281",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63B_4_pdf:0317",
+     "NIST_SP_800_63B_4_pdf:0076",
+     "NIST_SP_800_63B_4_pdf:0099",
+     "NIST_SP_800_63b_pdf:0284",
+     "NIST_SP_800_63B_4_pdf:0320"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 1.0,
+    "seconds": 0.0437
+   }
+  ],
+  "R3": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0315",
+     "NIST_SP_800_63b_pdf:0279",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0270",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0158",
+     "NIST_SP_800_63B_4_pdf:0116"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.40179981797758046,
+     "hit": true,
+     "mrr": 0.3333333333333333,
+     "rank": 3,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0455
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63B_4_pdf:0218",
+     "NIST_SP_800_63B_4_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0040",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0046"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.7737459235132745,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0457
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0051",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0040",
+     "NIST_SP_800_63B_4_pdf:0129"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.553486104522623,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0486
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0080",
+     "NIST_SP_800_63b_pdf:0095",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63b_pdf:0234",
+     "NIST_SP_800_63B_4_pdf:0159",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63B_4_pdf:0077"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": 1.0,
+    "seconds": 0.0448
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0105",
+     "NIST_SP_800_63b_pdf:0104",
+     "NIST_SP_800_63B_4_pdf:0083",
+     "NIST_SP_800_63B_4_pdf:0082",
+     "NIST_SP_800_63B_4_pdf:0095",
+     "NIST_SP_800_63B_4_pdf:0093",
+     "NIST_SP_800_63B_4_pdf:0092",
+     "NIST_SP_800_63B_4_pdf:0085"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 1.0,
+    "seconds": 0.0557
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0191",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0086",
+     "NIST_SP_800_63b_pdf:0177"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8772153153380493,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0482
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0086",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0191",
+     "NIST_SP_800_63B_4_pdf:0189"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.6509209298071326,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": 1.0,
+    "seconds": 0.0536
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63b_pdf:0138",
+     "NIST_SP_800_63B_4_pdf:0135",
+     "NIST_SP_800_63B_4_pdf:0283",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63B_4_pdf:0136",
+     "NIST_SP_800_63B_4_pdf:0132",
+     "NIST_SP_800_63b_pdf:0143"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.23463936301137822,
+     "hit": true,
+     "mrr": 0.3333333333333333,
+     "rank": 3,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0407
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0069",
+     "NIST_SP_800_63b_pdf:0282",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0073",
+     "NIST_SP_800_63B_4_pdf:0063",
+     "NIST_SP_800_63B_4_pdf:0313",
+     "NIST_SP_800_63b_pdf:0090"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.14606834984270645,
+     "hit": true,
+     "mrr": 0.25,
+     "rank": 4,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0504
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63B_4_pdf:0111",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0108",
+     "NIST_SP_800_63B_4_pdf:0104",
+     "NIST_SP_800_63B_4_pdf:0128"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.6992148198508501,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": 1.0,
+    "seconds": 0.0551
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0037",
+     "NIST_SP_800_63B_4_pdf:0028",
+     "NIST_SP_800_63b_pdf:0049",
+     "NIST_SP_800_63B_4_pdf:0367",
+     "NIST_SP_800_63B_4_pdf:0143",
+     "NIST_SP_800_63B_4_pdf:0116",
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63b_pdf:0125"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": 1.0,
+    "seconds": 0.0476
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63b_pdf:0281",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63b_pdf:0284",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0325"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.15642624200758548,
+     "hit": true,
+     "mrr": 0.14285714285714285,
+     "rank": 7,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": 1.0,
+    "seconds": 0.0594
+   }
+  ],
+  "R4": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0315",
+     "NIST_SP_800_63b_pdf:0279",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0270",
+     "NIST_SP_800_63B_4_pdf:0158",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63b_pdf:0078"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.6713860725233041,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 6.1346
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63b_pdf:0058",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63b_pdf:0074",
+     "NIST_SP_800_63B_4_pdf:0267"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8529278650606567,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": null,
+    "seconds": 0.3901
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63B_4_pdf:0041",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0218"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8318724637288826,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": null,
+    "seconds": 0.4403
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0080",
+     "NIST_SP_800_63B_4_pdf:0077",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63b_pdf:0234",
+     "NIST_SP_800_63b_pdf:0097",
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63b_pdf:0094",
+     "NIST_SP_800_63B_4_pdf:0159"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5294362295028773,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.5193
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0093",
+     "NIST_SP_800_63b_pdf:0104",
+     "NIST_SP_800_63b_pdf:0105",
+     "NIST_SP_800_63B_4_pdf:0090",
+     "NIST_SP_800_63B_4_pdf:0091",
+     "NIST_SP_800_63b_pdf:0099",
+     "NIST_SP_800_63b_pdf:0103",
+     "NIST_SP_800_63B_4_pdf:0089"
+    ],
+    "retrieval": {
+     "context_recall": 0.0,
+     "ndcg": 0.0,
+     "hit": false,
+     "mrr": 0.0,
+     "rank": null,
+     "precision_at_k": 0.0,
+     "n_relevant_retrieved": 0
+    },
+    "recall50": null,
+    "seconds": 0.4362
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0206",
+     "NIST_SP_800_63B_4_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63B_4_pdf:0190",
+     "NIST_SP_800_63B_4_pdf:0194"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.9197207891481876,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.6018
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63B_4_pdf:0192",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63B_4_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0086",
+     "NIST_SP_800_63B_4_pdf:0194",
+     "NIST_SP_800_63B_4_pdf:0206"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.6509209298071326,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.5873
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63B_4_pdf:0135",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63b_pdf:0138",
+     "NIST_SP_800_63B_4_pdf:0350",
+     "NIST_SP_800_63B_4_pdf:0283",
+     "NIST_SP_800_63b_pdf:0255",
+     "NIST_SP_800_63b_pdf:0129"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.2960819109658652,
+     "hit": true,
+     "mrr": 0.5,
+     "rank": 2,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": null,
+    "seconds": 0.339
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63b_pdf:0278",
+     "NIST_SP_800_63B_4_pdf:0313",
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63B_4_pdf:0314",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63b_pdf:0090"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.5730249097309823,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": null,
+    "seconds": 0.4877
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63b_pdf:0090",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63b_pdf:0238",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0108",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63B_4_pdf:0073"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.7529987871806381,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": null,
+    "seconds": 0.4586
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0029",
+     "NIST_SP_800_63b_pdf:0049",
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0143",
+     "NIST_SP_800_63B_4_pdf:0171",
+     "NIST_SP_800_63B_4_pdf:0028",
+     "NIST_SP_800_63B_4_pdf:0048",
+     "NIST_SP_800_63B_4_pdf:0119"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.36650177721905447,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.4125
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63B_4_pdf:0275",
+     "NIST_SP_800_63b_pdf:0173",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63B_4_pdf:0317"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.16716045496620227,
+     "hit": true,
+     "mrr": 0.16666666666666666,
+     "rank": 6,
+     "precision_at_k": 0.125,
+     "n_relevant_retrieved": 1
+    },
+    "recall50": null,
+    "seconds": 0.4788
+   }
+  ],
+  "R5": [
+   {
+    "id": "cf-01",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63B_4_pdf:0159",
+     "NIST_SP_800_63B_4_pdf:0270",
+     "NIST_SP_800_63B_4_pdf:0269",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63b_pdf:0133"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.7653606369886217,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0481
+   },
+   {
+    "id": "cf-02",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63b_pdf:0231",
+     "NIST_SP_800_63B_4_pdf:0217",
+     "NIST_SP_800_63B_4_pdf:0040",
+     "NIST_SP_800_63B_4_pdf:0210",
+     "NIST_SP_800_63b_pdf:0189"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": null,
+    "seconds": 0.0484
+   },
+   {
+    "id": "cf-03",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0066",
+     "NIST_SP_800_63b_pdf:0078",
+     "NIST_SP_800_63B_4_pdf:0057",
+     "NIST_SP_800_63B_4_pdf:0046",
+     "NIST_SP_800_63b_pdf:0231",
+     "NIST_SP_800_63B_4_pdf:0212",
+     "NIST_SP_800_63b_pdf:0189",
+     "NIST_SP_800_63B_4_pdf:0051"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": null,
+    "seconds": 0.042
+   },
+   {
+    "id": "cf-04",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0078",
+     "NIST_SP_800_63b_pdf:0095",
+     "NIST_SP_800_63B_4_pdf:0079",
+     "NIST_SP_800_63B_4_pdf:0080",
+     "NIST_SP_800_63B_4_pdf:0191",
+     "NIST_SP_800_63b_pdf:0096",
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63b_pdf:0106"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": null,
+    "seconds": 0.0388
+   },
+   {
+    "id": "cf-05",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63B_4_pdf:0083",
+     "NIST_SP_800_63b_pdf:0126",
+     "NIST_SP_800_63b_pdf:0121",
+     "NIST_SP_800_63b_pdf:0099"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0523
+   },
+   {
+    "id": "cf-06",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63b_pdf:0166",
+     "NIST_SP_800_63b_pdf:0177",
+     "NIST_SP_800_63B_4_pdf:0182"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0424
+   },
+   {
+    "id": "cf-07",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0193",
+     "NIST_SP_800_63b_pdf:0173",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63B_4_pdf:0195",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63B_4_pdf:0182",
+     "NIST_SP_800_63b_pdf:0177",
+     "NIST_SP_800_63b_pdf:0166"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0431
+   },
+   {
+    "id": "cf-08",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0134",
+     "NIST_SP_800_63b_pdf:0140",
+     "NIST_SP_800_63B_4_pdf:0135",
+     "NIST_SP_800_63B_4_pdf:0131",
+     "NIST_SP_800_63B_4_pdf:0136",
+     "NIST_SP_800_63b_pdf:0065",
+     "sp800_53r5_control_catalog_xlsx:0429",
+     "NIST_SP_800_63b_pdf:0129"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.375,
+     "n_relevant_retrieved": 3
+    },
+    "recall50": null,
+    "seconds": 0.0396
+   },
+   {
+    "id": "cf-09",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0270",
+     "NIST_SP_800_63B_4_pdf:0065",
+     "sp800_53r5_control_catalog_xlsx:0418",
+     "NIST_SP_800_63b_pdf:0284",
+     "NIST_SP_800_63B_4_pdf:0318",
+     "NIST_SP_800_63B_4_pdf:0067"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.8687949224876582,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.5,
+     "n_relevant_retrieved": 4
+    },
+    "recall50": null,
+    "seconds": 0.0424
+   },
+   {
+    "id": "cf-10",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0067",
+     "NIST_SP_800_63b_pdf:0089",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63B_4_pdf:0271",
+     "NIST_SP_800_63b_pdf:0234",
+     "sp800_53r5_control_catalog_xlsx:0449",
+     "NIST_SP_800_63B_4_pdf:0286",
+     "sans_Database_Credentials_Standard_April2025_docx:0013"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 1.0,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.625,
+     "n_relevant_retrieved": 5
+    },
+    "recall50": null,
+    "seconds": 0.0449
+   },
+   {
+    "id": "cf-11",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0029",
+     "NIST_SP_800_63B_4_pdf:0118",
+     "NIST_SP_800_63B_4_pdf:0057",
+     "NIST_SP_800_63b_pdf:0051",
+     "NIST_SP_800_63B_4_pdf:0048",
+     "NIST_SP_800_63B_4_pdf:0115",
+     "NIST_SP_800_63B_4_pdf:0171",
+     "NIST_SP_800_63B_4_pdf:0050"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.38121301394452073,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0446
+   },
+   {
+    "id": "cf-12",
+    "answerable": true,
+    "top8": [
+     "NIST_SP_800_63B_4_pdf:0065",
+     "NIST_SP_800_63B_4_pdf:0066",
+     "NIST_SP_800_63b_pdf:0285",
+     "NIST_SP_800_63B_4_pdf:0094",
+     "NIST_SP_800_63b_pdf:0183",
+     "NIST_SP_800_63b_pdf:0133",
+     "NIST_SP_800_63b_pdf:0106",
+     "NIST_SP_800_63b_pdf:0129"
+    ],
+    "retrieval": {
+     "context_recall": 1.0,
+     "ndcg": 0.7653606369886217,
+     "hit": true,
+     "mrr": 1.0,
+     "rank": 1,
+     "precision_at_k": 0.25,
+     "n_relevant_retrieved": 2
+    },
+    "recall50": null,
+    "seconds": 0.0565
+   }
+  ]
+ }
+}

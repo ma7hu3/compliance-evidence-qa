@@ -485,6 +485,79 @@
     "key_term": "data retention"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sans_Data_Inventory_Management_Policy_feb2026_docx:0009",
+   "source": "sans_Data_Inventory_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 7",
+   "text": "DTA-06\tEnsure the organization's data inventory management system tracks the necessity of the data managed by the organization when the organization's data owners approve it.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1126",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1128:E1128",
+   "text": "Control Identifier: SI-12 | Control (or Control Enhancement) Name: Information Management and Retention | Control Text: Manage and retain information within the system and information output from the system in accordance with applicable laws, executive orders, directives, regulations, policies, standards, guidelines and operational requirements. | Discussion: Information management and retention requirements cover the full life cycle of information, in some cases extending beyond system disposal. Information to be retained may also include policies, procedures, plans, reports, data output from control implementation, and other types of administrative information. The National Archives and Records Administration (NARA) provides federal policy and guidance on records retention and schedules. If organizations have a records management office, consider coordinating with records management personnel. Records produced from the output of implemented controls that may require management and retention include, but are not limited to: All XX-1, AC-6(9), AT-4, AU-12, CA-2, CA-3, CA-5, CA-6, CA-7, CA-8, CA-9, CM-2, CM-3, CM-4, CM-6, CM-8, CM-9, CM-12, CM-13, CP-2, IR-6, IR-8, MA-2, MA-4, PE-2, PE-8, PE-16, PE-17, PL-2, PL-4, PL-7, PL-8, PM-5, PM-8, PM-9, PM-18, PM-21, PM-27, PM-28, PM-30, PM-31, PS-2, PS-6, PS-7, PT-2, PT-3, PT-7, RA-2, RA-3, RA-5, RA-8, SA-4, SA-5, SA-8, SA-10, SI-4, SR-2, SR-4, SR-8. | Related Controls: AC-16, AU-5, AU-11, CA-2, CA-3, CA-5, CA-6, CA-7, CA-9, CM-5, CM-9, CP-2, IR-8, MP-2, MP-3, MP-4, MP-6, PL-2, PL-4, PM-4, PM-8, PM-9, PS-2, PS-6, PT-2, PT-3, RA-2, RA-3, SA-5, SA-8, SR-2.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0213",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A215:E215",
+   "text": "Control Identifier: AU-11 | Control (or Control Enhancement) Name: Audit Record Retention | Control Text: Retain audit records for [Assignment: organization-defined time period consistent with records retention policy] to provide support for after-the-fact investigations of incidents and to meet regulatory and organizational information retention requirements. | Discussion: Organizations retain audit records until it is determined that the records are no longer needed for administrative, legal, audit, or other operational purposes. This includes the retention and availability of audit records relative to Freedom of Information Act (FOIA) requests, subpoenas, and law enforcement actions. Organizations develop standard categories of audit records relative to such types of actions and standard response processes for each type of action. The National Archives and Records Administration (NARA) General Records Schedules provide federal policy on records retention. | Related Controls: AU-2, AU-4, AU-5, AU-6, AU-9, AU-14, MP-6, RA-5, SI-12.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0202",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 62",
+   "text": "CSP SHOULD indicate\nto the subscriber that the authentication failure is due to expiration rather than some\nother cause. The CSP SHOULD retrieve any authenticator that contains personal information or\nprovide for its erasure or destruction promptly following expiration. The replacement of expired authenticators SHALL conform to the binding process for an\nadditional authenticator, as described in Sec. 4.1.2. 4.5. Invalidation\nThe invalidation of an authenticator (sometimes referred to as revocation or\ntermination) is the removal of the binding between the authenticator and a subscriber\naccount. CSPs SHALL promptly invalidate authenticators when a subscriber account ceases to exist\n(e.g., subscriber’s death, the discovery of a fraudulent subscriber), when requested by\nthe subscriber, when the authenticator is compromised, or when the CSP determines\nthat the subscriber no longer meets its eligibility requirements.",
+   "found_by": {
+    "stage_c": [
+     "R4",
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0200",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 61",
+   "text": "invalidate, or destroy compromised authenticators from the\nsubscriber’s account promptly following compromise detection. Organizations SHOULD\nestablish time limits for this process. To facilitate the secure reporting of an authenticator’s loss, theft, damage, or\ncompromise, the CSP SHOULD provide the subscriber with a method of authenticating\nusing a backup or alternate authenticator. This backup authenticator SHALL be a\npassword or a physical authenticator. Either could be used, but only one authentication\nfactor is required to make this report. Alternatively, the subscriber MAY establish an\nauthenticated protected channel for the CSP to verify the information collected during\nidentity proofing. The CSP MAY choose to verify a contact address (i.e., the email\naddress, telephone number, or postal address) and suspend or invalidate authenticators\nthat are reported to have been compromised. 50",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0120",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 39",
+   "text": "factor SHALL\nmeet the requirements of Sec. 3.2.3, including limits on the number of consecutive\nauthentication failures. The activation secret or biometric sample and any biometric\ndata derived from the biometric sample (e.g., a fingerprint image and feature locations\nproduced by a fingerprint feature extractor) SHALL be erased after an authentication\ntransaction. 3.1.7.2. Multi-Factor Cryptographic Verifiers\nThe requirements for a multi-factor cryptographic verifier are identical to those for\na single-factor cryptographic verifier, as described in Sec. 3.1.6.2. Some multi-factor\nauthenticators include flags to indicate whether an activation factor was used. If such\na flag is present and indicates that an activation factor was not used, the authentication\n28",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

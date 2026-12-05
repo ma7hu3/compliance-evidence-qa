@@ -3,6 +3,10 @@
     python -m scripts.run_batch data/samples questions.xlsx
     python -m scripts.run_batch data/samples questions.csv --workers 16 --out answers.xlsx
     python -m scripts.run_batch data/samples questions.csv --provider anthropic --no-cache
+    python -m scripts.run_batch data/samples questions.csv --provider anthropic --rerank jev
+
+--rerank reranks the top 50 hybrid (embedding + BM25) passages. jev is TypeSafe's
+paid model and needs TYPESAFE_API_KEY; bge is a local cross-encoder.
 
 """
 
@@ -28,6 +32,7 @@ from src.providers import get_provider
 from src.retrieval import (
     FETCH_K,
     MMR_LAMBDA,
+    RERANKERS,
     TOP_K,
     DocumentIndex,
     get_model,
@@ -51,6 +56,8 @@ def main() -> None:
     p.add_argument("--k", type=int, default=TOP_K)
     p.add_argument("--fetch-k", dest="fetch_k", type=int, default=FETCH_K)
     p.add_argument("--lambda", dest="lam", type=float, default=MMR_LAMBDA)
+    p.add_argument("--rerank", default=None, choices=RERANKERS,
+                   help="rerank the top 50 hybrid passages (jev needs TYPESAFE_API_KEY)")
     p.add_argument("--no-cache", action="store_true", help="force live calls")
     p.add_argument("--limit", type=int, default=None, help="first N questions only")
     args = p.parse_args()
@@ -76,7 +83,8 @@ def main() -> None:
     print(f"questions : {len(questions)} from {Path(args.questions).name}")
     print(f"provider  : {provider.name} / {provider.model} (cite_mode={provider.cite_mode})")
     print(f"workers   : {args.workers}")
-    print(f"retrieval : k={args.k} fetch_k={args.fetch_k} lambda={args.lam}")
+    print(f"retrieval : k={args.k} fetch_k={args.fetch_k} lambda={args.lam}"
+          f"{f' + hybrid top 50 reranked by {args.rerank}' if args.rerank else ''}")
     print(f"embedder  : {model_name()}")
     print(f"index built in {index_s:.1f}s")
     print()
@@ -90,6 +98,7 @@ def main() -> None:
         index, questions, provider,
         workers=args.workers, k=args.k, fetch_k=args.fetch_k, mmr_lambda=args.lam,
         on_progress=progress,
+        retriever="hybrid" if args.rerank else None, rerank=args.rerank,
     )
     print()
     print()

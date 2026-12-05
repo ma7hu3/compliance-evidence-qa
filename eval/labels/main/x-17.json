@@ -443,6 +443,67 @@
    "relevant": true,
    "piece": "AAL2 1 hour idle",
    "quote": "(recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0347",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 108",
+   "text": "Threat or Challenge | Description | Mitigations\n |  | Implement sync fabric access controls that prevent anyone other than the authenticated user from accessing the authentication key.\n |  | Evaluate cloud services for baseline security features (e.g., FISMA moderate protections or comparable).\n |  | Leverage hardware security modules to protect encrypted keys.\nUnauthorized access to sync fabric and recovery | Synced keys are accessible via cloud-based account recovery processes, which represent a potential weakness to the authenticators. | Implement authentication recovery processes that are consistent with SP 800-63B.\n |  | Restrict recovery capabilities for federal enterprise keys through device management or managed account capabilities.\n |  | Bind multiple authenticators at AAL2 and above to support recovery.\n |  | Require AAL2 authentication to add any new authenticators for user access to the sync fabric.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0089",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A91:E91",
+   "text": "Control Identifier: AC-11(1) | Control (or Control Enhancement) Name: Device Lock | Pattern-hiding Displays | Control Text: Conceal, via the device lock, information previously visible on the display with a publicly viewable image. | Discussion: The pattern-hiding display can include static or dynamic images, such as patterns used with screen savers, photographic images, solid colors, clock, battery life indicator, or a blank screen with the caveat that controlled unclassified information is not displayed. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R3",
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0341",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 106",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe risk of sharing posed by this new class of authenticators is not unique. It applies to\nall authenticator types, some of which are weaker than syncable authenticators. Any\nauthenticator can be shared by a user who is determined to share it. Users can actively\nshare passwords, OTPs, out-of-band authenticators, and even push-based authentication\nevents that allow a designee (whether formal or not) to authenticate on behalf of an end\nuser. Agencies determine which authenticators they will accept for their applications based on\nthe specific risks, threats, and usability considerations they face. Syncable authenticators\nmay be offered as a new option for applications that seek to implement up to AAL2. The\ntrade-offs of this technology should be balanced with expected outcomes for security,\nprivacy, and user experience. B.5.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0090",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A92:E92",
+   "text": "Control Identifier: AC-12 | Control (or Control Enhancement) Name: Session Termination | Control Text: Automatically terminate a user session after [Assignment: organization-defined conditions or trigger events requiring session disconnect]. | Discussion: Session termination addresses the termination of user-initiated logical sessions (in contrast to SC-10, which addresses the termination of network connections associated with communications sessions (i.e., network disconnect)). A logical session (for local, network, and remote access) is initiated whenever a user (or process acting on behalf of a user) accesses an organizational system. Such user sessions can be terminated without terminating network sessions. Session termination ends all processes associated with a user’s logical session except for those processes that are specifically created by the user (i.e., session owner) to continue after the session is terminated. Conditions or trigger events that require automatic termination of the session include organization-defined periods of user inactivity, targeted responses to certain types of incidents, or time-of-day restrictions on system use. | Related Controls: MA-4, SC-10, SC-23.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0266",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 82",
+   "text": "allowed\nattempts. For rate limiting (i.e., throttling), inform users how long they have\nto wait until the next attempt. • Minimize the impact of form-factor constraints, such as limited touch and display\nareas on mobile devices:\n– Larger touch areas improve usability for text entry since typing on small\ndevices is significantly more error-prone and time-consuming than typing\non a full-size keyboard due to the size of the input mechanism (e.g., a finger)\nrelative to the size of the on-screen target. – Follow good user interface and information design for small displays. Usability considerations for intermittent events (e.g., reauthentication, subscriber\naccount lockout, expiration, revocation, damage, loss, theft, non-functional software)\nacross authenticator types include the following:\n• Prompt users to perform some activity just before (e.g., two minutes before) an\ninactivity timeout would otherwise occur.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

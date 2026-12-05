@@ -366,6 +366,19 @@
     "key_term": "sponsor"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sans_Program_Management_Policy_feb2026_docx:0014",
+   "source": "sans_Program_Management_Policy_feb2026.docx",
+   "locator": "Safeguards, para 13",
+   "text": "PRG-12\tEnsure that the organization's cybersecurity program charter has been formally reviewed and updated by the organization's board of directors or executive leadership team.",
+   "found_by": {
+    "stage_c": [
+     "R3",
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

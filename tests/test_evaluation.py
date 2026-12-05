@@ -185,3 +185,7 @@ def test_passage_supporting_two_pieces_counts_once():
     out = score_retrieval(item, ["has both rules", "x"])
     assert out["context_recall"] == 1.0 and round(out["ndcg"], 3) == 0.613
 
+
+
+def test_reclassified_field_loads():
+    assert GoldenItem(id="u", question="q", answerable=True, reclassified="note").reclassified == "note"

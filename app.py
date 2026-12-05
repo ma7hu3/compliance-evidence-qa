@@ -93,8 +93,21 @@ with st.sidebar:
     st.header("Retrieval")
     st.caption(
         f"k={TOP_K}, fetch_k={FETCH_K}, lambda={MMR_LAMBDA}, "
-        f"granularity=chunk. Tuned with a parameter sweep." 
+        f"granularity=chunk. Tuned with a parameter sweep."
     )
+    # Optional and paid, so it is offered only when its key is configured.
+    use_jev = bool(os.environ.get("TYPESAFE_API_KEY")) and st.checkbox(
+        "Rerank with Jev (TypeSafe, paid)",
+        value=False,
+        help=(
+            "Reranks the top 50 passages from embedding + keyword search with "
+            "TypeSafe's Jev. In evaluation it raised correct-and-cited answers "
+            "from 0.583 to 0.733 with Claude Haiku 5.5, for about $0.0007 per question. "
+            "Those 50 passages of your documents are sent to TypeSafe for each "
+            "question, even when the answering model runs locally."
+        ),
+    )
+    setup = {"retriever": "hybrid", "rerank": "jev"} if use_jev else {}
 
     st.divider()
     st.caption("Session Usage")
@@ -146,7 +159,7 @@ with tab_ask:
     ask = st.button("Ask", type="primary", disabled=not question)
 
     if ask:
-        hits =  index.search(question)
+        hits = index.search(question, **setup)
         provider= get_provider(
             provider_name, model=model, cite_mode=cite_mode
         )
@@ -267,7 +280,7 @@ with tab_batch:
             try:
                 result = answer_batch(
                     index, questions, provider,
-                    workers=int(workers), on_progress=on_progress,
+                    workers=int(workers), on_progress=on_progress, **setup,
                 )
             except RuntimeError as e:
                 st.error(str(e))

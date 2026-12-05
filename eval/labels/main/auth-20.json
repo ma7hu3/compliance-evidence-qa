@@ -454,6 +454,93 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0132",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "entication method. For a variety of reasons, this document supports only a limited use of biometrics for\nauthentication. These reasons include:\n• The biometric FMR does not provide sufficient confidence in the subscriber’s\nauthentication by itself because it does not account for active impersonation\nattacks. • Biometric comparison is probabilistic, whereas the other authentication factors are\ndeterministic. 31",
+   "found_by": {
+    "stage_c": [
+     "R3",
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0095",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A97:E97",
+   "text": "Control Identifier: AC-14 | Control (or Control Enhancement) Name: Permitted Actions Without Identification or Authentication | Control Text: a. Identify [Assignment: organization-defined user actions] that can be performed on the system without identification or authentication consistent with organizational mission and business functions; and\nb. Document and provide supporting rationale in the security plan for the system, user actions not requiring identification or authentication. | Discussion: Specific user actions may be permitted without identification or authentication if organizations determine that identification and authentication are not required for the specified user actions. Organizations may allow a limited number of user actions without identification or authentication, including when individuals access public websites or other publicly accessible federal systems, when individuals use mobile phones to receive calls, or when facsimiles are received. Organizations identify actions that normally require identification or authentication but may, under certain circumstances, allow identification or authentication mechanisms to be bypassed. Such bypasses may occur, for example, via a software-readable physical switch that commands bypass of the logon functionality and is protected from accidental or unmonitored use. Permitting actions without identification or authentication does not apply to situations where identification and authentication have already occurred and are not repeated but rather to situations where identification and authentication have not yet occurred. Organizations may decide that there are no user actions that can be performed on organizational systems without identification and authentication, and therefore, the value for the assignment operation can be none. | Related Controls: AC-8, IA-2, PL-2.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0130",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 42",
+   "text": "uccessful authentication at a given AAL, the verifier SHOULD reset the retry\ncount of the authenticators that were used. If this is provided, the maximum AAL of the\nauthenticator being reset SHALL not exceed the AAL of the session from which it is being\nreset. If the subscriber cannot authenticate at the required AAL, the account recovery\nprocedures in Sec. 4.2 SHALL be used. 3.2.3. Use of Biometrics\nBiometrics is the automated recognition of individuals based on their biological and\nbehavioral characteristics, such as fingerprints, voice patterns, facial features, keystroke\npatterns, angle of holding a smart phone, screen pressure, typing speed, mouse\nmovements, or gait. Such characteristics have multiple modalities that may differ in the\nextent to which they establish authentication intent, as described in Sec. 3.2.8. Biometric comparisons are based on a measurement from the biometric sensor (e.g.,\ncamera, fingerprint reader).",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0368",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 118",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\ndigital authentication\nThe process of establishing confidence in user identities that are digitally presented\nto a system. In previous editions of SP 800-63, this was referred to as “electronic\nauthentication.”\ndigital identity\nAn attribute or set of attributes that uniquely describes a subject within a given context. digital signature\nAn asymmetric key operation in which the private key is used to digitally sign data, and\nthe public key is used to verify the signature. Digital signatures provide authenticity\nprotection, integrity protection, and non-repudiation support but not confidentiality or\nreplay attack protection. digital transaction\nA discrete digital event between a user and a system that supports a business or\nprogrammatic purpose.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0042",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 17",
+   "text": "2, authentication SHALL use either a multi-factor authenticator or a combination\nof two separate authentication factors. A multi-factor authenticator requires two factors\nto execute a single authentication event, such as a cryptographically secure device with\nan integrated biometric sensor that is required to activate the device. Authenticator\nrequirements are specified in Sec. 3. When a multi-factor authenticator is used, any of the following MAY be used:\n• Multi-factor out-of-band authenticator (Sec. 3.1.3.4)\n• Multi-factor OTP (Sec. 3.1.5)\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\nWhen a combination of two single-factor authenticators is used, the combination SHALL\ninclude one physical authenticator (i.e., “something you have”) from the following list in\nconjunction with either a password (Sec. 3.1.1) or a biometric comparison:\n• Look-up secret (Sec. 3.1.2)\n• Out-of-band device (Sec. 3.1.3)\n• Single-factor OTP (Sec.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": true,
+   "piece": "biometric needs physical authenticator",
+   "quote": "When a combination of two single-factor authenticators is used, the combination SHALL include one physical authenticator"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0000",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 1",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nJames L. Fenton\nYee-Yin Choong\nNaomi Lefkovitz\nAndrew Regenscheid\nRyan Galluzzo\nJustin P. Richer\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0001",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 2",
+   "text": "NIST Special Publication\nNIST SP 800-63B-4\nDigital Identity Guidelines\nAuthentication and Authenticator Management\nDavid Temoshok\nNaomi Lefkovitz *\nRyan Galluzzo\nApplied Cybersecurity Division\nInformation Technology Laboratory\nYee-Yin Choong\nInformation Access Division\nInformation Technology Laboratory\nAndrew Regenscheid\nComputer Security Division\nInformation Technology Laboratory\nJames L. Fenton\nAltmode Networks\nJustin P. Richer\nBespoke Engineering\n* Former NIST employee; all work for this publication was done while at NIST.\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.SP.800-63B-4\nJuly 2025\nU.S. Department of Commerce\nHoward Lutnick, Secretary\nNational Institute of Standards and Technology\nCraig Burkhardt, Acting Under Secretary for Standards and Technology and Acting NIST Director",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

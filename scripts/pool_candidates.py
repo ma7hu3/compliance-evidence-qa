@@ -7,29 +7,41 @@ For each id, reads <labels>/<id>.json ({"id", "key_terms", "candidates"}) and
 writes back the union of three searches, so labels don't favour one retriever:
 the embedding search's top 20, BM25's top 20, and every passage containing a
 key term (capped at 30 per term). Judgments already made on a passage
-(relevant, piece, quote) are kept.
+(relevant, piece, quote) are kept, and so is every earlier candidate the
+searches no longer find (for example, one added by scripts/add_candidates.py).
 """
 
 from __future__ import annotations
 
 import argparse
 import json
-import re
 from pathlib import Path
 
 from rank_bm25 import BM25Okapi
 
 from scripts.try_retrieval import load_path
 from src.evaluation import load_golden_set, norm
-from src.retrieval import DocumentIndex
+from src.retrieval import DocumentIndex, bm25_tokens
 
 TOP = 20
 TERM_CAP = 30
 JUDGED = ("relevant", "piece", "quote")
 
 
-def _tokens(text: str) -> list[str]:
-    return re.findall(r"\w+", text.lower())
+def merge_candidates(old: list[dict], found: list[dict]) -> list[dict]:
+    """`found` in order with earlier judgments carried over, then every old
+    candidate not re-found, so a re-run never drops a judged passage."""
+    by_id = {c["chunk_id"]: c for c in old}
+    out = [c | {k: by_id[c["chunk_id"]][k] for k in JUDGED if k in by_id.get(c["chunk_id"], {})}
+           for c in found]
+    seen = {c["chunk_id"] for c in found}
+    return out + [c for c in old if c["chunk_id"] not in seen]
+
+
+def write_label(path: Path, label: dict) -> None:
+    """CRLF JSON, indent 1, as every label file is stored."""
+    text = json.dumps(label, indent=1, ensure_ascii=False)
+    path.write_bytes(text.replace("\r\n", "\n").replace("\n", "\r\n").encode("utf-8") + b"\r\n")
 
 
 def main() -> None:
@@ -44,7 +56,7 @@ def main() -> None:
     by_id = {c.chunk_id: c for c in chunks}
     normed = [norm(c.text) for c in chunks]
     index = DocumentIndex(chunks)
-    bm25 = BM25Okapi([_tokens(c.text) for c in chunks])
+    bm25 = BM25Okapi([bm25_tokens(c.text) for c in chunks])
     golden = {g.id: g for g in load_golden_set(Path(args.golden))}
 
     for qid in args.ids:
@@ -60,7 +72,7 @@ def main() -> None:
 
         for rank, hit in enumerate(index.search(question, k=TOP, fetch_k=2 * TOP, mmr_lambda=1.0), 1):
             add(hit.chunk.chunk_id, "bge", rank)
-        scores = bm25.get_scores(_tokens(question))
+        scores = bm25.get_scores(bm25_tokens(question))
         for rank, i in enumerate(sorted(range(len(chunks)), key=lambda i: -scores[i])[:TOP], 1):
             add(chunks[i].chunk_id, "bm25", rank)
         for term in label["key_terms"]:
@@ -70,16 +82,11 @@ def main() -> None:
             for chunk_id in matches[:TERM_CAP]:
                 add(chunk_id, "key_term", term)
 
-        old = {c["chunk_id"]: c for c in label.get("candidates", [])}
-        label["candidates"] = []
-        for chunk_id, how in found.items():
-            c = by_id[chunk_id]
-            cand = {"chunk_id": chunk_id, "source": c.source_file, "locator": c.citation(),
-                    "text": c.text, "found_by": how}
-            cand.update({k: old[chunk_id][k] for k in JUDGED if k in old.get(chunk_id, {})})
-            label["candidates"].append(cand)
-        text = json.dumps(label, indent=1, ensure_ascii=False)
-        path.write_bytes(text.replace("\r\n", "\n").replace("\n", "\r\n").encode("utf-8") + b"\r\n")
+        fresh = [{"chunk_id": chunk_id, "source": by_id[chunk_id].source_file,
+                  "locator": by_id[chunk_id].citation(), "text": by_id[chunk_id].text, "found_by": how}
+                 for chunk_id, how in found.items()]
+        label["candidates"] = merge_candidates(label.get("candidates", []), fresh)
+        write_label(path, label)
         print(f"{qid}: {len(found)} candidates")
 
 

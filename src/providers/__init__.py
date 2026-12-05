@@ -20,6 +20,7 @@ def get_provider(
     model: str | None = None,
     cite_mode: str | None = None,
     use_cache: bool = True,
+    cache_sources: bool = False,
 ) -> Provider:
     name = (name or os.environ.get("LLM_PROVIDER", DEFAULT_PROVIDER)).lower()
 
@@ -30,7 +31,11 @@ def get_provider(
             model=model,
             cite_mode=cite_mode or os.environ.get("CITE_MODE", DEFAULT_CITE_MODE),
             use_cache=use_cache,
+            cache_sources=cache_sources,
         )
+
+    if cache_sources:
+        raise ValueError("cache_sources is supported by the anthropic provider only")
 
     if name == "ollama":
         from src.providers.ollama_provider import OllamaProvider

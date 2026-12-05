@@ -517,6 +517,54 @@
    "relevant": true,
    "piece": "superseded rule (800-63B-3)",
    "quote": "Do not require that memorized secrets be changed arbitrarily (e.g., periodically) o"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0071",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 26",
+   "text": "blocklist, the CSP SHALL require the subscriber to\nselect a different secret and SHALL provide the reason for rejection. Since the blocklist\nis used to defend against brute-force attacks and unsuccessful attempts are rate-\nlimited, the blocklist SHOULD be of sufficient size to prevent subscribers from choosing\npasswords that attackers are likely to guess before reaching the attempt limit. Verifiers SHALL offer guidance to the subscriber to help the subscriber choose a strong\npassword. This is particularly important following the rejection of a password on the\nblocklist as it discourages trivial modifications of listed weak passwords [Blocklists]. Verifiers SHALL implement a rate-limiting mechanism that effectively limits the number\nof failed authentication attempts that can be made on the subscriber account, as\ndescribed in Sec. 3.2.2. Verifiers SHALL allow the use of password managers and autofill functionality.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0111",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 37",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHALL implement a rate-limiting mechanism that effectively limits the\nnumber of consecutive failed authentication attempts that can be made on the\nsubscriber account, as required by Sec. 3.2.10. 3.1.6. Single-Factor Cryptographic Authentication\nSingle-factor cryptographic authentication is accomplished by proving the possession\nand control of a cryptographic key via an authentication protocol. Depending on the\nstrength of authentication required, the authentication key may be stored in a manner\nthat is accessible to the endpoint associated with the authenticator or in a separate,\ndirectly connected processor or device.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0104",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "ticate in advance. Verifiers MAY also warn a subscriber in an\nexisting session of the attempted duplicate use of an OTP. Time-based OTPs [TOTP] SHALL have a defined lifetime that is determined by the\nexpected clock drift in either direction of the authenticator over its lifetime plus an\nallowance for network delay and claimant entry of the OTP. The verifier SHOULD implement or, if the authenticator output is less than 64 bits in\nlength, SHALL implement a rate-limiting mechanism that effectively limits the number of\nfailed authentication attempts that can be made on the subscriber account, as described\nin Sec. 3.2.2. 24",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0128",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 41",
+   "text": "e.g.,\nsingle-factor cryptographic authenticator and centrally verified password), both\nauthenticators SHALL be disabled. Authenticators that have been disabled SHALL be\nrequired to rebind to the subscriber account, as described in Sec. 4.1, to be usable in the\nfuture. Additional techniques MAY be used to reduce the likelihood that an attacker will lock\nthe legitimate claimant out due to rate limiting. These include:\n• Requiring the claimant to complete a bot detection and mitigation challenge\nbefore attempting authentication\n1Invalidation can take several forms, including the revocation of a public-key infrastructure (PKI)-based\nauthenticator and removal from the subscriber account. 30",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

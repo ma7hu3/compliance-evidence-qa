@@ -409,6 +409,18 @@
    "relevant": true,
    "piece": "superseded rule (800-63B-3)",
    "quote": "spaces), thus aiding memorization. Do not impose other composition rules (e.g. mixtures of different"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0284",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 79",
+   "text": "s reason, it is recommended that\npasswords chosen by users be compared against a “black list” of unacceptable passwords. This\nlist should include passwords from previous breach corpuses, dictionary words, and specific\nwords (such as the name of the service itself) that users are likely to choose. Since user choice of\npasswords will also be governed by a minimum length requirement, this dictionary need only\ninclude entries meeting that requirement. Highly complex memorized secrets introduce a new potential vulnerability: they are less likely to\nbe memorable, and it is more likely that they will be written down or stored electronically in an\nunsafe manner. While these practices are not necessarily vulnerable, statistically some methods\nof recording such secrets will be. This is an additional motivation not to require excessively long\nor complex memorized secrets.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

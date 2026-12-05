@@ -245,7 +245,7 @@
     "expected_answer": "Verifiers should permit a maximum password length of at least 64 characters, to support passphrases.",
     "must_include": [["64"]],
     "evidence": [
-      {"piece": "at least 64 characters", "quotes": ["rd requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases. Encourage users", "password requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases.", "a maximum password length of at least 64 characters. 3. Verifiers and CSPs SHOULD"]}
+      {"piece": "at least 64 characters", "quotes": ["rd requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases. Encourage users", "password requirements, as specified in Sec. 3.1.1. – Allow at least 64 characters in length to support the use of passphrases.", "a maximum password length of at least 64 characters. 3. Verifiers and CSPs SHOULD", "Support text entry - length of 64 characters, copy and paste"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -381,8 +381,8 @@
     "expected_answer": "No. Syncable authenticators SHALL NOT be used at AAL3, because their private keys are exportable and AAL3 requires non-exportable keys.",
     "must_include": [["exportab", "extract"]],
     "evidence": [
-      {"piece": "no syncable at AAL3", "quotes": ["to the above requirements. However, syncing violates the non-exportability requirements of", "be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at"]},
-      {"piece": "AAL3 keys non-exportable", "quotes": ["authenticator (see Sec. 3.2.5) with a non-exportable authentication key (see Sec. 3.2.13). To authenticate at", "Not required | Recommended | Required Key Exportability | Permitted | Permitted | Prohibited"]}
+      {"piece": "no syncable at AAL3", "quotes": ["to the above requirements. However, syncing violates the non-exportability requirements of", "be exportable, syncable authenticators SHALL NOT be used at AAL3. Cryptography used by verifiers at", "The authentication keys on syncable authenticators are inherently exportable"]},
+      {"piece": "AAL3 keys non-exportable", "quotes": ["authenticator (see Sec. 3.2.5) with a non-exportable authentication key (see Sec. 3.2.13). To authenticate at", "Not required | Recommended | Required Key Exportability | Permitted | Permitted | Prohibited", "AAL3 authentication requires the use of a cryptographic authenticator with a non-exportable private key", "The cryptographic authenticator used at AAL3 SHALL have a non-exportable private key"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -420,7 +420,7 @@
     "expected_answer": "No. Biometrics are only used as part of multi-factor authentication with a physical authenticator (something you have); a biometric is not an authenticator by itself.",
     "must_include": [["physical authenticator", "something you have", "multi-factor", "multifactor", "MFA"]],
     "evidence": [
-      {"piece": "biometric needs physical authenticator", "quotes": ["and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison."]}
+      {"piece": "biometric needs physical authenticator", "quotes": ["and guidelines. Biometrics SHALL only be used as part of multi-factor authentication with a physical", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with a biometric comparison. The", "| A biometric characteristic is not recognized as an authenticator by itself. Section 3.2.3 requires a physical authenticator to be authenticated along with the biometric comparison.", "When a combination of two single-factor authenticators is used, the combination SHALL include one physical authenticator"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -506,7 +506,7 @@
     "expected_answer": "Either a multi-factor authenticator (MF out-of-band, MF OTP or MF cryptographic), or a password or biometric comparison combined with a physical authenticator: a look-up secret, an out-of-band device, a single-factor OTP or a single-factor cryptographic authenticator.",
     "must_include": [["look-up", "lookup"], ["out-of-band", "out of band"]],
     "evidence": [
-      {"piece": "AAL2 permitted combinations", "quotes": ["2.2.1. Permitted Authenticator Types At AAL2, authentication SHALL use either a multi-factor authenticator or", "* MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret", "authentication (Sec. 3.1.7) When a combination of two single-factor authenticators is used, the"]}
+      {"piece": "AAL2 permitted combinations", "quotes": ["2.2.1. Permitted Authenticator Types At AAL2, authentication SHALL use either a multi-factor authenticator or", "* MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret", "authentication (Sec. 3.1.7) When a combination of two single-factor authenticators is used, the", "Single-factor cryptographic authentication (Sec. 3.1.6) 6"]}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf"]
   },
@@ -1244,7 +1244,7 @@
     "must_include": [["100", "hundred"], "AC-7"],
     "evidence": [
       {"piece": "AC-7", "quotes": ["organization-defined number] consecutive invalid logon attempts by a user during a [Assignment:"]},
-      {"piece": "100 attempts", "quotes": ["on a single subscriber account to no more than 100 by disabling that authenticator. If"]}
+      {"piece": "100 attempts", "quotes": ["on a single subscriber account to no more than 100 by disabling that authenticator. If", "The limit of 100 attempts is an upper bound"]}
     ],
     "gold_files": ["sp800-53r5-control-catalog.xlsx", "NIST.SP.800-63B-4.pdf"]
   },

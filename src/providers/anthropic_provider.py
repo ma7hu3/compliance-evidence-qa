@@ -7,6 +7,10 @@ native  -- each retrieved chunk is sent as its own `document` block with
 prompt  -- sources are numbered in plain text and the model writes [n]
            markers. Allows comparison of a hosted model against a local one without the
            citation mechanism affecting the result.
+
+cache_sources (prompt mode only) sends the sources and the question as two
+blocks and caches the sources block, for the whole-corpus run where every
+question shares the same 1,666 passages.
 """
 
 from __future__ import annotations
@@ -17,6 +21,7 @@ import os
 from src.prompts import (
     NOT_FOUND,
     build_user_prompt,
+    format_sources,
     is_abstention,
     parse_citations,
     system_prompt,
@@ -50,9 +55,13 @@ class AnthropicProvider:
         api_key: str | None = None,
         # None sends no temperature: current Claude models reject the parameter.
         temperature: float | None = None,
+        cache_sources: bool = False,
     ):
         if cite_mode not in ("native", "prompt"):
             raise ValueError(f"cite_mode must be 'native' or 'prompt', got {cite_mode!r}")
+        if cache_sources and cite_mode != "prompt":
+            raise ValueError("cache_sources needs cite_mode='prompt'")
+        self.cache_sources = cache_sources
         # Read here rather than at import, so a .env loaded by the caller after
         # this module is imported is still picked up -- the same reason the API
         # key is read lazily below.
@@ -99,10 +108,31 @@ class AnthropicProvider:
         return blocks
 
     def _prompt_content(self, question: str, retrieved: list[Retrieved]) -> list[dict]:
-        text = build_user_prompt(
-            question, [r.text for r in retrieved], source_labels(retrieved)
+        texts, labels = [r.text for r in retrieved], source_labels(retrieved)
+        if self.cache_sources:
+            # Same text as build_user_prompt, split so the sources are a cacheable prefix.
+            return [
+                {"type": "text", "text": f"Sources:\n\n{format_sources(texts, labels)}",
+                 "cache_control": {"type": "ephemeral"}},
+                {"type": "text", "text": f"\n\nQuestion: {question}"},
+            ]
+        return [{"type": "text", "text": build_user_prompt(question, texts, labels)}]
+
+    def _request(self, question: str, retrieved: list[Retrieved]) -> dict:
+        content = (
+            self._native_content(question, retrieved)
+            if self.cite_mode == "native"
+            else self._prompt_content(question, retrieved)
         )
-        return [{"type": "text", "text": text}]
+        return dict(
+            model=self.model,
+            system=system_prompt(self.cite_mode),
+            messages=[{"role": "user", "content": content}],
+        )
+
+    def count_tokens(self, question: str, retrieved: list[Retrieved]) -> int:
+        """Input tokens of the request answer() would send."""
+        return self._client_lazy().messages.count_tokens(**self._request(question, retrieved)).input_tokens
 
     def _parse_native(self, content, retrieved: list[Retrieved]):
         """Collect text and one Citation per distinct document_index used."""
@@ -143,18 +173,7 @@ class AnthropicProvider:
             log(ZERO, question, 0, True)
             return Answer(NOT_FOUND, [], True, ZERO, self.cite_mode)
 
-        content = (
-            self._native_content(question, retrieved)
-            if self.cite_mode == "native"
-            else self._prompt_content(question, retrieved)
-        )
-
-        request = dict(
-            model=self.model,
-            max_tokens=MAX_TOKENS,
-            system=system_prompt(self.cite_mode),
-            messages=[{"role": "user", "content": content}],
-        )
+        request = self._request(question, retrieved) | {"max_tokens": MAX_TOKENS}
         if self.temperature is not None:
             request["extra_body"] = {"temperature": self.temperature}
         with Timer() as t:
@@ -176,14 +195,18 @@ class AnthropicProvider:
 
         in_tok = resp.usage.input_tokens
         out_tok = resp.usage.output_tokens
+        write_tok = getattr(resp.usage, "cache_creation_input_tokens", 0) or 0
+        read_tok = getattr(resp.usage, "cache_read_input_tokens", 0) or 0
         usage = Usage(
             provider=self.name,
             model=self.model,
             input_tokens=in_tok,
             output_tokens=out_tok,
-            cost_usd=cost_usd(self.model, in_tok, out_tok),
+            cost_usd=cost_usd(self.model, in_tok, out_tok, write_tok, read_tok),
             latency_s=round(t.seconds, 3),
             source="api",
+            cache_write_tokens=write_tok,
+            cache_read_tokens=read_tok,
         )
 
         abstained = is_abstention(text)

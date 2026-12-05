@@ -428,6 +428,18 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0424",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A426:E426",
+   "text": "Control Identifier: IA-5(7) | Control (or Control Enhancement) Name: Authenticator Management | No Embedded Unencrypted Static Authenticators | Control Text: Ensure that unencrypted static authenticators are not embedded in applications or other forms of static storage. | Discussion: In addition to applications, other forms of static storage include access scripts and function keys. Organizations exercise caution when determining whether embedded or stored authenticators are in encrypted or unencrypted form. If authenticators are used in the manner stored, then those representations are considered unencrypted authenticators. | Related Controls: None.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

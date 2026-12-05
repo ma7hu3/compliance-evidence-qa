@@ -468,6 +468,108 @@
    "relevant": true,
    "piece": "AAL3 keys non-exportable",
    "quote": "Not required | Recommended | Required Key Exportability | Permitted | Permitted | Prohibited"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0330",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 103",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe following additional requirements apply to federal enterprise8 use of syncable\nauthenticators:\n• Federal enterprise authentication keys SHALL be stored in sync fabrics that\nhave achieved Federal Information Security Modernization Act (FISMA) [FISMA]\nmoderate protections or equivalent. • Devices (e.g., mobile phones, laptops, tablets) that generate, store, and sync\nauthenticators containing federal enterprise authentication keys SHALL be\nprotected by mobile device management software or other device configuration\ncontrols that prevent the syncing or sharing of keys to unauthorized devices or\nsync fabrics. • Access to the sync fabric SHALL be controlled by agency-managed accounts (e.g.,\na central identity and access management solution, platform-based managed\naccount) to maintain federal enterprise control over the authentication key’s life\ncycle.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0167",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 51",
+   "text": "onveyed between the devices by manual entry or using a QR\ncode or similar representation that is optically communicated. When using a wireless technology with an effective range of less than 1 meter (e.g.,\nNFC), any activation secret transmitted from the endpoint to the authenticator SHALL\nbe encrypted using a key that is established between the devices. An authenticated\nconnection SHOULD be used. A pairing code SHALL be used if the authenticator is\nconfigured to require authenticated pairing. Network connections and wireless technologies with an effective range of 1 meter or\nmore (e.g., Bluetooth Low Energy [BLE]) SHALL use an authenticated protected channel\nbetween the authenticator and endpoint. The entire authentication transaction SHALL\nbe encrypted. The key established by the association process may be either temporary (i.e., valid\nfor a limited number of transactions or time-limited) or persistent. A mechanism for\nendpoints to remove persistent keys SHALL be provided.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:0862",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A864:E864",
+   "text": "Control Identifier: SA-17(4) | Control (or Control Enhancement) Name: Developer Security and Privacy Architecture and Design | Informal Correspondence | Control Text: Require the developer of the system, system component, or system service to:\n(a) Produce, as an integral part of the development process, an informal descriptive top-level specification that specifies the interfaces to security-relevant hardware, software, and firmware in terms of exceptions, error messages, and effects;\n(b) Show via [Selection: informal demonstration; convincing argument with formal methods as feasible] that the descriptive top-level specification is consistent with the formal policy model;\n(c) Show via informal demonstration, that the descriptive top-level specification completely covers the interfaces to security-relevant hardware, software, and firmware;\n(d) Show that the descriptive top-level specification is an accurate description of the interfaces to security-relevant hardware, software, and firmware; and\n(e) Describe the security-relevant hardware, software, and firmware mechanisms not addressed in the descriptive top-level specification but strictly internal to the security-relevant hardware, software, and firmware. | Discussion: Correspondence is an important part of the assurance gained through modeling. It demonstrates that the implementation is an accurate transformation of the model, and that additional code or implementation detail has no impact on the behaviors or policies being modeled. Consistency between the descriptive top-level specification (i.e., high-level/low-level design) and the formal policy model is generally not amenable to being fully proven. Therefore, a combination of formal and informal methods may be needed to show such consistency. Hardware, software, and firmware mechanisms strictly internal to security-relevant hardware, software, and firmware include mapping registers and direct memory input and output. | Related Controls: AC-3, AC-4, AC-25, SA-4, SA-5.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0101",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 35",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\nThe secret key and its algorithm SHALL provide at least the minimum security strength\nspecified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of this\npublication). The nonce SHALL be of sufficient length to ensure that it is unique for\neach operation of the authenticator over its lifetime. If a subscriber needs to change\nthe device on which a software-based OTP authenticator resides, they SHOULD bind the\nauthenticator application on the new device to their subscriber account, as described\nin Sec. 4.1.2, and invalidate the authenticator application that will no longer be used. Alternatively, the subscriber MAY export the secret key and store it in a sync fabric that\nmeets the requirements in Appendix B.2 and then retrieve the key with their new device.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0172",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 52",
+   "text": "authentication keys are considered more secure, and accordingly, non-exportable\ncryptographic keys are required at AAL3. The authentication keys on syncable\nauthenticators are inherently exportable (see Appendix B). 5Detailed information on generating random values may be found in [SP800-90A], [SP800-90B], and\n[SP800-90C]. 41",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": true,
+   "piece": "no syncable at AAL3",
+   "quote": "The authentication keys on syncable authenticators are inherently exportable"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0393",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 126",
+   "text": "service that\ncontains information about the subscriber and a record of any authenticators registered\nto the subscriber. symmetric key\nA cryptographic key used to perform both the cryptographic operation and its inverse\n(e.g., to encrypt and decrypt or to create a message authentication code and verify the\ncode). sync fabric\nAny on-premises, cloud-based, or hybrid service used to store, transmit, or manage\nauthentication keys generated by syncable authenticators that are not local to the user’s\ndevice. syncable authenticators\nSoftware or hardware cryptographic authenticators that allow authentication keys to be\ncloned and exported to other storage to sync those keys to other authenticators (i.e.,\ndevices). system of record (SOR)\nA collection of records that contain information about individuals and are under\nthe control of an agency. The records can be retrieved by the individual’s name, an\nidentifying number, a symbol, or other identifier. 115",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0048",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.3. Authentication Assurance Level 3\nAAL3 provides very high confidence that the claimant controls authenticators that\nare bound to the subscriber account. Authentication at AAL3 is based on the proof of\npossession of a key through the use of a cryptographic protocol along with either an\nactivation factor or a password. AAL3 authentication requires the use of a cryptographic\nauthenticator with a non-exportable private key that provides phishing resistance. Approved cryptographic techniques are required. 2.3.1. Permitted Authenticator Types\nAAL3 authentication SHALL require one of the following authenticator combinations:\n• Multi-factor cryptographic authentication (Sec. 3.1.7)\n• Single-factor cryptographic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": true,
+   "piece": "AAL3 keys non-exportable",
+   "quote": "AAL3 authentication requires the use of a cryptographic authenticator with a non-exportable private key"
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0049",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 19",
+   "text": "hic authentication (Sec. 3.1.6) used in conjunction with\neither a password (Sec. 3.1.1) or a biometric comparison\n2.3.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL3 SHALL use approved cryptography. Communication\nbetween the claimant and verifier SHALL occur via one or more authenticated\nprotected channels. The cryptographic authenticator used at AAL3 SHALL have a\nnon-exportable private key and SHALL provide phishing resistance, as described in\nSec. 3.2.5. The cryptographic authentication protocol SHALL be replay-resistant,\nas described in Sec. 3.2.7. All authentication and reauthentication processes at\nAAL3 SHALL demonstrate authentication intent from at least one authenticator, as\ndescribed in Sec. 3.2.8. Cryptographic authenticators used at AAL3 SHALL use public-key\ncryptography to protect the authentication secrets from compromise of the verifier.",
+   "found_by": {
+    "stage_c": [
+     "cited"
+    ]
+   },
+   "relevant": true,
+   "piece": "AAL3 keys non-exportable",
+   "quote": "The cryptographic authenticator used at AAL3 SHALL have a non-exportable private key"
   }
  ]
 }

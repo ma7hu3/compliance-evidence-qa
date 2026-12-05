@@ -405,6 +405,30 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0045",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 18",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n2.2.2. Authenticator and Verifier Requirements\nAuthenticators used at AAL2 SHALL use approved cryptography. Cryptographic\nauthenticators procured by federal agencies SHALL be validated to meet the\nrequirements of [FIPS140] Level 1. At least one authenticator used at AAL2 SHALL be\nreplay-resistant, as described in Sec. 3.2.7. Authentication at AAL2 SHOULD demonstrate\nauthentication intent from at least one authenticator, as discussed in Sec. 3.2.8. Communication between the claimant and verifier SHALL occur via one or more\nauthenticated protected channels. Cryptography used by verifiers operated by or on behalf of federal agencies at AAL2\nSHALL be validated to meet the requirements of [FIPS140] Level 1 unless otherwise\nspecified. Verifiers SHALL offer at least one phishing-resistant authentication option at AAL2, as\ndescribed in Sec. 3.2.5.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0327",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 102",
+   "text": "g\nrequirements apply to keys that are managed in this manner:\n• All keys SHALL be generated using approved cryptography. • Authentication keys that are cloned or exported from a device to a sync fabric\nSHALL only be stored in an encrypted form using a key with the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the\ndate of this publication). These keys SHOULD be encrypted using a method that\nemploys a user-controlled secret. • All authentication transactions SHALL perform private-key operations on the local\ndevice using cryptographic keys that are generated on-device or recovered from\nthe sync fabric. • Authentication keys stored in the sync fabric SHALL be protected by access control\nmechanisms such that only the authenticated user can access their authentication\nkeys in the sync fabric.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

@@ -534,6 +534,42 @@
     "key_term": "hardware-based authenticator"
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0367",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 117",
+   "text": "by the target\nwebsite to compromise the confidentiality and integrity of data transfers between the\nwebsite and clients. Websites are vulnerable if they display user-supplied data from\nrequests or forms without sanitizing the data so that it is not executable. cryptographic authenticator\nAn authenticator that proves possession of an authentication secret through direct\ncommunication with a verifier through a cryptographic authentication protocol. cryptographic key\nA value used to control cryptographic operations, such as decryption, encryption,\nsignature generation, or signature verification. For the purposes of these guidelines,\nkey requirements shall meet the minimum requirements stated in Table 2 of\n[SP800-57Part1]. See asymmetric keys or symmetric keys. cryptographic module\nA set of hardware, software, or firmware that implements approved security functions,\nincluding cryptographic algorithms and key generation. 106",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0116",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "orized disclosure by access controls that limit\naccess to the key to only those software components that require access. The authentication key and its algorithm SHALL provide at least the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of\nthis publication). The challenge nonce SHALL be at least 64 bits in length and SHALL\neither be unique over the authenticator’s lifetime or statistically unique (i.e., generated\nusing an approved random bit generator, as described in Sec. 3.2.12). The verification\noperation SHALL use approved cryptography. 3.1.7. Multi-Factor Cryptographic Authentication\nMulti-factor cryptographic authentication uses an authentication protocol to prove\npossession and control of an authentication key that requires activation through a\n27",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0057",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 22",
+   "text": "Requirement | AAL1 | AAL2 | AAL3\nPermitted Authenticator Types | * Any AAL2 or AAL3 authenticator type * Password * Look-up secret * Out-of-band * SF OTP * SF cryptographic | * MF cryptographic * MF out-of-band * MF OTP * Password or biometric comparison plus: –SF cryptographic –Look-up secret –Out-of-band –SF OTP | * MF cryptographic * SF cryptographic plus: –Password –Biometric comparison\nFIPS 140 Validation (Government Verifiers and Authenticators) | Verifiers –Level 1 | Verifiers –Level 1 Authenticators –Level 1 overall | Verifiers –Level 1 Authenticators –Level 1 overall\nReauthentication (recommended) | 30 days overall | 24 hours overall 1 hour inactivity Single factor required | 12 hours overall 15 minutes inactivity\nPhishing Resistance | Not required | Recommended; Must be available | Required\nReplay Resistance | Not required | Required | Required\nAuthentication Intent | Not required | Recommended | Required\nKey Exportability | Permitted | Permitted | Prohibited",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

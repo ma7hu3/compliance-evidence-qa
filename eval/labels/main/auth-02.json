@@ -359,6 +359,42 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0116",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 38",
+   "text": "orized disclosure by access controls that limit\naccess to the key to only those software components that require access. The authentication key and its algorithm SHALL provide at least the minimum security\nstrength specified in the latest revision of [SP800-131A] (i.e., 112 bits as of the date of\nthis publication). The challenge nonce SHALL be at least 64 bits in length and SHALL\neither be unique over the authenticator’s lifetime or statistically unique (i.e., generated\nusing an approved random bit generator, as described in Sec. 3.2.12). The verification\noperation SHALL use approved cryptography. 3.1.7. Multi-Factor Cryptographic Authentication\nMulti-factor cryptographic authentication uses an authentication protocol to prove\npossession and control of an authentication key that requires activation through a\n27",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0375",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 120",
+   "text": "tional modifications of the data. MACs provide authenticity and integrity\nprotection but not non-repudiation protection. mobile code\nExecutable code that is normally transferred from its source to another computer system\nfor execution. This transfer is often through the network (e.g., JavaScript embedded in a\nweb page) but may transfer through physical media as well. multi-factor authentication (MFA)\nAn authentication system that requires more than one distinct type of authentication\nfactor for successful authentication. MFA can be performed using a multi-factor\nauthenticator or by combining single-factor authenticators that provide different types\nof factors. multi-factor authenticator\nAn authenticator that provides more than one distinct authentication factor, such as a\ncryptographic authentication device with an integrated biometric sensor that is required\nto activate the device.",
+   "found_by": {
+    "stage_c": [
+     "R4"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0079",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 28",
+   "text": "(or equivalent) in length. Additional requirements described in\nSec. 3.1.2.2 may also apply, depending on their length. 3.1.2.2. Look-Up Secret Verifiers\nVerifiers of look-up secrets SHALL prompt the claimant for a secret from their\nauthenticator. A secret from a look-up secret authenticator SHALL be used successfully\nonly once. If the look-up secret is derived from a grid card, each grid cell SHOULD be\nused only once, which limits the number of authentications that can be accomplished\nusing look-up secrets. A very long list of secrets is potentially required. Verifiers SHALL store look-up secrets in a form that is resistant to offline attacks. All look-\nup secrets SHALL be stored in a hashed form using an approved hashing function. Look-up secrets SHALL be at least six decimal digits (or equivalent) in length, as specified\nin Sec. 3.1.2.1.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }

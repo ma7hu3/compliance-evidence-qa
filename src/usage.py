@@ -27,9 +27,27 @@ PRICES: dict[str, tuple[float, float]] = {
     "claude-opus-5-5": (4.0, 20.0),
 }
 
+# Added 2026-12-04 from the claude-api skill (pricing cached 2026-11-03).
+# Haiku 5.5 has two rate cards, chosen by prompt length: a prompt over the
+# threshold is billed entirely at the higher card. (threshold, input, output).
+LONG_PROMPT: dict[str, tuple[int, float, float]] = {
+    "claude-haiku-5-5": (100_000, 0.50, 2.50),
+}
+# Multiples of the input rate. 5-minute cache writes cost 1.25x on every model;
+# reads 0.1x, except where listed.
+CACHE_WRITE = 1.25
+CACHE_READ: dict[str, float] = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05}
 
-def cost_usd(model: str, input_tokens: int, output_tokens: int) -> float:
-    """Cost of one call."""
+
+def cost_usd(
+    model: str,
+    input_tokens: int,
+    output_tokens: int,
+    cache_write_tokens: int = 0,
+    cache_read_tokens: int = 0,
+) -> float:
+    """Cost of one call. The prompt length that picks the rate card counts
+    fresh, cache-written and cache-read input tokens alike."""
     if model not in PRICES:
         logger.warning(
             "No price for %r; logging this call as $0.00. "
@@ -38,7 +56,16 @@ def cost_usd(model: str, input_tokens: int, output_tokens: int) -> float:
         )
         return 0.0
     in_rate, out_rate = PRICES[model]
-    return (input_tokens * in_rate + output_tokens * out_rate) / 1_000_000
+    prompt = input_tokens + cache_write_tokens + cache_read_tokens
+    if model in LONG_PROMPT and prompt > LONG_PROMPT[model][0]:
+        _, in_rate, out_rate = LONG_PROMPT[model]
+    read = CACHE_READ.get(model, 0.1)
+    return (
+        input_tokens * in_rate
+        + cache_write_tokens * in_rate * CACHE_WRITE
+        + cache_read_tokens * in_rate * read
+        + output_tokens * out_rate
+    ) / 1_000_000
 
 
 @dataclass(frozen=True)
@@ -50,6 +77,8 @@ class Usage:
     cost_usd: float
     latency_s: float
     source: str  # "api" | "cache" | "skipped"
+    cache_write_tokens: int = 0
+    cache_read_tokens: int = 0
 
     def to_dict(self) -> dict:
         return asdict(self)

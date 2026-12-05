@@ -312,6 +312,141 @@ Raw results, in table order:
 | llama3.1:8b | numbered | `2026-12-01T17-24_ollama_llama3.1-8b.json` | `2026-12-01T18-03_ollama_llama3.1-8b.json` |
 | qwen3:8b | numbered | `2026-12-01T17-57_ollama_qwen3-8b.json` | `2026-12-01T18-11_ollama_qwen3-8b.json` |
 
+## 7. Retrieval comparison
+
+Measured on 2026-12-04 and 2026-12-05. Section 6 showed that retrieval caps every configuration: evidence reaches the top 8 for 80.4% of answerable questions, and the best answer correctness sits below that. This section compares retrieval methods on the same 120 questions, first with no model, then with Claude Haiku 5.5 answering from each.
+
+| id | setup |
+|---|---|
+| R0 | today's retrieval: `BAAI/bge-small-en-v1.5` embeddings, top 8 (`fetch_k=10`, `lambda=1.0`) |
+| R1 | BM25 alone (`rank_bm25`) |
+| R2 | hybrid: reciprocal rank fusion (constant 60) of the embedding and BM25 top 50s |
+| R3 | a larger embedding model, `BAAI/bge-base-en-v1.5` (768 dimensions) |
+| R4 | the `BAAI/bge-reranker-base` cross-encoder reranking R2's top 50 |
+| R5 | TypeSafe's Jev (`jev-1.14.0`) reranking R2's top 50 |
+| W | no retrieval: all 1,666 passages (538,494 tokens) in the prompt, cached between questions, with numbered citations |
+
+R4 and R5 rerank the same 50 passages, so they differ only in the reranker. Jev gets one request per question, with one yes/no question per passage: "Does this passage state a fact needed to answer `question`?", with criteria that separate a passage stating the fact from one only on the topic. Passages are sorted by Jev's probability. That wording comes from the labelling rule. It was written before Jev saw any test question and has not been changed (`src/jev.py`).
+
+**Keeping the comparison fair.** The evidence labels were pooled from the embedding model's and BM25's top 20 (section 6), so a new method could be penalised for passages nobody had judged. Every passage that any of R1–R5 placed in its top 8, or that any answer in this section cited, and that had not been judged was judged by the same rule: 461 passages (430 main, 31 conflict). 8 were relevant (7 and 1), and no unanswerable question turned out to be answerable. Re-scored on the updated labels, every headline in section 6 is unchanged on both sets; nDCG@8 moves from 0.500 to 0.497. The main labels now hold 4,931 judged passages, 208 of them relevant.
+
+### Retrieval alone
+
+```
+python -m scripts.compare_retrieval data/samples --golden eval/golden_set.json
+python -m scripts.compare_retrieval data/samples data/conflict --golden eval/conflict_set.json
+```
+
+Out of the 102 answerable questions. Full recall is the share with every required part retrieved. Recall@50 applies to first stages only. Seconds per question are retrieval time on a laptop CPU, except R4's reranker, which ran on its GPU (4.13 s on the CPU), and R5's, which is the live Jev round trip. The timings come from the first run, `eval/retrieval/2026-12-04T01-40_golden_set.json`, where every Jev call was live; later runs replay Jev from its cache. The other columns come from the final run on the updated labels. p values are exact McNemar tests against R0.
+
+| setup | hit@8 | context recall | full recall | nDCG@8 | MRR | recall@50 | s/question | p (hit@8) | p (full recall) |
+|---|---|---|---|---|---|---|---|---|---|
+| R0 dense, bge-small | 0.804 [0.716, 0.869] | 0.733 | 0.657 [0.561, 0.742] | 0.497 | 0.522 | 0.926 | 0.01 | - | - |
+| R1 BM25 | 0.578 [0.481, 0.670] | 0.527 | 0.480 [0.386, 0.576] | 0.369 | 0.384 | 0.762 | < 0.01 | < 0.001 | 0.001 |
+| R2 hybrid | 0.716 [0.622, 0.794] | 0.669 | 0.627 [0.531, 0.715] | 0.471 | 0.491 | 0.931 | 0.02 | 0.093 | 0.664 |
+| R3 dense, bge-base | 0.804 [0.716, 0.869] | 0.750 | 0.696 [0.601, 0.777] | 0.527 | 0.544 | 0.956 | 0.03 | 1.0 | 0.454 |
+| R4 hybrid + bge reranker | 0.775 [0.684, 0.845] | 0.703 | 0.627 [0.531, 0.715] | 0.498 | 0.504 | - | 0.54 | 0.607 | 0.629 |
+| R5 hybrid + Jev | 0.961 [0.903, 0.985] | 0.931 | 0.902 [0.829, 0.946] | 0.883 | 0.935 | - | 0.31 | < 0.001 | < 0.001 |
+
+- **Only Jev improves retrieval significantly** (BM25 is significantly worse). It finds evidence for 96% of answerable questions and every required part for 90%, against 80% and 66% today, and it ranks the evidence first in most cases (MRR 0.935).
+- **The first 50 already hold the evidence.** Every first stage but BM25 has 93–96% of the required parts in its top 50. Today's misses are mostly ranking misses, which is what a reranker fixes.
+- **BM25 is worse alone, and fusing it with embeddings does not help.** Control IDs favour exact matching, but most questions are paraphrased.
+- **The bge cross-encoder does not help.** 594 of its 6,000 pairs exceed its 512-token limit and lose their tail, mostly long catalog rows.
+- **A larger embedding model ties on hit@8.** It is slightly ahead on full recall (0.696 against 0.657, p = 0.454).
+
+On the conflict set (12 questions) Jev retrieves every required part for all 12, against 10 for R0. No difference is significant at that size. cf-05, the question where every model in section 6 gave only the superseded rule, is the case to watch: only Jev retrieves the current 800-63B-4 passage, at rank 1. Every other setup misses it.
+
+### Answers from each setup
+
+Claude Haiku 5.5 with built-in citations, as recommended in section 6. R0 is the section 6 run, re-scored on the updated labels.
+
+```
+python -m scripts.compare_runs eval/runs/2026-12-01T17-27_anthropic_claude-haiku-5-5.json eval/runs/2026-12-04T02-02_anthropic_claude-haiku-5-5_bm25.json eval/runs/2026-12-04T02-06_anthropic_claude-haiku-5-5_hybrid.json eval/runs/2026-12-05T14-10_anthropic_claude-haiku-5-5_dense-bge-base.json eval/runs/2026-12-05T14-16_anthropic_claude-haiku-5-5_hybrid-bge.json eval/runs/2026-12-05T14-22_anthropic_claude-haiku-5-5_hybrid-jev.json eval/runs/2026-12-04T01-56_anthropic_claude-haiku-5-5_dense.json
+```
+
+| setup | correct and cited | answer correct | parts found | false refusals | cost (USD) | avg latency (s) | right only in R0 | right only in this one | p |
+|---|---|---|---|---|---|---|---|---|---|
+| R0 dense, bge-small | 0.583 [0.494, 0.668] | 0.657 | 0.717 | 21/102 | 0.0745 | 2.15 | - | - | - |
+| R1 BM25 | 0.500 [0.412, 0.588] | 0.490 | 0.547 | 36/102 | 0.0702 | 2.20 | 20 | 10 | 0.099 |
+| R2 hybrid | 0.558 [0.469, 0.644] | 0.598 | 0.658 | 27/102 | 0.0753 | 2.08 | 16 | 13 | 0.711 |
+| R3 dense, bge-base | 0.658 [0.570, 0.737] | 0.735 | 0.765 | 20/102 | 0.0730 | 2.33 | 8 | 17 | 0.108 |
+| R4 hybrid + bge reranker | 0.608 [0.519, 0.691] | 0.598 | 0.667 | 27/102 | 0.0752 | 2.32 | 13 | 16 | 0.711 |
+| R5 hybrid + Jev | 0.733 [0.648, 0.804] | 0.892 | 0.917 | 4/102 | 0.0788 + 0.088 Jev | 2.39 | 9 | 27 | 0.004 |
+| R0 again (repeat run) | 0.617 [0.527, 0.699] | 0.667 | 0.721 | 22/102 | 0.0738 | 2.06 | 1 | 5 | 0.219 |
+
+Every setup declines all 18 unanswerable questions.
+
+- **Jev is the only setup that beats today's retrieval.** The headline rises from 0.583 to 0.733 (27 questions against 9, p = 0.004). Answer correctness rises from 0.657 to 0.892, and Haiku declines 4 answerable questions instead of 21. It also beats the repeat run of R0 (22 against 8, p = 0.016).
+- **Run-to-run noise is about 3 points.** The repeat of R0 retrieves the same passages for all 120 questions, yet Haiku words 83 of its answers differently and the headline moves from 0.583 to 0.617 (p = 0.219). A gap of that size between two single runs is noise.
+- **No free setup is significantly better.** The larger embedding model comes closest (0.658, 17 against 8, p = 0.108).
+- **With Jev, the remaining loss is in citations, not answers.** 21 of Jev's answers are right but carry at least one citation that does not hold the evidence. Often it is an extra citation for a side remark: on auth-03 the answer cites the 15-minute rule correctly, then cites a general session passage for "the session SHALL be terminated".
+
+### The whole corpus instead of retrieval
+
+```
+python -m scripts.compare_runs eval/runs/2026-12-01T17-21_anthropic_claude-haiku-5-5.json eval/runs/2026-12-04T02-02_anthropic_claude-haiku-5-5_whole-corpus.json eval/runs/2026-12-01T17-27_anthropic_claude-haiku-5-5.json
+```
+
+| setup | citations | correct and cited | answer correct | false refusals | cost (USD) | avg latency (s) |
+|---|---|---|---|---|---|---|
+| R0 | numbered | 0.508 [0.420, 0.596] | 0.667 | 19/102 | 0.0549 | 1.89 |
+| W, whole corpus | numbered | 0.492 [0.404, 0.580] | 0.912 | 9/102 | 3.2554 | 2.02 |
+| R0 | built-in | 0.583 [0.494, 0.668] | 0.657 | 21/102 | 0.0745 | 2.15 |
+
+- **Given everything, Haiku finds the answer best of all** (answer correct 0.912), but **its citations fail.** 52 of its right answers cite a passage without the evidence. Of 84 such citations, 42 point at a passage at least ten positions away from any evidence passage. With 1,666 numbered sources, the model often writes the wrong number.
+- On the headline, W ties R0 with numbered citations (17 against 19, p = 0.868) and trails R0 with built-in citations (15 against 26, p = 0.117).
+- It costs $3.26 for 120 questions (about $8 for a 300-question questionnaire), 44 times R0 with built-in citations, even with the 538,494-token prompt read from the cache on all 119 calls after the first. Built-in citations, which fix wrong source numbers, were not tried with W because they would mean 1,666 document blocks per request.
+- So retrieval is not needed to find answers in a corpus this size. It is needed for answers a reviewer can trace.
+
+### Conflict test with Jev
+
+```
+python -m scripts.compare_runs eval/runs/2026-12-01T17-52_anthropic_claude-haiku-5-5.json eval/runs/2026-12-05T14-28_anthropic_claude-haiku-5-5_hybrid-jev.json --golden eval/conflict_set.json
+```
+
+| setup | correct and cited | stale | flagged |
+|---|---|---|---|
+| R0, Haiku built-in (section 6) | 0.750 [0.468, 0.911] | 1 | 5 |
+| R5, Haiku built-in | 0.917 [0.646, 0.985] | 0 | 6 |
+
+With Jev, Haiku answers cf-05 with the current six-digit rule instead of the superseded 20-bit one, so no answer is stale. The difference is 3 questions against 1 (p = 0.625): too few questions to call it significant.
+
+### Sonnet 5.5 on the best retrieval
+
+Section 6 said a retrieval change that lifts context recall by 10 points or more should be followed by testing whether Sonnet's lead over Haiku becomes significant. Jev lifts it by 20 points, so Sonnet 5.5 with built-in citations was run on R5.
+
+| model, on R5 | correct and cited | answer correct | false refusals | cost (USD) | avg latency (s) |
+|---|---|---|---|---|---|
+| Claude Haiku 5.5 | 0.733 [0.648, 0.804] | 0.892 | 4/102 | 0.0788 | 2.39 |
+| Claude Sonnet 5.5 | 0.808 [0.729, 0.869] | 0.892 | 8/102 | 1.6269 | 3.62 |
+
+Sonnet is right on 14 questions where Haiku is not, and Haiku on 5 (p = 0.064). That is closer than in section 6 (p = 0.146), but not significant. Both have the same answer correctness. Sonnet's lead is in citation validity, at 21 times the cost.
+
+### Section 6's worst failures with Jev
+
+Of the five questions in "The 5 worst failures" below, Jev fixes pol-04 and x-01: both are now correct and cited. On auth-03 it ranks the evidence first and the answer is right, but it carries the extra citation described above. ctl-03 (AC-6, least privilege) and x-02 (the IA-5(7) half) are still missed: their evidence is not in the 50 passages Jev reranks.
+
+### Default retrieval
+
+The app's default changes only for a free, local setup (R1–R4) whose headline beats R0 at p < 0.05, or whose hit@8 does without a lower headline. None qualifies, so the default stays R0. Jev is the best setup and is offered as an option for anyone with a TypeSafe key: a checkbox in the app's sidebar, `--rerank jev` in `scripts/run_batch.py` and `scripts/run_eval.py`. It is off by default, and the app runs without the key.
+
+**Spend.** Jev: about $0.10 in all; one pass over the 120 questions costs $0.088 (input tokens only, $0.042 per million), and every request and response is cached in `cache/jev/`. Claude: $5.67 for this section, $3.59 of it for the whole-corpus run.
+
+Raw results:
+
+| setup | main set | conflict test |
+|---|---|---|
+| retrieval only, all setups | `eval/retrieval/2026-12-05T14-26_golden_set.json` | `eval/retrieval/2026-12-05T14-27_conflict_set.json` |
+| retrieval only, before the extra judging | `eval/retrieval/2026-12-04T01-40_golden_set.json` | `eval/retrieval/2026-12-04T01-41_conflict_set.json` |
+| R1 BM25, Haiku | `2026-12-04T02-02_anthropic_claude-haiku-5-5_bm25.json` | |
+| R2 hybrid, Haiku | `2026-12-04T02-06_anthropic_claude-haiku-5-5_hybrid.json` | |
+| R3 bge-base, Haiku | `2026-12-05T14-10_anthropic_claude-haiku-5-5_dense-bge-base.json` | |
+| R4 bge reranker, Haiku | `2026-12-05T14-16_anthropic_claude-haiku-5-5_hybrid-bge.json` | |
+| R5 Jev, Haiku | `2026-12-05T14-22_anthropic_claude-haiku-5-5_hybrid-jev.json` | `2026-12-05T14-28_anthropic_claude-haiku-5-5_hybrid-jev.json` |
+| R5 Jev, Sonnet | `2026-12-05T14-36_anthropic_claude-sonnet-5-5_hybrid-jev.json` | |
+| R0 repeat, Haiku | `2026-12-04T01-56_anthropic_claude-haiku-5-5_dense.json` | |
+| W whole corpus, Haiku | `2026-12-04T02-02_anthropic_claude-haiku-5-5_whole-corpus.json` | |
+
 ## The 5 worst failures
 
 These are the 5 questions every model got wrong at `k=5` (section 3). Section 4 recovers pol-04 for three of the four models it re-ran; the other four still fail. For each one, the answer was missing from the retrieved passages or only half there. No model misread a passage it had.

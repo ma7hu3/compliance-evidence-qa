@@ -360,6 +360,18 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63b_pdf:0106",
+   "source": "NIST.SP.800-63b.pdf",
+   "locator": "p. 29",
+   "text": "the secondary channel. In all cases, the authentication SHALL be considered invalid if not completed within 10 minutes. In order to provide replay resistance as described in Section 5.2.8, verifiers SHALL accept a\ngiven authentication secret only once during the validity period. The verifier SHALL generate random authentication secrets with at least 20 bits of entropy using\nan approved random bit generator [SP 800-90Ar1]. If the authentication secret has less than 64\nbits of entropy, the verifier SHALL implement a rate-limiting mechanism that effectively limits\nthe number of failed authentication attempts that can be made on the subscriber’s account as\ndescribed in Section 5.2.2.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ],
  "optional_pieces": [

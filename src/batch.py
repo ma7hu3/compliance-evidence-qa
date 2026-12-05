@@ -320,8 +320,11 @@ def answer_batch(
     fetch_k: int = FETCH_K,
     mmr_lambda: float = MMR_LAMBDA,
     on_progress: Callable[[int, int], None] | None = None,
+    retriever: str | None = None,
+    rerank: str | None = None,
 ) -> BatchResult:
     """Answer every question, retrieval batched and generation concurrent.
+    retriever and rerank choose the retrieval setup; None means the default.
     """
     refs: list[QuestionRef] = [
         q if isinstance(q, QuestionRef) else QuestionRef(str(q), "", i + 1, 1, 2)
@@ -331,7 +334,7 @@ def answer_batch(
 
     t_retrieval = time.time()
     hits = index.search_many([r.text for r in refs], k=k, fetch_k=fetch_k,
-                             mmr_lambda=mmr_lambda)
+                             mmr_lambda=mmr_lambda, retriever=retriever, rerank=rerank)
     retrieval_s = time.time() - t_retrieval
 
     rows: list[BatchRow | None] = [None] * n

@@ -31,6 +31,7 @@ class GoldenItem:
     # [{"piece": str, "quotes": [str], "required": bool = True}]; one quote per passage.
     evidence: list[dict] = field(default_factory=list)
     superseded_terms: list = field(default_factory=list)  # conflict test: the old rule
+    reclassified: str | None = None  # set when a later labelling round made the item answerable
 
     def __post_init__(self):
         if self.evidence and self.gold_snippets:

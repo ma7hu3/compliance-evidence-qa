@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from scripts.compare_runs import comparison_table, paired_table, rescore
+from scripts.compare_runs import comparison_table, paired_table, rescore, setup_label
 from src.evaluation import GoldenItem
 
 GOLD = [GoldenItem(id="a-01", question="How long?", answerable=True,
@@ -66,3 +66,22 @@ def test_runs_with_no_shared_questions_have_p_one():
 
 def test_comparison_table_has_recall_and_ndcg_columns():
     assert "| context recall | nDCG |" in comparison_table([("e", {}, [])])
+
+
+def test_old_run_files_label_as_dense():
+    assert setup_label({"model": "m", "k": 8}) == "dense"
+
+
+def test_setup_labels():
+    assert setup_label({"retriever": "hybrid", "rerank": "jev"}) == "hybrid+jev"
+    assert setup_label({"whole_corpus": True}) == "whole corpus"
+    assert setup_label({"retriever": "dense", "embedder": "BAAI/bge-base-en-v1.5"}) == "dense (bge-base)"
+    assert setup_label({"retriever": "dense", "embedder": "BAAI/bge-small-en-v1.5"}) == "dense"
+
+
+def test_whole_corpus_rows_have_no_retrieval_metrics():
+    run = _run(_row())
+    run["run"]["whole_corpus"] = True
+    rows, _ = rescore(run, GOLD)
+    assert rows[0]["retrieval"] == {}
+    assert rows[0]["generation"]["correct_and_cited"] is True

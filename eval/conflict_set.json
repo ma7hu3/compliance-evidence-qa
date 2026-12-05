@@ -162,7 +162,7 @@
     "must_include": [["15 char", "15-char", "fifteen"]],
     "superseded_terms": [["6 char", "6-char", "six char"]],
     "evidence": [
-      {"piece": "current rule (800-63B-4)", "quotes": ["either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a"]},
+      {"piece": "current rule (800-63B-4)", "quotes": ["either be chosen by the subscriber or assigned randomly by the CSP. If the CSP disallows a", "in length. Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication"]},
       {"piece": "superseded rule (800-63B-3)", "quotes": ["by the subscriber. Memorized secrets chosen randomly by the CSP or verifier SHALL be at least 6 characters in length and MAY be"], "required": false}
     ],
     "gold_files": ["NIST.SP.800-63B-4.pdf", "NIST.SP.800-63b.pdf"]

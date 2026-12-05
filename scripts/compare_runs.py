@@ -5,6 +5,7 @@
 Answers, citations and retrieved passages are read from each file and scored
 again, so a change to the golden set or the scoring applies to old runs without
 calling a model. A row whose question was reworded since the run is left out.
+A whole-corpus run has no retrieval, so its retrieval columns are empty.
 Prints a comparison table with 95% intervals, then an exact McNemar test of
 every run against the first one on the headline metric. Run files are not changed.
 """
@@ -37,8 +38,20 @@ def _cited_passage(label: str, retrieved: list[dict], item: GoldenItem) -> Simpl
     return SimpleNamespace(chunk=SimpleNamespace(text=best["text"], source_file=best["source"]))
 
 
+def setup_label(meta: dict) -> str:
+    """The retrieval setup a run used. Files from before setups were recorded are dense."""
+    if meta.get("whole_corpus"):
+        return "whole corpus"
+    label = (meta.get("retriever") or "dense") + (f"+{meta['rerank']}" if meta.get("rerank") else "")
+    embedder = meta.get("embedder") or ""
+    if embedder and "bge-small" not in embedder:
+        label += f" ({Path(embedder).name.removesuffix('-en-v1.5')})"
+    return label
+
+
 def rescore(run: dict, golden: list[GoldenItem]) -> tuple[list[dict], int]:
     """Score a run file's stored answers again. Returns (rows, number skipped)."""
+    whole_corpus = bool(run["run"].get("whole_corpus"))
     by_id = {g.id: g for g in golden}
     rows, skipped = [], 0
     for r in run["results"]:
@@ -56,7 +69,7 @@ def rescore(run: dict, golden: list[GoldenItem]) -> tuple[list[dict], int]:
             "id": r["id"],
             "category": item.category,
             "answerable": item.answerable,
-            "retrieval": score_retrieval(item, texts),
+            "retrieval": {} if whole_corpus else score_retrieval(item, texts),
             "generation": score_generation(item, answer, texts),
             "usage": r["usage"],
         })
@@ -133,7 +146,7 @@ def main() -> None:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         meta = data["run"]
         rows, skipped = rescore(data, golden)
-        label = f"{meta.get('model', '-')} ({meta.get('timestamp', Path(path).stem)})"
+        label = f"{meta.get('model', '-')} {setup_label(meta)} ({meta.get('timestamp', Path(path).stem)})"
         if skipped:
             print(f"{label}: skipped {skipped} row(s) whose question changed since the run")
         runs.append((label, meta, rows))

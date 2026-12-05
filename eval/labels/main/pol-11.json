@@ -474,6 +474,42 @@
     "key_term": null
    },
    "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0250",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 78",
+   "text": "sures. 7.4. Agency-Specific Privacy Compliance\nSection 2.4.3 describes specific compliance obligations for federal CSPs. It is critical to\ninvolve the SAOP in the earliest stages of digital authentication system development to\nassess and mitigate privacy risks and advise the agency on compliance requirements,\nsuch as whether or not the collection of personal information to issue or maintain\nauthenticators triggers the Privacy Act of 1974 [PrivacyAct] or the E-Government Act\nof 2002 [E-Gov] requirement to conduct a PIA. For example, concerning the centralized\nmaintenance of biometrics, Privacy Act requirements will likely be triggered and require\ncoverage by a new or existing Privacy Act SORN due to the collection and maintenance\nof personal information and any other attributes that are necessary for authentication. The SAOP can similarly assist the agency in determining whether a PIA is required.",
+   "found_by": {
+    "stage_c": [
+     "R2"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "sp800_53r5_control_catalog_xlsx:1126",
+   "source": "sp800-53r5-control-catalog.xlsx",
+   "locator": "SP 800-53 Revision 5!A1128:E1128",
+   "text": "Control Identifier: SI-12 | Control (or Control Enhancement) Name: Information Management and Retention | Control Text: Manage and retain information within the system and information output from the system in accordance with applicable laws, executive orders, directives, regulations, policies, standards, guidelines and operational requirements. | Discussion: Information management and retention requirements cover the full life cycle of information, in some cases extending beyond system disposal. Information to be retained may also include policies, procedures, plans, reports, data output from control implementation, and other types of administrative information. The National Archives and Records Administration (NARA) provides federal policy and guidance on records retention and schedules. If organizations have a records management office, consider coordinating with records management personnel. Records produced from the output of implemented controls that may require management and retention include, but are not limited to: All XX-1, AC-6(9), AT-4, AU-12, CA-2, CA-3, CA-5, CA-6, CA-7, CA-8, CA-9, CM-2, CM-3, CM-4, CM-6, CM-8, CM-9, CM-12, CM-13, CP-2, IR-6, IR-8, MA-2, MA-4, PE-2, PE-8, PE-16, PE-17, PL-2, PL-4, PL-7, PL-8, PM-5, PM-8, PM-9, PM-18, PM-21, PM-27, PM-28, PM-30, PM-31, PS-2, PS-6, PS-7, PT-2, PT-3, PT-7, RA-2, RA-3, RA-5, RA-8, SA-4, SA-5, SA-8, SA-10, SI-4, SR-2, SR-4, SR-8. | Related Controls: AC-16, AU-5, AU-11, CA-2, CA-3, CA-5, CA-6, CA-7, CA-9, CM-5, CM-9, CP-2, IR-8, MP-2, MP-3, MP-4, MP-6, PL-2, PL-4, PM-4, PM-8, PM-9, PS-2, PS-6, PT-2, PT-3, RA-2, RA-3, SA-5, SA-8, SR-2.",
+   "found_by": {
+    "stage_c": [
+     "R3"
+    ]
+   },
+   "relevant": false
+  },
+  {
+   "chunk_id": "NIST_SP_800_63B_4_pdf:0245",
+   "source": "NIST.SP.800-63B-4.pdf",
+   "locator": "p. 77",
+   "text": "NIST SP 800-63B-4 Digital Identity Guidelines\nJuly 2025 Authentication and Authenticator Management\n7. Privacy Considerations\nThis section is informative. 7.1. Privacy Risk Assessment\nThe authentication requirements in Sec. 2 and the optional session monitoring\nguidelines in Sec. 5.3 require the CSP to conduct a privacy risk assessment for records\nretention. Such a privacy risk assessment would include evaluating:\n• The likelihood that the records retention could create a privacy problem for the\nsubscriber, such as loss of trust\n• The impact if such a problem did occur\nCSPs should be able to reasonably justify any response to identified privacy risks,\nincluding accepting, mitigating, and sharing the risk. Subscriber consent is a form of\nsharing the risk and is, therefore, only appropriate when a subscriber could reasonably\nbe expected to have the capacity to assess and accept the shared risk. 7.2.",
+   "found_by": {
+    "stage_c": [
+     "R5"
+    ]
+   },
+   "relevant": false
   }
  ]
 }
