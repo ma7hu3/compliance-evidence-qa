@@ -430,7 +430,7 @@ Of the five questions in "The 5 worst failures" below, Jev fixes pol-04 and x-01
 
 The app's default changes only for a free, local setup (R1–R4) whose headline beats R0 at p < 0.05, or whose hit@8 does without a lower headline. None qualifies, so the default stays R0. Jev is the best setup and is offered as an option for anyone with a TypeSafe key: a checkbox in the app's sidebar, `--rerank jev` in `scripts/run_batch.py` and `scripts/run_eval.py`. It is off by default, and the app runs without the key.
 
-**Spend.** Jev: about $0.10 in all; one pass over the 120 questions costs $0.088 (input tokens only, $0.042 per million), and every request and response is cached in `cache/jev/`. Claude: $5.67 for this section, $3.59 of it for the whole-corpus run.
+**Spend.** Jev: about $0.10 in all; one pass over the 120 questions costs $0.088 (input tokens only, $0.042 per million), and every request and response is cached in `cache/jev/`. Claude: $5.34 for this section, $3.26 of it for the whole-corpus run.
 
 Raw results:
 
